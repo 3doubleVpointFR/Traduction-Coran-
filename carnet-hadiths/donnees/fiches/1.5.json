@@ -1,0 +1,952 @@
+{
+ "num": "1.5",
+ "theme": 1,
+ "titre": "Passer les mains mouillées sur le turban et les chaussons",
+ "titre_html": "Passer les mains mouillées sur le turban et les chaussons",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran (➖ il ne parle ni du turban ni des chaussons) · ✅ chaîne · ✅ idée très connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui · ➖ pour le turban et les chaussons<br>Le Coran demande d'essuyer la tête, et il dit qu'Allah ne veut pas de gêne. Il ne parle ni du turban ni des chaussons (➖).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:6</strong><br>✅ · ➖",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, quand vous vous levez pour la prière, lavez vos visages et vos mains jusqu'aux coudes, et essuyez vos têtes, et vos pieds jusqu'aux chevilles… Allah ne veut pas vous imposer de gêne, mais Il veut vous purifier et compléter Son bienfait sur vous ; peut-être serez-vous reconnaissants. »</em> (verset entier dans la fiche 1.4)<br><strong>Le contexte :</strong> c'est le verset des ablutions, dans la sourate de la Table servie. Il dit ce qu'on lave, ce qu'on essuie, ce qui oblige à se purifier, et ce qu'on fait sans eau.<br><strong>Pourquoi il va dans le sens du hadith :</strong> pour la tête, le Coran ne demande pas de laver, mais d'essuyer. Le hadith montre le Prophète ﷺ passer la main mouillée sur son turban et sur ses chaussons : le Coran n'en parle pas (➖), mais c'est le même esprit, que le verset dit à la fin : <em>« Allah ne veut pas vous imposer de gêne »</em>. ⚠️ Pour les pieds, dans la lecture la plus répandue, <em>« vos pieds »</em> a la même voyelle finale que <em>« vos visages »</em> et <em>« vos mains »</em> : <span class=\"nom\">Ibn Kathîr</span> explique qu'il se rattache alors à <em>« lavez »</em>. Une autre lecture lui donne la voyelle de <em>« vos têtes »</em> : il se rattache alors à <em>« essuyez »</em>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ deux transmetteurs taisaient parfois un intermédiaire<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Muslim</span> 275), du compagnon jusqu'à l'auteur,<span class=\"nom\"> Muslim</span> (m. 261 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Bilâl</span> <span class=\"nom\">ibn Rabâh</span></strong><br>m. 17, 18 ou 20 H · Syrie",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, un des premiers musulmans, le muezzin du Prophète ﷺ ; il prit part à Badr (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 44 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span></strong><br>m. après 50 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr.<br><strong>Réputation :</strong> ✅ un compagnon connu (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> 47 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span></strong><br>m. 83 H · Koufa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> de la génération des élèves des compagnons, à Koufa.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">al-Hakam</span></span><span class=\"nom\"> ibn 'Utayba</span></strong><br>m. 113 H ou un peu après · Koufa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Koufa.<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste ; ⚠️ il lui arrivait de taire le nom d'un intermédiaire (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-A'mash</span></strong><br>(<span class=\"nom\">Sulaymân ibn Mihrân</span>)<br>m. 147 ou 148 H · Koufa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand savant de Koufa, connaisseur des lectures du Coran.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, scrupuleux ; ⚠️ il lui arrivait de taire le nom d'un intermédiaire (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Mu'âwiya</span></strong><br>(<span class=\"nom\">Muhammad</span> <span class=\"nom\">ibn Khâzim</span>)<br>m. 195 H · Koufa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> aveugle depuis l'enfance, élève d'<span class=\"nom\">al-A'mash</span>.<br><strong>Réputation :</strong> ✅ digne de confiance ; c'est lui qui connaissait le mieux les hadiths d'<span class=\"nom\">al-A'mash</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr ibn Abî Shayba</span></strong><br>m. 235 H · Koufa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> savant de Koufa, auteur du <span class=\"nom\">Musannaf</span>, maître de<span class=\"nom\"> Muslim</span> (ici avec <span class=\"nom\">Abû Kurayb</span>, m. 247 H).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, auteur de livres (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong><span class=\"nom\"> Muslim</span> donne aussi deux autres chaînes jusqu'à <span class=\"nom\">al-A'mash</span> ; et trois autres compagnons rapportent le turban et les chaussons, <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et <span class=\"nom\">Thawbân</span> (voir Les versions).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour les chaussons : plus de 80 compagnons rapportent ce geste (<span class=\"nom\">Ibn Hajar</span>) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> s'en étonna d'abord, et son père le rassura (<span class=\"nom\">al-Bukhârî</span> 202). Oui pour le turban : au moins 8 compagnons connaissaient cette pratique ; <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Bilâl</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et <span class=\"nom\">Thawbân</span> la rapportent, <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar </span>et <span class=\"nom\">Anas</span> la faisaient."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Les récits d'<span class=\"nom\">al-Mughîra</span>, de <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et de <span class=\"nom\">Thawbân</span> (voir Les versions)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non · ⚠️ un avis",
+        "fond": "jaune"
+       },
+       {
+        "html": "Aucun hadith ne l'interdit. <span class=\"nom\">Jâbir</span> disait seulement, pour le turban : <em>« Que l'eau touche les cheveux »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 100, 102) : c'est l'avis d'un compagnon."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Chou'ba</span></span>, <span class=\"nom\">Bilâl</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span>, <span class=\"nom\">Thawbân</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim</span> 274-275,<span class=\"nom\"> Bukhârî</span> 205-206, <span class=\"nom\">Abû Dâwûd</span> 146, 150 et 153, <span class=\"nom\">Tirmidhî</span> 100-101"
+       },
+       {
+        "html": "authentique (sahîh)"
+       },
+       {
+        "html": "plusieurs compagnons ; pour les chaussons seuls, une foule de témoins (mutawâtir)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Muslim</span> 275</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ بِلَالٍ رَضِيَ اللَّهُ عَنْهُ، أَنَّ رَسُولَ اللَّهِ ﷺ مَسَحَ عَلَى الْخُفَّيْنِ وَالْخِمَارِ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Bilâlin</span> radiya-llâhou 'anh, anna rasoûla-llâhi ﷺ masaha 'ala-l-khouffayni wa-l-khimâr."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Bilâl</span> : le Messager d'Allah ﷺ passa ses mains mouillées sur ses chaussons de cuir et sur son turban."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "C'est la version de référence parce que ses deux éléments, le turban et les chaussons, sont rapportés par les quatre compagnons. Le devant de la tête, qu'<span class=\"nom\">al-Mughîra</span> est seul à mentionner, reste dans le récit avec sa source. Khimâr : ce qui couvre la tête, ici le turban."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Une nuit de voyage, le Prophète ﷺ s'éloigne pour un besoin. Au retour, il demande à <span class=\"nom\">al-Mughîra</span> : <em>« As-tu de l'eau ? »</em>"
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Al-Mughîra</span> lui verse l'eau. Le Prophète ﷺ porte une tunique de laine aux manches trop étroites : il sort les bras par-dessous pour les laver."
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span>"
+       }
+      ],
+      [
+       {
+        "html": "Puis il passe ses mains mouillées…",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Bilâl</span> : 4 / 4 · <span class=\"nom\">'Amr ibn Umayya</span> : 1 / 1 · <span class=\"nom\">Thawbân</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span><br><span class=\"nom\">al-Mughîra</span> → son fils, puis <span class=\"nom\">Bakr ibn 'Abdillah</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Ka'b ibn 'Ujra</span> → <span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Ibn Abî Laylâ</span>, sans <span class=\"nom\">Ka'b</span> (chaîne coupée)<br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">al-Barâ' ibn 'Âzib</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Abû 'Abd ar-Rahmân as-Sulamî</span><br><span class=\"nom\">'Amr ibn Umayya</span> → son fils <span class=\"nom\">Ja'far</span><br><span class=\"nom\">Thawbân</span> → <span class=\"nom\">Râchid ibn Sa'd</span>"
+       }
+      ],
+      [
+       {
+        "html": "… sur le devant de sa tête…"
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span><br><span class=\"nom\">al-Mughîra</span> → son fils, puis <span class=\"nom\">Bakr ibn 'Abdillah</span>"
+       }
+      ],
+      [
+       {
+        "html": "… sur son turban…",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Bilâl</span> : 3 / 4 · <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> : 1 / 1 · <span class=\"nom\">Thawbân</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span><br><span class=\"nom\">al-Mughîra</span> → son fils, puis <span class=\"nom\">Bakr ibn 'Abdillah</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span> → <span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Ibn Abî Laylâ</span>, sans <span class=\"nom\">Ka'b</span> (chaîne coupée)<br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span> as-Sulamî</span><br><span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> → son fils <span class=\"nom\">Ja'far</span><br><span class=\"nom\">Thawbân</span> → <span class=\"nom\">Râchid ibn Sa'd</span>"
+       }
+      ],
+      [
+       {
+        "html": "… et sur ses chaussons.",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Bilâl</span> : 4 / 4 · <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> : 1 / 1 · <span class=\"nom\">Thawbân</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span><br><span class=\"nom\">al-Mughîra</span> → son fils, puis <span class=\"nom\">Bakr ibn 'Abdillah</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span> → <span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Ibn Abî Laylâ</span>, sans <span class=\"nom\">Ka'b</span> (chaîne coupée)<br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">al-Barâ' ibn 'Âzib</span><br><span class=\"nom\">Bilâl</span> → <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span> as-Sulamî</span> (ses mûq)<br><span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> → son fils <span class=\"nom\">Ja'far</span><br><span class=\"nom\">Thawbân</span> → <span class=\"nom\">Râchid ibn Sa'd</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Al-Mughîra</span> se penche pour lui retirer ses chaussons. <em>« Laisse-les : je les ai mis alors que j'étais en état de pureté. »</em>"
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span>"
+       }
+      ],
+      [
+       {
+        "html": "Quand ils rejoignent les autres, la prière a commencé : <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span> la dirige et a déjà accompli une unité. Le Prophète ﷺ lui fait signe de continuer, prie derrière lui, puis rattrape l'unité manquée."
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → son fils <span class=\"nom\">'Urwa</span>"
+       }
+      ],
+      [
+       {
+        "html": "Interrogé par <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span> sur les ablutions du Prophète ﷺ, <span class=\"nom\">Bilâl</span> raconte : quand il sortait faire ses besoins, il lui apportait l'eau ; le Prophète ﷺ faisait ses ablutions et passait les mains sur son turban et sur ses mûq, une sorte de chaussons."
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">Bilâl</span> : 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span> → <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span> as-Sulamî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Une autre fois, une troupe revient d'expédition transie de froid. Le Prophète ﷺ leur ordonne de passer les mains sur leurs turbans et leurs chaussons."
+       },
+       {
+        "html": "1 / 4 compagnons<br><span class=\"nom\">Thawbân</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Thawbân</span> → <span class=\"nom\">Râchid ibn Sa'd</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> Muslim</span> 275",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Bilâl</span> → <span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span> → <span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span> → <span class=\"nom\"><span class=\"nom\">al-Hakam</span></span><span class=\"nom\"> ibn 'Utayba</span> → <span class=\"nom\">al-A'mach</span> → <span class=\"nom\">Abû Mu'âwiya</span> → <span class=\"nom\">Abû Bakr ibn Abî Chayba</span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-'Alâ'</span> →<span class=\"nom\"> Muslim</span> (qui donne aussi deux autres chaînes, par <span class=\"nom\">'Îsâ ibn Yûnus</span> et par <span class=\"nom\">'Alî ibn Mus'hir</span>)",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "9cc7d78e-34fd",
+     "legende": "Arbre des chaînes · 4 compagnons, 8 élèves"
+    },
+    {
+     "type": "p",
+     "html": "Quatre compagnons rapportent le turban et les chaussons, chacun par ses propres élèves."
+    },
+    {
+     "type": "p",
+     "html": "<span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span>, lui-même compagnon, tient ce récit de <span class=\"nom\">Bilâl</span> : il ne compte donc pas comme un témoin de plus. Chez <span class=\"nom\">Nasâ'î</span> (n° 106), <span class=\"nom\">Ibn Abî Laylâ</span> le rapporte de <span class=\"nom\">Bilâl</span> sans passer par <span class=\"nom\">Ka'b</span> ; au n° 105, il passe par un autre compagnon, <span class=\"nom\">al-Barâ' ibn 'Âzib</span>. Or <span class=\"nom\">Ibn Abî Laylâ</span> n'a pas connu <span class=\"nom\">Bilâl</span> : la bonne chaîne est donc celle qui passe par <span class=\"nom\">Ka'b</span>. <span class=\"nom\">Ibn al-Madînî</span> la juge correcte (cité par <span class=\"nom\">al-'Alâ'î</span>)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 275, <span class=\"nom\">Tirmidhî</span> 101, <span class=\"nom\">Ibn Mâja</span> 561",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span>, par <span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 104 ;<span class=\"nom\"> Muslim</span> 275 (chaîne de <span class=\"nom\">'Alî ibn Mus'hir</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span>, par <span class=\"nom\"><span class=\"nom\">Ka'b</span></span><span class=\"nom\"> ibn 'Ujra</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span> précise qu'il l'a vu lui-même : <em>« J'ai vu le Prophète ﷺ passer les mains sur les chaussons et le turban »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 106"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span>, par <span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span>, sans <span class=\"nom\">Ka'b</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span> dit l'avoir vu lui-même : <em>« J'ai vu le Messager d'Allah ﷺ passer les mains sur le turban et les chaussons »</em> ; chaîne coupée, car <span class=\"nom\">Ibn Abî Laylâ</span> n'a pas connu <span class=\"nom\">Bilâl</span> (<span class=\"nom\">Chou'ayb al-Arna'oût</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 105"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span>, par <span class=\"nom\">al-Barâ' ibn 'Âzib</span>, lui aussi compagnon"
+       },
+       {
+        "html": "Seulement les chaussons : <em>« J'ai vu le Messager d'Allah ﷺ passer les mains sur les chaussons »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 153"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span>, par <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span> as-Sulamî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bilâl</span> répond à une question de <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span> : il apportait l'eau au Prophète ﷺ qui revenait de ses besoins, et celui-ci passait les mains sur son turban et sur ses mûq, une sorte de chaussons ; jugé sahîh par <span class=\"nom\">al-Albânî</span>, hasan par <span class=\"nom\">Zubayr <span class=\"nom\">'Alî</span> Zaî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 274 (version courte), <span class=\"nom\">Abû Dâwûd</span> 150, <span class=\"nom\">Tirmidhî</span> 100, <span class=\"nom\">Nasâ'î</span> 107-109, <span class=\"nom\">ad-Dârimî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par son fils, puis <span class=\"nom\">Bakr ibn 'Abdillah</span>"
+       },
+       {
+        "html": "Il passe aussi les mains sur le devant de sa tête, avant le turban ; <span class=\"nom\">Tirmidhî</span> note que certaines chaînes d'<span class=\"nom\">al-Mughîra</span> ne mentionnent pas le devant de la tête"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 274 (version longue)"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par son fils <span class=\"nom\">'Urwa</span>"
+       },
+       {
+        "html": "La nuit de voyage, <em>« as-tu de l'eau ? »</em>, la tunique aux manches étroites, le devant de la tête, puis la prière derrière <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 206,<span class=\"nom\"> Muslim</span> 274"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par son fils <span class=\"nom\">'Urwa</span>"
+       },
+       {
+        "html": "Seulement les chaussons : <em>« Laisse-les, je les ai mis en état de pureté »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 205, <span class=\"nom\">Ibn Mâja</span> 562"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span>, par son fils <span class=\"nom\">Ja'far</span>"
+       },
+       {
+        "html": "Le mot 'imâma (turban) au lieu de khimâr : <em>« Je l'ai vu passer les mains sur son turban et ses chaussons »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 146"
+       },
+       {
+        "html": "<span class=\"nom\">Thawbân</span>, par <span class=\"nom\">Râchid ibn Sa'd</span>"
+       },
+       {
+        "html": "Un ordre plutôt qu'un geste : une troupe revient transie de froid, et il leur ordonne de passer les mains sur leurs turbans et leurs chaussons"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs.</strong> Pour le turban et les chaussons ensemble, au moins quatre compagnons en témoignent : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Bilâl</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et <span class=\"nom\">Thawbân</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour les chaussons : plus de 80 compagnons</strong> rapportent ce geste (<span class=\"nom\">Ibn Hajar</span>) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> s'en étonna d'abord, et son père le rassura (<span class=\"nom\">Bukhârî</span> 202). <strong>Oui pour le turban : au moins 8 compagnons</strong> connaissaient cette pratique : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Bilâl</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et <span class=\"nom\">Thawbân</span> la rapportent ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar </span>et <span class=\"nom\">Anas</span> la faisaient ; <span class=\"nom\">Jâbir</span> répondait : <em>« Que l'eau touche les cheveux »</em> (<span class=\"nom\">Tirmidhî</span> 100, 102)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour les chaussons seuls, le geste est rapporté par tellement de compagnons qu'on dit qu'il est <strong>mutawâtir</strong> : impossible que tous se soient trompés ou aient menti. <span class=\"nom\">Ibn Hajar</span> signale qu'on en a compté plus de quatre-vingts."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong><span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> le rapportent. <span class=\"nom\">Al-Albânî</span> juge aussi authentique (sahîh) la version de <span class=\"nom\">Thawbân</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quatre compagnons témoignent du turban et des chaussons, et la version de <span class=\"nom\">Bilâl</span> ne contient que ces deux choses. Le devant de la tête n'a qu'un témoin, <span class=\"nom\">al-Mughîra</span>, et <span class=\"nom\">Tirmidhî</span> signale que certaines de ses propres chaînes n'en parlent pas : ce détail reste dans le récit, avec sa source."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> et <span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Bukhârî</span> 202",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Sa'd</span> rapportait ce geste du Prophète ﷺ. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> alla demander à son père <span class=\"nom\">'Umar </span>si c'était juste. <span class=\"nom\">'Umar </span>répondit : <em>« Quand <span class=\"nom\">Sa'd</span> te rapporte quelque chose du Prophète ﷺ, ne demande à personne d'autre. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Jarîr ibn 'Abdillah</span></strong><br><span class=\"nom\">Tirmidhî</span> 93 ·<span class=\"nom\"> Bukhârî</span> 387",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il fit ses ablutions en passant les mains sur ses chaussons : <em>« Qu'est-ce qui m'en empêcherait ? J'ai vu le Messager d'Allah ﷺ le faire. »</em> Les gens aimaient ce récit, car <span class=\"nom\">Jarîr</span> était devenu musulman après la révélation de la sourate al-Mâ'ida, celle qui contient le verset des ablutions. Le geste n'avait donc pas été annulé par ce verset."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Alî</span></strong><br><span class=\"nom\">Abû Dâwûd</span> 162 · sahîh selon <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">al-Arna'oût</span>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Si la religion se fondait sur notre propre avis, il serait plus logique d'essuyer le dessous du chausson que le dessus. Or j'ai vu le Messager d'Allah ﷺ essuyer le dessus de ses chaussons. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Salmân</span></strong><br><span class=\"nom\">Ibn Mâja</span> 563 · jugé faible",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il conseilla à un homme qui retirait ses chaussons de passer plutôt les mains sur ses chaussons, son turban et le devant de sa tête, <em>« car j'ai vu le Messager d'Allah ﷺ passer les mains sur ses chaussons et son turban »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibrâhîm an-Nakha'î</span></strong><br><span class=\"nom\">Tirmidhî</span> 93 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "La 2e génération apparaît déjà dans le récit de <span class=\"nom\">Jarîr</span> : c'est <span class=\"nom\">Ibrâhîm an-Nakha'î</span>, un élève des compagnons, qui raconte que ses maîtres aimaient ce récit, parce qu'il prouvait que le geste n'avait pas été annulé."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Peut-on passer les mains sur les chaussons ? Pendant combien de temps ? Et sur le turban seul ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Chaussons : un geste répandu. <span class=\"nom\">Al-Hasan al-Basrî</span> dit que soixante-dix compagnons le lui ont rapporté. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> s'en étonne d'abord, et son père le rassure. Durée : <span class=\"nom\">'Alî</span> rapporte un jour et une nuit, et trois en voyage. Mais <span class=\"nom\">'Umar </span>approuve <span class=\"nom\">'Uqba ibn 'Âmir</span>, qui a gardé ses chaussons d'un vendredi à l'autre : <em>« Tu as suivi la sunna »</em> (la manière de faire du Prophète ﷺ). Turban : <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar </span>et <span class=\"nom\">Anas</span> le faisaient. <span class=\"nom\">Jâbir</span>, au contraire, répond : <em>« Que l'eau touche les cheveux. »</em><br><br>Sources : <span class=\"nom\">Ibn al-Mundhir</span>, <span class=\"nom\">al-Awsat</span> ·<span class=\"nom\"> Bukhârî</span> 202 ·<span class=\"nom\"> Muslim</span> 276 · <span class=\"nom\">Ibn Mâja</span> 558 (sahîh selon <span class=\"nom\">al-Albânî</span>) · <span class=\"nom\">Tirmidhî</span> 100 et 102"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Turban : oui pour <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>, <span class=\"nom\">Qatâda</span>, <span class=\"nom\">Makhûl</span> et <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span> ; non pour <span class=\"nom\">'Urwa</span>, <span class=\"nom\">al-Qâsim</span>, <span class=\"nom\">ach-Cha'bî</span> et <span class=\"nom\">an-Nakha'î</span>. <span class=\"nom\">Tirmidhî</span> résume : des compagnons et des élèves de compagnons refusaient le turban seul, sans toucher la tête.<br><br>Sources : <span class=\"nom\">Ibn al-Mundhir</span>, <span class=\"nom\">al-Awsat</span> · <span class=\"nom\">al-Laknawî</span>, <span class=\"nom\">at-Ta'lîq al-mumajjad</span> · <span class=\"nom\">Tirmidhî</span> 100"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Chaussons : acceptés par les quatre écoles. Durée : un jour et une nuit, et trois en voyage, pour trois écoles. <span class=\"nom\">Mâlik</span> : <em>« Fixer une limite est une innovation »</em>, c'est-à-dire une chose ajoutée à la religion. Turban seul : accepté par <span class=\"nom\">Ahmad</span>, refusé par <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Châfi'î</span> et <span class=\"nom\">ath-Thawrî</span>, comme le notait déjà <span class=\"nom\">Tirmidhî</span>.<br><br>Sources : <span class=\"nom\">Ahmad</span>, <span class=\"nom\">al-'Ilal</span> (parole de <span class=\"nom\">Mâlik</span>) · <span class=\"nom\">Tirmidhî</span> 100"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour les chaussons, oui : <span class=\"nom\">Ibn al-Mundhir</span> et <span class=\"nom\">an-Nawawî</span> disent que tous sont d'accord. Selon <span class=\"nom\">Ibn al-Mundhir</span>, ceux qui s'y opposaient ont changé d'avis.<br><br>Sources : <span class=\"nom\">Ibn al-Mundhir</span>, <span class=\"nom\">al-Ijmâ'</span> · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Charh Muslim</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique pour les chaussons ; désaccord déjà ancien pour le reste.</strong> L'accord de tous sur les chaussons est réel, et il remonte aux compagnons. Sur le turban et sur la durée, les écoles sont divisées comme l'étaient déjà les compagnons.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Sur le turban, les écoles ne sont pas d'accord. L'imam <span class=\"nom\">Ahmad</span> permet de passer les mains sur le turban seul. <span class=\"nom\">Al-Châfi'î</span> demande de toucher une partie de la tête, puis de compléter sur le turban. <span class=\"nom\">Abû Hanîfa</span> et <span class=\"nom\">Mâlik</span> n'acceptent pas le turban à la place de la tête ; les malikites l'acceptent seulement si l'enlever ferait du mal.<br><br>Sur les chaussons, les questions se sont multipliées : combien de jours, quelle partie essuyer, et surtout quel chausson compte. Faut-il qu'il soit sans trou ? Qu'il tienne tout seul ? Les chaussettes en tissu comptent-elles ? Une parole attribuée à <span class=\"nom\">Sufyân ath-Thawrî</span> répondait déjà : <em>« Passe les mains dessus tant que ton pied tient dedans. Les chaussons des émigrés et des Ansâr étaient-ils autre chose que troués, déchirés et rapiécés ? »</em><br><br>Les règles ont leur utilité. Mais ce geste est né pour soulager des voyageurs et des soldats glacés par le froid, pas pour devenir un examen.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Ce geste est né de la vie de tous les jours : une nuit de voyage, une tunique aux manches étroites, une troupe glacée par le froid. Allah ne demande pas de se déshabiller dans le froid pour prier, et le Prophète ﷺ a montré un chemin plus simple. Comme le dit <span class=\"nom\">'Alî</span>, la religion ne se devine pas avec ce qui nous paraît logique : on l'apprend de ce que le Prophète ﷺ a fait.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>La leçon ne change pas, mais la pratique, si. Chez <span class=\"nom\">al-Mughîra</span>, le Prophète ﷺ touche le devant de sa tête, puis le turban. Chez <span class=\"nom\">Bilâl</span> et <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span>, on ne parle que du turban. C'est de cette différence que viennent les avis différents des écoles sur le turban seul.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:1.5\">Passer les mains mouillées sur le turban et les chaussons</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran (➖ turban et chaussons) · ✅ chaîne · ✅ idée très connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:1.5\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:1.5\"><span class=\"nom\">Muslim</span> 275</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) :<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> le rapportent."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "4 compagnons pour le turban et les chaussons : <span class=\"nom\">Bilâl</span>, <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">'Amr ibn Umayya</span>, <span class=\"nom\">Thawbân</span> ; plus de quatre-vingts pour les chaussons seuls"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui pour les chaussons : plus de 80 compagnons</strong> rapportent ce geste (<span class=\"nom\">Ibn Hajar</span>) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> s'en étonna d'abord, et son père le rassura (<span class=\"nom\">Bukhârî</span> 202). <strong>Oui pour le turban : au moins 8 compagnons</strong> connaissaient cette pratique : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Bilâl</span>, <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span> et <span class=\"nom\">Thawbân</span> la rapportent ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar </span>et <span class=\"nom\">Anas</span> la faisaient ; <span class=\"nom\">Jâbir</span> répondait : <em>« Que l'eau touche les cheveux »</em> (<span class=\"nom\">Tirmidhî</span> 100, 102)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Bilâl</span> : le Messager d'Allah ﷺ passa ses mains mouillées sur ses chaussons de cuir et sur son turban."
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, pour les ablutions, il faut enlever ses chaussons pour laver ses pieds, et son turban pour toucher ses cheveux. Ici, le Prophète ﷺ les garde et passe juste la main mouillée dessus : pas besoin de se déchausser ni de se découvrir la tête, même en voyage ou dans le froid."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Sur le turban seul, les écoles ne sont pas d'accord : <span class=\"nom\">Ahmad</span> l'accepte, les autres non. Sur les chaussons, les conditions se sont multipliées : durée, trous, tissu. <span class=\"nom\">Sufyân ath-Thawrî</span> répondait déjà que ceux des émigrés et des Ansâr étaient troués et rapiécés."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> peut-on passer les mains sur les chaussons ? Pendant combien de temps ? Et sur le turban seul ?<br><strong>Compagnons :</strong> pour les chaussons, un geste répandu. Durée : un jour et une nuit selon <span class=\"nom\">'Alî</span>, mais <span class=\"nom\">'Umar </span>approuve une semaine. Turban : fait par <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar </span>et <span class=\"nom\">Anas</span>, refusé par <span class=\"nom\">Jâbir</span>.<br><strong>2e génération :</strong> turban accepté par <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>, <span class=\"nom\">Qatâda</span>, <span class=\"nom\">Makhûl</span> et <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span>, refusé par <span class=\"nom\">'Urwa</span>, <span class=\"nom\">al-Qâsim</span>, <span class=\"nom\">ach-Cha'bî</span> et <span class=\"nom\">an-Nakha'î</span>.<br><strong>Écoles :</strong> chaussons acceptés par les quatre ; durée limitée, sauf pour <span class=\"nom\">Mâlik</span> ; turban seul accepté par <span class=\"nom\">Ahmad</span> seulement.<br><strong>Verdict : même pratique pour les chaussons ; désaccord déjà ancien pour le reste.</strong> L'accord de tous sur les chaussons est réel, et il remonte aux compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Ce geste est né de la vie de tous les jours : une nuit de voyage, une tunique aux manches étroites, une troupe glacée par le froid. Allah ne demande pas de se déshabiller dans le froid pour prier, et le Prophète ﷺ a montré un chemin plus simple. Comme le dit <span class=\"nom\">'Alî</span>, la religion ne se devine pas avec ce qui nous paraît logique : on l'apprend de ce que le Prophète ﷺ a fait.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? La leçon ne change pas, mais la pratique, si. Chez <span class=\"nom\">al-Mughîra</span>, le Prophète ﷺ touche le devant de sa tête, puis le turban. Chez <span class=\"nom\">Bilâl</span> et <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Umayya</span>, on ne parle que du turban. C'est de cette différence que viennent les avis différents des écoles sur le turban seul.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "9cc7d78e-34fd"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Bilâl",
+     "mort": "17, 18 ou 20"
+    },
+    {
+     "nom": "al-Mughîra",
+     "mort": "50"
+    },
+    {
+     "nom": "'Amr ibn Umayya",
+     "mort": "entre 41 et 60"
+    },
+    {
+     "nom": "Thawbân",
+     "mort": "54"
+    },
+    {
+     "nom": "Ka'b ibn 'Ujra",
+     "mort": "après 50"
+    },
+    {
+     "nom": "Ibn Abî Laylâ",
+     "mort": "83"
+    },
+    {
+     "nom": "al-Barâ' ibn 'Âzib",
+     "mort": "72"
+    },
+    {
+     "nom": "Abû 'Abd ar-Rahmân as-Sulamî",
+     "mort": "après 70"
+    },
+    {
+     "nom": "'Urwa",
+     "mort": "entre 90 et 100"
+    },
+    {
+     "nom": "Bakr",
+     "mort": "106"
+    },
+    {
+     "nom": "Ja'far",
+     "mort": "95 ou 96"
+    },
+    {
+     "nom": "Râchid ibn Sa'd",
+     "mort": "108 ou 113"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Sommaire · Thèmes 1 à 6"
+ }
+}

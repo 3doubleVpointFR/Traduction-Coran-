@@ -1,0 +1,942 @@
+{
+ "num": "18.4",
+ "theme": 18,
+ "titre": "« Le calame est levé pour trois » : celui qui dort, l'enfant et celui qui a perdu la raison",
+ "titre_html": "<em>« Le calame est levé pour trois »</em> : celui qui dort, l'enfant et celui qui a perdu la raison",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne (⚠️ un maillon avec des erreurs) · ✅ idée connue<br><strong>Authentique d'après mes critères : le chemin de <span class=\"nom\">'Â'isha</span> est bon, et même authentique pour <span class=\"nom\">al-Hâkim</span> et <span class=\"nom\">Ibn al-Mulaqqin</span> ; les chemins de <span class=\"nom\">'Alî</span> le renforcent.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran lie la prière au fait de savoir ce que l'on dit, et change ce qui est demandé aux enfants quand ils atteignent la puberté : c'est le <em>« jusqu'à »</em> du hadith.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 4:43</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, n'approchez pas de la prière quand vous êtes ivres, jusqu'à ce que vous sachiez ce que vous dites… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 5)<br><strong>Le contexte :</strong> le même verset donne la terre propre au malade ou au voyageur qui ne trouve pas d'eau.<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran lie la prière à la conscience : <em>« jusqu'à ce que vous sachiez ce que vous dites »</em>. Le hadith dit de même : <em>« jusqu'à ce qu'il se réveille »</em>, <em>« jusqu'à ce qu'il retrouve la raison »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 24:58-59</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, que vous demandent la permission, à trois moments, ceux que vos mains possèdent et ceux d'entre vous qui n'ont pas atteint la puberté… Et quand les enfants parmi vous ont atteint la puberté, qu'ils demandent la permission comme ont demandé ceux d'avant eux… »</em><br><strong>Le contexte :</strong> c'est dans la sourate de la Lumière, sur les moments où l'on entre chez les autres, dans la maison (24:58-61).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran change ce qui est demandé aux enfants quand ils atteignent la puberté : c'est le <em>« jusqu'à la puberté »</em> du hadith."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ un maillon avec des erreurs<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Ahmad</span> 24694 : ni<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ne le rapportent avec une chaîne), du compagnon jusqu'à l'auteur, <span class=\"nom\">Ahmad</span> (m. 241 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Â'isha</span></strong><br>m. 57 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> mère des croyants, femme du Prophète ﷺ ; <em>« la plus savante des femmes »</em> (<span class=\"nom\">Ibn Hajar</span>) ; c'est elle qui raconte.<br><strong>Réputation :</strong> ✅ une compagne très connue.<br><strong>Hadiths :</strong> 2 210 : une des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Aswad ibn <span class=\"nom\">Yazîd</span></span></strong><br>m. 74 ou 75 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Kûfa ; il a connu le temps du Prophète ﷺ sans le voir (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, juriste ; il rapporte beaucoup (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibrâhîm an-Nakha'î</span></strong><br>m. 96 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le grand juriste de Kûfa.<br><strong>Réputation :</strong> ✅ digne de confiance ; il rapporte souvent sans nommer sa source (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Hammâd ibn Abî Sulaymân</span></strong><br>m. 120 H ou avant · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Kûfa ; seul <span class=\"nom\">Hammâd ibn Salama</span> rapporte ce hadith de lui (<span class=\"nom\">Ibn Ma'în</span>).<br><strong>Réputation :</strong> ⚠️ juriste, sincère, mais il a fait des erreurs ; on lui reprochait une opinion sur la foi, l'irjâ' (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hammâd ibn Salama</span></strong><br>m. 167 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance, pieux ; sa mémoire changea à la fin (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Affân ibn Muslim</span></strong><br>m. peu après 219 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">Ahmad</span> ; <em>« quand il doutait d'une lettre d'un hadith, il le laissait »</em> (<span class=\"nom\">Ibn al-Madînî</span>, cité par <span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide ; il a pu se tromper (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> trois compagnons : <span class=\"nom\">'Â'isha</span> (ici), <span class=\"nom\">'Alî</span>, par cinq chemins, et <span class=\"nom\">Abû Qatâda</span>, par un chemin faible. Pour <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">al-Hâkim</span> le dit authentique selon les conditions de<span class=\"nom\"> Muslim</span>, et <span class=\"nom\">Ibn al-Mulaqqin</span> : <em>« une des règles de l'islam »</em>. Pour <span class=\"nom\">'Alî</span>, plusieurs savants préfèrent y voir ses propres mots.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour le problème : au moins 5 compagnons parlent de ceux qui ne sont pas tenus comme les autres : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Umar</span>, qui laisse partir la femme folle quand <span class=\"nom\">'Alî</span> le lui rappelle (<span class=\"nom\">Abû Dâwûd</span> 4401) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, refusé pour la bataille à quatorze ans et accepté à quinze (<span class=\"nom\">al-Bukhârî</span> 2664). Quelques-uns pour la formule : 3 compagnons rapportent <em>« le calame est levé pour trois »</em> : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (chaîne faible) ; <span class=\"nom\">Ibn 'Abbâs</span> la rapporte de <span class=\"nom\">'Alî</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">'Umar</span>, quand <span class=\"nom\">'Alî</span> lui rappela que le calame est levé pour trois, laissa partir la femme folle qu'il voulait punir, en disant : <em>« Allâhu akbar ! »</em> (<span class=\"nom\">Abû Dâwûd</span> 4399-4402)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non pour la faute. Mais le calame levé n'efface pas tout : celui qui dort prie à son réveil (<span class=\"nom\">al-Bukhârî</span> 597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684) ; on apprend la prière à l'enfant dès sept ans (<span class=\"nom\">Abû Dâwûd</span> 494) ; et pour <span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Â'isha</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, les biens de l'orphelin paient la zakât (<span class=\"nom\">at-Tirmidhî</span> 641)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Â'isha</span>, par <span class=\"nom\">al-Aswad</span>, <span class=\"nom\">Ibrâhîm</span> et <span class=\"nom\">Hammâd ibn Abî Sulaymân</span>, puis <span class=\"nom\">Hammâd ibn Salama</span> ; <span class=\"nom\">'Alî</span>, par <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Abû Zabyân</span>, <span class=\"nom\">al-Hasan al-Basrî</span>, <span class=\"nom\">Abû d-Duhâ</span> et <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> ; <span class=\"nom\">Abû Qatâda</span> (chaîne faible)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 940, 956, 1183, 1328, 1362, 24694, 24703, 25114 ; <span class=\"nom\">Abû Dâwûd</span> 4398-4403 ; <span class=\"nom\">at-Tirmidhî</span> 1423 ; <span class=\"nom\">an-Nasâ'î</span> 3432 ; <span class=\"nom\">Ibn Mâja</span> 2041, 2042 ; <span class=\"nom\">al-Hâkim</span> ;<span class=\"nom\"> al-Bukhârî</span>, sans chaîne (avant le n° 5269)"
+       },
+       {
+        "html": "authentique par <span class=\"nom\">'Â'isha</span> (<span class=\"nom\">al-Hâkim</span> : selon les conditions de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ; <span class=\"nom\">Ibn al-Mulaqqin</span> : bon, et même authentique) ; les chemins de <span class=\"nom\">'Alî</span> sont discutés, souvent donnés comme ses propres mots"
+       },
+       {
+        "html": "trois compagnons, plusieurs chaînes ; pour <span class=\"nom\">'Â'isha</span>, un seul chemin jusqu'à <span class=\"nom\">Hammâd ibn Salama</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ahmad</span> 24694</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ﷺ قَالَ: رُفِعَ الْقَلَمُ عَنْ ثَلاَثٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ، وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">'Â'ichata</span>, 'ani-n-nabiyyi ﷺ qâla : roufi'a-l-qalamou 'an thalâth : 'ani-n-nâ'imi hattâ yastayqiz, wa 'ani-s-sabiyyi hattâ yahtalim, wa 'ani-l-majnoûni hattâ ya'qil."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">'Â'isha</span>, le Prophète ﷺ a dit : <em>« Le calame est levé pour trois : pour celui qui dort, jusqu'à ce qu'il se réveille ; pour l'enfant, jusqu'à la puberté ; et pour le fou, jusqu'à ce qu'il retrouve la raison. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Abû Dâwûd</span> (n° 4401), par <span class=\"nom\">Ibn 'Abbâs</span>, d'après <span class=\"nom\">'Alî</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "… <span class=\"nom\">'Alî</span> dit [à <span class=\"nom\">'Umar</span>] : <em>« Ne te souviens-tu pas que le Messager d'Allah ﷺ a dit : Le calame est levé pour trois : pour le fou dont la raison est vaincue, jusqu'à ce qu'il revienne à lui ; pour celui qui dort, jusqu'à ce qu'il se réveille ; et pour l'enfant, jusqu'à la puberté ? »</em> <span class=\"nom\">'Umar</span> dit : <em>« Tu dis vrai. »</em> Et il la laissa partir. (<span class=\"nom\">Abû Dâwûd</span> 4401)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Abû Dâwûd</span> (n° 4398), par <span class=\"nom\">'Â'isha</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le calame est levé pour trois : pour celui qui dort, jusqu'à ce qu'il se réveille ; pour l'éprouvé, jusqu'à ce qu'il guérisse ; et pour l'enfant, jusqu'à ce qu'il grandisse. »</em> (<span class=\"nom\">Abû Dâwûd</span> 4398)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le calame est levé »</em> : le calame (qalam), c'est le roseau qui sert à écrire ; <em>« levé »</em> veut dire que rien n'est écrit contre eux : ils ne sont pas tenus pour responsables. <em>« Jusqu'à la puberté »</em> (yahtalim) : mot à mot, <em>« jusqu'à ce qu'il ait un rêve [d'adulte] »</em>. Le fou (majnûn) : celui dont la raison est couverte ; d'autres versions disent <em>« le simple d'esprit »</em> (ma'tûh) ou <em>« l'éprouvé »</em> (mubtalâ)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le calame est levé pour trois : »</em> (chez <span class=\"nom\">'Alî</span>, souvent : <em>« Ne sais-tu pas que le calame est levé pour trois ? »</em> ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> : sans <em>« trois »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">'Â'isha</span> : 1 / 1 · <span class=\"nom\">'Alî</span> : 5 / 5 · <span class=\"nom\">Abû Qatâda</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">al-Aswad</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Hasan al-Basrî</span> → <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Yûnus</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû d-Duhâ</span> → <span class=\"nom\">Khâlid al-Hadhdhâ'</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\">Ibn Jurayj</span><br><span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Abî Rabâh</span> → <span class=\"nom\">Qatâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« pour celui qui dort, jusqu'à ce qu'il se réveille ; »</em> (<span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> : <em>« et celui qui dort »</em>, sans <em>« jusqu'à »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">'Â'isha</span> : 1 / 1 · <span class=\"nom\">'Alî</span> : 5 / 5 · <span class=\"nom\">Abû Qatâda</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">al-Aswad</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Hasan al-Basrî</span> → <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Yûnus</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû d-Duhâ</span> → <span class=\"nom\">Khâlid al-Hadhdhâ'</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\">Ibn Jurayj</span><br><span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Abî Rabâh</span> → <span class=\"nom\">Qatâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« pour l'enfant, jusqu'à la puberté ; »</em> (<span class=\"nom\">'Â'isha</span>, chez <span class=\"nom\">Yazîd</span> et <span class=\"nom\">Ibn Mahdî</span> : <em>« jusqu'à ce qu'il grandisse »</em> ; chez <span class=\"nom\">'Alî</span>, selon les chemins : <em>« jusqu'à ce qu'il grandisse »</em>, <em>« qu'il atteigne [l'âge] »</em>, <em>« qu'il comprenne »</em> ; <span class=\"nom\">al-Qâsim</span> : <em>« le petit »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">'Â'isha</span> : 1 / 1 · <span class=\"nom\">'Alî</span> : 5 / 5 · <span class=\"nom\">Abû Qatâda</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">al-Aswad</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Hasan al-Basrî</span> → <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Yûnus</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû d-Duhâ</span> → <span class=\"nom\">Khâlid al-Hadhdhâ'</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\">Ibn Jurayj</span><br><span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Abî Rabâh</span> → <span class=\"nom\">Qatâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« et pour le fou, jusqu'à ce qu'il retrouve la raison. »</em> (<span class=\"nom\">'Â'isha</span>, chez <span class=\"nom\">Yazîd</span> : <em>« l'éprouvé, jusqu'à ce qu'il guérisse »</em> ; ailleurs : <em>« le simple d'esprit »</em> ; <span class=\"nom\">Jarîr ibn Hâzim</span>, d'après <span class=\"nom\">Ibn 'Abbâs</span> : <em>« le fou dont la raison est vaincue, jusqu'à ce qu'il revienne à lui »</em> ; <span class=\"nom\">Abû Qatâda</span> : <em>« le simple d'esprit, jusqu'à ce qu'il guérisse »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">'Â'isha</span> : 1 / 1 · <span class=\"nom\">'Alî</span> : 5 / 5 · <span class=\"nom\">Abû Qatâda</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">al-Aswad</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Hasan al-Basrî</span> → <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Yûnus</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû d-Duhâ</span> → <span class=\"nom\">Khâlid al-Hadhdhâ'</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\">Ibn Jurayj</span><br><span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Abî Rabâh</span> → <span class=\"nom\">Qatâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">Ahmad</span> : l'histoire de <span class=\"nom\">'Umar</span>, qui voulait faire lapider une femme folle, et de <span class=\"nom\">'Alî</span>, qui la sauve avec ce hadith (<span class=\"nom\">Ibn 'Abbâs</span> et <span class=\"nom\">Abû Zabyân</span> : <span class=\"nom\">Abû Dâwûd</span> 4399-4402 ; <span class=\"nom\">al-Hasan</span> : <span class=\"nom\">Ahmad</span> 1183)"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">'Alî</span> : 3 / 5"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span> → <span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">Abû Zabyân</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Hasan al-Basrî</span> → <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Yûnus</span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">Ahmad</span> : <em>« et le vieillard qui perd la tête »</em> (<span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span>, cité par <span class=\"nom\">Abû Dâwûd</span> après le n° 4403)"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">'Alî</span> : 1 / 5"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span> → <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\">Ibn Jurayj</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne, jusqu'à l'auteur du recueil : le texte de référence et la version officielle sont le même texte, celui d'<span class=\"nom\">Ahmad</span> (n° 24694)."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Ahmad</span> 24694",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">al-Aswad</span> → <span class=\"nom\">Ibrâhîm an-Nakha'î</span> → <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Affân</span> → <span class=\"nom\">Ahmad</span><br>Ni<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ne le rapportent avec une chaîne :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> cite seulement les mots de <span class=\"nom\">'Alî</span>, sans chaîne (avant le n° 5269). <span class=\"nom\">Abû Dâwûd</span> (n° 4398), <span class=\"nom\">an-Nasâ'î</span> (n° 3432) et <span class=\"nom\">Ibn Mâja</span> (n° 2041) ont le même chemin jusqu'à <span class=\"nom\">Hammâd ibn Salama</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "ab92815c-5757",
+     "legende": "Arbre des chaînes · trois compagnons, 'Â'isha, 'Alî et Abû Qatâda : en bleu bordé de violet, le texte de référence, qui est aussi la version officielle (Ahmad 24694, d'après 'Â'isha)"
+    },
+    {
+     "type": "p",
+     "html": "Trois compagnons. <span class=\"nom\">'Â'isha</span> : un seul chemin, <span class=\"nom\">al-Aswad</span>, puis <span class=\"nom\">Ibrâhîm</span> et <span class=\"nom\">Hammâd ibn Abî Sulaymân</span>, jusqu'à <span class=\"nom\">Hammâd ibn Salama</span>, qui l'a transmis à plusieurs élèves. <span class=\"nom\">'Alî</span> : cinq chemins — <span class=\"nom\">Ibn 'Abbâs</span> et <span class=\"nom\">Abû Zabyân</span> (avec l'histoire de <span class=\"nom\">'Umar</span>), <span class=\"nom\">al-Hasan al-Basrî</span>, <span class=\"nom\">Abû d-Duhâ</span> et <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> (ces trois derniers ne l'ont pas entendu de <span class=\"nom\">'Alî</span>). <span class=\"nom\">Abû Qatâda</span> : un chemin faible."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 24694, 24703",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span>, par <span class=\"nom\">al-Aswad</span> (élèves : <span class=\"nom\">Ibrâhîm</span>, puis <span class=\"nom\">Hammâd ibn Abî Sulaymân</span> et <span class=\"nom\">Hammâd ibn Salama</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence et la version officielle. <span class=\"nom\">Hammâd ibn Salama</span> disait aussi : <em>« le simple d'esprit, jusqu'à ce qu'il retrouve la raison »</em> (<span class=\"nom\">Ahmad</span> 24694, 24703).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 4398 ; <span class=\"nom\">an-Nasâ'î</span> 3432 ; <span class=\"nom\">Ibn Mâja</span> 2041 ; <span class=\"nom\">Ahmad</span> 25114"
+       },
+       {
+        "html": "même chemin jusqu'à <span class=\"nom\">Hammâd ibn Salama</span> (élèves : <span class=\"nom\">Yazîd ibn Hârûn</span>, <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Mahdî</span>)"
+       },
+       {
+        "html": "<em>« Pour l'enfant, jusqu'à ce qu'il grandisse »</em> ; chez <span class=\"nom\">Yazîd</span> : <em>« pour l'éprouvé, jusqu'à ce qu'il guérisse »</em>, et chez <span class=\"nom\">Ahmad</span> 25114 : <em>« pour l'enfant, jusqu'à ce qu'il comprenne »</em> ; chez <span class=\"nom\">Ibn Mahdî</span> : <em>« pour le fou, jusqu'à ce qu'il retrouve la raison, ou qu'il revienne à lui »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 4399, 4400, 4401"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">Ibn 'Abbâs</span> (élève : <span class=\"nom\">Abû Zabyân</span>, puis <span class=\"nom\">al-A'mash</span>)"
+       },
+       {
+        "html": "L'histoire : <span class=\"nom\">'Umar</span> veut faire lapider une femme folle qui a commis l'adultère ; <span class=\"nom\">'Alî</span> la fait revenir et lui rappelle : <em>« Ne sais-tu pas que le calame est levé pour trois ? »</em> — <em>« Si. »</em> — <em>« Alors pourquoi la lapider ? »</em> — <em>« Pour rien. »</em> <span class=\"nom\">'Umar</span> la laisse partir et se met à dire <em>« Allâhu akbar »</em>. Chez <span class=\"nom\">Jarîr</span> et <span class=\"nom\">Wakî'</span> (n° 4399, 4400), ce sont les mots de <span class=\"nom\">'Alî</span> ; chez <span class=\"nom\">Jarîr ibn Hâzim</span> (n° 4401), <span class=\"nom\">'Alî</span> les rapporte du Prophète ﷺ, et <span class=\"nom\">'Umar</span> dit : <em>« Tu dis vrai. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 4402 ; <span class=\"nom\">Ahmad</span> 1328, 1362"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">Abû Zabyân</span> (élève : <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>)"
+       },
+       {
+        "html": "La même histoire : <em>« Tu sais bien que le Messager d'Allah ﷺ a dit : Le calame est levé pour trois… »</em> ; <span class=\"nom\">'Alî</span> ajoute : <em>« Celle-ci est la simple d'esprit des <span class=\"nom\">Banû</span> Untel ; peut-être que celui qui est venu à elle l'a fait pendant sa crise. »</em> <span class=\"nom\">'Umar</span> : <em>« Je ne sais pas. »</em> <span class=\"nom\">'Alî</span> : <em>« Moi non plus, je ne sais pas. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tirmidhî</span> 1423 ; <span class=\"nom\">Ahmad</span> 940, 956, 1183"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">al-Hasan al-Basrî</span> (qui ne l'a pas entendu de lui)"
+       },
+       {
+        "html": "<em>« Pour l'enfant, jusqu'à ce qu'il grandisse »</em> ; <em>« pour le simple d'esprit, jusqu'à ce qu'il retrouve la raison »</em> ; chez <span class=\"nom\">Ahmad</span> 940 : <em>« pour l'atteint, jusqu'à ce que cela lui soit enlevé »</em> ; chez <span class=\"nom\">Ahmad</span> 1183, l'histoire de <span class=\"nom\">'Umar</span>, qui renonce à la peine."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 4403"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">Abû d-Duhâ</span> (qui ne l'a pas connu)"
+       },
+       {
+        "html": "Les mêmes mots que le texte de référence : <em>« pour l'enfant, jusqu'à la puberté ; et pour le fou, jusqu'à ce qu'il retrouve la raison »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 2042 ; <span class=\"nom\">Abû Dâwûd</span> (remarque, après le n° 4403)"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> (qui ne l'a pas connu ; élève : <span class=\"nom\">Ibn Jurayj</span>)"
+       },
+       {
+        "html": "Plus court : <em>« Le calame est levé pour le petit, pour le fou et pour celui qui dort »</em> ; <span class=\"nom\">Abû Dâwûd</span> : il ajoute <em>« et le vieillard qui perd la tête »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî</span>, sans chaîne (avant le n° 5269)"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, ses propres mots (non compté)"
+       },
+       {
+        "html": "<em>« Ne sais-tu pas que le calame est levé pour trois : pour le fou, jusqu'à ce qu'il revienne à lui ; pour l'enfant, jusqu'à ce qu'il atteigne [l'âge] ; et pour celui qui dort, jusqu'à ce qu'il se réveille ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span>, cité par <span class=\"nom\">Ibn al-Mulaqqin</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span>, par <span class=\"nom\">'Abdallah ibn Abî Rabâh</span> (chaîne faible)"
+       },
+       {
+        "html": "Pendant un voyage, avec une histoire : <em>« Le calame est levé pour trois : pour celui qui dort, jusqu'à ce qu'il se réveille ; pour le simple d'esprit, jusqu'à ce qu'il guérisse ; et pour l'enfant, jusqu'à la puberté. »</em> <span class=\"nom\">Ibn al-Mulaqqin</span> : <span class=\"nom\">'Ikrima ibn Ibrâhîm</span>, dans la chaîne, est faible."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Trois compagnons, et plusieurs chaînes.</strong> <span class=\"nom\">'Â'isha</span>, par un seul chemin jusqu'à <span class=\"nom\">Hammâd ibn Salama</span> (<span class=\"nom\">al-Aswad</span>, <span class=\"nom\">Ibrâhîm</span>, <span class=\"nom\">Hammâd ibn Abî Sulaymân</span>), puis plusieurs élèves : <span class=\"nom\">Ahmad</span> 24694, 24703, 25114 ; <span class=\"nom\">Abû Dâwûd</span> 4398 ; <span class=\"nom\">an-Nasâ'î</span> 3432 ; <span class=\"nom\">Ibn Mâja</span> 2041. <span class=\"nom\">'Alî</span>, par cinq chemins : <span class=\"nom\">Ibn 'Abbâs</span> (<span class=\"nom\">Abû Dâwûd</span> 4399-4401), <span class=\"nom\">Abû Zabyân</span> (<span class=\"nom\">Abû Dâwûd</span> 4402 ; <span class=\"nom\">Ahmad</span> 1328, 1362), <span class=\"nom\">al-Hasan al-Basrî</span> (<span class=\"nom\">at-Tirmidhî</span> 1423 ; <span class=\"nom\">Ahmad</span> 940, 956, 1183), <span class=\"nom\">Abû d-Duhâ</span> (<span class=\"nom\">Abû Dâwûd</span> 4403) et <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Yazîd</span></span> (<span class=\"nom\">Ibn Mâja</span> 2042). <span class=\"nom\">Abû Qatâda</span>, par un chemin faible (<span class=\"nom\">al-Hâkim</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour le problème : au moins 5 compagnons parlent de ceux qui ne sont pas tenus comme les autres</strong> : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Umar</span>, qui répond à <span class=\"nom\">'Alî</span> : <em>« Tu dis vrai »</em> et laisse partir la femme (<span class=\"nom\">Abû Dâwûd</span> 4401) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, refusé pour la bataille à quatorze ans et accepté à quinze (<span class=\"nom\">al-Bukhârî</span> 2664). <strong>Quelques-uns pour la formule : 3 compagnons rapportent <em>« le calame est levé pour trois »</em></strong> : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (chaîne faible) ; <span class=\"nom\">Ibn 'Abbâs</span> la rapporte de <span class=\"nom\">'Alî</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn al-Mulaqqin</span> : <em>« Ce hadith est une des règles de l'islam »</em>, et le chemin de <span class=\"nom\">'Â'isha</span> est le plus fort ; <span class=\"nom\">al-Hâkim</span> : authentique selon les conditions de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ; <span class=\"nom\">Ibn Daqîq al-'Îd</span> : plus fort que celui de <span class=\"nom\">'Alî</span> ; <span class=\"nom\">Ibn Ma'în</span> : seul <span class=\"nom\">Hammâd ibn Salama</span> le rapporte de <span class=\"nom\">Hammâd ibn Abî Sulaymân</span>. Pour <span class=\"nom\">'Alî</span> : <span class=\"nom\">al-Hasan</span>, <span class=\"nom\">Abû d-Duhâ</span> et <span class=\"nom\">al-Qâsim</span> ne l'ont pas entendu de lui (<span class=\"nom\">at-Tirmidhî</span>, <span class=\"nom\">Abû Zur'a</span>) ; pour le chemin d'<span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">ad-Dâraqutnî</span> et <span class=\"nom\">al-Bayhaqî</span> : la plupart le donnent comme les mots de <span class=\"nom\">'Alî</span>, et seul <span class=\"nom\">Jarîr ibn Hâzim</span> le fait remonter au Prophète ﷺ ; <span class=\"nom\">an-Nasâ'î</span> dit de même pour le chemin d'<span class=\"nom\">al-Hasan</span> ; <span class=\"nom\">al-Hâkim</span>, lui, le dit authentique selon les conditions d<span class=\"nom\">'al-Bukhârî</span> et de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (cités par <span class=\"nom\">Ibn al-Mulaqqin</span>, <span class=\"nom\">al-Badr al-munîr</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui, par <span class=\"nom\">'Â'isha</span> : un chemin bon, et même authentique (<span class=\"nom\">Ibn al-Mulaqqin</span> ; <span class=\"nom\">al-Hâkim</span>). Les chemins de <span class=\"nom\">'Alî</span> le renforcent, même si plusieurs savants préfèrent y voir ses propres mots."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'il a les mots que disent le plus de témoins : celui qui dort <em>« jusqu'à ce qu'il se réveille »</em> (tous), l'enfant <em>« jusqu'à la puberté »</em> (<span class=\"nom\">'Â'isha</span> chez <span class=\"nom\">'Affân</span> ; <span class=\"nom\">'Alî</span> chez <span class=\"nom\">Jarîr ibn Hâzim</span>, <span class=\"nom\">Abû d-Duhâ</span> et <span class=\"nom\">al-Hasan</span> ; <span class=\"nom\">Abû Qatâda</span>) et le fou <em>« jusqu'à ce qu'il retrouve la raison »</em>. Les autres disent <em>« jusqu'à ce qu'il grandisse »</em>, <em>« qu'il atteigne [l'âge] »</em>, <em>« l'éprouvé, jusqu'à ce qu'il guérisse »</em>. Ni<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ne le rapportent avec une chaîne : la version officielle est donc le même texte."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span> et <span class=\"nom\">'Alî</span></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 4399-4402",
+        "fond": "jaune"
+       },
+       {
+        "html": "On amena à <span class=\"nom\">'Umar</span> une femme folle qui avait commis l'adultère ; il ordonna de la lapider. <span class=\"nom\">'Alî</span> la fit revenir et dit à <span class=\"nom\">'Umar</span> : <em>« Ne sais-tu pas que le calame est levé pour trois ? »</em> — <em>« Si. »</em> — <em>« Alors pourquoi la lapider ? »</em> <span class=\"nom\">'Umar</span> la laissa partir, en disant : <em>« Allâhu akbar ! »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span></strong><br><br><span class=\"nom\">al-Bukhârî </span>2664",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ le refusa pour la bataille d'Uhud, à quatorze ans, et l'accepta pour celle du Fossé, à quinze."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Â'isha</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span></strong><br><br><span class=\"nom\">at-Tirmidhî</span> 641",
+        "fond": "jaune"
+       },
+       {
+        "html": "Selon <span class=\"nom\">at-Tirmidhî</span>, ils voyaient une zakât dans les biens de l'orphelin ; d'autres savants, comme <span class=\"nom\">Sufyân ath-Thawrî</span> et <span class=\"nom\">Ibn al-Mubârak</span>, non."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Il n'y a pas de négligence dans le sommeil »</em></strong><br><br><span class=\"nom\">Muslim </span>681 · <span class=\"nom\">Abû Qatâda</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« La négligence, c'est de ne pas prier une prière jusqu'à ce que vienne le temps de la suivante. Celui à qui cela arrive, qu'il la prie quand il s'en rend compte. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Qu'il la prie quand il s'en souvient »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684 · <span class=\"nom\">Anas</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Celui qui oublie une prière, qu'il la prie quand il s'en souvient : il n'y a pas d'autre réparation que cela. »</em> Chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> : <em>« Celui qui oublie une prière, ou qui s'endort et la manque… »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Ordonnez à l'enfant la prière à sept ans »</em></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 494 ; <span class=\"nom\">at-Tirmidhî</span> 407 · <span class=\"nom\">Sabra ibn Ma'bad</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ordonnez à l'enfant la prière quand il a sept ans ; et quand il a dix ans, frappez-le pour elle. »</em> <span class=\"nom\">At-Tirmidhî</span> : <em>« hasan sahîh »</em>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ceux pour qui le calame est levé n'ont-ils plus aucun devoir ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le calame levé : pas de peine pour la femme folle (<span class=\"nom\">'Umar</span> et <span class=\"nom\">'Alî</span>) ; pas de combat avant quinze ans (<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>). Mais <span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Â'isha</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> voyaient une zakât dans les biens de l'orphelin.<br><br>Sources : <span class=\"nom\">Abû Dâwûd</span> 4399-4402 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 2664 · <span class=\"nom\">at-Tirmidhî</span> 641"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span>, apprenant l'histoire d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, dit : <em>« C'est la limite entre le petit et le grand »</em>, et écrit à ses gouverneurs d'inscrire pour une solde ceux qui ont quinze ans.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 2664"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tous s'appuient sur ce hadith : pas de faute pour celui qui dort, l'enfant et le fou (<span class=\"nom\">Ibn al-Mulaqqin</span> : <em>« une des règles de l'islam »</em>). Mais celui qui dort ou oublie prie à son réveil (<span class=\"nom\">al-Bukhârî</span> 597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684) ; l'enfant apprend la prière à sept ans, et <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> lui font refaire les prières laissées après dix ans (<span class=\"nom\">at-Tirmidhî</span> 407) ; la zakât sur les biens de l'orphelin : oui pour <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span>, non pour <span class=\"nom\">Sufyân ath-Thawrî</span> et <span class=\"nom\">Ibn al-Mubârak</span> (<span class=\"nom\">at-Tirmidhî</span> 641).<br><br>Sources : <span class=\"nom\">at-Tirmidhî</span> 407, 641 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 597 · <span class=\"nom\">Ibn al-Mulaqqin</span>, <span class=\"nom\">al-Badr al-munîr</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui sur le principe : pas de faute pour celui qui dort, l'enfant et le fou. Les avis diffèrent sur des détails, comme la zakât sur les biens de l'enfant.<br><br>Sources : <span class=\"nom\">at-Tirmidhî</span> 407, 641"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>C'était déjà leur règle.</strong> <span class=\"nom\">'Umar</span> l'accepte dès que <span class=\"nom\">'Alî</span> la lui rappelle ; et dès le début, on sépare la faute, qui est levée, de ce qui reste à faire : la prière manquée, l'éducation de l'enfant, les droits sur ses biens.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Les mots du Prophète ﷺ ou ceux de <span class=\"nom\">'Alî</span> ?</strong> Par <span class=\"nom\">'Â'isha</span>, c'est le Prophète ﷺ qui parle. Par <span class=\"nom\">'Alî</span>, cela dépend des chemins : chez <span class=\"nom\">Jarîr ibn Hâzim</span>, <span class=\"nom\">'Alî</span> le rapporte du Prophète ﷺ ; chez <span class=\"nom\">Wakî'</span>, <span class=\"nom\">Ibn Fudayl</span> et d'autres, ce sont ses propres mots, et <span class=\"nom\">ad-Dâraqutnî</span> et <span class=\"nom\">al-Bayhaqî</span> préfèrent cette version ; <span class=\"nom\">an-Nasâ'î</span> de même pour le chemin d'<span class=\"nom\">al-Hasan</span>. <span class=\"nom\">Al-Hâkim</span>, lui, l'accepte comme parole du Prophète ﷺ (cités par <span class=\"nom\">Ibn al-Mulaqqin</span>, <span class=\"nom\">al-Badr al-munîr</span>).<br><br><strong><em>« Jusqu'à la puberté »</em> ou <em>« jusqu'à ce qu'il grandisse »</em> ?</strong> Les versions disent <em>« jusqu'à la puberté »</em>, <em>« jusqu'à ce qu'il grandisse »</em>, <em>« qu'il atteigne [l'âge] »</em>, <em>« qu'il comprenne »</em> : chaque fois, la fin de l'enfance. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, refusé à quatorze ans et accepté à quinze, a donné à <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span> <em>« la limite entre le petit et le grand »</em> (<span class=\"nom\">al-Bukhârî</span> 2664).<br><br><strong>Le calame levé efface-t-il tout ?</strong> Non : celui qui dort n'a pas de faute, mais il prie la prière à son réveil (<span class=\"nom\">al-Bukhârî</span> 597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684) ; l'enfant n'est pas tenu, mais on lui apprend à prier dès sept ans (<span class=\"nom\">Abû Dâwûd</span> 494 ; <span class=\"nom\">at-Tirmidhî</span> 407) ; et pour plusieurs compagnons, ses biens paient la zakât (<span class=\"nom\">at-Tirmidhî</span> 641).<br><br><strong><span class=\"nom\">Abû Zabyân</span> a-t-il vu l'histoire ?</strong> <span class=\"nom\">Ibn Daqîq al-'Îd</span> se demande s'il a assisté à l'histoire de <span class=\"nom\">'Umar</span> : sinon, son récit serait coupé. <span class=\"nom\">Ad-Dâraqutnî</span> : il a rencontré <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Umar</span> ; <span class=\"nom\">Abû Hâtim</span> : <em>« je ne vois pas clairement qu'il ait entendu <span class=\"nom\">'Alî</span> »</em> (cités par <span class=\"nom\">Ibn al-Mulaqqin</span>).<br><br><strong>Et celui qui perd la tête en vieillissant ?</strong> <span class=\"nom\">Al-Qâsim ibn Yazîd</span> ajoute <em>« et le vieillard qui perd la tête »</em>, d'après <span class=\"nom\">'Alî</span> (cité par <span class=\"nom\">Abû Dâwûd</span>, après le n° 4403) ; mais il n'a pas connu <span class=\"nom\">'Alî</span> : sa chaîne est coupée (<span class=\"nom\">Abû Zur'a</span>, cité par <span class=\"nom\">Ibn al-Mulaqqin</span>).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Celui qui dort, l'enfant et celui qui a perdu la raison ne sont pas comptés comme les autres : rien n'est écrit contre eux. Mais le hadith dit chaque fois « jusqu'à » : jusqu'au réveil, jusqu'à la puberté, jusqu'au retour de la raison. Le calame se lève quand la conscience s'en va, et se repose dès qu'elle revient.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non : partout, les trois mêmes, et presque partout le même « jusqu'à ». Les versions changent les mots — « jusqu'à la puberté » ou « jusqu'à ce qu'il grandisse », « le fou », « le simple d'esprit » ou « l'éprouvé » ; dans plusieurs chemins, <span class=\"nom\">'Alî</span> raconte l'histoire de <span class=\"nom\">'Umar</span> et de la femme folle ; et <span class=\"nom\">al-Qâsim</span> ajoute « le vieillard qui perd la tête ».</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:18.4\"><em>« Le calame est levé pour trois »</em> : celui qui dort, l'enfant et celui qui a perdu la raison</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:18.4\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:18.4\"><span class=\"nom\">Ahmad</span> 24694</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils avec une chaîne (l'un d'eux cite seulement les mots d'un compagnon) ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique par <span class=\"nom\">'Â'isha</span> (<span class=\"nom\">al-Hâkim</span> ; <span class=\"nom\">Ibn al-Mulaqqin</span>) ; par <span class=\"nom\">'Alî</span>, des chemins discutés, souvent donnés comme ses propres mots."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">'Â'isha</span> (un chemin), <span class=\"nom\">'Alî</span> (5 chemins), <span class=\"nom\">Abû Qatâda</span> (faible)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui pour le problème : au moins 5 compagnons parlent de ceux qui ne sont pas tenus comme les autres</strong> : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Umar</span>, qui répond à <span class=\"nom\">'Alî</span> : <em>« Tu dis vrai »</em> et laisse partir la femme (<span class=\"nom\">Abû Dâwûd</span> 4401) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, refusé pour la bataille à quatorze ans et accepté à quinze (<span class=\"nom\">al-Bukhârî</span> 2664). <strong>Quelques-uns pour la formule : 3 compagnons rapportent <em>« le calame est levé pour trois »</em></strong> : <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Abû Qatâda</span> (chaîne faible) ; <span class=\"nom\">Ibn 'Abbâs</span> la rapporte de <span class=\"nom\">'Alî</span>."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">'Â'isha</span>, le Prophète ﷺ a dit : <em>« Le calame est levé pour trois : pour celui qui dort, jusqu'à ce qu'il se réveille ; pour l'enfant, jusqu'à la puberté ; et pour le fou, jusqu'à ce qu'il retrouve la raison. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, chacun doit faire ce qu'Allah demande. Ici, le Prophète ﷺ dit que <em>« le calame est levé »</em> pour celui qui dort, pour l'enfant et pour le fou : ils ne peuvent pas comprendre ou agir, donc rien n'est écrit contre eux. Mais c'est seulement <em>« jusqu'à »</em> ce qu'ils le puissent : l'obligation revient avec la conscience."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Les mots du Prophète ﷺ ou ceux de <span class=\"nom\">'Alî</span> ? <em>« Jusqu'à la puberté »</em> ou <em>« jusqu'à ce qu'il grandisse »</em> ? Le calame levé efface-t-il tout ? <span class=\"nom\">Abû Zabyân</span> a-t-il vu l'histoire ? Et celui qui perd la tête en vieillissant ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> ceux pour qui le calame est levé n'ont-ils plus aucun devoir ?<br><br><strong>Compagnons :</strong> pas de peine pour la femme folle (<span class=\"nom\">'Umar</span> et <span class=\"nom\">'Alî</span>) ; pas de combat avant quinze ans (<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>) ; mais une zakât sur les biens de l'orphelin (<span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Â'isha</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>).<br><br><strong>2e génération :</strong> <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span> fait de quinze ans la limite entre le petit et le grand.<br><br><strong>Écoles :</strong> pas de faute pour les trois ; mais la prière manquée se rattrape, l'enfant apprend à prier, et ses biens paient la zakât pour <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span> et <span class=\"nom\">Ahmad</span> (<span class=\"nom\">at-Tirmidhî</span>).<br><br><strong>Verdict : c'était déjà leur règle.</strong> <span class=\"nom\">'Umar</span> l'accepte dès que <span class=\"nom\">'Alî</span> la lui rappelle."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Celui qui dort, l'enfant et celui qui a perdu la raison ne sont pas comptés comme les autres : rien n'est écrit contre eux. Mais le hadith dit chaque fois « jusqu'à » : jusqu'au réveil, jusqu'à la puberté, jusqu'au retour de la raison. Le calame se lève quand la conscience s'en va, et se repose dès qu'elle revient.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non : partout, les trois mêmes, et presque partout le même « jusqu'à ». Les versions changent les mots — « jusqu'à la puberté » ou « jusqu'à ce qu'il grandisse », « le fou », « le simple d'esprit » ou « l'éprouvé » ; dans plusieurs chemins, <span class=\"nom\">'Alî</span> raconte l'histoire de <span class=\"nom\">'Umar</span> et de la femme folle ; et <span class=\"nom\">al-Qâsim</span> ajoute « le vieillard qui perd la tête ».</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "ab92815c-5757"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "'Â'isha",
+     "mort": "57"
+    },
+    {
+     "nom": "al-Aswad",
+     "mort": "74 ou 75"
+    },
+    {
+     "nom": "Ibrâhîm an-Nakha'î",
+     "mort": "96"
+    },
+    {
+     "nom": "Hammâd ibn Abî Sulaymân",
+     "mort": "120 ou avant"
+    },
+    {
+     "nom": "Hammâd ibn Salama",
+     "mort": "167"
+    },
+    {
+     "nom": "'Alî",
+     "mort": "40"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Abû Zabyân",
+     "mort": "90 (on dit aussi autre chose)"
+    },
+    {
+     "nom": "'Atâ' ibn as-Sâ'ib",
+     "mort": "136"
+    },
+    {
+     "nom": "al-Hasan al-Basrî",
+     "mort": "110"
+    },
+    {
+     "nom": "Abû d-Duhâ",
+     "mort": "100"
+    },
+    {
+     "nom": "al-Qâsim ibn Yazîd",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Qatâda",
+     "mort": "54 (le plus juste)"
+    },
+    {
+     "nom": "'Abdallah ibn Abî Rabâh",
+     "mort": "?"
+    },
+    {
+     "nom": "Qatâda",
+     "mort": "après 110"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "Ibn al-Mulaqqin",
+     "mort": "804"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 16 à 18"
+ }
+}

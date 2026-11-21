@@ -1,0 +1,941 @@
+{
+ "num": "9.4",
+ "theme": 9,
+ "titre": "La « balance romaine » : Ibn 'Umar, Ibn Ja'far et le luth",
+ "titre_html": "La <em>« balance romaine »</em> : <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">Ibn Ja'far</span> et le luth",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "➖ Coran (il ne parle pas du luth) · ❌ pas de chaîne complète · ⚠️ idée : les compagnons n'étaient pas d'accord, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> n'aimait pas la musique<br><strong>Non établi d'après mes critères : ce n'est pas un hadith, et l'histoire n'a pas de chaîne complète. Ce qui est mieux établi : <span class=\"nom\">Ibn Ja'far</span> écoutait des chanteuses, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> n'aimait pas la musique.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ➖ Le Coran n'en parle pas<br>Le Coran ne parle pas du luth ni des instruments (➖). Il blâme les paroles d'amusement qui égarent, et défend aussi d'interdire ce qu'Allah n'a pas interdit.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 31:6</strong><br>⚠️ les paroles d'amusement",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et parmi les gens, il en est qui achètent des paroles d'amusement pour égarer du chemin d'Allah… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, le Coran décrit celui qui se détourne des versets avec orgueil (31:7).<br><strong>Ce qu'il dit pour ce récit :</strong> c'est le verset que citaient ceux qui refusaient la musique ; il ne nomme pas d'instrument."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:87</strong><br>⚠️ l'autre côté",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, n'interdisez pas les bonnes choses qu'Allah vous a permises… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 7)<br><strong>Le contexte :</strong> juste après : <em>« Mangez de ce qu'Allah vous a donné de permis et de bon »</em> (5:88).<br><strong>Ce qu'il dit pour ce récit :</strong> ceux qui permettaient la musique citaient ce genre de verset. Le Coran ne tranche pas la question du luth."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ❌ pas de chaîne complète<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span> 7/13), de la scène jusqu'à l'auteur, <span class=\"nom\">Ibn 'Abd Rabbih</span> (m. 328 H, Cordoue), un homme de lettres, pas un transmetteur de hadiths. Personne ne dit avoir vu la scène, et l'auteur ne dit pas comment il la tient. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span></strong><br>(<span class=\"nom\">'Abdallah ibn 'Umar</span>)<br>m. 73 ou 74 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, fils de <span class=\"nom\">'Umar</span> ; un des personnages de la scène.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 2 630 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Ja'far</span></strong><br>m. 80 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, né en Abyssinie, neveu de <span class=\"nom\">'Alî</span> ; on l'appelait <em>« l'océan de générosité »</em> (<span class=\"nom\">Ibn Hajar</span>). L'autre personnage de la scène.<br><strong>Réputation :</strong> ✅ un compagnon.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span></strong><br>m. après 130 ou 140 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> précepteur des enfants de <span class=\"nom\"><span class=\"nom\">'Umar</span></span><span class=\"nom\"> ibn 'Abd al-'Azîz</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste (<span class=\"nom\">Ibn Hajar</span>) ; ⚠️ mais il ne dit pas avoir vu la scène, ni de qui il la tient.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Ja'far</span>, fils de <span class=\"nom\">Sâlih</span></strong><br>date de mort non donnée",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils de <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>.<br><strong>Réputation :</strong> ⚠️ je n'ai pas trouvé de critique qui dise s'il était fiable.<br><strong>Hadiths :</strong> inconnu des grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Abû Shu'ayb al-Harrânî</span></strong><br>date de mort non donnée",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Harrân.<br><strong>Réputation :</strong> ⚠️ je ne sais pas avec certitude qui il est ; un <span class=\"nom\">Abû Shu'ayb al-Harrânî</span> mort en 295 H était fiable (<span class=\"nom\">al-Khatîb al-Baghdâdî</span>), mais il paraît trop tardif pour cette chaîne.<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> ce n'est pas un hadith, mais une anecdote d'un livre de littérature. La seule chaîne s'arrête à <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui ne dit pas avoir vu la scène. Ailleurs, la même histoire est racontée avec <span class=\"nom\">Ibn az-Zubayr</span>, sans chaîne (<span class=\"nom\">al-Juwaynî</span> ; <span class=\"nom\">Ibn Abî d-Dam</span>). Une scène proche, avec <span class=\"nom\">Ibn Sîrîn</span>, a une chaîne solide jusqu'à <span class=\"nom\">Ibn Sîrîn</span> (<span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span>).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ⚠️ Avis opposés",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>⚠️ avis opposés",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quelques-uns : 4 compagnons en parlent dans ces récits, et ils n'étaient pas d'accord : <span class=\"nom\">'Abdallah ibn Ja'far</span> ne voyait pas de mal à écouter chanter (<span class=\"nom\">al-Istî'âb</span> 3/881) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouchait les oreilles devant une flûte (<span class=\"nom\">Abû Dâwûd</span> 4924) ; <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie dans le cœur, et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> le voyait dans les <em>« paroles d'amusement »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>⚠️ pour <span class=\"nom\">Ibn Ja'far</span> seulement",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abd al-Barr</span> dit qu'<span class=\"nom\">Ibn Ja'far</span> <em>« ne voyait pas de mal à écouter le chant »</em> (<span class=\"nom\">al-Istî'âb</span> 3/881)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ oui",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, entendant une flûte de berger, se boucha les oreilles et s'éloigna du chemin, et dit avoir vu le Prophète ﷺ faire ainsi (<span class=\"nom\">Abû Dâwûd</span> 4924)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "Aucun témoin de la scène : <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui a vu <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, la raconte sans dire de qui il la tient ; puis son fils <span class=\"nom\">Ja'far</span> et <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span> 7/13 ; sans chaîne, avec <span class=\"nom\">Ibn az-Zubayr</span> : <span class=\"nom\">al-Juwaynî</span>, <span class=\"nom\">Nihâyat al-matlab</span> 19/23, et <span class=\"nom\">Ibn Abî d-Dam</span> (cité par <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> 8/265) ; une scène proche, avec chaîne : <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/570-571 et <span class=\"nom\">Rasâ'il</span> 1/438 (<span class=\"nom\">Ibn Sîrîn</span>)"
+       },
+       {
+        "html": "faible : ce n'est pas un hadith, mais une anecdote des livres d'histoire et de littérature ; la seule chaîne s'arrête à <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui n'était pas présent"
+       },
+       {
+        "html": "une seule chaîne, incomplète (<span class=\"nom\">al-'Iqd</span>) ; ailleurs, aucune chaîne. La scène d'<span class=\"nom\">Ibn Sîrîn</span> a une chaîne solide jusqu'à lui, par trois élèves"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span> 7/13</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ جَعْفَرِ بْنِ صَالِحِ بْنِ كَيْسَانَ، عَنْ أَبِيهِ، قَالَ: كَانَ عَبْدُ اللَّهِ بْنُ عُمَرَ يُحِبُّ عَبْدَ اللَّهِ بْنَ جَعْفَرٍ، فَغَدَا عَلَيْهِ يَوْمًا وَعِنْدَهُ جَارِيَةٌ فِي حِجْرِهَا عُودٌ، فَقَالَ ابْنُ عُمَرَ: مَا ذَاكَ يَا أَبَا مُحَمَّدٍ؟ قَالَ: وَمَا تَظُنُّ بِهِ يَا أَبَا عَبْدِ الرَّحْمَنِ؟ فَإِنْ أَصَابَ ظَنُّكَ فَلَكَ الْجَارِيَةُ. قَالَ: مَا أُرَانِي إِلَّا قَدْ أَخَذْتُهَا، هَذَا مِيزَانٌ رُومِيٌّ! فَضَحِكَ ابْنُ جَعْفَرٍ وَقَالَ: صَدَقْتَ، هَذَا مِيزَانٌ يُوزَنُ بِهِ الْكَلَامُ، وَالْجَارِيَةُ لَكَ. ثُمَّ قَالَ: هَاتِ، فَغَنَّتْ: أَيَا شَوْقًا إِلَى الْبَلَدِ الْأَمِينِ … وَحَيٍّ بَيْنَ زَمْزَمَ وَالْحَجُونِ. ثُمَّ قَالَ: هَلْ تَرَى بَأْسًا؟ قَالَ: هَلْ غَيْرُ هَذَا؟ قَالَ: لَا. قَالَ: فَمَا أَرَى بِذَا بَأْسًا."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Ja'fari</span>-bni <span class=\"nom\">Sâlihi</span>-bni <span class=\"nom\">Kaysân</span>, 'an abîh, qâl : kâna <span class=\"nom\">'Abdou</span>-llâhi-bnou <span class=\"nom\">'Oumara</span> youhibbou <span class=\"nom\">'Abda</span>-llâhi-bna <span class=\"nom\">Ja'far</span>, fa-ghadâ 'alayhi yawman wa 'indahou jâriyatoun fî hijrihâ 'oûd, fa-qâla-bnou <span class=\"nom\">'Oumar</span> : mâ dhâka yâ <span class=\"nom\">Abâ Mouhammad</span> ? Qâl : wa mâ tazounnou bihi yâ <span class=\"nom\">Abâ <span class=\"nom\">'Abdi</span></span>-r-<span class=\"nom\">Rahmân</span> ? Fa-in asâba zannouka fa-laka-l-jâriya. Qâl : mâ ourânî illâ qad akhadhtouhâ, hâdhâ mîzânoun roûmiyy ! Fa-dahika-bnou <span class=\"nom\">Ja'farin</span> wa qâl : sadaqt, hâdhâ mîzânoun yoûzanou bihi-l-kalâm, wa-l-jâriyatou lak. Thoumma qâl : hât, fa-ghannat : ayâ chawqan ila-l-baladi-l-amîn… wa hayyin bayna Zamzama wa-l-Hajoûn. Thoumma qâl : hal tarâ ba'sâ ? Qâl : hal ghayrou hâdhâ ? Qâl : lâ. Qâl : fa-mâ arâ bi-dhâ ba'sâ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Ja'far</span>, le fils de <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui le tenait de son père : <span class=\"nom\">'Abdallah ibn 'Umar</span> aimait beaucoup <span class=\"nom\">'Abdallah ibn Ja'far</span>. Un matin, il alla le voir ; <span class=\"nom\">Ibn Ja'far</span> avait près de lui une jeune servante qui tenait un luth sur ses genoux. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> demanda : <em>« Qu'est-ce que c'est, <span class=\"nom\">Abû Muhammad</span> ? »</em> Il répondit : <em>« À ton avis, <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span></span> ? Si tu devines, la servante est à toi. »</em> <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Je crois bien que je l'ai déjà gagnée : c'est une balance romaine ! »</em> <span class=\"nom\">Ibn Ja'far</span> éclata de rire et dit : <em>« Tu as raison : c'est une balance où l'on pèse les paroles. Et la servante est à toi. »</em> Puis il dit : <em>« Vas-y ! »</em> Et elle chanta : <em>« Oh, la nostalgie de la ville sûre, et d'un quartier entre Zamzam et al-Hajûn ! »</em> Puis il demanda : <em>« Tu y vois du mal ? »</em> <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Il y a autre chose que cela ? »</em> — <em>« Non. »</em> — <em>« Alors je n'y vois pas de mal. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le luth ('ûd) : un instrument à cordes. La <em>« balance romaine »</em> : la réponse d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ressemble à une plaisanterie, et <span class=\"nom\">Ibn Ja'far</span> entre dans le jeu : on y <em>« pèse »</em> les paroles, c'est-à-dire les vers qu'on chante. <span class=\"nom\">'Abdallah ibn Ja'far</span> : le fils de <span class=\"nom\">Ja'far ibn Abî Tâlib</span>, cousin du Prophète ﷺ ; né en Abyssinie, célèbre pour sa générosité, mort à Médine vers l'an 80. Le vers chanté dit la nostalgie de La Mecque : <em>« la ville sûre »</em>, le puits de Zamzam, al-Hajûn (le haut de La Mecque). Ce récit n'est dans aucun recueil de hadiths : il vient d'un livre de littérature écrit à Cordoue, au 4e siècle de l'hégire."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> vient chez un ami, qui a près de lui un luth (<span class=\"nom\">al-'Iqd</span> : chez <span class=\"nom\">Ibn Ja'far</span>, une servante tient le luth sur ses genoux ; <span class=\"nom\">al-Juwaynî</span> et <span class=\"nom\">Ibn Abî d-Dam</span> : chez <span class=\"nom\">Ibn az-Zubayr</span>, qui avait des servantes joueuses de luth).",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 livres<br>avec chaîne : 1 / 1 · sans chaîne : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span><br>deux livres sans chaîne"
+       }
+      ],
+      [
+       {
+        "html": "On demande : <em>« Qu'est-ce que c'est ? »</em> (<span class=\"nom\">al-'Iqd</span> : <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> pose la question ; <span class=\"nom\">al-Juwaynî</span> : c'est <span class=\"nom\">Ibn az-Zubayr</span> qui la pose à <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« Compagnon du Messager d'Allah, qu'est-ce que c'est ? »</em> ; chez <span class=\"nom\">Ibn Abî d-Dam</span>, la phrase peut se lire dans les deux sens).",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 livres<br>avec chaîne : 1 / 1 · sans chaîne : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span><br>deux livres sans chaîne"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Ja'far</span> : <em>« À ton avis ? Si tu devines, la servante est à toi. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 livres<br>avec chaîne : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« C'est une balance romaine ! »</em> (<span class=\"nom\">al-Juwaynî</span> et <span class=\"nom\">Ibn Abî d-Dam</span> : il prend le luth, le regarde et dit : <em>« une balance de Syrie »</em> ; <span class=\"nom\">al-Juwaynî</span> ajoute : <em>« … et moi, je suis <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 livres<br>avec chaîne : 1 / 1 · sans chaîne : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span><br>deux livres sans chaîne"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Ja'far</span> rit : <em>« Tu as raison : c'est une balance où l'on pèse les paroles. »</em> (<span class=\"nom\">Ibn Abî d-Dam</span> : <span class=\"nom\">Ibn az-Zubayr</span> répond : <em>« On y pèse les esprits. »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 livres<br>avec chaîne : 1 / 1 · sans chaîne : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span><br>un livre sans chaîne"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Et la servante est à toi. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 livres<br>avec chaîne : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "La servante chante un vers sur la nostalgie de La Mecque.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 livres<br>avec chaîne : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Tu y vois du mal ? — Il y a autre chose que cela ? — Non. — Alors je n'y vois pas de mal. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 livres<br>avec chaîne : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → (aucun témoin nommé) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → son fils <span class=\"nom\">Ja'far</span> → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Une autre scène : un marchand arrive à Médine avec des servantes et loge chez <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> l'emmène chez <span class=\"nom\">Ibn Ja'far</span>, qui fait chanter une servante, avec le tambourin (selon <span class=\"nom\">Ayyûb</span>) ou le luth (selon <span class=\"nom\">Hishâm</span>)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Sîrîn</span> → trois élèves (<span class=\"nom\">Ayyûb</span>, <span class=\"nom\">Hishâm ibn Hassân</span>, <span class=\"nom\">Salama</span>) → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : une autre histoire"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Assez pour aujourd'hui de la flûte du diable ! »</em> ; puis il aide à conclure la vente, et fait rendre au vendeur 700 dirhams (900 dans les <span class=\"nom\">Rasâ'il</span>) : il s'estimait volé."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Sîrîn</span> → trois élèves (<span class=\"nom\">Ayyûb</span>, <span class=\"nom\">Hishâm ibn Hassân</span>, <span class=\"nom\">Salama</span>) → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : une autre histoire"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Al-Juwaynî</span> cite l'histoire juste après avoir écrit que la flûte jouée avec les instruments à cordes est interdite, <em>« sans aucun doute »</em>."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">al-Juwaynî</span> lui-même : une remarque de l'auteur"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ash-Shawkânî</span> résume aussi <span class=\"nom\">al-'Iqd</span> : <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Il n'y a pas de mal à cela. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">ash-Shawkânî</span> : son résumé d'<span class=\"nom\">al-'Iqd</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, de la scène jusqu'à l'auteur du livre :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">al-'Iqd al-farîd</span> 7/13",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Ibn Ja'far</span> (la scène) → (personne ne dit l'avoir vue) → <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> → <span class=\"nom\">Ja'far</span>, son fils → <span class=\"nom\">Abû Shu'ayb al-Harrânî</span> → (l'auteur ne dit pas comment il le tient) → <span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "99b86147-5151",
+     "legende": "Arbre des chaînes · une seule chaîne incomplète pour la « balance », et une scène proche par Ibn Sîrîn"
+    },
+    {
+     "type": "p",
+     "html": "<span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, un savant de Médine digne de confiance, <em>« a vu <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Ibn az-Zubayr</span> »</em> (<span class=\"nom\">Ibn Hajar</span>) ; mais il ne dit pas avoir assisté à la scène. Nous n'avons trouvé aucune notice sur son fils <span class=\"nom\">Ja'far</span>. <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>, mort à Bagdad en 295, est digne de confiance ; mais <span class=\"nom\">Ibn 'Abd Rabbih</span>, qui écrivait à Cordoue, ne dit pas comment il tient le récit. <span class=\"nom\">Al-Juwaynî</span> (mort en 478) écrit seulement <em>« les rapporteurs ont raconté »</em>, et <span class=\"nom\">Ibn Abî d-Dam</span> (mort en 642) <em>« les historiens dignes de confiance ont rapporté »</em> : aucune chaîne. La scène d'<span class=\"nom\">Ibn Sîrîn</span> a une vraie chaîne : <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span>, d'après <span class=\"nom\">Ayyûb as-Sakhtiyânî</span>, <span class=\"nom\">Hishâm ibn Hassân</span> et <span class=\"nom\">Salama</span>, tous d'après <span class=\"nom\">Ibn Sîrîn</span> ; <span class=\"nom\">Ibn Hazm</span> la juge solide."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span> 7/13",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> (il ne dit pas de qui il le tient), par son fils <span class=\"nom\">Ja'far</span> et <span class=\"nom\">Abû Shu'ayb al-Harrânî</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Juwaynî</span>, <span class=\"nom\">Nihâyat al-matlab</span> 19/23"
+       },
+       {
+        "html": "sans chaîne : <em>« les rapporteurs ont raconté »</em>"
+       },
+       {
+        "html": "Chez <span class=\"nom\">Ibn az-Zubayr</span>, qui avait des servantes joueuses de luth ; c'est lui qui demande à <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« Compagnon du Messager d'Allah, qu'est-ce que c'est ? »</em> <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> prend le luth, le regarde et dit : <em>« Une balance de Syrie… et moi, je suis <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>. »</em> La fin de la phrase est obscure ; l'éditeur y met une note que nous n'avons pas pu lire. Pas de chant, pas de jugement."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî d-Dam</span>, cité par <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> 8/265"
+       },
+       {
+        "html": "sans chaîne : <em>« les historiens dignes de confiance ont rapporté »</em> (<span class=\"nom\">ash-Shawkânî</span> cite aussi <span class=\"nom\">al-Juwaynî</span>)"
+       },
+       {
+        "html": "Chez <span class=\"nom\">Ibn az-Zubayr</span> : <em>« Qu'est-ce que c'est, compagnon du Messager d'Allah ? »</em> ; il lui tend le luth ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« C'est une balance de Syrie »</em> ; <span class=\"nom\">Ibn az-Zubayr</span> : <em>« On y pèse les esprits. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/570-571"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Sîrîn</span>, par <span class=\"nom\">Ayyûb</span>, <span class=\"nom\">Hishâm ibn Hassân</span> et <span class=\"nom\">Salama</span>, puis <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span>"
+       },
+       {
+        "html": "Une autre scène, sans <em>« balance »</em> : un marchand de servantes ; chez <span class=\"nom\">Ibn Ja'far</span>, une servante chante, avec le tambourin (<span class=\"nom\">Ayyûb</span>) ou le luth (<span class=\"nom\">Hishâm</span>) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« Assez pour aujourd'hui de la flûte du diable ! »</em> ; il aide à la vente et fait rendre 700 dirhams au vendeur. <span class=\"nom\">Ibn Hazm</span> : <em>« <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> a entendu le chant et a aidé à vendre la chanteuse ; ces chaînes sont solides. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">Rasâ'il</span> 1/438"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Sîrîn</span>, par <span class=\"nom\">Hishâm ibn Hassân</span> (les noms sont abîmés dans l'édition)"
+       },
+       {
+        "html": "La même scène, plus longue : un premier acheteur ne veut d'aucune servante ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> envoie le marchand chez <span class=\"nom\">Ibn Ja'far</span>, <em>« un meilleur acheteur »</em> ; 900 dirhams. <span class=\"nom\">Ibn Hazm</span> : <em>« <span class=\"nom\">Ibn Ja'far</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ont entendu le chant avec le luth ; même si <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> n'aimait pas ce qui n'est pas sérieux, il ne l'a pas interdit. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Yûsuf al-Qaradâwî</span>, fatwa sur le chant (IslamOnline)"
+       },
+       {
+        "html": "cite <span class=\"nom\">al-Juwaynî</span>, puis <span class=\"nom\">Ibn Hazm</span>"
+       },
+       {
+        "html": "Reprend la version d'<span class=\"nom\">Ibn az-Zubayr</span> (<em>« une balance de Syrie ? »</em> — <em>« On y pèse les esprits ! »</em>) et la scène d'<span class=\"nom\">Ibn Sîrîn</span>, pour montrer que des compagnons écoutaient de la musique."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne, incomplète, et des citations sans chaîne.</strong> Pour la <em>« balance »</em>, la seule chaîne (<span class=\"nom\">al-'Iqd</span>) s'arrête à <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui ne dit pas avoir vu la scène ; <span class=\"nom\">al-Juwaynî</span> et <span class=\"nom\">Ibn Abî d-Dam</span> n'en donnent aucune. Et l'histoire n'est pas la même : chez <span class=\"nom\">Ibn Ja'far</span> dans <span class=\"nom\">al-'Iqd</span>, chez <span class=\"nom\">Ibn az-Zubayr</span> ailleurs. La scène d'<span class=\"nom\">Ibn Sîrîn</span>, elle, a une chaîne solide jusqu'à <span class=\"nom\">Ibn Sîrîn</span>, par trois élèves."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Quelques-uns : 4 compagnons en parlent dans ces récits</strong> (pour le chant en général, voir 9.2 : au moins 9), et ils n'étaient pas d'accord : <span class=\"nom\">'Abdallah ibn Ja'far</span> ne voyait pas de mal à écouter chanter (<span class=\"nom\">al-Istî'âb</span> 3/881) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouchait les oreilles devant une flûte (<span class=\"nom\">Abû Dâwûd</span> 4924) ; <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie dans le cœur, et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> le voyait dans les <em>« paroles d'amusement »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21003, 21004). Aucune parole de compagnon sur le luth lui-même."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Hazm</span> juge solides les chaînes de la scène d'<span class=\"nom\">Ibn Sîrîn</span>. <span class=\"nom\">Ibn Hajar al-Haytamî</span> répond que les savants ont rejeté ce qu'<span class=\"nom\">Ibn Hazm</span> dit d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et d'<span class=\"nom\">Ibn Ja'far</span> : <em>« cela n'est pas établi ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> en est bien loin, avec sa grande prudence »</em> ; et <span class=\"nom\">al-Adhra'î</span> : <em>« la plupart de ce qu'on attribue à ces compagnons n'est pas établi »</em>. Nous n'avons trouvé aucun jugement de spécialiste du hadith sur l'histoire de la <em>« balance »</em> elle-même."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non, pas au sens des savants du hadith : aucune chaîne complète. Mais deux choses sont mieux établies : <span class=\"nom\">Ibn Ja'far</span> écoutait des chanteuses (<span class=\"nom\">Ibn 'Abd al-Barr</span> : <em>« il ne voyait pas de mal à écouter le chant »</em>) ; et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> n'aimait pas la musique : il appelle le chant <em>« la flûte du diable »</em> (<span class=\"nom\">Ibn Sîrîn</span>) et se bouchait les oreilles devant une flûte de berger (<span class=\"nom\">Abû Dâwûd</span> 4924)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Personne n'a vu la scène dans les chaînes. On prend la version d'<span class=\"nom\">al-'Iqd</span> parce que c'est la plus ancienne (<span class=\"nom\">Ibn 'Abd Rabbih</span> est mort en 328, <span class=\"nom\">al-Juwaynî</span> en 478), la seule qui ait une chaîne, même incomplète, et celle qui correspond à ce que tu as entendu : <em>« une balance romaine »</em> où l'on <em>« pèse les paroles »</em>. Les trois récits disent la même chose au cœur : un luth, une question, et une réponse : <em>« une balance »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Qu'est-ce que le luth ('ûd) ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un instrument à cordes au ventre rond et au manche court. Les Arabes l'appelaient aussi mizhar ou barbat : <em>« les mazâhir — au singulier mizhar —, c'est le luth dont on joue »</em> (<span class=\"nom\">Abû 'Ubayd</span>, cité par <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>) ; <em>« le barbat, c'est le luth »</em> (<span class=\"nom\">ash-Shawkânî</span>, d'après <span class=\"nom\">al-Qâmûs</span>). <em>« Romaine »</em>, chez les Arabes, veut dire byzantine ; <em>« de Syrie »</em>, c'est le pays qu'ils venaient de prendre aux Byzantins."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Ja'far</span></strong><br><span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">al-Istî'âb</span> 3/881 ; <span class=\"nom\">ash-Shawkânî</span> 8/264-265",
+        "fond": "jaune"
+       },
+       {
+        "html": "On l'appelait <em>« la mer de la générosité »</em> ; <em>« il ne voyait pas de mal à écouter le chant »</em>. Une nuit qu'il logeait chez <span class=\"nom\">Mu'âwiya</span>, la femme de <span class=\"nom\">Mu'âwiya</span> entendit chanter chez lui ; <span class=\"nom\">Mu'âwiya</span> vint écouter, puis repartit ; à la fin de la nuit, il l'entendit réciter le Coran, et dit à sa femme : <em>« Écoute ceci, à la place de ce que tu m'as fait entendre. »</em> <span class=\"nom\">Abû Mansûr al-Baghdâdî</span> ajoute (sans chaîne) qu'il composait des airs pour ses servantes et les écoutait sur ses cordes."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn 'Umar</span></strong><br><span class=\"nom\">Abû Dâwûd</span> 4924 ; <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/571",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il entendit une flûte de berger : il mit ses doigts dans ses oreilles, s'éloigna du chemin et demanda à <span class=\"nom\">Nâfi'</span> : <em>« Tu entends encore quelque chose ? »</em> Puis il dit qu'il avait vu le Prophète ﷺ faire la même chose. <span class=\"nom\">Abû Dâwûd</span> juge ce récit <em>« rejeté »</em> (munkar) ; <span class=\"nom\">al-Albânî</span> le juge authentique. Dans la scène d'<span class=\"nom\">Ibn Sîrîn</span>, il appelle le chant <em>« la flûte du diable »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Mas'ûd</span></strong><br><span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-kubrâ</span> 21003, 21006, 21007",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le chant fait pousser l'hypocrisie dans le cœur, comme l'eau fait pousser les plantes. »</em> Et pour <em>« les paroles d'amusement »</em> du Coran (<span class=\"nom\">Luqmân</span> 6) : <em>« C'est le chant, par Allah. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn 'Abbâs</span></strong><br><span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-kubrâ</span> 21004",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour le même verset : <em>« C'est le chant, et ce qui lui ressemble. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Sîrîn</span></strong><br><span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/570-571 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il raconte la scène chez <span class=\"nom\">Ibn Ja'far</span> sans la juger : le chant, le mot d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, puis la vente."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Mujâhid</span>, <span class=\"nom\">'Ikrima</span>, <span class=\"nom\">Ibrâhîm an-Nakha'î</span></strong><br><span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-kubrâ</span> 21004 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour eux aussi, <em>« les paroles d'amusement »</em> du verset, c'est le chant."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Peut-on écouter un instrument à cordes, comme le luth ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas d'accord entre eux, d'après les récits. <span class=\"nom\">Ibn Ja'far</span> écoutait des chanteuses, avec le luth selon <span class=\"nom\">Hishâm</span> (scène d'<span class=\"nom\">Ibn Sîrîn</span>), et <em>« ne voyait pas de mal à écouter le chant »</em>. Dans la même scène, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> parle de <em>« la flûte du diable »</em>, et il se bouchait les oreilles devant une flûte. <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voyaient le chant dans <em>« les paroles d'amusement »</em> du Coran. Nous n'avons trouvé aucune parole de compagnon sur le luth lui-même.<br><br>Sources : <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/570-571 · <span class=\"nom\">al-Istî'âb</span> 3/881 · <span class=\"nom\">Abû Dâwûd</span> 4924 · <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21003-21007"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Sîrîn</span> raconte la scène d'<span class=\"nom\">Ibn Ja'far</span> sans la juger ; <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">'Ikrima</span> et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> voient eux aussi le chant dans le verset. Rien de net sur le luth lui-même.<br><br>Sources : <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 7/570-571 · <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21004"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "La plupart interdisent les instruments à cordes. Pour les hanafites, garder chez soi un instrument de musique est déjà un péché ; pour <span class=\"nom\">Ibn al-Qâsim</span> (malékite), un luth volé vaut le prix du bois cassé, à la différence du tambourin, permis aux noces ; chez les chaféites, écouter les cordes est un petit péché pour le père d'<span class=\"nom\">al-Juwaynî</span>, un grand péché pour la plupart ; pour les hanbalites, jouer des cordes, du luth ou de la flûte est interdit, et celui qui les écoute souvent n'est plus accepté comme témoin. <span class=\"nom\">Ash-Shâfi'î</span> jugeait le chant de métier <em>« un amusement détestable… même s'il n'est pas clairement interdit »</em>. <span class=\"nom\">Ash-Shawkânî</span> résume : la majorité interdit ; les gens de Médine, les zâhirites (comme <span class=\"nom\">Ibn Hazm</span>) et des soufis permettaient, même avec le luth ; lui-même range la question parmi les choses douteuses, qu'il vaut mieux éviter. <span class=\"nom\">Al-Qaradâwî</span> permet la musique, sauf celle qui excite.<br><br>Sources : <span class=\"nom\">al-Fatâwâ al-hindiyya</span> 5/373 · <span class=\"nom\">Ibn Rushd al-Jadd</span>, <span class=\"nom\">al-Bayân</span> wa-t-tahsîl 16/236 · <span class=\"nom\">al-Juwaynî</span>, <span class=\"nom\">Nihâyat al-matlab</span> 19/23-24 · <span class=\"nom\">Ibn Qudâma</span>, <span class=\"nom\">al-Mughnî</span> 10/153 · <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> (avant le n° 21003) · <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> 8/264 et 8/270-271 · IslamOnline (<span class=\"nom\">al-Qaradâwî</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Aujourd'hui encore, les uns ne permettent que le tambourin, parfois seulement aux noces ; d'autres, comme <span class=\"nom\">al-Qaradâwî</span>, permettent les instruments tant que la musique n'excite pas.<br><br>Sources : IslamOnline, fiqh (l'avis d'<span class=\"nom\">al-Qaradâwî</span> et celui des autres)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> Dans la même scène, <span class=\"nom\">Ibn Ja'far</span> fait chanter une servante, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> parle de <em>« la flûte du diable »</em>. Les écoles ont ensuite, en majorité, interdit les cordes ; une minorité les a toujours permises.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Chez <span class=\"nom\">Ibn Ja'far</span> ou chez <span class=\"nom\">Ibn az-Zubayr</span> ?</strong> Dans <span class=\"nom\">al-'Iqd</span>, la scène se passe chez <span class=\"nom\">Ibn Ja'far</span>, et c'est <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> qui pose la question ; chez <span class=\"nom\">al-Juwaynî</span> et <span class=\"nom\">Ibn Abî d-Dam</span>, elle se passe chez <span class=\"nom\">Ibn az-Zubayr</span>, qui avait des servantes joueuses de luth. On ne peut pas trancher : aucune version n'a de chaîne complète.<br><br><strong><em>« Peser les paroles »</em> ou <em>« peser les esprits »</em> ?</strong> Ce que tu as entendu (<em>« une balance romaine, qui sert à peser les paroles »</em>) correspond mot pour mot à <span class=\"nom\">al-'Iqd</span>. Dans la version d'<span class=\"nom\">Ibn az-Zubayr</span>, c'est <em>« une balance de Syrie »</em>, où <em>« l'on pèse les esprits »</em> : c'est celle que cite <span class=\"nom\">al-Qaradâwî</span>.<br><br><strong><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> a-t-il approuvé ?</strong> Seul <span class=\"nom\">al-'Iqd</span> le dit : <em>« je n'y vois pas de mal »</em>, et seulement pour ce vers sur La Mecque (<em>« Il y a autre chose que cela ? — Non »</em>). Chez <span class=\"nom\">al-Juwaynî</span>, il ne juge rien, et la fin de sa phrase (<em>« … et moi, je suis <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> »</em>) peut se comprendre comme une façon de dire qu'il ne connaît pas ces choses. Dans la scène d'<span class=\"nom\">Ibn Sîrîn</span>, la seule qui ait une chaîne solide, il parle de <em>« la flûte du diable »</em>, mais il aide quand même à vendre la chanteuse. <span class=\"nom\">Ibn Hazm</span> en conclut qu'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ne l'interdisait pas ; <span class=\"nom\">al-Haytamî</span> répond que rien de tout cela n'est établi, et qu'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> fuyait l'amusement.<br><br><strong>Le but : montrer que les compagnons écoutaient de la musique ?</strong> C'est ainsi qu'<span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">ash-Shawkânî</span> et <span class=\"nom\">al-Qaradâwî</span> utilisent ces récits. Pour <span class=\"nom\">Ibn Ja'far</span>, c'est bien attesté. Pour <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, les récits les plus solides disent plutôt le contraire. Et ceux qui interdisent répondent que ces récits ne pèsent rien face au hadith d'<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> sur ceux qui <em>« rendront licites… les instruments de musique »</em> (<span class=\"nom\">Bukhârî</span> 5590) : <span class=\"nom\">Ibn Hazm</span> le disait coupé ; <span class=\"nom\">Ibn Hajar</span> répond qu'il est authentique et relié. Pour <span class=\"nom\">ad-Dawla'î</span>, cité par <span class=\"nom\">al-Haytamî</span>, aucun compagnon n'a écouté le chant qu'on discute ; d'autres anecdotes circulent pourtant, sans chaîne, comme <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> qui demande au chanteur <span class=\"nom\">Ibn Muhriz</span> d'ajouter <em>« si Allah le veut »</em> à son vers (<span class=\"nom\">al-'Iqd</span> 7/13).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Deux amis, deux caractères : <span class=\"nom\">Ibn Ja'far</span> aimait le chant et la générosité, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se méfiait de tout ce qui détourne d'Allah. Dans ce récit, ils plaisantent ensemble, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ne voit pas de mal à un vers qui chante la nostalgie de La Mecque. On peut ne pas partager les goûts d'un ami sans rompre avec lui. Mais l'histoire de la « balance » n'a pas de chaîne sûre, et le récit le plus solide montre un <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> qui appelle le chant « la flûte du diable » : ce récit ne suffit pas à dire que les compagnons écoutaient tous de la musique.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Oui. Chez <span class=\"nom\">Ibn Ja'far</span> (<span class=\"nom\">al-'Iqd</span>), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> finit par dire « je n'y vois pas de mal » ; chez <span class=\"nom\">Ibn az-Zubayr</span> (<span class=\"nom\">al-Juwaynî</span>, <span class=\"nom\">Ibn Abî d-Dam</span>), il ne juge rien, et c'est <span class=\"nom\">Ibn az-Zubayr</span> qui défend le luth (« on y pèse les esprits »). Dans la scène d'<span class=\"nom\">Ibn Sîrîn</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> parle de « la flûte du diable ».</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:9.4\">La <em>« balance romaine »</em> : <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">Ibn Ja'far</span> et le luth</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "➖ Coran · ❌ pas de chaîne complète · ⚠️ avis opposés : <strong>non établi d'après mes critères</strong> (<a href=\"authenticite:9.4\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:9.4\"><span class=\"nom\">Ibn 'Abd Rabbih</span>, <span class=\"nom\">al-'Iqd al-farîd</span> 7/13</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce récit n'est dans aucun recueil de hadiths ; le livre qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Faible : pas un hadith ; la seule chaîne s'arrête à <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, et les autres versions n'en ont aucune."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "Aucun témoin de la scène : <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span> a vu <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, mais ne dit pas avoir été là"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Quelques-uns : 4 compagnons en parlent dans ces récits</strong> (pour le chant en général, voir 9.2 : au moins 9), et ils n'étaient pas d'accord : <span class=\"nom\">'Abdallah ibn Ja'far</span> ne voyait pas de mal à écouter chanter (<span class=\"nom\">al-Istî'âb</span> 3/881) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouchait les oreilles devant une flûte (<span class=\"nom\">Abû Dâwûd</span> 4924) ; <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie dans le cœur, et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> le voyait dans les <em>« paroles d'amusement »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21003, 21004). Aucune parole de compagnon sur le luth lui-même."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Ja'far</span>, le fils de <span class=\"nom\">Sâlih ibn <span class=\"nom\">Kaysân</span></span>, qui le tenait de son père : <span class=\"nom\">'Abdallah ibn 'Umar</span> aimait beaucoup <span class=\"nom\">'Abdallah ibn Ja'far</span>. Un matin, il alla le voir ; <span class=\"nom\">Ibn Ja'far</span> avait près de lui une jeune servante qui tenait un luth sur ses genoux. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> demanda : <em>« Qu'est-ce que c'est, <span class=\"nom\">Abû Muhammad</span> ? »</em> Il répondit : <em>« À ton avis, <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span></span> ? Si tu devines, la servante est à toi. »</em> <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Je crois bien que je l'ai déjà gagnée : c'est une balance romaine ! »</em> <span class=\"nom\">Ibn Ja'far</span> éclata de rire et dit : <em>« Tu as raison : c'est une balance où l'on pèse les paroles. Et la servante est à toi. »</em> Puis il dit : <em>« Vas-y ! »</em> Et elle chanta : <em>« Oh, la nostalgie de la ville sûre, et d'un quartier entre Zamzam et al-Hajûn ! »</em> Puis il demanda : <em>« Tu y vois du mal ? »</em> <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> dit : <em>« Il y a autre chose que cela ? »</em> — <em>« Non. »</em> — <em>« Alors je n'y vois pas de mal. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire qu'un compagnon très strict rompt avec un ami qui garde un luth chez lui. Ici, il ne le traite pas en pécheur et reste son ami, sans partager son goût. Ce récit montre que les gens de cette époque n'étaient pas tous d'accord sur les instruments."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Chez <span class=\"nom\">Ibn Ja'far</span> ou chez <span class=\"nom\">Ibn az-Zubayr</span> ? <em>« Peser les paroles »</em> ou <em>« les esprits »</em> ? <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> a-t-il approuvé ? Et ces récits montrent-ils que les compagnons écoutaient de la musique ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> peut-on écouter un instrument à cordes, comme le luth ?<br><strong>Compagnons :</strong> <span class=\"nom\">Ibn Ja'far</span> écoutait des chanteuses ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> parlait de <em>« la flûte du diable »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voyaient le chant dans <em>« les paroles d'amusement »</em>.<br><strong>2e génération :</strong> <span class=\"nom\">Ibn Sîrîn</span> raconte la scène ; <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">'Ikrima</span> et <span class=\"nom\">Ibrâhîm</span> voient eux aussi le chant dans le verset ; rien de net sur le luth.<br><strong>Savants :</strong> la majorité interdit les cordes ; les gens de Médine, <span class=\"nom\">Ibn Hazm</span> et d'autres les permettaient ; <span class=\"nom\">ash-Shawkânî</span> parle de chose douteuse ; <span class=\"nom\">al-Qaradâwî</span> permet, sauf la musique qui excite.<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Dans la même scène, <span class=\"nom\">Ibn Ja'far</span> fait chanter, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> n'aime pas."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Deux amis, deux caractères : <span class=\"nom\">Ibn Ja'far</span> aimait le chant et la générosité, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se méfiait de tout ce qui détourne d'Allah. Dans ce récit, ils plaisantent ensemble, et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ne voit pas de mal à un vers qui chante la nostalgie de La Mecque. On peut ne pas partager les goûts d'un ami sans rompre avec lui. Mais l'histoire de la « balance » n'a pas de chaîne sûre, et le récit le plus solide montre un <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> qui appelle le chant « la flûte du diable » : ce récit ne suffit pas à dire que les compagnons écoutaient tous de la musique.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Oui. Chez <span class=\"nom\">Ibn Ja'far</span> (<span class=\"nom\">al-'Iqd</span>), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> finit par dire « je n'y vois pas de mal » ; chez <span class=\"nom\">Ibn az-Zubayr</span> (<span class=\"nom\">al-Juwaynî</span>, <span class=\"nom\">Ibn Abî d-Dam</span>), il ne juge rien, et c'est <span class=\"nom\">Ibn az-Zubayr</span> qui défend le luth (« on y pèse les esprits »). Dans la scène d'<span class=\"nom\">Ibn Sîrîn</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> parle de « la flûte du diable ».</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "99b86147-5151"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Ibn 'Umar",
+     "mort": "73 ou 74"
+    },
+    {
+     "nom": "Ibn Ja'far",
+     "mort": "80"
+    },
+    {
+     "nom": "Ibn az-Zubayr",
+     "mort": "73"
+    },
+    {
+     "nom": "Sâlih ibn Kaysân",
+     "mort": "après 130 ou 140"
+    },
+    {
+     "nom": "Ja'far, fils de Sâlih",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Shu'ayb",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn Sîrîn",
+     "mort": "110"
+    },
+    {
+     "nom": "Ayyûb",
+     "mort": "131"
+    },
+    {
+     "nom": "Hishâm ibn Hassân",
+     "mort": "147 ou 148"
+    },
+    {
+     "nom": "Salama (Ibn Kuhayl, selon Ibn Hazm)",
+     "mort": "121 ou 122"
+    },
+    {
+     "nom": "Hammâd ibn Zayd",
+     "mort": "179"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ibn 'Abd Rabbih",
+     "mort": "328"
+    },
+    {
+     "nom": "Ibn Hazm",
+     "mort": "456"
+    },
+    {
+     "nom": "al-Juwaynî",
+     "mort": "478"
+    },
+    {
+     "nom": "Ibn Abî d-Dam",
+     "mort": "642"
+    },
+    {
+     "nom": "ash-Shawkânî",
+     "mort": "1250"
+    },
+    {
+     "nom": "al-Qaradâwî",
+     "mort": "1444"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

@@ -1,0 +1,939 @@
+{
+ "num": "14.2",
+ "theme": 14,
+ "titre": "« Si tu la piquais à la cuisse, cela te suffirait » : l'égorgement ailleurs qu'à la gorge",
+ "titre_html": "<em>« Si tu la piquais à la cuisse, cela te suffirait »</em> : l'égorgement ailleurs qu'à la gorge",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "⚠️ Coran (à bien comprendre) · ❌ chaîne faible : un homme inconnu · ✅ idée connue, pour la bête qu'on ne peut pas égorger<br><strong>Faible d'après mes critères : tout passe par <span class=\"nom\">Abû l-'Usharâ'</span>, un homme inconnu. L'idée est vraie pour la bête qu'on ne peut pas attraper (14.1) ; pour une bête qu'on tient, les compagnons égorgeaient à la gorge.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ⚠️ À bien comprendre<br>Le Coran dit <em>« sauf celle que vous égorgez »</em>, sans dire où ; il décrit le sacrifice des chameaux, debout. Il ne parle pas d'une blessure à la cuisse.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:3</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … sauf celle que vous égorgez… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> c'est la liste des bêtes interdites.<br><strong>Ce qu'il dit pour ce hadith :</strong> le Coran ne dit pas où l'on égorge ; le hadith permet la cuisse, ce que les compagnons ne faisaient que pour la bête qu'on ne peut pas égorger."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 22:36</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Prononcez donc sur eux le nom d'Allah, debout et alignés. Puis, quand ils sont tombés sur le flanc, mangez-en… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 3)<br><strong>Le contexte :</strong> les chameaux du sacrifice.<br><strong>Ce qu'il dit pour ce hadith :</strong> le Coran décrit un sacrifice fait normalement ; il ne parle pas de piquer la bête ailleurs."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ❌ un homme inconnu<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Abû Dâwûd </span>2825), du compagnon jusqu'à l'auteur,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> (m. 275 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ le père d'<span class=\"nom\">Abû l-'Usharâ'</span></strong><br>date de mort non donnée · lieu inconnu",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon dont on ne sait presque rien ; on n'est pas sûr de son nom.<br><strong>Réputation :</strong> ⚠️ un compagnon peu connu.<br><strong>Hadiths :</strong> ce seul hadith."
+       }
+      ],
+      [
+       {
+        "html": "<strong>❌ <span class=\"nom\">Abû l-'Usharâ' ad-Dârimî</span></strong><br>date de mort non donnée · lieu inconnu",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un bédouin ; on n'est pas sûr de son nom (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ❌ inconnu (<span class=\"nom\">Ibn Hajar</span>) ; <em>« il n'est pas connu »</em> (<span class=\"nom\">Ahmad</span>).<br><strong>Hadiths :</strong> un seul hadith, d'après son père (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>) ; dans les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hammâd ibn Salama</span></strong><br>m. 167 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance, pieux ; sa mémoire changea à la fin (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim </span>et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ahmad ibn Yûnus</span></strong><br>(<span class=\"nom\">Ahmad ibn <span class=\"nom\">'Abdallah</span> ibn Yûnus</span>)<br>m. 227 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">Abû Dâwûd</span>, mort à 94 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, puis une seule chaîne : <span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span> ; ensuite treize élèves de <span class=\"nom\">Hammâd</span>. <span class=\"nom\">At-Tirmidhî</span> : <em>« hadith étrange : nous ne le connaissons que par <span class=\"nom\">Hammâd ibn Salama</span> »</em> ;<span class=\"nom\"> Ahmad </span>: <em>« <span class=\"nom\">Abû l-'Usharâ'</span> n'est pas connu »</em> ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> doute de son hadith et de son nom.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui, pour la bête qu'on ne peut pas égorger",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 6 compagnons connaissaient cette règle : on égorge à la gorge ou au haut de la poitrine quand on le peut ; sinon, on blesse la bête où l'on peut. <span class=\"nom\">'Umar</span> la faisait annoncer (<span class=\"nom\">Ibn Abî Shayba</span> 21009), et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> la disait (<span class=\"nom\">'Abd ar-Razzâq</span> 8615) ; pour la bête qu'on ne peut pas égorger, <span class=\"nom\">Râfi' ibn Khadîj</span> raconte le chameau arrêté d'une flèche (<span class=\"nom\">al-Bukhârî</span> 5509), et <span class=\"nom\">'Alî</span>, <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn Mas'ûd</span> firent manger des chameaux tués ailleurs qu'à la gorge (<span class=\"nom\">Ibn Abî Shayba</span> 21015, 21017 ; <span class=\"nom\">al-Bayhaqî</span> 18934)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ pour la bête qui échappe",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le chameau qui s'enfuit, arrêté d'une flèche : <em>« Ces bêtes ont des fuyards, comme les fuyards des bêtes sauvages »</em> (<span class=\"nom\">Râfi'</span>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 5509 ; fiche 14.1)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ des compagnons",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Umar</span></span> faisait annoncer : <em>« L'égorgement se fait au haut de la poitrine et à la gorge, pour celui qui peut »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 21009) ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disait de même (<span class=\"nom\">'Abd ar-Razzâq</span> 8615)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "le père d'<span class=\"nom\">Abû l-'Usharâ' ad-Dârimî</span> seul, un compagnon dont on ne sait presque rien ; puis son fils <span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2825 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1481 ; <span class=\"nom\">an-Nasâ'î</span> 4408 ; <span class=\"nom\">Ibn Mâja</span> 3184 ;<span class=\"nom\"> Ahmad </span>18947-18950 ; <span class=\"nom\">ad-Dârimî</span> 2015 ; <span class=\"nom\">Ibn Abî Shayba</span> 21014 ; <span class=\"nom\">Abû Ya'lâ</span> 1503, 1504, 6943 ; <span class=\"nom\">al-Bayhaqî</span> 18931 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 6719-6721"
+       },
+       {
+        "html": "faible : <em>« <span class=\"nom\">Abû l-'Usharâ'</span> n'est pas connu »</em> (<span class=\"nom\">Ahmad</span>) ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« hadith étrange »</em>"
+       },
+       {
+        "html": "un seul compagnon, puis une seule chaîne (<span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span>), puis treize élèves de <span class=\"nom\">Hammâd</span> dans les grands recueils"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Abû Dâwûd </span>2825</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي الْعُشَرَاءِ، عَنْ أَبِيهِ، أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ، أَمَا تَكُونُ الذَّكَاةُ إِلاَّ مِنَ اللَّبَّةِ أَوِ الْحَلْقِ؟ قَالَ: فَقَالَ رَسُولُ اللَّهِ ﷺ: <em>«لَوْ طَعَنْتَ فِي فَخِذِهَا لأَجْزَأَ عَنْكَ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An Abî-l-<span class=\"nom\">'Oucharâ'i</span>, 'an abîh, annahou qâl : yâ Rasoûla-llâh, amâ takoûnou-dh-dhakâtou illâ mina-l-labbati awi-l-halq ? Qâl : fa-qâla Rasoûlou-llâhi ﷺ : <em>« Law ta'anta fî fakhidhihâ la-ajza'a 'ank. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû l-'Usharâ'</span>, d'après son père : il dit : <em>« Ô Messager d'Allah, l'égorgement ne se fait-il qu'au haut de la poitrine ou à la gorge ? »</em> Le Messager d'Allah ﷺ dit : <em>« Si tu la piquais à la cuisse, cela te suffirait. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Après le hadith</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>: <em>« Cela ne vaut que pour la bête tombée [dans un puits] et la bête devenue sauvage. »</em> <span class=\"nom\">Yazîd ibn Hârûn</span>, chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> (1481) : <em>« C'est en cas de besoin. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû l-'Usharâ' ad-Dârimî</span> : de la tribu de <span class=\"nom\">Dârim</span>, de <span class=\"nom\">Tamîm</span> ; il vivait à al-Jafra, sur la route de Bassora (<span class=\"nom\">Ibn Hibbân</span>). On n'est d'accord ni sur son nom, ni sur celui de son père (voir <em>« Le débat »</em>) ; son père est un compagnon dont on ne sait presque rien. <span class=\"nom\">Hammâd ibn Salama</span> : un grand savant de Bassora, mort en 167 (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). <em>« L'égorgement »</em> : en arabe dhakât, la façon permise de tuer une bête pour la manger. <em>« La gorge »</em> (halq) : le haut du cou. <em>« Le haut de la poitrine »</em> (labba) : le creux entre le bas du cou et la poitrine, là où pend le collier, et où l'on pique le chameau (<span class=\"nom\">Fath al-Bârî</span> 9/641 ; <span class=\"nom\">al-Mughnî</span> 9/397). <em>« Piquer »</em> (ta'ana) : enfoncer une arme pointue."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ô Messager d'Allah, l'égorgement ne se fait-il qu'au haut de la poitrine ou à la gorge ? »</em> (<span class=\"nom\">Abû Ya'lâ</span> : pareil ; la plupart des autres : <em>« à la gorge et au haut de la poitrine »</em> ; <span class=\"nom\">Wakî'</span>, chez<span class=\"nom\"> Ahmad </span>: <em>« à la gorge ou au haut de la poitrine »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Hammâd</span> : 13 / 13",
+        "fond": "violet"
+       },
+       {
+        "html": "le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Wakî'</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Yazîd ibn Hârûn</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Yûnus</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn Mahdî</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Affân</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Abû l-Walîd</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Uthmân ibn 'Umar</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Hudba ibn Khâlid</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\"><span class=\"nom\">Ibrâhîm</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hajjâj</span></span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Hawthara ibn Ashras</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Alî ibn al-Ja'd</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\"><span class=\"nom\">'Abd</span></span></span></span> <span class=\"nom\"><span class=\"nom\">al-A'lâ</span></span><span class=\"nom\"> an-Narsî</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Ya'qûb al-Hadramî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Par ton père »</em> (<span class=\"nom\">'Affân</span> et <span class=\"nom\">Ya'qûb al-Hadramî</span> ; <span class=\"nom\">Hawthara</span> : <em>« Par Celui qui tient mon âme dans Sa main »</em>)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Hammâd</span> : 3 / 13"
+       },
+       {
+        "html": "le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Affân</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Hawthara ibn Ashras</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Ya'qûb al-Hadramî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Si tu la piquais à la cuisse, cela te suffirait »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Hammâd</span> : 13 / 13",
+        "fond": "violet"
+       },
+       {
+        "html": "le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Wakî'</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Yazîd ibn Hârûn</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Yûnus</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn Mahdî</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Affân</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Abû l-Walîd</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Uthmân ibn 'Umar</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Hudba ibn Khâlid</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\"><span class=\"nom\">Ibrâhîm</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hajjâj</span></span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Hawthara ibn Ashras</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">'Alî ibn al-Ja'd</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\"><span class=\"nom\">'Abd</span></span></span></span> <span class=\"nom\"><span class=\"nom\">al-A'lâ</span></span><span class=\"nom\"> an-Narsî</span><br>le père → <span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Hammâd ibn Salama</span> → <span class=\"nom\">Ya'qûb al-Hadramî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Hammâd ibn Salama</span>, ses propres mots : <em>« Nous l'avons compris pour la bête tombée [dans un puits] »</em> (<span class=\"nom\">ad-Dârimî</span> 2015)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> → <span class=\"nom\">Abû l-Walîd</span>, <span class=\"nom\">'Uthmân ibn 'Umar</span> et <span class=\"nom\">'Affân</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Yazîd ibn Hârûn</span>, ses propres mots : <em>« C'est en cas de besoin »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1481)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Yazîd ibn Hârûn</span> →<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Manî'</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du père d'<span class=\"nom\">Abû l-'Usharâ'</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2825",
+        "fond": "violet"
+       },
+       {
+        "html": "le père d'<span class=\"nom\">Abû l-'Usharâ'</span> → <span class=\"nom\">Abû l-'Usharâ' ad-Dârimî</span> → <span class=\"nom\">Hammâd ibn Salama</span> →<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Yûnus</span> →<span class=\"nom\"> Abû Dâwûd</span><br>Tous les autres livres passent aussi par <span class=\"nom\">Hammâd ibn Salama</span>, puis par l'un de ses élèves (voir <em>« Les versions »</em>).",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "9ce19af0-0a6d",
+     "legende": "Arbre des chaînes · un compagnon, le père d'Abû l-'Usharâ', et une seule chaîne au départ (Abû l-'Usharâ', puis Hammâd ibn Salama), puis treize élèves de Hammâd"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, le père d'<span class=\"nom\">Abû l-'Usharâ'</span>, dont on ne sait presque rien ; puis une seule chaîne : son fils <span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span>. Ensuite seulement, le hadith se répand : treize élèves de <span class=\"nom\">Hammâd</span> dont les grands recueils donnent le texte, et d'autres chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>. Tout repose donc sur <span class=\"nom\">Abû l-'Usharâ'</span>, un homme que les savants ne connaissent pas (<span class=\"nom\">Ahmad</span>)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2825",
+        "fond": "violet"
+       },
+       {
+        "html": "le père d'<span class=\"nom\">Abû l-'Usharâ'</span>, par <span class=\"nom\">Abû l-'Usharâ'</span> et <span class=\"nom\">Hammâd ibn Salama</span> (élève :<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Yûnus</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence.<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> ajoute : <em>« Cela ne vaut que pour la bête tombée [dans un puits] et la bête devenue sauvage. »</em>",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1481"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élèves : <span class=\"nom\">Wakî'</span> ; <span class=\"nom\">Yazîd ibn Hârûn</span>)"
+       },
+       {
+        "html": "<em>« À la gorge et au haut de la poitrine »</em>. <span class=\"nom\">Yazîd</span> : <em>« C'est en cas de besoin. »</em> <span class=\"nom\">At-Tirmidhî</span> : <em>« Hadith étrange : nous ne le connaissons que par <span class=\"nom\">Hammâd ibn Salama</span> »</em>, et il ne connaît pas d'autre hadith d'<span class=\"nom\">Abû l-'Usharâ'</span> d'après son père ; il cite aussi le hadith de <span class=\"nom\">Râfi' ibn Khadîj</span> (fiche 14.1), et les noms qu'on donne à <span class=\"nom\">Abû l-'Usharâ'</span> : <span class=\"nom\">Usâma ibn Qihtim</span>, <span class=\"nom\">Yasâr ibn Barz</span>, <span class=\"nom\">Ibn Balz</span>, ou <span class=\"nom\">'Utârid</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>18947 ; <span class=\"nom\">Ibn Abî Shayba</span> 21014 ; <span class=\"nom\">Ibn Mâja</span> 3184"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élève : <span class=\"nom\">Wakî'</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad </span>: <em>« à la gorge ou au haut de la poitrine »</em> ; <span class=\"nom\">Ibn Abî Shayba</span>, et <span class=\"nom\">Ibn Mâja</span> par <span class=\"nom\">Abû Bakr ibn Abî Shayba</span> : <em>« à la gorge et au haut de la poitrine »</em>. <span class=\"nom\">Ibn Abî Shayba</span> le met au chapitre <em>« Ceux qui disent que l'égorgement peut se faire ailleurs qu'à la gorge et au haut de la poitrine »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-Nasâ'î</span> 4408"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élève :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn Mahdî</span>)"
+       },
+       {
+        "html": "<em>« À la gorge et au haut de la poitrine »</em> ; le reste est pareil."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>18948 ; <span class=\"nom\">ad-Dârimî</span> 2015"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élèves : <span class=\"nom\">'Affân</span> ; <span class=\"nom\">Abû l-Walîd</span> ; <span class=\"nom\">'Uthmân ibn 'Umar</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad </span>: <em>« pareil »</em>, avec <em>« par ton père »</em>. <span class=\"nom\">Ad-Dârimî</span> : <em>« à la gorge et au haut de la poitrine »</em>, puis <span class=\"nom\">Hammâd</span> : <em>« Nous l'avons compris pour la bête tombée [dans un puits] »</em> ; <span class=\"nom\">ad-Dârimî</span> le met au chapitre <em>« La bête tombée dans un puits »</em>, et son éditeur, <span class=\"nom\">Husayn Asad</span>, dit : <em>« chaîne faible »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>18949, 18950 ; <span class=\"nom\">Abû Ya'lâ</span> 1503, 1504, 6943"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élèves : <span class=\"nom\">Hudba ibn Khâlid</span> ; <span class=\"nom\"><span class=\"nom\">Ibrâhîm</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hajjâj</span></span> ; <span class=\"nom\">Hawthara ibn Ashras</span> ; <span class=\"nom\">'Alî ibn al-Ja'd</span> ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\"><span class=\"nom\">'Abd</span></span></span></span> <span class=\"nom\"><span class=\"nom\">al-A'lâ</span></span><span class=\"nom\"> an-Narsî</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad </span>18949, 18950 (ajoutés par son fils <span class=\"nom\">'Abdallah</span>) : <em>« comme le hadith de <span class=\"nom\">Wakî'</span> »</em>. <span class=\"nom\">Abû Ya'lâ</span> : <em>« au haut de la poitrine ou à la gorge »</em> ; <span class=\"nom\">Hawthara</span> : <em>« Par Celui qui tient mon âme dans Sa main, si tu la piquais à la cuisse… »</em> ; dans le n° 6943, le Prophète ﷺ répond d'abord : <em>« Si »</em> [, ailleurs aussi]."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 18931"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élève : <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ishâq</span> al-Hadramî</span>)"
+       },
+       {
+        "html": "<em>« Par ton père, si tu la piquais à la cuisse, cela te suffirait. »</em> <span class=\"nom\">Al-Bayhaqî</span> : <em>« Cela concerne la bête tombée, et ce qui lui ressemble. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 6719-6721"
+       },
+       {
+        "html": "<span class=\"nom\">Hammâd</span> (élèves non comptés : <span class=\"nom\">Hajjâj ibn al-Minhâl</span>, <span class=\"nom\">'Ârim</span> et <span class=\"nom\">Asad ibn Mûsâ</span> ; <span class=\"nom\">Sufyân ath-Thawrî</span> ; <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span>)"
+       },
+       {
+        "html": "<em>« À la gorge ou au haut de la poitrine »</em> ; <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : seulement <em>« à la gorge »</em>. <span class=\"nom\">At-Tabarânî</span> range ce hadith sous le nom de <em>« <span class=\"nom\">Sayyâr ibn Balzaq</span> »</em>, le père d'<span class=\"nom\">Abû l-'Usharâ'</span>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne au départ, puis plusieurs.</strong> Un seul compagnon, le père d'<span class=\"nom\">Abû l-'Usharâ'</span>, et une seule chaîne pour les deux générations suivantes : son fils <span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span>. Ensuite, treize élèves de <span class=\"nom\">Hammâd</span> le rapportent dans les grands recueils (<span class=\"nom\">Wakî'</span>, <span class=\"nom\">Yazîd ibn Hârûn</span>,<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Yûnus</span>,<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn Mahdî</span>, <span class=\"nom\">'Affân</span>, <span class=\"nom\">Abû l-Walîd</span>, <span class=\"nom\">'Uthmân ibn 'Umar</span>, <span class=\"nom\">Hudba ibn Khâlid</span>, <span class=\"nom\"><span class=\"nom\">Ibrâhîm</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hajjâj</span></span>, <span class=\"nom\">Hawthara ibn Ashras</span>, <span class=\"nom\">'Alî ibn al-Ja'd</span>,<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\"><span class=\"nom\">'Abd</span></span></span></span> <span class=\"nom\"><span class=\"nom\">al-A'lâ</span></span><span class=\"nom\"> an-Narsî</span> et <span class=\"nom\">Ya'qûb al-Hadramî</span>), et d'autres chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 6 compagnons connaissaient cette règle</strong> : on égorge à la gorge ou au haut de la poitrine quand on le peut ; sinon, on blesse la bête où l'on peut. <span class=\"nom\">'Umar</span> la faisait annoncer (<span class=\"nom\">Ibn Abî Shayba</span> 21009), et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> la disait (<span class=\"nom\">'Abd ar-Razzâq</span> 8615) ; pour la bête qu'on ne peut pas égorger, <span class=\"nom\">Râfi' ibn Khadîj</span> raconte le chameau arrêté d'une flèche (<span class=\"nom\">Bukhârî</span> 5509), et <span class=\"nom\">'Alî</span>, <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn Mas'ûd</span> firent manger des chameaux tués ailleurs qu'à la gorge (<span class=\"nom\">Ibn Abî Shayba</span> 21015, 21017 ; <span class=\"nom\">al-Bayhaqî</span> 18934)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : <em>« Hadith étrange : nous ne le connaissons que par <span class=\"nom\">Hammâd ibn Salama</span>, et nous ne connaissons pas d'autre hadith d'<span class=\"nom\">Abû l-'Usharâ'</span> d'après son père »</em> (1481).<span class=\"nom\"> Ahmad </span>: <em>« <span class=\"nom\">Abû l-'Usharâ'</span> n'est pas connu »</em> (<span class=\"nom\">al-Mughnî</span> 9/397) ; <em>« pour moi, c'est une erreur ; il ne me plaît pas, et je ne le suis qu'en cas de besoin »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : la chaîne est faible, car tout passe par <span class=\"nom\">Abû l-'Usharâ'</span>, un homme inconnu (<span class=\"nom\">Ahmad</span> ; <span class=\"nom\">Ibn Sa'd</span>) ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> doute de son hadith, de son nom, et de ce qu'il a entendu de son père (<span class=\"nom\">Tahdhîb at-Tahdhîb</span>). L'éditeur d'<span class=\"nom\">ad-Dârimî</span>, <span class=\"nom\">Husayn Asad</span> : <em>« chaîne faible »</em> ; sunnah.com (Darussalam) : faible. <span class=\"nom\">Ibn Hibbân</span> le met pourtant parmi les gens sûrs. Mais l'idée — la bête qu'on ne peut pas égorger se tue où l'on peut — est solide : elle est dans le hadith de <span class=\"nom\">Râfi'</span> (fiche 14.1)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'<span class=\"nom\">Abû Dâwûd </span>le donne en entier, par un seul élève de <span class=\"nom\">Hammâd</span> (<span class=\"nom\">Ahmad ibn Yûnus</span>), et y ajoute la remarque que reprennent les savants : <em>« cela ne vaut que pour la bête tombée [dans un puits] et la bête devenue sauvage »</em>. Le hadith n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans<span class=\"nom\"> Muslim </span>: le texte de référence est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 21009 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8614",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il fit annoncer par son crieur : <em>« L'égorgement se fait au haut de la poitrine et à la gorge, pour celui qui peut ; et laissez les âmes jusqu'à ce qu'elles sortent [d'elles-mêmes]. »</em> Chez<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span>, <span class=\"nom\">al-Farâfisa</span> lui dit : <em>« Vous égorgez des bêtes qui ne sont pas permises : vous vous pressez sur la bête égorgée. »</em> <span class=\"nom\">'Umar</span> répondit : <em>« Nous sommes les plus dignes de nous en garder »</em>, et dit la même règle."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">'Abd ar-Razzâq</span> 8488, 8615 · <span class=\"nom\">Ibn Abî Shayba</span> 21006 · <span class=\"nom\">Fath al-Bârî</span> 9/641",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« L'égorgement se fait à la gorge et au haut de la poitrine »</em> (<span class=\"nom\">Ibn Hajar </span>: chaîne authentique). Mais : <em>« Quand le chameau tombe dans le puits, pique-le par le flanc, dis le nom d'Allah, et mange. »</em> Et d'un homme qui avait égorgé une poule en faisant voler sa tête : <em>« C'est un égorgement rapide. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Alî</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 21012 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8479",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un chameau tomba dans un puits, et se retrouva la tête en bas. <span class=\"nom\">'Alî</span> dit : <em>« Coupez-le en morceaux, et mangez-le. »</em> Et d'un chameau dont on avait tranché le cou d'un coup d'épée : <em>« C'est un égorgement rapide »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 8479, chaîne coupée)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 21015 · <span class=\"nom\">Fath al-Bârî</span> 9/641",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour un chameau tombé dans un puits : <em>« Dis le nom d'Allah, et achève-le par le flanc »</em> (voir 14.1). Et il fit manger une bête dont la tête avait été coupée [en l'égorgeant]."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Anas</span></strong><br><br><span class=\"nom\">Fath al-Bârî</span> 9/642 (<span class=\"nom\">Ibn Abî Shayba</span>)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Son boucher égorgea une poule qui se débattait : il l'égorgea par la nuque, et sa tête vola. On voulut la jeter ; <span class=\"nom\">Anas</span> leur dit de la manger."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Ces chameaux ont des fuyards »</em></strong><br><br><span class=\"nom\">Bukhârî </span>5509 ·<span class=\"nom\"> Muslim </span>1968 · <span class=\"nom\">Râfi' ibn Khadîj</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un chameau du butin s'échappa ; un homme lui lança une flèche, et l'arrêta. Le Prophète ﷺ dit : <em>« Ces chameaux ont des fuyards, comme les fuyards des bêtes sauvages : si l'un d'eux est plus fort que vous, faites-lui ainsi. »</em> C'est le hadith solide sur la bête qu'on ne peut pas égorger : voir la fiche 14.1."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le chameau tombé dans une source</strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 21011 · un homme des <span class=\"nom\">Banû Hâritha</span>, sans nom, d'après des anciens de sa tribu",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Un chameau tomba dans une source ; on interrogea le Prophète ﷺ à son sujet, et il dit : <em>« Piquez-le, et mangez-le. »</em> »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« L'entaille du diable »</em></strong><br><br><span class=\"nom\">Abû Dâwûd </span>2826 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ a défendu l'entaille du diable. »</em> Une des deux chaînes d'<span class=\"nom\">Abû Dâwûd </span>ajoute : c'est la bête qu'on égorge en coupant la peau, sans trancher les veines, puis qu'on laisse jusqu'à ce qu'elle meure. Ceux qui demandent de couper les veines s'appuient sur ce hadith (<span class=\"nom\">al-Mughnî</span> 9/397)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand on peut attraper la bête, faut-il l'égorger à la gorge ou au haut de la poitrine, et nulle part ailleurs ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« l'égorgement se fait à la gorge et au haut de la poitrine »</em> ; <span class=\"nom\">'Umar</span> ajoutait : <em>« pour celui qui peut »</em>. <span class=\"nom\">Ibn 'Umar</span>,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Anas</span> permettaient pourtant la bête dont la tête a été coupée en l'égorgeant ; <span class=\"nom\">Anas</span> fit manger une poule égorgée par la nuque.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 21006, 21009 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8614, 8615 · <span class=\"nom\">Fath al-Bârî</span> 9/641-642"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour <span class=\"nom\">'Atâ'</span> : <em>« pas d'égorgement ailleurs qu'à l'endroit où l'on égorge et où l'on pique »</em> ; il n'aimait pas la brebis égorgée par la nuque. <span class=\"nom\">Sa'îd ibn al-Musayyib</span> : <em>« on ne pique [le chameau] qu'à l'endroit où piquait <span class=\"nom\">Ibrâhîm</span> »</em>, c'est-à-dire ni au flanc, ni ailleurs ; mais il permettait de piquer où l'on peut le chameau tombé dans un puits. <span class=\"nom\">Hammâd ibn Salama</span> et <span class=\"nom\">Yazîd ibn Hârûn</span> lisaient le hadith de la cuisse pour la bête tombée, ou en cas de besoin.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 21007, 21008, 21010, 21013 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8486 · <span class=\"nom\">ad-Dârimî</span> 2015 · <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1481"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tous : oui, pour la bête qu'on peut attraper ; ailleurs, seulement quand on ne peut pas l'égorger (et pour <span class=\"nom\">Mâlik</span>, pas même alors : voir 14.1). Ils discutent de ce qu'il faut couper : <span class=\"nom\">ash-Shâfi'î</span>, le conduit de l'air et celui de la nourriture ; <span class=\"nom\">Mâlik</span> et <span class=\"nom\">al-<span class=\"nom\">Layth</span></span>, le conduit de l'air et les deux veines ; la plupart des hanafites, trois des quatre ;<span class=\"nom\"> Ahmad</span>, deux avis.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/397, 9/489 · <span class=\"nom\">Fath al-Bârî</span> 9/641"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : quand on peut attraper la bête, on ne l'égorge nulle part ailleurs, <em>« par l'accord de tous »</em> (<span class=\"nom\">Ibn Qudâma</span>) ; et les savants ne se sont pas servis du hadith de la cuisse pour permettre d'égorger à la cuisse.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/397, 9/489"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique.</strong> <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disaient déjà <em>« à la gorge et au haut de la poitrine »</em>, et tous les savants ont fait de même ; la cuisse reste pour la bête qu'on ne peut pas égorger.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Un hadith faible, par un homme inconnu.</strong> <span class=\"nom\">Abû l-'Usharâ'</span> n'est connu que par <span class=\"nom\">Hammâd ibn Salama</span>, et <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> ne connaît pas d'autre hadith de lui d'après son père (1481).<span class=\"nom\"> Ahmad </span>: <em>« <span class=\"nom\">Abû l-'Usharâ'</span> n'est pas connu »</em> (<span class=\"nom\">al-Mughnî</span> 9/397) ; <em>« pour moi, c'est une erreur ; il ne me plaît pas, et je ne le suis qu'en cas de besoin »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). Dans le même livre :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> : <em>« dans son hadith, dans son nom, et dans ce qu'il a entendu de son père, il y a des doutes »</em> ; <span class=\"nom\">Ibn Sa'd</span> : <em>« inconnu »</em> ; mais <span class=\"nom\">Ibn Hibbân</span> le met parmi les gens sûrs.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> pense qu<span class=\"nom\">'al-Bukhârî</span> a voulu faire comprendre que ce hadith est faible, en citant la parole d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> dans son chapitre : <em>« l'égorgement se fait à la gorge et au haut de la poitrine »</em> (<span class=\"nom\">Fath al-Bârî</span> 9/641).<br><br><strong>Son nom : on ne sait pas.</strong> <span class=\"nom\">At-Tirmidhî</span> : <span class=\"nom\">Usâma ibn Qihtim</span>, ou <span class=\"nom\">Yasâr ibn Barz</span>, ou <span class=\"nom\">Ibn Balz</span>, ou <span class=\"nom\">'Utârid</span> (1481) ; d'autres disent <span class=\"nom\">Sinân</span>, <span class=\"nom\">'Abdallah</span>, <span class=\"nom\">'Âmir</span>, ou <span class=\"nom\">Bilâl ibn Yasâr</span>. <span class=\"nom\">Abû Mûsâ al-Madînî</span> lui connaissait une quinzaine de hadiths, et<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> a vu le recueil qu'en avait fait <span class=\"nom\">Tammâm ar-Râzî</span> : <em>« tous par des chaînes obscures »</em> (<span class=\"nom\">Tahdhîb at-Tahdhîb</span>). On lui attribue aussi, d'après son père, que le Prophète ﷺ trouvait bonne la 'atîra, le sacrifice du mois de Rajab (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 6722 ; voir la fiche 22.2).<br><br><strong>Pour quelle bête ?</strong> Ceux qui l'acceptent le lisent pour la bête qu'on ne peut pas égorger comme d'habitude. <span class=\"nom\">Hammâd</span> lui-même : <em>« nous l'avons compris pour la bête tombée [dans un puits] »</em> (<span class=\"nom\">ad-Dârimî</span> 2015) ; <span class=\"nom\">Yazîd ibn Hârûn</span> : <em>« c'est en cas de besoin »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1481) ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> : <em>« cela ne vaut que pour la bête tombée et la bête devenue sauvage »</em> ; <span class=\"nom\">al-Bayhaqî</span> : <em>« pour la bête tombée, et ce qui lui ressemble »</em> (18931) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« la bête sauvage, et celle qui devient sauvage »</em> (<span class=\"nom\">Fath al-Bârî</span> 9/641). <span class=\"nom\">Ibn Qudâma</span> : c'est pourquoi les savants ne s'en sont pas servis pour permettre d'égorger à la cuisse (<span class=\"nom\">al-Mughnî</span> 9/489).<br><br><strong>Pourquoi la gorge ?</strong> <span class=\"nom\">Ibn Qudâma</span> : on ne peut pas égorger ailleurs, par l'accord de tous ; c'est l'endroit choisi parce que les veines s'y rejoignent : le sang y coule bien, et la vie part vite ; la viande est meilleure, et c'est plus doux pour la bête (<span class=\"nom\">al-Mughnî</span> 9/397). D'habitude, on pique le chameau au haut de la poitrine, et on égorge les autres bêtes à la gorge ; la plupart permettent l'inverse, mais pas <span class=\"nom\">Ibn al-Qâsim</span>, l'élève de <span class=\"nom\">Mâlik</span> (<span class=\"nom\">Fath al-Bârî</span> 9/640).<br><br><strong>Que faut-il couper ?</strong> Il y a quatre conduits : celui de l'air, celui de la nourriture, et deux grosses veines. Tous disent que le mieux est de couper les quatre (<span class=\"nom\">al-Mughnî</span> 9/397). <span class=\"nom\">Ash-Shâfi'î</span> : il suffit de couper le conduit de l'air et celui de la nourriture ; <span class=\"nom\">Mâlik</span> et <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> : le conduit de l'air et les deux veines ; la plupart des hanafites : trois des quatre ; <span class=\"nom\">ath-Thawrî</span> : les deux veines suffisent (<span class=\"nom\">Fath al-Bârî</span> 9/641) ;<span class=\"nom\"> Ahmad </span>a deux avis (<span class=\"nom\">al-Mughnî</span> 9/397). Ceux qui demandent les veines citent <em>« l'entaille du diable »</em> : couper la peau sans trancher les veines (<span class=\"nom\">Abû Dâwûd </span>2826).<br><br><strong>Égorger par la nuque.</strong> <span class=\"nom\">'Atâ'</span> n'aimait pas qu'on mange une brebis égorgée par la nuque (<span class=\"nom\">Ibn Abî Shayba</span> 21010) ; <span class=\"nom\">Ibrâhîm an-Nakha'î</span> appelait cette bête <em>« la qafîna »</em>.<span class=\"nom\"> Ahmad </span>: on ne la mange pas si on l'a fait exprès ; on le rapporte aussi de <span class=\"nom\">'Alî</span>, de <span class=\"nom\">Sa'îd ibn al-Musayyib</span> et de <span class=\"nom\">Mâlik</span>. Pour <span class=\"nom\">ash-Shâfi'î</span>, on la mange si elle était encore bien vivante quand le couteau a tranché le conduit de l'air et celui de la nourriture ; <span class=\"nom\">Ibn Qudâma</span> trouve cet avis plus juste (<span class=\"nom\">al-Mughnî</span> 9/400). La bête qui se tord, et que le couteau touche à la nuque sans qu'on le veuille, se mange, si le couteau arrive à la gorge quand elle vit encore (<span class=\"nom\">al-Mughnî</span> 9/399). <span class=\"nom\">Anas</span> fit manger une poule égorgée par la nuque, dont la tête avait volé (<span class=\"nom\">Fath al-Bârî</span> 9/642).<br><br><strong><em>« Par ton père »</em> ?</strong> Dans deux versions, la réponse commence par <em>« par ton père »</em> (<span class=\"nom\">Ahmad</span> 18948 ; <span class=\"nom\">al-Bayhaqî</span> 18931), alors que le Prophète ﷺ a défendu de jurer par ses pères : <em>« Allah vous défend de jurer par vos pères : celui qui jure, qu'il jure par Allah, ou qu'il se taise »</em> (<span class=\"nom\">Bukhârî</span> 6646). <span class=\"nom\">Ibn Qudâma</span> répond : ce hadith n'est pas sûr, comme le disait<span class=\"nom\"> Ahmad </span>; et s'il l'était, la défense est sans doute venue après, car <span class=\"nom\">'Umar</span> jurait ainsi, comme le Prophète ﷺ, avant qu'on le lui défende (<span class=\"nom\">al-Mughnî</span> 9/489 ;<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 6647). <span class=\"nom\">Hawthara</span> dit à la place : <em>« par Celui qui tient mon âme dans Sa main »</em> (<span class=\"nom\">Abû Ya'lâ</span> 1504).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Quand on le peut, on égorge la bête à la gorge ou au haut de la poitrine : c'est là que le sang coule le mieux, et qu'elle souffre le moins. Quand on ne peut pas égorger à la gorge, la bête tombée ou échappée peut être piquée ailleurs : Allah ne demande pas l'impossible. Ce hadith est faible, mais l'idée est solide : on la trouve chez <span class=\"nom\">Râfi'</span> et chez les compagnons.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Elles disent « à la gorge et au haut de la poitrine », ou « … ou … » ; trois ajoutent un serment au début de la réponse (« par ton père », ou « par Celui qui tient mon âme dans Sa main ») ; mais la réponse reste la même : la cuisse suffirait.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:14.2\"><em>« Si tu la piquais à la cuisse, cela te suffirait »</em> : l'égorgement ailleurs qu'à la gorge</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "⚠️ Coran · ❌ chaîne faible · ✅ idée connue (bête qu'on ne peut pas égorger) : <strong>faible d'après mes critères</strong> (<a href=\"authenticite:14.2\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:14.2\"><span class=\"nom\">Abû Dâwûd </span>2825</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Faible : <em>« <span class=\"nom\">Abû l-'Usharâ'</span> n'est pas connu »</em> (<span class=\"nom\">Ahmad</span>) ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« hadith étrange »</em>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "Le père d'<span class=\"nom\">Abû l-'Usharâ'</span> seul ; puis son fils <span class=\"nom\">Abû l-'Usharâ'</span>, puis <span class=\"nom\">Hammâd ibn Salama</span>, et treize élèves de <span class=\"nom\">Hammâd</span> dans les grands recueils"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 6 compagnons connaissaient cette règle</strong> : on égorge à la gorge ou au haut de la poitrine quand on le peut ; sinon, on blesse la bête où l'on peut. <span class=\"nom\">'Umar</span> la faisait annoncer (<span class=\"nom\">Ibn Abî Shayba</span> 21009), et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> la disait (<span class=\"nom\">'Abd ar-Razzâq</span> 8615) ; pour la bête qu'on ne peut pas égorger, <span class=\"nom\">Râfi' ibn Khadîj</span> raconte le chameau arrêté d'une flèche (<span class=\"nom\">Bukhârî</span> 5509), et <span class=\"nom\">'Alî</span>, <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn Mas'ûd</span> firent manger des chameaux tués ailleurs qu'à la gorge (<span class=\"nom\">Ibn Abî Shayba</span> 21015, 21017 ; <span class=\"nom\">al-Bayhaqî</span> 18934)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû l-'Usharâ'</span>, d'après son père : il dit : <em>« Ô Messager d'Allah, l'égorgement ne se fait-il qu'au haut de la poitrine ou à la gorge ? »</em> Le Messager d'Allah ﷺ dit : <em>« Si tu la piquais à la cuisse, cela te suffirait. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, l'égorgement se fait au haut de la poitrine ou à la gorge. Ici, le Prophète ﷺ dit qu'une piqûre à la cuisse suffirait : quand on ne peut pas atteindre la gorge, comme pour une bête tombée ou échappée, la bête reste permise."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Un hadith faible, par un homme inconnu. Son nom : on ne sait pas. Pour quelle bête ? Pourquoi la gorge ? Que faut-il couper ? Égorger par la nuque. <em>« Par ton père »</em> ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> quand on peut attraper la bête, faut-il l'égorger à la gorge ou au haut de la poitrine, et nulle part ailleurs ?<br><br><strong>Compagnons :</strong> oui pour <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> ; ailleurs, seulement pour la bête qu'on ne peut pas égorger.<br><br><strong>2e génération :</strong> oui pour <span class=\"nom\">'Atâ'</span> et <span class=\"nom\">Sa'îd ibn al-Musayyib</span> ; <span class=\"nom\">Hammâd</span> et <span class=\"nom\">Yazîd</span> : la cuisse, en cas de besoin.<br><br><strong>Écoles :</strong> tous d'accord ; ils discutent seulement de ce qu'il faut couper.<br><br><strong>Verdict : même pratique.</strong> La cuisse reste pour la bête qu'on ne peut pas égorger."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Quand on le peut, on égorge la bête à la gorge ou au haut de la poitrine : c'est là que le sang coule le mieux, et qu'elle souffre le moins. Quand on ne peut pas égorger à la gorge, la bête tombée ou échappée peut être piquée ailleurs : Allah ne demande pas l'impossible. Ce hadith est faible, mais l'idée est solide : on la trouve chez <span class=\"nom\">Râfi'</span> et chez les compagnons.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Elles disent « à la gorge et au haut de la poitrine », ou « … ou … » ; trois ajoutent un serment au début de la réponse (« par ton père », ou « par Celui qui tient mon âme dans Sa main ») ; mais la réponse reste la même : la cuisse suffirait.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "9ce19af0-0a6d"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "le père d'Abû l-'Usharâ'",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû l-'Usharâ'",
+     "mort": "?"
+    },
+    {
+     "nom": "Hammâd ibn Salama",
+     "mort": "167"
+    },
+    {
+     "nom": "Ahmad ibn Yûnus",
+     "mort": "227"
+    },
+    {
+     "nom": "Wakî'",
+     "mort": "196 ou 197"
+    },
+    {
+     "nom": "Yazîd ibn Hârûn",
+     "mort": "206"
+    },
+    {
+     "nom": "Ibn Mahdî",
+     "mort": "198"
+    },
+    {
+     "nom": "'Affân",
+     "mort": "peu après 219"
+    },
+    {
+     "nom": "Abû l-Walîd",
+     "mort": "227"
+    },
+    {
+     "nom": "'Uthmân ibn 'Umar",
+     "mort": "209"
+    },
+    {
+     "nom": "Hudba",
+     "mort": "un peu après 230"
+    },
+    {
+     "nom": "Ibrâhîm ibn al-Hajjâj",
+     "mort": "231 ou après"
+    },
+    {
+     "nom": "Hawthara",
+     "mort": "?"
+    },
+    {
+     "nom": "'Alî ibn al-Ja'd",
+     "mort": "230"
+    },
+    {
+     "nom": "'Abd al-A'lâ",
+     "mort": "236 ou 237"
+    },
+    {
+     "nom": "Ya'qûb al-Hadramî",
+     "mort": "205"
+    },
+    {
+     "nom": "Hajjâj",
+     "mort": "216 ou 217"
+    },
+    {
+     "nom": "'Ârim",
+     "mort": "223 ou 224"
+    },
+    {
+     "nom": "Asad",
+     "mort": "212"
+    },
+    {
+     "nom": "Sufyân ath-Thawrî",
+     "mort": "161"
+    },
+    {
+     "nom": "Hammâd ibn Zayd",
+     "mort": "179"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "Abû Ya'lâ",
+     "mort": "307"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

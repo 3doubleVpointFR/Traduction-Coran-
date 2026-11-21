@@ -1,0 +1,1320 @@
+{
+ "num": "15.3",
+ "theme": 15,
+ "titre": "« Il détesta ces questions et les blâma » : la question de 'Uwaymir",
+ "titre_html": "<em>« Il détesta ces questions et les blâma »</em> : la question de <span class=\"nom\">'Uwaymir</span>",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran demande de ne pas poser de questions qui déplairaient ; il donne ensuite la règle du serment d'anathème, que le Prophète ﷺ appliqua à <span class=\"nom\">'Uwaymir</span>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:101-102</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, des gens avant vous ont posé ces questions, puis sont devenus mécréants (5:102).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">'Âsim</span> pose, pour un autre, une question sur ce qui n'est pas encore arrivé ; le Prophète ﷺ la déteste."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 24:6</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et ceux qui accusent leurs épouses, sans avoir d'autres témoins qu'eux-mêmes, le témoignage de l'un d'eux sera de jurer quatre fois par Allah qu'il dit la vérité… »</em><br><strong>Le contexte :</strong> les versets suivants donnent la suite du serment, pour le mari puis pour la femme (24:7-9).<br><strong>Pourquoi il va dans le sens du hadith :</strong> c'est la règle que le Prophète ﷺ appliqua ensuite à <span class=\"nom\">'Uwaymir</span> et à sa femme (le li'ân)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-Bukhârî</span> 5259), du compagnon jusqu'à l'auteur,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span> as-Sâ'idî</span></strong><br>m. 88 H ou après · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, comme son père ; mort à plus de 100 ans (<span class=\"nom\">Ibn Hajar</span>) ; il était présent.<br><strong>Réputation :</strong> ✅ un compagnon célèbre.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">az-Zuhrî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Muslim ibn Shihâb</span>)<br>m. 125 H (on dit aussi un ou deux ans avant) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste et grand mémorisateur de Médine.<br><strong>Réputation :</strong> ✅ tous reconnaissent sa grandeur et sa précision (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Mâlik ibn <span class=\"nom\">Anas</span></span></strong><br>m. 179 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> l'imam de Médine.<br><strong>Réputation :</strong> ✅ le premier des plus précis (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yûsuf at-Tinnîsî</span></strong><br>m. 218 H · Tinnîs, en Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">al-Bukhârî</span>, originaire de Damas.<br><strong>Réputation :</strong> ✅ digne de confiance, précis ; un des plus sûrs pour le <span class=\"nom\">Muwatta'</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> six compagnons racontent cette histoire : <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>la donnent par <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span> et<span class=\"nom\"> Ibn 'Abbâs</span>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 12 compagnons connaissaient cette idée : le Prophète ﷺ n'aimait pas les questions inutiles, surtout sur ce qui n'était pas encore arrivé. <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> racontent cette histoire ; <span class=\"nom\">Abû Mûsâ</span> raconte qu'on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas (<span class=\"nom\">al-Bukhârî</span> 92) ; <span class=\"nom\">Anas</span>, qu'on leur avait interdit de l'interroger (<span class=\"nom\">Muslim</span> 12) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span>, qu'il se fâcha pour la question du chameau perdu (<span class=\"nom\">al-Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, qu'il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">al-Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span>, que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">al-Bukhârî</span> 7289) ; et <span class=\"nom\">'Umar</span> disait : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">al-Bukhârî</span> 7293)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Abû Mûsâ</span> : <em>« on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas ; comme on insistait, il se fâcha »</em> (<span class=\"nom\">al-Bukhârî</span> 92 ; fiche 15.2)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. ⚠️ Quand la chose arriva vraiment, <span class=\"nom\">'Uwaymir</span> revint, et le Prophète ﷺ lui répondit : on répond à une vraie question (voir la fiche)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> racontent cette histoire"
+       },
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>423, 4745, 4746, 4748, 5259, 5308-5316, 5349, 5350, 6748, 6854-6856, 7165, 7166, 7238, 7304 ;<span class=\"nom\"> Muslim </span>1492-1495, 1497 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2245-2253, 2257-2259 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1202, 1203, 3178 ; <span class=\"nom\">an-Nasâ'î</span> 3402, 3466, 3467, 3470, 3471, 3473-3477 ; <span class=\"nom\">Ibn Mâja</span> 2066, 2068, 2069, 2560 ; <span class=\"nom\">Mâlik</span> 1188, 1189 ;<span class=\"nom\"> Ahmad </span>3106, 3360, 3449, 4001, 4281, 4527, 4693, 4945, 5009, 5202, 6098, 22803, 22830, 22831, 22837, 22851, 22853, 22856 ; <span class=\"nom\">ad-Dârimî</span> 2275-2277 ; <span class=\"nom\">Ibn Abî Shayba</span> 18270 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5674-5692, 5734, 5777, vol. 17 n° 460, <span class=\"nom\">al-Awsat</span> 855 ; <span class=\"nom\">ad-Dâraqutnî</span> 3704-3706, 3709, 3710 ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 14161, 14185"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> ; <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Ibn Mas'ûd</span> ; <span class=\"nom\">'Âsim</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> selon <span class=\"nom\">al-Haythamî</span> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> : chaîne très faible"
+       },
+       {
+        "html": "six compagnons ; <span class=\"nom\">Sahl</span> : trois élèves, et seize élèves après <span class=\"nom\">az-Zuhrî</span> ; <span class=\"nom\">Ibn 'Umar</span> : deux élèves ; <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> : un chemin chacun"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî </span>5259</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، أَنَّ عُوَيْمِرًا الْعَجْلاَنِيَّ جَاءَ إِلَى عَاصِمِ بْنِ عَدِيٍّ الأَنْصَارِيِّ، فَقَالَ لَهُ: يَا عَاصِمُ، أَرَأَيْتَ رَجُلاً وَجَدَ مَعَ امْرَأَتِهِ رَجُلاً، أَيَقْتُلُهُ فَتَقْتُلُونَهُ، أَمْ كَيْفَ يَفْعَلُ؟ سَلْ لِي يَا عَاصِمُ عَنْ ذَلِكَ رَسُولَ اللَّهِ ﷺ. فَسَأَلَ عَاصِمٌ عَنْ ذَلِكَ رَسُولَ اللَّهِ ﷺ، فَكَرِهَ رَسُولُ اللَّهِ ﷺ الْمَسَائِلَ وَعَابَهَا، حَتَّى كَبُرَ عَلَى عَاصِمٍ مَا سَمِعَ مِنْ رَسُولِ اللَّهِ ﷺ. فَلَمَّا رَجَعَ عَاصِمٌ إِلَى أَهْلِهِ جَاءَ عُوَيْمِرٌ فَقَالَ: يَا عَاصِمُ، مَاذَا قَالَ لَكَ رَسُولُ اللَّهِ ﷺ؟ فَقَالَ عَاصِمٌ: لَمْ تَأْتِنِي بِخَيْرٍ، قَدْ كَرِهَ رَسُولُ اللَّهِ ﷺ الْمَسْأَلَةَ الَّتِي سَأَلْتُهُ عَنْهَا. قَالَ عُوَيْمِرٌ: وَاللَّهِ لاَ أَنْتَهِي حَتَّى أَسْأَلَهُ عَنْهَا. فَأَقْبَلَ عُوَيْمِرٌ حَتَّى أَتَى رَسُولَ اللَّهِ ﷺ وَسَطَ النَّاسِ، فَقَالَ: يَا رَسُولَ اللَّهِ، أَرَأَيْتَ رَجُلاً وَجَدَ مَعَ امْرَأَتِهِ رَجُلاً، أَيَقْتُلُهُ فَتَقْتُلُونَهُ، أَمْ كَيْفَ يَفْعَلُ؟ فَقَالَ رَسُولُ اللَّهِ ﷺ: <em>«قَدْ أَنْزَلَ اللَّهُ فِيكَ وَفِي صَاحِبَتِكَ، فَاذْهَبْ فَأْتِ بِهَا»</em>. قَالَ سَهْلٌ: فَتَلاَعَنَا وَأَنَا مَعَ النَّاسِ عِنْدَ رَسُولِ اللَّهِ ﷺ، فَلَمَّا فَرَغَا قَالَ عُوَيْمِرٌ: كَذَبْتُ عَلَيْهَا يَا رَسُولَ اللَّهِ إِنْ أَمْسَكْتُهَا. فَطَلَّقَهَا ثَلاَثًا قَبْلَ أَنْ يَأْمُرَهُ رَسُولُ اللَّهِ ﷺ. قَالَ ابْنُ شِهَابٍ: فَكَانَتْ تِلْكَ سُنَّةَ الْمُتَلاَعِنَيْنِ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An Sahli-bni <span class=\"nom\">Sa'din as-Sâ'idiyy</span>, anna <span class=\"nom\">'Ouwaymiran al-'Ajlâniyya</span> jâ'a ilâ <span class=\"nom\">'Âsimi</span>-bni <span class=\"nom\">'Adiyyin al-Ansâriyy</span>, fa-qâla lah : yâ <span class=\"nom\">'Âsim</span>, a-ra'ayta rajoulan wajada ma'a-mra'atihi rajoulan, a-yaqtoulouhou fa-taqtouloûnah, am kayfa yaf'al ? Sal lî yâ <span class=\"nom\">'Âsimou</span> 'an dhâlika Rasoûla-llâhi ﷺ. Fa-sa'ala <span class=\"nom\">'Âsimoun</span> 'an dhâlika Rasoûla-llâhi ﷺ, fa-kariha Rasoûlou-llâhi ﷺ al-masâ'ila wa 'âbahâ, hattâ kaboura 'alâ <span class=\"nom\">'Âsimin</span> mâ sami'a min Rasoûli-llâhi ﷺ. Fa-lammâ raja'a <span class=\"nom\">'Âsimoun</span> ilâ ahlihi jâ'a <span class=\"nom\">'Ouwaymiroun</span> fa-qâl : yâ <span class=\"nom\">'Âsim</span>, mâdhâ qâla laka Rasoûlou-llâhi ﷺ ? Fa-qâla <span class=\"nom\">'Âsim</span> : lam ta'tinî bi-khayr, qad kariha Rasoûlou-llâhi ﷺ al-mas'alata-llatî sa'altouhou 'anhâ. Qâla <span class=\"nom\">'Ouwaymir</span> : wa-llâhi lâ antahî hattâ as'alahou 'anhâ. Fa-aqbala <span class=\"nom\">'Ouwaymirou</span> hattâ atâ Rasoûla-llâhi ﷺ wasata-n-nâs, fa-qâl : yâ Rasoûla-llâh, a-ra'ayta rajoulan wajada ma'a-mra'atihi rajoulan, a-yaqtoulouhou fa-taqtouloûnah, am kayfa yaf'al ? Fa-qâla Rasoûlou-llâhi ﷺ : <em>« Qad anzala-llâhou fîka wa fî sâhibatik, fa-dh-hab fa-'ti bihâ. »</em> Qâla <span class=\"nom\">Sahl</span> : fa-talâ'anâ wa anâ ma'a-n-nâsi 'inda Rasoûli-llâhi ﷺ, fa-lammâ faraghâ qâla <span class=\"nom\">'Ouwaymir</span> : kadhabtou 'alayhâ yâ Rasoûla-llâhi in amsaktouhâ. Fa-tallaqahâ thalâthan qabla an ya'mourahou Rasoûlou-llâhi ﷺ. Qâla-bnou <span class=\"nom\">Chihâb</span> : fa-kânat tilka sounnata-l-moutalâ'inayn."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span> as-Sâ'idî</span> : <span class=\"nom\">'Uwaymir al-'Ajlânî</span> vint trouver <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span> al-Ansârî</span> et lui dit : <em>« Ô <span class=\"nom\">'Âsim</span>, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme : le tue-t-il, et vous le tuez à votre tour ? Ou comment doit-il faire ? Demande-le pour moi, ô <span class=\"nom\">'Âsim</span>, au Messager d'Allah ﷺ. »</em> <span class=\"nom\">'Âsim</span> le demanda au Messager d'Allah ﷺ. Le Messager d'Allah ﷺ détesta ces questions et les blâma, au point que ce qu'il entendit du Messager d'Allah ﷺ pesa lourd sur <span class=\"nom\">'Âsim</span>. Quand <span class=\"nom\">'Âsim</span> rentra chez lui, <span class=\"nom\">'Uwaymir</span> vint et dit : <em>« Ô <span class=\"nom\">'Âsim</span>, que t'a dit le Messager d'Allah ﷺ ? »</em> <span class=\"nom\">'Âsim</span> dit : <em>« Tu ne m'as rien apporté de bon : le Messager d'Allah ﷺ a détesté la question que je lui ai posée. »</em> <span class=\"nom\">'Uwaymir</span> dit : <em>« Par Allah, je ne m'arrêterai pas avant de la lui poser. »</em> <span class=\"nom\">'Uwaymir</span> alla jusqu'au Messager d'Allah ﷺ, au milieu des gens, et dit : <em>« Ô Messager d'Allah, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme : le tue-t-il, et vous le tuez à votre tour ? Ou comment doit-il faire ? »</em> Le Messager d'Allah ﷺ dit : <em>« Allah a fait descendre [un passage du Coran] à ton sujet et au sujet de ta compagne : va, amène-la. »</em> <span class=\"nom\">Sahl</span> dit : Ils firent le li'ân, et j'étais avec les gens auprès du Messager d'Allah ﷺ. Quand ils eurent fini, <span class=\"nom\">'Uwaymir</span> dit : <em>« J'aurai menti sur elle, ô Messager d'Allah, si je la garde. »</em> Et il divorça d'elle trois fois, avant que le Messager d'Allah ﷺ le lui ordonne. <span class=\"nom\">Ibn Shihâb</span> dit : Ce fut la règle de ceux qui font le li'ân."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Ibn 'Umar</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim </span>1493 : <em>« Gloire à Allah, oui ! Le premier qui posa cette question fut un tel, fils d'un tel. Il dit : Ô Messager d'Allah, si l'un de nous trouve sa femme en train de commettre une turpitude, comment doit-il faire ? S'il parle, il parle d'une chose énorme ; et s'il se tait, il se tait sur une chose pareille. »</em> Le Prophète ﷺ se tut et ne lui répondit pas. Plus tard, l'homme vint le trouver et dit : <em>« Ce sur quoi je t'ai interrogé, j'en suis atteint. »</em> Alors Allah fit descendre ces versets de la sourate an-Nûr : <em>« Et ceux qui accusent leurs épouses… »</em> (24:6)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez<span class=\"nom\"> Ibn 'Abbâs</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>5310 : on parla du li'ân devant le Prophète ﷺ, et <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> dit quelque chose à ce sujet, puis s'en alla. Un homme de sa tribu vint se plaindre à lui d'avoir trouvé un homme avec sa femme. <span class=\"nom\">'Âsim</span> dit : <em>« Je n'ai été mis à l'épreuve par cela qu'à cause de ma parole. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Uwaymir al-'Ajlânî</span> : des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span>, une famille alliée aux Ansâr ; son nom complet serait <span class=\"nom\">'Uwaymir ibn al-Hârith</span> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 9/447-448). <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> : un compagnon, présent à Uhud, mort sous <span class=\"nom\">Mu'âwiya</span> à plus de cent ans (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; il était <em>« le chef des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span> »</em> (<span class=\"nom\">al-Bukhârî</span> 4745), et un récit en fait le cousin de <span class=\"nom\">'Uwaymir</span> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5681). <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span> : un compagnon, fils de compagnon, mort en 88 ou après, à plus de cent ans (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; il avait quinze ans ce jour-là (<span class=\"nom\">al-Bukhârî</span> 6854). <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yûsuf</span> : <em>« digne de confiance, très sûr, l'un des plus solides pour le <span class=\"nom\">Muwatta'</span> »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). Le li'ân : le mari qui accuse sa femme sans avoir quatre témoins jure quatre fois par Allah qu'il dit vrai, puis appelle sur lui la malédiction d'Allah s'il ment ; elle jure quatre fois par Allah qu'il ment, puis appelle sur elle la colère d'Allah s'il dit vrai (Coran 24:6-9). <em>« Il détesta ces questions et les blâma »</em> (fa-kariha… al-masâ'ila wa 'âbahâ) : la question portait sur une chose qui n'était pas encore arrivée (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/120)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Le début, chez <span class=\"nom\">Ibn 'Umar</span> : sous le gouvernement de <span class=\"nom\">Mus'ab</span> (<span class=\"nom\">Ahmad</span> et <span class=\"nom\">an-Nasâ'î</span> : <em>« d'<span class=\"nom\">Ibn az-Zubayr</span> »</em>), on demanda à <span class=\"nom\">Sa'îd ibn Jubayr</span> si ceux qui font le li'ân sont séparés ; il ne sut que répondre, et alla chez <span class=\"nom\">Ibn 'Umar</span>, qui faisait la sieste, allongé sur une couverture de selle : <em>« Gloire à Allah, oui ! Le premier qui posa cette question fut un tel, fils d'un tel… »</em>"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn 'Umar</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">'Uwaymir al-'Ajlânî</span> vint trouver <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> et lui dit : Ô <span class=\"nom\">'Âsim</span>, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme : le tue-t-il, et vous le tuez à votre tour ? Ou comment doit-il faire ? »</em> (<span class=\"nom\">Abû Hâzim</span> : <em>« … s'il le tue, vous le tuez ? »</em> ; <span class=\"nom\">Ibn 'Umar</span> : l'homme le demande lui-même au Prophète ﷺ : <em>« si l'un de nous trouve sa femme en train de commettre une turpitude, comment doit-il faire ? S'il parle, il parle d'une chose énorme ; s'il se tait, il se tait sur une chose pareille »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> : un homme des Ansâr le dit à la mosquée, la nuit du jeudi au vendredi : <em>« S'il parle, vous le fouettez ; s'il tue, vous le tuez ; et s'il se tait, il se tait plein de colère »</em> ; <span class=\"nom\">'Âsim</span> : c'est lui qui dit, quand descendit le verset des quatre témoins : <em>« D'ici à ce qu'on ait quatre témoins, le traître aura fait ce qu'il voulait ! »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« <span class=\"nom\">'Âsim</span> dit quelque chose à ce sujet »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "5 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 1 / 2 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1 · <span class=\"nom\">'Âsim</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Âsim</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">Husayn</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn al-Qâsim</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Demande-le pour moi, ô <span class=\"nom\">'Âsim</span>, au Messager d'Allah ﷺ. »</em> <span class=\"nom\">'Âsim</span> le lui demanda, et <em>« le Messager d'Allah ﷺ détesta ces questions et les blâma »</em> (<span class=\"nom\">Abû Hâzim</span> : pareil ; <span class=\"nom\">Yazîd ibn Abî Habîb</span>, d'après <span class=\"nom\">az-Zuhrî</span> : <em>« le Messager d'Allah ﷺ détesta sa parole »</em> ; <span class=\"nom\">Ibn 'Umar</span> : l'homme demanda lui-même, et <em>« le Prophète ﷺ se tut et ne lui répondit pas »</em>, et, chez<span class=\"nom\"> Ahmad </span>et <span class=\"nom\">ad-Dârimî</span> : <em>« il se leva pour ses besoins »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> : il dit : <em>« Ô Allah, ouvre [la réponse] ! »</em>, et se mit à invoquer ; chez<span class=\"nom\"> Ahmad </span>(<span class=\"nom\">Abû 'Awâna</span>), c'est l'homme qui dit : <em>« Ô Allah, juge ! »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 1 / 2 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« … au point que ce qu'il entendit du Messager d'Allah ﷺ pesa lourd sur <span class=\"nom\">'Âsim</span>. Quand <span class=\"nom\">'Âsim</span> rentra chez lui, <span class=\"nom\">'Uwaymir</span> vint et dit : Ô <span class=\"nom\">'Âsim</span>, que t'a dit le Messager d'Allah ﷺ ? <span class=\"nom\">'Âsim</span> dit : Tu ne m'as rien apporté de bon : le Messager d'Allah ﷺ a détesté la question que je lui ai posée. »</em> (<span class=\"nom\">Ibn Ishâq</span>, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« … j'aurais voulu sortir de tout mon bien, plutôt que de lui poser la question de ton affaire avec ta femme »</em> ; <span class=\"nom\">Ibn Mujammi'</span> : <em>« l'homme attendit un peu, puis vint »</em> ; <span class=\"nom\">Abû Hâzim</span> : <em>« <span class=\"nom\">'Âsim</span> l'apprit à <span class=\"nom\">'Uwaymir</span> »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">'Uwaymir</span> dit : Par Allah, je ne m'arrêterai pas avant de la lui poser. »</em> (<span class=\"nom\">Ibn Abî Dhi'b</span> : <em>« Par Allah, j'irai voir le Prophète ﷺ »</em> ; <span class=\"nom\">Abû Hâzim</span> : <em>« … le Messager d'Allah ﷺ »</em> ; <span class=\"nom\">Yazîd ibn Abî Habîb</span> : <em>« Je vais le lui dire, même s'il n'aime pas cela »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> : l'homme jura, avant de demander : <em>« Par Allah, je vais le demander au Messager d'Allah ﷺ »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span>"
+       }
+      ],
+      [
+       {
+        "html": "Ce qu'il avait demandé lui arriva vraiment (<span class=\"nom\">Ibn 'Umar</span> : plus tard, l'homme revint : <em>« Ce sur quoi je t'ai interrogé, j'en suis atteint »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> : <em>« cet homme-là, parmi tous les gens, en fut éprouvé »</em>, et, chez<span class=\"nom\"> Ahmad </span>(<span class=\"nom\">Abû 'Awâna</span>) : <em>« il fut le premier éprouvé par cela »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : un homme de la tribu de <span class=\"nom\">'Âsim</span> vint se plaindre d'avoir trouvé un homme avec sa femme, et <span class=\"nom\">'Âsim</span> dit : <em>« Je n'ai été mis à l'épreuve par cela qu'à cause de ma parole »</em> ; <span class=\"nom\">'Âsim</span> : avant qu'il ne se lève, son cousin arriva, avec sa femme, qui portait un enfant : <em>« Il est de toi »</em>, disait-elle ; <em>« Il n'est pas de moi »</em>, disait-il ; et <span class=\"nom\">'Âsim</span> dit : <em>« Je suis donc le premier à en avoir parlé, et le premier à en avoir été éprouvé »</em>)"
+       },
+       {
+        "html": "4 / 6 compagnons<br><span class=\"nom\">Ibn 'Umar</span> : 1 / 2 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1 · <span class=\"nom\">'Âsim</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn al-Qâsim</span><br><span class=\"nom\">'Âsim</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">Husayn</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">'Uwaymir</span> alla jusqu'au Messager d'Allah ﷺ, au milieu des gens, et dit : Ô Messager d'Allah, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme… ? Le Messager d'Allah ﷺ dit : Allah a fait descendre [un passage du Coran] à ton sujet et au sujet de ta compagne : va, amène-la. »</em> (<span class=\"nom\">Ibn Abî Dhi'b</span> : <em>« … le Coran était descendu après le départ de <span class=\"nom\">'Âsim</span> »</em> ; <span class=\"nom\">Ibrâhîm ibn Sa'd</span> : <em>« il le trouva : on venait de lui révéler [un passage] sur eux deux »</em> ; <span class=\"nom\">Ibn Jurayj</span> : <em>« Allah révéla à son sujet ce qui est dit dans le Coran sur le li'ân : Allah a jugé ton cas et celui de ta femme »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« … amène-la vite »</em> ; <span class=\"nom\">Abû Hâzim</span> : <em>« il vint, et le Coran était descendu »</em> ; <span class=\"nom\">Ibn 'Umar</span> : <em>« Allah fit descendre ces versets de la sourate an-Nûr : Et ceux qui accusent leurs épouses… »</em> (24:6-9) ; <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">'Âsim</span> : <em>« le verset du li'ân descendit »</em> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> : <em>« Amène ta femme : le Coran est descendu sur vous deux »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "5 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 1 / 2 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1 · <span class=\"nom\">'Âsim</span> : 1 / 1 · <span class=\"nom\">'Abdallah ibn Ja'far</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">'Âsim</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">Husayn</span><br><span class=\"nom\">'Abdallah ibn Ja'far</span> → <span class=\"nom\">'Imrân ibn Abî Anas</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">al-Wâqidî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il lui récita les versets, l'exhorta, et lui rappela que le châtiment d'ici-bas est plus léger que celui de l'au-delà ; l'homme jura : <em>« Par Celui qui t'a envoyé avec la vérité, je n'ai pas menti sur elle »</em> ; puis il fit de même avec la femme, qui jura : <em>« Par Celui qui t'a envoyé avec la vérité, il ment »</em> (<span class=\"nom\">Ibn 'Umar</span>)"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn 'Umar</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">Sahl</span> dit : Ils firent le li'ân, et j'étais avec les gens auprès du Messager d'Allah ﷺ. »</em> (<span class=\"nom\">Ibn Jurayj</span> : <em>« dans la mosquée »</em> ; <span class=\"nom\">Sufyân</span> et <span class=\"nom\">Yûnus</span> : <em>« j'avais quinze ans »</em> ; <span class=\"nom\">Ibn Ishâq</span>, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« le Messager d'Allah ﷺ la fit venir à la mosquée après l'asr »</em> ; <span class=\"nom\">al-Awzâ'î</span> : <em>« il leur ordonna le li'ân, comme Allah l'a dit dans Son Livre »</em> ; <span class=\"nom\">Ibn 'Umar</span> : <em>« il commença par l'homme, qui témoigna quatre fois par Allah qu'il disait vrai, et, la cinquième fois, que la malédiction d'Allah soit sur lui s'il mentait ; puis la femme témoigna quatre fois par Allah qu'il mentait, et, la cinquième fois, que la colère d'Allah soit sur elle s'il disait vrai »</em> ; <span class=\"nom\">Ibn Mas'ûd</span> : <em>« l'homme témoigna quatre fois…, puis maudit la cinquième fois »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« le Prophète ﷺ fit le li'ân entre eux »</em> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> : <em>« après l'asr, près du minbar »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "5 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 3 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 2 / 2 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1 · <span class=\"nom\">'Abdallah ibn Ja'far</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> →<span class=\"nom\"> <span class=\"nom\">'Abbâs </span></span><span class=\"nom\">ibn Sahl</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">'Ubaydallâh</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn al-Qâsim</span>, <span class=\"nom\">Abû z-Zinâd</span><br><span class=\"nom\">'Abdallah ibn Ja'far</span> → <span class=\"nom\">'Imrân ibn Abî Anas</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">al-Wâqidî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Quand la femme s'apprêta à maudire, le Prophète ﷺ lui dit : <em>« Arrête ! »</em> Elle refusa, et maudit (<span class=\"nom\">Ibn Mas'ûd</span>)"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Quand ils eurent fini, <span class=\"nom\">'Uwaymir</span> dit : J'aurai menti sur elle, ô Messager d'Allah, si je la garde. Et il divorça d'elle trois fois, avant que le Messager d'Allah ﷺ le lui ordonne. »</em> (<span class=\"nom\">al-Awzâ'î</span> : <em>« Si je la garde, je lui fais du tort »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« … elle est divorcée, elle est divorcée, elle est divorcée »</em>, et, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« elle est divorcée pour de bon »</em> ; <span class=\"nom\">Ibrâhîm ibn Sa'd</span> : <em>« il se sépara d'elle »</em> ; <span class=\"nom\">Ibn Abî Dhi'b</span> : <em>« il se sépara d'elle, sans que le Prophète ﷺ le lui ordonne »</em> ; <span class=\"nom\">'Iyâd</span> : <em>« le Messager d'Allah ﷺ l'appliqua »</em>, et, d'après <span class=\"nom\">az-Zuhrî</span>, l'homme dit : <em>« Quel mauvais serviteur d'Allah je serais, si je mentais devant le Messager d'Allah ﷺ et me chargeais d'une calomnie ! »</em> ; <span class=\"nom\">Abû Hâzim</span> : <em>« il se sépara d'elle »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Allah sait que l'un de vous deux ment : l'un de vous veut-il se repentir ? »</em> Il le dit trois fois ; ils refusèrent, et il les sépara (<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Ayyûb</span>)"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn 'Umar</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Ayyûb</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ les sépara (<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> et par <span class=\"nom\">Nâfi'</span> ; <span class=\"nom\">Sahl</span>, par <span class=\"nom\">Sufyân</span> : <em>« il les sépara »</em>, et<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> dit que personne ne suit <span class=\"nom\">Ibn 'Uyayna</span> sur ces mots, mais <span class=\"nom\">az-Zubaydî</span>, chez <span class=\"nom\">ad-Dâraqutnî</span>, dit aussi : <em>« il les sépara, et dit : Ils ne se réuniront jamais »</em>, et <span class=\"nom\">Yazîd ibn Abî Habîb</span>, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« il les sépara »</em> ; <span class=\"nom\">Ibn Jurayj</span> : <em>« C'est la séparation de tous ceux qui font le li'ân »</em> ; <span class=\"nom\">Ibn 'Umar</span>, chez <span class=\"nom\">ad-Dâraqutnî</span> : <em>« Ceux qui font le li'ân, une fois séparés, ne se réunissent jamais »</em>)"
+       },
+       {
+        "html": "2 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 1 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 2 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik</span>, <span class=\"nom\">Ayyûb</span>, <span class=\"nom\">'Azra</span>…<br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">'Ubaydallâh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Votre compte est auprès d'Allah ; l'un de vous deux ment. Tu n'as plus de droit sur elle. »</em> — <em>« Ô Messager d'Allah, et mon argent ? »</em> — <em>« Tu n'as pas d'argent [à reprendre] : si tu as dit vrai sur elle, c'est le prix de ce qui t'a été permis avec elle ; si tu as menti sur elle, il est encore plus loin de toi. »</em> (<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">'Amr ibn Dînâr</span>)"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn 'Umar</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Amr ibn Dînâr</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">Ibn Shihâb</span> dit : Ce fut la règle de ceux qui font le li'ân. »</em> (d'autres élèves d'<span class=\"nom\">az-Zuhrî</span> mettent ces mots dans la bouche de <span class=\"nom\">Sahl</span> : <span class=\"nom\">al-Awzâ'î</span> : <em>« … pour ceux qui vinrent après eux »</em> ; <span class=\"nom\">'Iyâd</span> : <em>« … qu'on les sépare, puis qu'ils ne se réunissent jamais »</em> ; et, chez <span class=\"nom\">Abû Hâzim</span> aussi, c'est <span class=\"nom\">Sahl</span> qui parle : <em>« une règle fut établie pour ceux qui font le li'ân »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span>"
+       }
+      ],
+      [
+       {
+        "html": "Elle était enceinte ; il renia sa grossesse, et son fils était appelé du nom de sa mère ; puis la règle, pour l'héritage, fut qu'il hérite d'elle, et qu'elle hérite de lui la part qu'Allah lui a fixée (<span class=\"nom\">Sahl</span> : <span class=\"nom\">Fulayh</span>, <span class=\"nom\">Ibn Jurayj</span>, <span class=\"nom\">Yûnus</span>, <span class=\"nom\">'Uqayl</span>, <span class=\"nom\">al-Awzâ'î</span> ; son fils<span class=\"nom\"> 'Abbâs </span>: le Prophète ﷺ dit à <span class=\"nom\">'Âsim</span> : <em>« Garde-la chez toi jusqu'à ce qu'elle accouche »</em> ; <span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Nâfi'</span> : <em>« il renia son enfant ; il les sépara, et rattacha l'enfant à la femme »</em> ;<span class=\"nom\"> Ibn 'Abbâs</span>, par <span class=\"nom\">Abû z-Zinâd</span> : <em>« elle était enceinte »</em>, et le mari dit : <em>« Je ne l'ai pas approchée depuis l'arrosage des palmiers »</em> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> : <em>« il renia la grossesse qu'elle portait : C'est d'<span class=\"nom\">Ibn as-Sahmâ'</span> »</em>)"
+       },
+       {
+        "html": "4 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 2 / 3 · <span class=\"nom\">Ibn 'Umar</span> : 1 / 2 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1 · <span class=\"nom\">'Abdallah ibn Ja'far</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> →<span class=\"nom\"> <span class=\"nom\">'Abbâs </span></span><span class=\"nom\">ibn Sahl</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">'Ubaydallâh</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> → <span class=\"nom\">Abû z-Zinâd</span><br><span class=\"nom\">'Abdallah ibn Ja'far</span> → <span class=\"nom\">'Imrân ibn Abî Anas</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">al-Wâqidî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Regardez-la : si elle l'amène très brun, les yeux très noirs, les fesses fortes, je pense qu'il a dit vrai sur elle ; si elle l'amène rougeâtre, comme un petit lézard rouge, je pense qu'il a menti. »</em> Elle l'amena avec l'aspect qu'on redoutait (<span class=\"nom\">Sahl</span> : <span class=\"nom\">Ibrâhîm ibn Sa'd</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>, <span class=\"nom\">Ibn Abî Dhi'b</span>, <span class=\"nom\">Abû Hâzim</span> ; son fils<span class=\"nom\"> 'Abbâs </span>: <em>« … s'il naît rouge, il est à son père, <span class=\"nom\">'Uwaymir</span>, qui l'a renié ; s'il naît avec les cheveux crépus et la langue noire, il est à <span class=\"nom\">Ibn as-Sahmâ'</span> »</em>, puis <span class=\"nom\">'Âsim</span> prit l'enfant : sa tête était comme la toison d'un petit agneau, et sa langue, noire comme une datte : <em>« Allah et Son Messager ont dit vrai »</em> (chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, c'est <span class=\"nom\">'Uwaymir</span> qui parle) ; <span class=\"nom\">Ibn Mas'ûd</span> : <em>« Peut-être l'amènera-t-elle noir et crépu »</em>, et elle l'amena noir et crépu ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : le mari était jaunâtre, maigre, aux cheveux lisses, et l'autre homme, brun, aux jambes épaisses, bien en chair ; il dit : <em>« Ô Allah, montre [la vérité] ! »</em>, et elle mit au monde [un enfant] qui ressemblait à cet homme)"
+       },
+       {
+        "html": "3 / 6 compagnons<br><span class=\"nom\">Sahl</span> : 3 / 3 · <span class=\"nom\">Ibn Mas'ûd</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>…<br><span class=\"nom\">Sahl</span> →<span class=\"nom\"> <span class=\"nom\">'Abbâs </span></span><span class=\"nom\">ibn Sahl</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Sahl</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\">Ibn Abî Dhi'b</span><br><span class=\"nom\">Ibn Mas'ûd</span> → <span class=\"nom\">'Alqama</span> → <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn al-Qâsim</span>, <span class=\"nom\">Abû z-Zinâd</span>"
+       }
+      ],
+      [
+       {
+        "html": "Un homme demanda à<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Est-ce elle dont le Prophète ﷺ a dit : Si je devais lapider quelqu'un sans preuve, je lapiderais celle-ci ? »</em> Il dit : <em>« Non, celle-là était une femme qui montrait le mal en islam. »</em> (<span class=\"nom\">Ibn 'Abbâs </span>; par <span class=\"nom\">Abû z-Zinâd</span>, c'est <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Shaddâd</span> qui demande)"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn al-Qâsim</span>, <span class=\"nom\">Abû z-Zinâd</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, de <span class=\"nom\">Sahl</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 5259",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yûsuf</span> →<span class=\"nom\"> al-Bukhârî</span><br><span class=\"nom\">Al-Bukhârî</span> (n° 5308) le tient aussi d'<span class=\"nom\">Ismâ'îl</span>, d'après <span class=\"nom\">Mâlik</span> ;<span class=\"nom\"> Muslim </span>(n° 1492), de <span class=\"nom\">Yahyâ ibn Yahyâ</span>, d'après <span class=\"nom\">Mâlik</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "987de9ad-5864",
+     "legende": "Arbre des chaînes · six compagnons : Sahl ibn Sa'd (trois élèves), Ibn 'Umar (deux élèves), Ibn Mas'ûd, Ibn 'Abbâs, 'Âsim ibn 'Adî et 'Abdallah ibn Ja'far"
+    },
+    {
+     "type": "p",
+     "html": "Pour <span class=\"nom\">Sahl</span>, trois élèves : <span class=\"nom\">az-Zuhrî</span> (et, après lui, seize élèves : <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Ibn Jurayj</span>, <span class=\"nom\">Yûnus</span>, <span class=\"nom\">Fulayh</span>, <span class=\"nom\">Sufyân</span>, <span class=\"nom\">Ibrâhîm ibn Sa'd</span>,<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz ibn Abî Salama</span>, <span class=\"nom\">Ibn Abî Dhi'b</span>, <span class=\"nom\">'Uqayl</span>, <span class=\"nom\">'Iyâd</span>, <span class=\"nom\">Ibn Ishâq</span>, <span class=\"nom\">Yazîd ibn Abî Habîb</span>, <span class=\"nom\">Ibn Mujammi'</span>, <span class=\"nom\">az-Zubaydî</span> et <span class=\"nom\">Qurra</span>), son fils <span class=\"nom\">'Abbâs</span>, et <span class=\"nom\">Abû Hâzim</span> (chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> seulement). Pour <span class=\"nom\">Ibn 'Umar</span>, deux élèves : <span class=\"nom\">Sa'îd ibn Jubayr</span> (puis<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik</span>, <span class=\"nom\">Ayyûb</span>, <span class=\"nom\">'Amr ibn Dînâr</span>, <span class=\"nom\">'Azra</span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zayd</span>) et <span class=\"nom\">Nâfi'</span>. <span class=\"nom\">Ibn Mas'ûd</span> : une seule chaîne (<span class=\"nom\">'Alqama</span>, <span class=\"nom\">Ibrâhîm</span>, puis <span class=\"nom\">al-A'mash</span>).<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span>. <span class=\"nom\">'Âsim</span> : <span class=\"nom\">ash-Sha'bî</span>. <span class=\"nom\">'Abdallah ibn Ja'far</span> : un chemin très faible."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>5259, 5308 ;<span class=\"nom\"> Muslim </span>1492 (1re version) ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2245 ; <span class=\"nom\">an-Nasâ'î</span> 3402 ; <span class=\"nom\">Mâlik</span> 1188 ;<span class=\"nom\"> Ahmad </span>22851 ; <span class=\"nom\">ad-Dârimî</span> 2275 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5675, 5676",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span>, par <span class=\"nom\">az-Zuhrî</span> (élève : <span class=\"nom\">Mâlik</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence.<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> (par <span class=\"nom\">al-Qa'nabî</span>) : <em>« <span class=\"nom\">'Uwaymir ibn Ashqar</span> »</em> ; <span class=\"nom\">ad-Dârimî</span> : sans <span class=\"nom\">'Âsim</span>, <span class=\"nom\">'Uwaymir</span> pose lui-même la question. Chez la plupart des élèves de <span class=\"nom\">Mâlik</span>, <em>« Ce fut la règle… »</em> est une parole d'<span class=\"nom\">Ibn Shihâb</span> ; <span class=\"nom\">Juwayriya</span> et <span class=\"nom\"><span class=\"nom\">Ibrâhîm</span></span><span class=\"nom\"> ibn Tahmân</span>, d'après <span class=\"nom\">Mâlik</span>, la mettent dans la bouche de <span class=\"nom\">Sahl</span> (<span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">at-Tamhîd</span> 6/185).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4745 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2249 ; <span class=\"nom\">ad-Dârimî</span> 2276 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5677"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">al-Awzâ'î</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">'Âsim</span> était <em>« le chef des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span> »</em> ; <em>« il leur ordonna le li'ân, comme Allah l'a dit dans Son Livre »</em> ; <em>« Si je la garde, je lui fais du tort »</em> ; <em>« ce fut la règle pour ceux qui vinrent après eux »</em> ; <em>« Regardez : si elle l'amène très brun, les yeux très noirs, les fesses fortes, les jambes épaisses, je pense que <span class=\"nom\">'Uwaymir</span> a dit vrai sur elle ; si elle l'amène rougeâtre, comme un petit lézard rouge, je pense que <span class=\"nom\">'Uwaymir</span> a menti sur elle. »</em> Elle l'amena avec l'aspect qui donnait raison à <span class=\"nom\">'Uwaymir</span> ; et l'enfant fut ensuite rattaché à sa mère."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>423, 5309, 7166 ;<span class=\"nom\"> Muslim </span>1492 (3e version) ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5674"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Ibn Jurayj</span>)"
+       },
+       {
+        "html": "Sans <span class=\"nom\">'Âsim</span> : <em>« un homme des Ansâr »</em> interroge lui-même ; <em>« Allah révéla à son sujet ce qui est dit dans le Coran sur le li'ân : Allah a jugé ton cas et celui de ta femme »</em> ; <em>« ils firent le li'ân dans la mosquée, et j'étais présent »</em> ; <em>« il se sépara d'elle auprès du Prophète ﷺ, qui dit : C'est la séparation de tous ceux qui font le li'ân »</em> ; elle était enceinte, et son fils était appelé du nom de sa mère ; puis la règle de l'héritage ; <em>« si elle l'amène rouge, petit, comme un petit lézard rouge, je pense qu'elle a dit vrai et qu'il a menti sur elle ; si elle l'amène noir, aux grands yeux, aux fesses fortes, je pense qu'il a dit vrai sur elle »</em>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : dans une copie du <span class=\"nom\">Sahîh</span>, une note d<span class=\"nom\">'al-Bukhârî</span> dit que <em>« C'est la séparation… »</em> est une parole d'<span class=\"nom\">az-Zuhrî</span> (<span class=\"nom\">Fath al-Bârî</span> 9/452)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4746 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2252 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5683"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Fulayh</span>)"
+       },
+       {
+        "html": "Sans <span class=\"nom\">'Âsim</span> ; <em>« il a été jugé à ton sujet et au sujet de ta femme »</em> ; <em>« il se sépara d'elle, et ce fut la règle de séparer ceux qui font le li'ân »</em> ; <em>« elle était enceinte ; il renia sa grossesse, et son fils était appelé du nom de sa mère ; puis la règle, pour l'héritage, fut qu'il hérite d'elle, et qu'elle hérite de lui la part qu'Allah lui a fixée »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>1492 (2e version) ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2247 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5685"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Yûnus</span>)"
+       },
+       {
+        "html": "<em>« J'ai assisté à leur li'ân auprès du Prophète ﷺ, et j'avais quinze ans »</em> (<span class=\"nom\">Abû Dâwûd</span>) ; <span class=\"nom\">Sahl</span> : <em>« elle était enceinte, et son fils était appelé du nom de sa mère ; puis la règle fut qu'il hérite d'elle, et qu'elle hérite de lui la part qu'Allah lui a fixée »</em> (<span class=\"nom\">Muslim</span>) ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« Par Allah, si j'avais menti, je me serais chargé d'une calomnie »</em>.<span class=\"nom\"> Muslim </span>: <span class=\"nom\">Yûnus</span> met dans le récit <em>« sa séparation d'avec elle devint ensuite une règle pour ceux qui font le li'ân »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>6854, 7165 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2251 ;<span class=\"nom\"> Ahmad </span>22803 ; <span class=\"nom\">Ibn Abî Shayba</span> 18270 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5687, 5691"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Sufyân ibn 'Uyayna</span>)"
+       },
+       {
+        "html": "En bref : <em>« J'ai assisté aux deux qui faisaient le li'ân, et j'avais quinze ans ; il les sépara. »</em> Le mari : <em>« J'aurai menti sur elle, si je la garde. »</em> <span class=\"nom\">Sufyân</span> : <em>« Si elle l'amène ainsi, il est à… ; si elle l'amène ainsi, comme un petit lézard rouge, il est à… »</em> ; <span class=\"nom\">az-Zuhrî</span> : <em>« elle l'amena comme on le détestait »</em>.<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> : <em>« Personne ne suit <span class=\"nom\">Ibn 'Uyayna</span> quand il dit qu'il les sépara. »</em> <span class=\"nom\">Ibn Abî Shayba</span> : <em>« … et il dit : Votre compte est auprès d'Allah »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>22830 ; <span class=\"nom\">Ibn Mâja</span> 2066 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2248 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5682"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Ibrâhîm ibn Sa'd</span>)"
+       },
+       {
+        "html": "<em>« S'il le tue, est-il tué pour lui ? »</em> ; <em>« Tu ne m'as rien apporté de bon : j'ai interrogé le Messager d'Allah ﷺ, et il a blâmé les questions »</em> ; <em>« Par Allah, j'irai voir le Messager d'Allah ﷺ, et je l'interrogerai »</em> ; <em>« il le trouva : on venait de lui révéler [un passage] sur eux deux »</em> ; <em>« il se sépara d'elle avant que le Messager d'Allah ﷺ le lui ordonne »</em> ; <em>« Regardez-la : si elle l'amène très brun, les yeux très noirs, les fesses fortes, je pense qu'il a dit vrai sur elle ; si elle l'amène rougeâtre, comme un petit lézard rouge, je pense qu'il ment »</em> ; <em>« elle l'amena avec l'aspect qu'on redoutait »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-Nasâ'î</span> 3466 ;<span class=\"nom\"> Ahmad </span>22856 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5690, 5692"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz ibn Abî Salama</span> ; chez <span class=\"nom\">an-Nasâ'î</span>, avec <span class=\"nom\">Ibrâhîm ibn Sa'd</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span> le raconte d'après <span class=\"nom\">'Âsim</span> : <em>« <span class=\"nom\">'Uwaymir</span>, un homme des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span>, vint me trouver… »</em> ; <em>« il se sépara d'elle avant que le Messager d'Allah ﷺ le lui ordonne, et ce fut la règle de ceux qui font le li'ân »</em>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : ce qui est bien gardé, c'est <em>« d'après <span class=\"nom\">Sahl</span> »</em>, sans <span class=\"nom\">'Âsim</span> (<span class=\"nom\">Fath al-Bârî</span> 9/447) ; chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> (5692),<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz</span> le rapporte aussi sans <span class=\"nom\">'Âsim</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>7304 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5678"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Ibn Abî Dhi'b</span>)"
+       },
+       {
+        "html": "<em>« Par Allah, j'irai voir le Prophète ﷺ »</em> ; <em>« il vint : Allah avait fait descendre le Coran après le départ de <span class=\"nom\">'Âsim</span> »</em> ; <em>« Allah a fait descendre sur vous du Coran »</em> ; <em>« il les appela ; ils s'avancèrent et firent le li'ân »</em> ; <em>« il se sépara d'elle, sans que le Prophète ﷺ le lui ordonne, et la règle s'établit »</em> ; <em>« si elle l'amène rouge, petit comme un petit lézard rouge, je pense qu'il a menti ; si elle l'amène très brun, aux grands yeux, aux fesses fortes, je pense qu'il a dit vrai sur elle »</em> ; <em>« elle l'amena avec l'aspect qu'on redoutait »</em>. <span class=\"nom\">Al-Bukhârî</span> l'a mis au chapitre <em>« Ce qui est détesté : aller trop loin, se disputer dans la science, exagérer dans la religion, et les innovations »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>22853 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5679, 5680"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">'Uqayl</span> ; et, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">Qurra</span>)"
+       },
+       {
+        "html": "<em>« Un homme des Ansâr »</em> ; <em>« il a été jugé à ton sujet et au sujet de ta femme »</em> ; <em>« ils firent le li'ân, et j'étais présent ; puis il se sépara d'elle auprès du Messager d'Allah ﷺ »</em> ; chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, la règle de la séparation, la grossesse et l'héritage."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2250 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5684 ; <span class=\"nom\">ad-Dâraqutnî</span> 3704"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span> al-Fihrî</span>, et un autre)"
+       },
+       {
+        "html": "<em>« Il divorça d'elle trois fois auprès du Messager d'Allah ﷺ, et le Messager d'Allah ﷺ l'appliqua ; et ce qu'on fit auprès du Prophète ﷺ devint une règle. »</em> <span class=\"nom\">Sahl</span> : <em>« J'ai assisté à cela auprès du Messager d'Allah ﷺ ; et la règle fut ensuite qu'on sépare ceux qui font le li'ân, puis qu'ils ne se réunissent jamais. »</em> <span class=\"nom\">At-Tabarânî</span> : <span class=\"nom\">az-Zuhrî</span> dit que l'homme dit alors : <em>« Quel mauvais serviteur d'Allah je serais, si je mentais devant le Messager d'Allah ﷺ et me chargeais d'une calomnie ! »</em> <span class=\"nom\">'Iyâd</span> : <em>« il est un peu faible »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>22831 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5688, 5689"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Ibn Ishâq</span>)"
+       },
+       {
+        "html": "<em>« … cela pesa lourd sur <span class=\"nom\">'Âsim</span>, et lui parut énorme »</em> ; <span class=\"nom\">'Âsim</span> : <em>« j'aurais voulu sortir de tout mon bien, plutôt que de lui poser la question de ton affaire avec ta femme »</em> ; <em>« Allah a fait descendre [un passage] à ton sujet et au sujet de ta compagne : amène-la vite »</em> ; <em>« le Messager d'Allah ﷺ la fit venir à la mosquée après l'asr, et je regardais, avec les gens »</em> ; <em>« Je lui ferais du tort si je la gardais : elle est divorcée pour de bon »</em> (<span class=\"nom\">Ahmad</span> : <em>« elle est divorcée, elle est divorcée, elle est divorcée »</em>). <span class=\"nom\">Ad-Dâraqutnî</span> : aucun élève d'<span class=\"nom\">az-Zuhrî</span> ne dit <em>« après l'asr »</em>, sauf <span class=\"nom\">Ibn Ishâq</span> (<span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">at-Tamhîd</span> 6/188) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <span class=\"nom\">Ibn Ishâq</span> est seul à dire <em>« elle est divorcée… »</em>, et il l'a sans doute dit avec ses mots, parce qu'il pensait qu'on ne peut pas donner trois divorces en une fois (<span class=\"nom\">Fath al-Bârî</span> 9/451)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5681, 5686 ; <span class=\"nom\">ad-Dâraqutnî</span> 3705"
+       },
+       {
+        "html": "même chemin (élèves d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Yazîd ibn Abî Habîb</span>, par lettre ; <span class=\"nom\">Ibrâhîm ibn Ismâ'îl ibn Mujammi'</span> ; <span class=\"nom\">az-Zubaydî</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Yazîd</span> : <span class=\"nom\">'Uwaymir</span> dit à son cousin <span class=\"nom\">'Âsim</span> : <em>« Viens avec moi chez le Messager d'Allah ﷺ »</em> ; <em>« le Messager d'Allah ﷺ détesta sa parole »</em> ; <span class=\"nom\">'Uwaymir</span> : <em>« Je vais le lui dire, même s'il n'aime pas cela »</em> ; <em>« Amène ta femme : [un passage] est descendu sur vous deux »</em> ; <span class=\"nom\">az-Zuhrî</span> : <em>« sa séparation d'avec elle devint une règle chez les musulmans »</em>. <span class=\"nom\">Ibn Mujammi'</span> : <em>« l'homme attendit un peu, puis vint : Ô <span class=\"nom\">'Âsim</span>, qu'as-tu fait de ce que je t'ai dit ? »</em> ; <em>« il ne put rester tranquille »</em> ; <em>« Viens : Allah a fait descendre [un passage] à ton sujet… »</em>. <span class=\"nom\">Az-Zubaydî</span> : <em>« il les sépara, et dit : Ils ne se réuniront jamais »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2246 ;<span class=\"nom\"> Ahmad </span>22837 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5734"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span>, par son fils<span class=\"nom\"> 'Abbâs </span>(puis <span class=\"nom\">Ibn Ishâq</span>)"
+       },
+       {
+        "html": "Le Prophète ﷺ dit à <span class=\"nom\">'Âsim</span> : <em>« Prends-la chez toi jusqu'à ce qu'elle accouche. S'il naît rouge, il est à son père, <span class=\"nom\">'Uwaymir</span>, qui l'a renié ; s'il naît avec les cheveux crépus et la langue noire, il est à <span class=\"nom\">Ibn as-Sahmâ'</span>. »</em> <span class=\"nom\">'Âsim</span> : <em>« Quand il naquit, je le pris : sa tête était comme la toison d'un petit agneau ; puis je le pris par les mâchoires… et sa langue, noire comme une datte, vint au-devant de moi. Je dis : Allah et Son Messager ont dit vrai. »</em> Chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, c'est <span class=\"nom\">'Uwaymir</span> qui parle.<span class=\"nom\"> 'Abbâs </span>: <em>« digne de confiance »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« véridique, il cachait parfois un intermédiaire »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; ici, il dit : <em>«<span class=\"nom\"> 'Abbâs </span>m'a raconté »</em>. <span class=\"nom\">Al-Albânî</span> : <em>« bon »</em> (<span class=\"nom\">Abû Dâwûd </span>2246)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 5777"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl</span>, par <span class=\"nom\">Abû Hâzim</span> (puis <span class=\"nom\">Ibn Abî Dhi'b</span>)"
+       },
+       {
+        "html": "Comme le récit d'<span class=\"nom\">Ibn Abî Dhi'b</span>, d'après <span class=\"nom\">az-Zuhrî</span> (<span class=\"nom\">al-Bukhârî</span> 7304) : <em>« s'il le tue, vous le tuez ? »</em> ; <em>« <span class=\"nom\">'Âsim</span> l'apprit à <span class=\"nom\">'Uwaymir</span> »</em> ; <em>« Par Allah, j'irai voir le Messager d'Allah ﷺ »</em> ; <em>« il vint, et le Coran était descendu »</em> ; <em>« une règle fut établie pour ceux qui font le li'ân »</em> ; puis l'aspect de l'enfant. Le chemin connu d'<span class=\"nom\">Ibn Abî Dhi'b</span> passe par <span class=\"nom\">az-Zuhrî</span> ; celui-ci, par <span class=\"nom\">Abû Hâzim</span>, n'est que chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>1493 (1re et 2e versions) ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1202, 3178 ; <span class=\"nom\">an-Nasâ'î</span> 3473 ;<span class=\"nom\"> Ahmad </span>4693, 5009 ; <span class=\"nom\">ad-Dârimî</span> 2277"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> (puis<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Sa'îd</span>, interrogé sous <span class=\"nom\">Mus'ab</span> (<span class=\"nom\">Ahmad</span> et <span class=\"nom\">an-Nasâ'î</span> : <em>« sous <span class=\"nom\">Ibn az-Zubayr</span> »</em>) : <em>« Sont-ils séparés ? »</em>, ne sut que répondre ; il alla chez <span class=\"nom\">Ibn 'Umar</span>, qui faisait la sieste, allongé sur une couverture de selle, la tête sur un coussin rempli de fibres de palmier : <em>« Gloire à Allah, oui ! Le premier qui posa cette question fut un tel, fils d'un tel : Ô Messager d'Allah, si l'un de nous trouve sa femme en train de commettre une turpitude, comment doit-il faire ? S'il parle, il parle d'une chose énorme ; s'il se tait, il se tait sur une chose pareille. »</em> Le Prophète ﷺ se tut et ne lui répondit pas (<span class=\"nom\">Ahmad</span> et <span class=\"nom\">ad-Dârimî</span> : <em>« et il se leva pour ses besoins »</em>). Plus tard, l'homme vint : <em>« Ce sur quoi je t'ai interrogé, j'en suis atteint. »</em> Allah fit descendre les versets de la sourate an-Nûr (24:6-9) ; il les lui récita, l'exhorta, et lui rappela que le châtiment d'ici-bas est plus léger que celui de l'au-delà ; puis la femme ; chacun jura qu'il disait vrai ; puis les quatre témoignages et la cinquième, et il les sépara. <span class=\"nom\">At-Tirmidhî</span> : <em>« bon, authentique »</em> ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik</span> : <em>« véridique, il a des erreurs »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). <span class=\"nom\">An-Nawawî</span> : la couverture de selle montre le peu qu'<span class=\"nom\">Ibn 'Umar</span> demandait de ce monde, et son humilité (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/125)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>5311, 5312, 5349, 5350 ;<span class=\"nom\"> Muslim </span>1493 (3e à 5e versions) ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2257, 2258 ; <span class=\"nom\">an-Nasâ'î</span> 3475, 3476 ;<span class=\"nom\"> Ahmad </span>4945"
+       },
+       {
+        "html": "même compagnon et même élève (puis <span class=\"nom\">Ayyûb</span> ; et <span class=\"nom\">'Amr ibn Dînâr</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ayyûb</span> : <em>« Il sépara les deux des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span>, et dit : Allah sait que l'un de vous deux ment : l'un de vous veut-il se repentir ? »</em> Il le dit trois fois ; ils refusèrent, et il les sépara. <span class=\"nom\">'Amr</span> : <em>« Votre compte est auprès d'Allah ; l'un de vous deux ment ; tu n'as plus de droit sur elle. — Et mon argent ? — Tu n'as pas d'argent [à reprendre] : si tu as dit vrai sur elle, c'est le prix de ce qui t'a été permis avec elle ; si tu as menti sur elle, il est encore plus loin de toi. »</em> <span class=\"nom\">Al-Bukhârî</span> 5312 : <span class=\"nom\">Ibn 'Umar</span> fit le geste avec deux doigts (<span class=\"nom\">Sufyân</span>, en le racontant, écartait l'index et le majeur)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>1493 (6e version) ; <span class=\"nom\">an-Nasâ'î</span> 3474 ; <span class=\"nom\">ad-Dâraqutnî</span> 3706"
+       },
+       {
+        "html": "même compagnon et même élève (puis <span class=\"nom\">'Azra</span> ; et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zayd</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">'Azra</span> : <em>« <span class=\"nom\">Mus'ab</span> ne sépara pas ceux qui avaient fait le li'ân. On le dit à <span class=\"nom\">Ibn 'Umar</span> : Le Prophète d'Allah ﷺ a séparé les deux des <span class=\"nom\">Banû l-<span class=\"nom\">'Ajlân</span></span>. »</em> <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zayd</span> : <em>« Ceux qui font le li'ân, une fois séparés, ne se réunissent jamais »</em> (parole du Prophète ﷺ)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4748, 5313, 5314, 5315, 6748 ;<span class=\"nom\"> Muslim </span>1494 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2259 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1203 ; <span class=\"nom\">an-Nasâ'î</span> 3477 ; <span class=\"nom\">Ibn Mâja</span> 2069 ; <span class=\"nom\">Mâlik</span> 1189 ;<span class=\"nom\"> Ahmad </span>4527, 5202, 6098"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Nâfi'</span> (élèves : <span class=\"nom\">Mâlik</span>, <span class=\"nom\">'Ubaydallâh</span>, <span class=\"nom\">Fulayh</span>)"
+       },
+       {
+        "html": "En bref : <em>« Un homme fit le li'ân avec sa femme au temps du Prophète ﷺ, et renia son enfant ; le Prophète ﷺ les sépara, et rattacha l'enfant à la femme. »</em> <span class=\"nom\">'Ubaydallâh</span> : <em>« un homme et une femme des Ansâr »</em> ; <em>« il les fit jurer »</em> ; <em>« ils firent le li'ân comme Allah l'a dit »</em>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : cet homme est <span class=\"nom\">'Uwaymir al-'Ajlânî</span> (Hady <span class=\"nom\">as-Sârî</span>, p. 325)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>1495 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2253 ; <span class=\"nom\">Ibn Mâja</span> 2068 ;<span class=\"nom\"> Ahmad </span>4001, 4281"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mas'ûd</span>, par <span class=\"nom\">'Alqama</span>, <span class=\"nom\">Ibrâhîm</span> et <span class=\"nom\">al-A'mash</span> (élève : <span class=\"nom\">Jarîr</span> ; aussi <span class=\"nom\">'Îsâ ibn Yûnus</span>, <span class=\"nom\">'Abda</span>, <span class=\"nom\">al-Muhâribî</span>, <span class=\"nom\">Abû 'Awâna</span>)"
+       },
+       {
+        "html": "<em>« Nous étions à la mosquée, la nuit du jeudi au vendredi, quand un homme des Ansâr dit : Si un homme trouve un homme avec sa femme : s'il parle, vous le fouettez ; s'il tue, vous le tuez ; et s'il se tait, il se tait plein de colère. Par Allah, je vais le demander au Messager d'Allah ﷺ. »</em> Le lendemain, il le lui demanda. Il dit : <em>« Ô Allah, ouvre [la réponse] ! »</em>, et se mit à invoquer ; alors descendit le verset du li'ân (24:6). Cet homme-là, parmi tous les gens, en fut éprouvé ; il vint avec sa femme, et ils firent le li'ân ; quand elle s'apprêta à maudire, il lui dit : <em>« Arrête ! »</em> ; elle refusa, et maudit. Quand ils s'en allèrent, il dit : <em>« Peut-être l'amènera-t-elle noir et crépu »</em>, et elle l'amena noir et crépu.<span class=\"nom\"> Ahmad </span>(<span class=\"nom\">Abû 'Awâna</span>) : c'est l'homme qui dit <em>« Ô Allah, juge ! »</em>, et <em>« il fut le premier éprouvé par cela »</em>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : c'est aussi l'histoire de <span class=\"nom\">'Uwaymir</span> (<span class=\"nom\">Fath al-Bârî</span> 9/450)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>5310, 5316, 6856 ;<span class=\"nom\"> Muslim </span>1497 (1re et 2e versions) ; <span class=\"nom\">an-Nasâ'î</span> 3470, 3471 ;<span class=\"nom\"> Ahmad </span>3360, 3449"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> (puis son fils<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân</span>, puis <span class=\"nom\">Yahyâ ibn Sa'îd</span> ; chez<span class=\"nom\"> Ahmad</span>, <span class=\"nom\">Yahyâ</span> directement)"
+       },
+       {
+        "html": "<em>« On parla du li'ân devant le Prophète ﷺ ; <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> dit quelque chose à ce sujet, puis s'en alla. Un homme de sa tribu vint se plaindre à lui d'avoir trouvé un homme avec sa femme. <span class=\"nom\">'Âsim</span> dit : Je n'ai été mis à l'épreuve par cela qu'à cause de ma parole. »</em> Il l'amena au Prophète ﷺ ; le mari était jaunâtre, maigre, aux cheveux lisses ; l'autre homme était brun, aux jambes épaisses, bien en chair (<span class=\"nom\">Sulaymân ibn <span class=\"nom\">Bilâl</span></span> : <em>« aux cheveux très crépus »</em>). Il dit : <em>« Ô Allah, montre [la vérité] ! »</em> ; elle mit au monde [un enfant] qui ressemblait à cet homme, et il fit le li'ân entre eux. Puis la question d'un homme sur la femme qu'il aurait lapidée sans preuve.<span class=\"nom\"> Ahmad </span>(<span class=\"nom\">Ibn Jurayj</span>, d'après <span class=\"nom\">Yahyâ</span>) : le mari dit : <em>« Je n'ai pas approché ma femme depuis le 'afâr des palmiers »</em> (les quarante jours où, après la pollinisation, on ne les arrose pas), et le li'ân vient avant la naissance.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : c'est la même histoire que celle de <span class=\"nom\">Sahl</span>, et la <em>« parole »</em> de <span class=\"nom\">'Âsim</span> est sa question sur ce qui n'était pas arrivé (<span class=\"nom\">Fath al-Bârî</span> 9/454-455)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>6855, 7238 ;<span class=\"nom\"> Muslim </span>1497 (3e version) ; <span class=\"nom\">an-Nasâ'î</span> 3467 ; <span class=\"nom\">Ibn Mâja</span> 2560 ;<span class=\"nom\"> Ahmad </span>3106"
+       },
+       {
+        "html": "même compagnon et même élève (puis <span class=\"nom\">Abû z-Zinâd</span>)"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ fit le li'ân entre <span class=\"nom\">al-'Ajlânî</span> et sa femme ; elle était enceinte »</em> (<span class=\"nom\">an-Nasâ'î</span>).<span class=\"nom\"> Ahmad </span>: le mari dit : <em>« Par Allah, je ne l'ai pas approchée depuis l'arrosage des palmiers »</em> ; il avait les jambes et les bras maigres, les cheveux roux ; l'homme accusé était <span class=\"nom\">Ibn as-Sahmâ'</span> ; elle eut un garçon noir, aux cheveux crépus, aux bras épais. <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Shaddâd</span> demanda : <em>« Est-ce elle dont il a dit : Si je devais lapider quelqu'un sans preuve, je la lapiderais ? »</em> — <em>« Non : celle-là s'était montrée [dans le mal] en islam. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 855, <span class=\"nom\">al-Kabîr</span> (vol. 17) 460 ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 14161"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span>, par <span class=\"nom\">ash-Sha'bî</span> (puis <span class=\"nom\">Husayn</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">'Âsim</span> : <em>« J'étais auprès du Messager d'Allah ﷺ quand descendit ce verset : … puis ils n'apportent pas quatre témoins (24:4). Je dis : Ô Messager d'Allah, d'ici à ce qu'on ait quatre témoins, le traître aura fait ce qu'il voulait ! »</em> Avant qu'il ne se lève, son cousin, le fils du frère de son père, arriva, avec sa femme, qui portait un enfant : <em>« Il est de toi »</em>, disait-elle ; <em>« Il n'est pas de moi »</em>, disait-il. Alors descendit le verset du li'ân. <span class=\"nom\">'Âsim</span> : <em>« Je suis donc le premier à en avoir parlé, et le premier à en avoir été éprouvé. »</em> <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span> : <em>« je n'attendis que quelques jours »</em>. <span class=\"nom\">At-Tabarânî</span> : <em>« Seul <span class=\"nom\">ash-Sha'bî</span> le rapporte de <span class=\"nom\">'Âsim</span>, et seul <span class=\"nom\">Husayn</span> d'<span class=\"nom\">ash-Sha'bî</span> »</em> ; <span class=\"nom\">al-Haythamî</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> (<span class=\"nom\"><span class=\"nom\">Majma'</span></span><span class=\"nom\"> az-Zawâ'id</span> 7842)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 3709, 3710"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn Ja'far</span>, par <span class=\"nom\">'Imrân ibn Abî Anas</span> (puis <span class=\"nom\">ad-Dahhâk ibn <span class=\"nom\">'Uthmân</span></span> et <span class=\"nom\">al-Wâqidî</span>)"
+       },
+       {
+        "html": "<em>« J'étais présent quand le Messager d'Allah ﷺ fit le li'ân entre <span class=\"nom\">'Uwaymir al-'Ajlânî</span> et sa femme. Le Messager d'Allah ﷺ revenait de Tabûk ; il avait renié la grossesse qu'elle portait, en disant : C'est d'<span class=\"nom\">Ibn as-Sahmâ'</span>. Le Messager d'Allah ﷺ lui dit : Amène ta femme : le Coran est descendu sur vous deux. Il fit le li'ân entre eux après l'asr, près du minbar. »</em> Chaîne très faible : <span class=\"nom\">al-Wâqidî</span> est <em>« abandonné, malgré son grand savoir »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« dans sa chaîne, il y a <span class=\"nom\">al-Wâqidî</span> »</em> (<span class=\"nom\">Fath al-Bârî</span> 9/448)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 14185"
+       },
+       {
+        "html": "<span class=\"nom\">Muqâtil ibn Hayyân</span>, sans compagnon (non compté)"
+       },
+       {
+        "html": "<span class=\"nom\">'Âsim</span> fut éprouvé le vendredi suivant : son cousin, marié à sa cousine, l'accusa avec un autre cousin ; <span class=\"nom\">'Âsim</span> dit : <em>« Nous sommes à Allah, et vers Lui nous retournons ! Par Allah, c'est à cause de ma question sur cette affaire, devant les gens, que j'en suis éprouvé. »</em> Dans ce récit, le mari est appelé <span class=\"nom\"><span class=\"nom\">Hilâl</span></span><span class=\"nom\"> ibn Umayya</span>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> cite ce récit (<span class=\"nom\">Fath al-Bârî</span> 9/448, 9/455)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes.</strong> Six compagnons racontent cette histoire : <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span> (trois élèves : <span class=\"nom\">az-Zuhrî</span>, son fils <span class=\"nom\">'Abbâs</span>, et <span class=\"nom\">Abû Hâzim</span>, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>), <span class=\"nom\">Ibn 'Umar</span> (deux élèves : <span class=\"nom\">Sa'îd ibn Jubayr</span> et <span class=\"nom\">Nâfi'</span>), <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> (un chemin chacun). Dans l'ensemble, c'est un hadith <strong>mashhûr</strong>, <em>« connu »</em> : plusieurs compagnons, plusieurs élèves, et, après <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Sa'îd ibn Jubayr</span>, beaucoup d'élèves (seize pour <span class=\"nom\">az-Zuhrî</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 12 compagnons connaissaient cette idée</strong> : le Prophète ﷺ n'aimait pas les questions inutiles, surtout sur ce qui n'était pas encore arrivé. <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> racontent cette histoire ; <span class=\"nom\">Abû Mûsâ</span> raconte qu'on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas (<span class=\"nom\">Bukhârî</span> 92) ; <span class=\"nom\">Anas</span>, qu'on leur avait interdit de l'interroger (<span class=\"nom\">Muslim</span> 12) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span>, qu'il se fâcha pour la question du chameau perdu (<span class=\"nom\">Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, qu'il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span>, que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; et <span class=\"nom\">'Umar</span> disait : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">Bukhârî</span> 7293)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span>, pour le récit d'<span class=\"nom\">Ibn 'Umar</span> : <em>« bon, authentique ; c'est ce que suivent les savants »</em>, et il signale aussi des récits de <span class=\"nom\">Sahl</span>, d<span class=\"nom\">'Ibn 'Abbâs</span>, d'<span class=\"nom\">Ibn Mas'ûd</span> et de <span class=\"nom\">Hudhayfa</span> (1202).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : les récits de <span class=\"nom\">Sahl</span> et d'<span class=\"nom\">Ibn 'Umar</span> sont une seule histoire (<span class=\"nom\">Fath al-Bârî</span> 9/451), et ceux de <span class=\"nom\">Sahl</span> et d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> aussi (9/454). <span class=\"nom\">Ad-Dâraqutnî</span>, cité par <span class=\"nom\">Ibn 'Abd al-Barr</span> : les élèves d'<span class=\"nom\">az-Zuhrî</span> diffèrent pour <em>« Ce fut la règle… »</em> : les uns la mettent dans la bouche de <span class=\"nom\">Sahl</span>, les autres dans celle d'<span class=\"nom\">az-Zuhrî</span> (<span class=\"nom\">at-Tamhîd</span> 6/186). <span class=\"nom\">Al-Bukhârî</span> a mis ce hadith (n° 7304) au chapitre <em>« Ce qui est détesté : aller trop loin, se disputer dans la science, exagérer dans la religion, et les innovations »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> ; <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Ibn Mas'ûd</span>. Le silence du Prophète ﷺ devant la question est chez<span class=\"nom\"> Muslim </span>(1493), par<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Malik ibn Abî Sulaymân</span>, <em>« véridique, il a des erreurs »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>), et <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon, authentique »</em>. Pour <span class=\"nom\">'Âsim</span>, <span class=\"nom\">al-Haythamî</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> (<span class=\"nom\">Majma'</span> 7842). Le chemin de <span class=\"nom\">'Abdallah ibn Ja'far</span> est très faible : <span class=\"nom\">al-Wâqidî</span> est <em>« abandonné »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'il réunit ce que le plus de compagnons racontent : la question posée avant que la chose n'arrive (5 compagnons sur 6), pas de réponse à cette question (3 sur 6 : il détesta ces questions ; il se tut ; il invoqua Allah), la révélation (5 sur 6) et le li'ân (5 sur 6) ; et il dit clairement que le Prophète ﷺ détesta ces questions et les blâma. <span class=\"nom\">Sahl</span> était présent, et il avait quinze ans. <span class=\"nom\">Ibn 'Umar</span> ajoute le silence, et l'homme qui revient, atteint par ce qu'il avait demandé ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Je n'ai été mis à l'épreuve par cela qu'à cause de ma parole »</em> ; <span class=\"nom\">'Âsim</span> : <em>« le premier à en avoir parlé, et le premier à en avoir été éprouvé »</em>. Le texte de référence est dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>: c'est aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span></strong><br><br><span class=\"nom\">Abû Dâwûd </span>2250",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« J'ai assisté à cela auprès du Messager d'Allah ﷺ ; et la règle fut ensuite qu'on sépare ceux qui font le li'ân, puis qu'ils ne se réunissent jamais. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">Muslim </span>1493",
+        "fond": "jaune"
+       },
+       {
+        "html": "À <span class=\"nom\">Sa'îd ibn Jubayr</span>, qui lui demandait si ceux qui font le li'ân sont séparés : <em>« Gloire à Allah, oui ! »</em> ; puis il raconta l'histoire de celui qui, le premier, avait posé cette question."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Ibn Mas'ûd</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 18272-18274 · <span class=\"nom\">ad-Dâraqutnî</span> 3707",
+        "fond": "jaune"
+       },
+       {
+        "html": "Rapporté de <span class=\"nom\">'Umar</span> : <em>« On les sépare, et ils ne se réunissent jamais »</em> ; de <span class=\"nom\">'Alî</span> et d'<span class=\"nom\">Ibn Mas'ûd</span> : <em>« La règle établie est que ceux qui font le li'ân ne se réunissent jamais. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Hilâl</span></span><span class=\"nom\"> ibn Umayya</span></strong><br><br><span class=\"nom\">Bukhârî </span>4747 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Hilâl</span> accusa sa femme avec <span class=\"nom\">Sharîk ibn Sahmâ'</span> ; le Prophète ﷺ lui dit : <em>« La preuve, ou la peine sur ton dos. »</em> Il répondit : <em>« Par Celui qui t'a envoyé avec la vérité, je dis vrai, et Allah fera descendre ce qui protégera mon dos de la peine »</em> ; et les versets descendirent. Pour<span class=\"nom\"> Ibn Hajar</span>, ce sont sans doute deux histoires, proches dans le temps (<span class=\"nom\">Fath al-Bârî</span> 8/450-451, 9/454-455)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sa'd ibn 'Ubâda</span></strong><br><br><span class=\"nom\">Muslim </span>1498 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Sa'd</span> demanda : <em>« Si je trouve un homme avec ma femme, je ne le toucherai pas avant d'avoir amené quatre témoins ? »</em> — <em>« Oui. »</em> — <em>« Non, par Celui qui t'a envoyé avec la vérité, je le frapperais de l'épée avant cela ! »</em> Le Prophète ﷺ dit : <em>« Écoutez ce que dit votre chef : il est jaloux, je suis plus jaloux que lui, et Allah est plus jaloux que moi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Comme on insistait, il se fâcha »</em></strong><br><br><span class=\"nom\">Bukhârî </span>92 · <span class=\"nom\">Abû Mûsâ</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "On interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas ; comme on insistait, il se fâcha (voir la fiche 15.2)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Après le li'ân, les époux sont-ils séparés pour toujours ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : <span class=\"nom\">Sahl</span> dit que la règle fut de les séparer, puis qu'ils ne se réunissent jamais ; <span class=\"nom\">Ibn 'Umar</span> répondit à <span class=\"nom\">Sa'îd ibn Jubayr</span> : <em>« Gloire à Allah, oui ! »</em> ; et, selon <span class=\"nom\">Ibn Qudâma</span>, des récits viennent de <span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Ibn Mas'ûd</span> : ils ne se réunissent jamais.<br><br>Sources :<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2250 ·<span class=\"nom\"> Muslim </span>1493 · <span class=\"nom\">Ibn Abî Shayba</span> 18272-18274 · <span class=\"nom\">al-Mughnî</span> 8/66"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour la plupart, pareil : <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>, <span class=\"nom\">'Atâ'</span>, <span class=\"nom\">Jâbir ibn Zayd</span>, <span class=\"nom\">an-Nakha'î</span>, <span class=\"nom\">Tâwûs</span> et <span class=\"nom\">az-Zuhrî</span>. Mais <span class=\"nom\">Sa'îd ibn al-Musayyib</span> disait : si le mari se dément, il peut la redemander en mariage ; et <span class=\"nom\">Sa'îd ibn Jubayr</span> : elle lui revient, tant qu'elle est dans sa période d'attente. Et le gouverneur <span class=\"nom\">Mus'ab</span> ne les sépara pas (<span class=\"nom\">Muslim</span> 1493).<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 18276-18280 · <span class=\"nom\">al-Mughnî</span> 8/66 ·<span class=\"nom\"> Muslim </span>1493"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">ath-Thawrî</span>, <span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">Abû Yûsuf</span>, et<span class=\"nom\"> Ahmad </span>selon la plupart de ses élèves : séparés pour toujours, même si le mari se dément. <span class=\"nom\">Abû Hanîfa</span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hasan</span></span> : s'il se dément, il peut se remarier avec elle, car, pour eux, cette séparation est un divorce. Ils diffèrent aussi sur le moment de la séparation : par le li'ân des deux (<span class=\"nom\">Mâlik</span>), par celui du mari seul (<span class=\"nom\">ash-Shâfi'î</span>), ou par le juge (<span class=\"nom\">Abû Hanîfa</span> ; deux avis chez<span class=\"nom\"> Ahmad</span>).<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 8/63-66 · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/122"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui, pour la séparation, sauf quelques-uns : <span class=\"nom\">'Uthmân al-Battî</span>, pour qui le li'ân ne sépare pas sans divorce, <em>« un avis qu'aucun compagnon n'a eu avant lui »</em> (<span class=\"nom\">Ibn 'Abd al-Barr</span>) ; <span class=\"nom\">at-Tabarî</span> rapporte un avis proche de <span class=\"nom\">Jâbir ibn Zayd</span> (cité par<span class=\"nom\"> Ibn Hajar</span>) ; et <span class=\"nom\">an-Nawawî</span> le rapporte aussi d'<span class=\"nom\">al-<span class=\"nom\">Layth</span></span> et de <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Abî</span> Sufra. Non, pour le cas où le mari se dément.<br><br>Sources : <span class=\"nom\">at-Tamhîd</span> 6/196 · <span class=\"nom\">al-Mughnî</span> 8/64, 8/66 · <span class=\"nom\">Fath al-Bârî</span> 9/447 · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/122"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique pour la plupart.</strong> Les compagnons disaient que ces époux ne se réunissent jamais, et la plupart des savants aussi ; <span class=\"nom\">Sa'îd ibn al-Musayyib</span>, puis <span class=\"nom\">Abû Hanîfa</span>, le permettent si le mari se dément.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Pourquoi a-t-il détesté ces questions ?</strong> <span class=\"nom\">An-Nawawî</span> : il n'aimait pas les questions dont on n'a pas besoin, surtout quand elles dévoilent ce qu'un musulman cache, répandent une chose honteuse, ou salissent des musulmans ; la question de <span class=\"nom\">'Âsim</span> portait sur une chose qui n'était pas encore arrivée, et elle donnait aux juifs et aux hypocrites [de Médine] de quoi parler de l'honneur des musulmans ; et certaines réponses rendent les choses plus dures (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/120). <span class=\"nom\">Ash-Shâfi'î</span> : au temps de la révélation, les questions sur ce qui n'avait pas encore de règle étaient interdites, de peur qu'une révélation n'interdise ce qui ne l'était pas (cité par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 9/449). Un récit attribué à <span class=\"nom\">Jâbir</span> dit même : <em>« Le verset du li'ân n'est descendu qu'à cause des nombreuses questions »</em> ; mais sa chaîne passe par <span class=\"nom\">Mujâlid</span>, <em>« pas solide »</em> (<span class=\"nom\">Fath al-Bârî</span> 9/450 ;<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>).<br><br><strong>Pourquoi <span class=\"nom\">'Âsim</span> fut-il si gêné ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : il posait la question pour un autre, et c'est sur lui que tomba le reproche ; d'où : <em>« Tu ne m'as rien apporté de bon »</em> (<span class=\"nom\">Fath al-Bârî</span> 9/449). <span class=\"nom\">Ibn 'Abd al-Barr</span> en tire que celui qui subit une chose désagréable à cause d'un autre peut le lui reprocher (<span class=\"nom\">at-Tamhîd</span> 6/190).<br><br><strong><span class=\"nom\">'Uwaymir</span> parlait-il déjà de lui-même ?</strong><span class=\"nom\"> Ibn Hajar</span>, après <span class=\"nom\">Ibn al-'Arabî</span>, donne trois idées : il avait vu des signes, sans en être sûr ; il avait vu, mais craignait la peine de celui qui accuse sans preuve ; ou rien n'était arrivé, il voulait seulement connaître la règle, et il en fut éprouvé (<span class=\"nom\">Fath al-Bârî</span> 9/449). Lui-même conclut, d'après le récit d'<span class=\"nom\">Ibn 'Umar</span>, qu'il ne parla de sa femme qu'en revenant : <em>« Ce sur quoi je t'ai interrogé, j'en suis atteint »</em> (9/450).<br><br><strong>Que veut dire <span class=\"nom\">'Âsim</span> par <em>« à cause de ma parole »</em> ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« à cause de ma question sur ce qui n'était pas arrivé »</em>, comme s'il en avait été puni par ce qui arriva dans sa famille, car la femme de <span class=\"nom\">'Uwaymir</span> était sa fille, ou sa nièce (<span class=\"nom\">Fath al-Bârî</span> 9/455) ; comme on dit : <em>« L'épreuve est attachée à la parole »</em> (9/449). <span class=\"nom\">'Âsim</span> lui-même dit : <em>« Je suis le premier à en avoir parlé, et le premier à en avoir été éprouvé »</em> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 855).<br><br><strong>Pourquoi <em>« Ô Allah, ouvre »</em> ?</strong> <span class=\"nom\">An-Nawawî</span> : <em>« montre-nous le jugement de cette question »</em> (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/128). <span class=\"nom\">Ibn 'Abd al-Barr</span> : un savant peut attendre pour répondre, s'il n'a pas la réponse et l'espère pour plus tard (<span class=\"nom\">at-Tamhîd</span> 6/191).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : entre l'invocation et la révélation, il a pu se passer du temps (<span class=\"nom\">Fath al-Bârî</span> 9/450).<br><br><strong>Les versets sont-ils descendus pour <span class=\"nom\">'Uwaymir</span>, ou pour <span class=\"nom\"><span class=\"nom\">Hilâl</span></span><span class=\"nom\"> ibn Umayya</span> ?</strong> Les savants ne sont pas d'accord. <span class=\"nom\">An-Nawawî</span> : la plupart disent pour <span class=\"nom\">Hilâl</span> (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/119), qui fut le premier à faire le li'ân (<span class=\"nom\">Muslim</span> 1496) ; lui pense que les deux ont pu demander presque en même temps, et que les versets sont descendus pour les deux (10/120).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> préfère réunir les récits plutôt que d'en déclarer un faux : <span class=\"nom\">'Âsim</span> a pu demander d'abord, puis <span class=\"nom\">Hilâl</span> vint, et les versets descendirent ; et quand <span class=\"nom\">'Uwaymir</span> revint, le Prophète ﷺ lui dit qu'ils étaient descendus pour lui aussi, car ils valent pour tous ceux à qui cela arrive (<span class=\"nom\">Fath al-Bârî</span> 8/450-451, 9/450).<br><br><strong><span class=\"nom\">'Uwaymir</span> a-t-il bien fait de divorcer trois fois ?</strong> <span class=\"nom\">An-Nawawî</span> : il pensait que le li'ân ne la lui interdisait pas, et voulut se l'interdire par le divorce ; mais la séparation venait déjà du li'ân (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/122). Les savants de son école y voient aussi que donner trois divorces en une fois n'est pas interdit, puisque le Prophète ﷺ ne l'a pas blâmé (10/122) ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> a mis ce hadith (n° 5259) au chapitre <em>« Celui qui a permis les trois divorces »</em> ; d'autres répondent que ce divorce ne comptait pas, puisqu'elle était déjà séparée de lui (<span class=\"nom\">Fath al-Bârî</span> 9/367).<br><br><strong>Quand cela s'est-il passé ?</strong> <span class=\"nom\">Sahl</span> avait quinze ans (<span class=\"nom\">al-Bukhârî</span> 6854), et, dans une copie du récit de <span class=\"nom\">Shu'ayb</span>, il dit avoir eu quinze ans à la mort du Prophète ﷺ ; <span class=\"nom\">at-Tabarî</span>, <span class=\"nom\">Abû Hâtim</span> et <span class=\"nom\">Ibn Hibbân</span> disent : en sha'bân de l'an 9 ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> pense plutôt à sha'bân de l'an 10 (<span class=\"nom\">Fath al-Bârî</span> 9/447-448).<br><br><strong>Faut-il donc ne jamais poser de questions ?</strong> Non. <span class=\"nom\">An-Nawawî</span> : quand la question touche la religion, et que la chose est arrivée, il n'y a rien de détesté ; les musulmans interrogeaient le Prophète ﷺ sur ce qui leur arrivait, et il leur répondait sans le détester (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 10/120). Et <span class=\"nom\">Ibn 'Abd al-Barr</span> : celui qui a vraiment besoin d'une réponse ne se laisse pas arrêter par la colère du savant, jusqu'à ce qu'il soit sûr ; et demander ce qu'on doit savoir de sa religion est un devoir, devant les gens ou non, sans fausse honte, comme <span class=\"nom\">'Uwaymir</span> au milieu des gens (<span class=\"nom\">at-Tamhîd</span> 6/190).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Le Prophète ﷺ n'aimait pas qu'on lui demande la règle d'une chose qui n'était pas arrivée, surtout quand elle touchait à l'honneur des gens : il blâmait ces questions, ou se taisait, en attendant la réponse d'Allah. On ne pose pas de questions pour des malheurs imaginés ; mais, quand l'épreuve arrive vraiment, on cherche la réponse sans honte.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non pour l'essentiel : partout, quelqu'un pose la question d'un homme qui trouve un homme avec sa femme, et la réponse vient d'Allah, par le li'ân. Elles diffèrent sur qui pose la question (<span class=\"nom\">'Âsim</span>, pour <span class=\"nom\">'Uwaymir</span>, chez <span class=\"nom\">Sahl</span> ; l'homme lui-même, chez <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn Mas'ûd</span> ; <span class=\"nom\">'Âsim</span>, de lui-même, chez<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et chez <span class=\"nom\">'Âsim</span>), sur la réaction du Prophète ﷺ (il détesta ces questions, chez <span class=\"nom\">Sahl</span> ; il se tut, chez <span class=\"nom\">Ibn 'Umar</span> ; il invoqua Allah, chez <span class=\"nom\">Ibn Mas'ûd</span>), sur la fin (le divorce de <span class=\"nom\">'Uwaymir</span>, chez <span class=\"nom\">Sahl</span> ; la séparation faite par le Prophète ﷺ, chez <span class=\"nom\">Ibn 'Umar</span>), et sur l'ordre de la naissance et du li'ân, chez<span class=\"nom\"> Ibn 'Abbâs</span>.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.3\"><em>« Il détesta ces questions et les blâma »</em> : la question de <span class=\"nom\">'Uwaymir</span></a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:15.3\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.3\"><span class=\"nom\">Bukhârî </span>5259</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> ; <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Ibn Mas'ûd</span> ; <span class=\"nom\">'Âsim</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> selon <span class=\"nom\">al-Haythamî</span> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> : chaîne très faible."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Sahl</span> (trois élèves), <span class=\"nom\">Ibn 'Umar</span> (deux élèves), <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span></span> et <span class=\"nom\">'Abdallah ibn Ja'far</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 12 compagnons connaissaient cette idée</strong> : le Prophète ﷺ n'aimait pas les questions inutiles, surtout sur ce qui n'était pas encore arrivé. <span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Ibn Mas'ûd</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">'Abdallah ibn Ja'far</span> racontent cette histoire ; <span class=\"nom\">Abû Mûsâ</span> raconte qu'on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas (<span class=\"nom\">Bukhârî</span> 92) ; <span class=\"nom\">Anas</span>, qu'on leur avait interdit de l'interroger (<span class=\"nom\">Muslim</span> 12) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span>, qu'il se fâcha pour la question du chameau perdu (<span class=\"nom\">Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, qu'il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span>, que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; et <span class=\"nom\">'Umar</span> disait : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">Bukhârî</span> 7293)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span> as-Sâ'idî</span> : <span class=\"nom\">'Uwaymir al-'Ajlânî</span> vint trouver <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Adî</span> al-Ansârî</span> et lui dit : <em>« Ô <span class=\"nom\">'Âsim</span>, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme : le tue-t-il, et vous le tuez à votre tour ? Ou comment doit-il faire ? Demande-le pour moi, ô <span class=\"nom\">'Âsim</span>, au Messager d'Allah ﷺ. »</em> <span class=\"nom\">'Âsim</span> le demanda au Messager d'Allah ﷺ. Le Messager d'Allah ﷺ détesta ces questions et les blâma, au point que ce qu'il entendit du Messager d'Allah ﷺ pesa lourd sur <span class=\"nom\">'Âsim</span>. Quand <span class=\"nom\">'Âsim</span> rentra chez lui, <span class=\"nom\">'Uwaymir</span> vint et dit : <em>« Ô <span class=\"nom\">'Âsim</span>, que t'a dit le Messager d'Allah ﷺ ? »</em> <span class=\"nom\">'Âsim</span> dit : <em>« Tu ne m'as rien apporté de bon : le Messager d'Allah ﷺ a détesté la question que je lui ai posée. »</em> <span class=\"nom\">'Uwaymir</span> dit : <em>« Par Allah, je ne m'arrêterai pas avant de la lui poser. »</em> <span class=\"nom\">'Uwaymir</span> alla jusqu'au Messager d'Allah ﷺ, au milieu des gens, et dit : <em>« Ô Messager d'Allah, que penses-tu d'un homme qui trouve un [autre] homme avec sa femme : le tue-t-il, et vous le tuez à votre tour ? Ou comment doit-il faire ? »</em> Le Messager d'Allah ﷺ dit : <em>« Allah a fait descendre [un passage du Coran] à ton sujet et au sujet de ta compagne : va, amène-la. »</em> <span class=\"nom\">Sahl</span> dit : Ils firent le li'ân, et j'étais avec les gens auprès du Messager d'Allah ﷺ. Quand ils eurent fini, <span class=\"nom\">'Uwaymir</span> dit : <em>« J'aurai menti sur elle, ô Messager d'Allah, si je la garde. »</em> Et il divorça d'elle trois fois, avant que le Messager d'Allah ﷺ le lui ordonne. <span class=\"nom\">Ibn Shihâb</span> dit : Ce fut la règle de ceux qui font le li'ân."
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire qu'il est bien de prévoir à l'avance tous les cas difficiles. Ici, le Prophète ﷺ déteste la question posée pour un malheur imaginé ; mais quand l'épreuve arrive vraiment, il répond. On ne pose pas de questions pour des malheurs qui ne sont pas arrivés."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Pourquoi a-t-il détesté ces questions ? Pourquoi <span class=\"nom\">'Âsim</span> fut-il si gêné ? <span class=\"nom\">'Uwaymir</span> parlait-il déjà de lui-même ? Que veut dire <span class=\"nom\">'Âsim</span> par <em>« à cause de ma parole »</em> ? Pourquoi <em>« Ô Allah, ouvre »</em> ? Les versets : pour <span class=\"nom\">'Uwaymir</span>, ou pour <span class=\"nom\">Hilâl</span> ? Les trois divorces ? Quand ? Faut-il donc ne jamais poser de questions ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> après le li'ân, les époux sont-ils séparés pour toujours ?<br><br><strong>Compagnons :</strong> oui : ils ne se réunissent jamais (<span class=\"nom\">Sahl</span>, <span class=\"nom\">Ibn 'Umar</span> ; rapporté de <span class=\"nom\">'Umar</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">Ibn Mas'ûd</span>).<br><br><strong>2e génération :</strong> pareil pour la plupart ; <span class=\"nom\">Sa'îd ibn al-Musayyib</span> permet de la redemander si le mari se dément.<br><br><strong>Écoles :</strong> <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span>,<span class=\"nom\"> Ahmad </span>: pour toujours ; <span class=\"nom\">Abû Hanîfa</span> : s'il se dément, il peut l'épouser à nouveau.<br><br><strong>Verdict : même pratique pour la plupart.</strong> Pour toujours, sauf, selon <span class=\"nom\">Abû Hanîfa</span>, si le mari se dément."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Le Prophète ﷺ n'aimait pas qu'on lui demande la règle d'une chose qui n'était pas arrivée, surtout quand elle touchait à l'honneur des gens : il blâmait ces questions, ou se taisait, en attendant la réponse d'Allah. On ne pose pas de questions pour des malheurs imaginés ; mais, quand l'épreuve arrive vraiment, on cherche la réponse sans honte.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non pour l'essentiel : partout, quelqu'un pose la question d'un homme qui trouve un homme avec sa femme, et la réponse vient d'Allah, par le li'ân. Elles diffèrent sur qui pose la question (<span class=\"nom\">'Âsim</span>, pour <span class=\"nom\">'Uwaymir</span>, chez <span class=\"nom\">Sahl</span> ; l'homme lui-même, chez <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn Mas'ûd</span> ; <span class=\"nom\">'Âsim</span>, de lui-même, chez<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et chez <span class=\"nom\">'Âsim</span>), sur la réaction du Prophète ﷺ (il détesta ces questions, chez <span class=\"nom\">Sahl</span> ; il se tut, chez <span class=\"nom\">Ibn 'Umar</span> ; il invoqua Allah, chez <span class=\"nom\">Ibn Mas'ûd</span>), sur la fin (le divorce de <span class=\"nom\">'Uwaymir</span>, chez <span class=\"nom\">Sahl</span> ; la séparation faite par le Prophète ﷺ, chez <span class=\"nom\">Ibn 'Umar</span>), et sur l'ordre de la naissance et du li'ân, chez<span class=\"nom\"> Ibn 'Abbâs</span>.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "987de9ad-5864"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Sahl ibn Sa'd",
+     "mort": "88 ou après"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "al-Awzâ'î",
+     "mort": "157"
+    },
+    {
+     "nom": "Fulayh",
+     "mort": "168"
+    },
+    {
+     "nom": "Ibn Jurayj",
+     "mort": "150 ou après"
+    },
+    {
+     "nom": "Ibn Abî Dhi'b",
+     "mort": "158 ou 159"
+    },
+    {
+     "nom": "Yûnus",
+     "mort": "159"
+    },
+    {
+     "nom": "Sufyân",
+     "mort": "198"
+    },
+    {
+     "nom": "Ibrâhîm ibn Sa'd",
+     "mort": "185"
+    },
+    {
+     "nom": "Ibn Ishâq",
+     "mort": "150 ou après"
+    },
+    {
+     "nom": "'Iyâd",
+     "mort": "?"
+    },
+    {
+     "nom": "'Abbâs, fils de Sahl",
+     "mort": "vers 120"
+    },
+    {
+     "nom": "Abû Hâzim",
+     "mort": "entre 136 et 158"
+    },
+    {
+     "nom": "Ibn 'Umar",
+     "mort": "73 ou 74"
+    },
+    {
+     "nom": "Sa'îd ibn Jubayr",
+     "mort": "95"
+    },
+    {
+     "nom": "'Abd al-Malik",
+     "mort": "145"
+    },
+    {
+     "nom": "Ayyûb",
+     "mort": "131"
+    },
+    {
+     "nom": "'Amr",
+     "mort": "126"
+    },
+    {
+     "nom": "Nâfi'",
+     "mort": "117 ou après"
+    },
+    {
+     "nom": "'Ubaydallâh",
+     "mort": "un peu après 140"
+    },
+    {
+     "nom": "Ibn Mas'ûd",
+     "mort": "32 ou 33"
+    },
+    {
+     "nom": "'Alqama",
+     "mort": "après 60 (ou après 70)"
+    },
+    {
+     "nom": "Ibrâhîm",
+     "mort": "96"
+    },
+    {
+     "nom": "al-A'mash",
+     "mort": "147 ou 148"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "al-Qâsim ibn Muhammad",
+     "mort": "106"
+    },
+    {
+     "nom": "'Âsim ibn 'Adî",
+     "mort": "entre 41 et 60"
+    },
+    {
+     "nom": "ash-Sha'bî",
+     "mort": "après 100"
+    },
+    {
+     "nom": "Husayn",
+     "mort": "136"
+    },
+    {
+     "nom": "'Abdallah ibn Ja'far",
+     "mort": "80"
+    },
+    {
+     "nom": "'Imrân ibn Abî Anas",
+     "mort": "117"
+    },
+    {
+     "nom": "al-Wâqidî",
+     "mort": "207"
+    },
+    {
+     "nom": "Muqâtil ibn Hayyân",
+     "mort": "peu avant 150"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "Ibn Abî Hâtim",
+     "mort": "327"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

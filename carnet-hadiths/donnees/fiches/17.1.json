@@ -1,0 +1,920 @@
+{
+ "num": "17.1",
+ "theme": 17,
+ "titre": "« Prenez des actes ce que vous pouvez supporter » : al-Hawlâ', qui ne dormait pas la nuit pour prier",
+ "titre_html": "<em>« Prenez des actes ce que vous pouvez supporter »</em> : <span class=\"nom\">al-Hawlâ'</span>, qui ne dormait pas la nuit pour prier",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran allège la prière de la nuit, parce qu'Allah sait qu'on ne pourra pas la tenir, et n'impose à aucune âme que ce qu'elle peut porter : c'est le sens de <em>« Prenez des actes ce que vous pouvez supporter »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 73:20</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Il a su que vous ne pourriez pas le compter, et Il est revenu vers vous : récitez donc ce qui est facile du Coran… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> au début de la même sourate, Allah avait demandé de se lever la nuit, <em>« sauf un peu »</em> (73:2-4).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">al-Hawlâ'</span> ne dormait pas la nuit, pour prier ; le Coran dit qu'Allah savait qu'on ne pourrait pas tenir ces longues prières de la nuit, et demande ce qui est facile."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:286</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Allah ne charge une âme que selon sa capacité… Notre Seigneur, ne nous fais pas porter ce que nous n'avons pas la force de porter… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> c'est le dernier verset de la sourate ; juste avant, les croyants disent : <em>« Nous avons entendu et nous avons obéi »</em> (2:285).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <em>« Prenez des actes ce que vous pouvez supporter »</em> : Allah ne demande pas plus que ce qu'on peut porter."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence (<span class=\"nom\">Muslim </span>785), du compagnon jusqu'à l'auteur,<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (m. 261 H). La version officielle est celle d'<span class=\"nom\">al-Bukhârî</span> (43), par un autre élève de <span class=\"nom\">'Urwa</span>, son fils <span class=\"nom\">Hishâm</span>. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Â'isha</span></strong><br>m. 57 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> mère des croyants, femme du Prophète ﷺ ; <em>« la plus savante des femmes »</em> (<span class=\"nom\">Ibn Hajar</span>) ; c'est elle qui raconte.<br><strong>Réputation :</strong> ✅ une compagne très connue.<br><strong>Hadiths :</strong> 2 210 : une des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Urwa</span></span><span class=\"nom\"> ibn az-Zubayr</span></strong><br>m. 94 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> neveu de <span class=\"nom\">'Â'isha</span>, un des grands savants de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste, célèbre (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">az-Zuhrî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Muslim ibn Shihâb</span>)<br>m. 125 H (on dit aussi un ou deux ans avant) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste et grand mémorisateur de Médine.<br><strong>Réputation :</strong> ✅ tous reconnaissent sa grandeur et sa précision (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Yûnus ibn Yazîd al-Aylî</span></strong><br>m. 159 H (on dit aussi 160) · Ayla",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des grands élèves d'<span class=\"nom\">az-Zuhrî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance ; quelques petites erreurs d'après <span class=\"nom\">az-Zuhrî</span>, et des fautes d'après les autres (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Wahb</span></strong><br>m. 197 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste d'Égypte, mort à 72 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, pieux (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Harmala ibn Yahyâ</span></strong><br>m. 243 ou 244 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">ash-Shâfi'î</span> ; maître de<span class=\"nom\"> Muslim</span>, qui cite ce récit de lui et de <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span> ensemble.<br><strong>Réputation :</strong> ✅ sincère (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama al-Murâdî</span></strong><br>m. 248 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître de<span class=\"nom\"> Muslim</span>, avec <span class=\"nom\">Harmala</span>.<br><strong>Réputation :</strong> ✅ digne de confiance et solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, <span class=\"nom\">'Â'isha</span>, et un seul élève, <span class=\"nom\">'Urwa</span> ; puis deux élèves, <span class=\"nom\">az-Zuhrî</span> et son fils <span class=\"nom\">Hishâm</span>, chacun de son côté. <span class=\"nom\">Al-Bukhârî</span> et<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> le rapportent. Chez <span class=\"nom\">Mâlik</span>, un récit à part, sans compagnon.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour le problème : au moins 5 compagnons se chargeaient trop dans l'adoration : <span class=\"nom\">al-Hawlâ'</span> (ici) ; <span class=\"nom\">Zaynab</span> et sa corde (<span class=\"nom\">al-Bukhârî</span> 1150) ; <span class=\"nom\">'Uthmân ibn Maz'ûn</span>, qui jeûnait le jour et priait la nuit (<span class=\"nom\">Ahmad</span> 26308) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (fiche 17.3) ; <span class=\"nom\">Abû d-Dardâ'</span> (fiche 17.2). Oui pour le conseil : au moins 5 compagnons rapportent qu'il ne faut pas se charger, dans l'adoration, de plus qu'on ne peut : <span class=\"nom\">'Â'isha</span> (ici ; et : <em>« si l'un de vous somnole en priant, qu'il dorme »</em>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 212) ; <span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span> 1150, 5063) ; <span class=\"nom\">Abû Hurayra</span> : <em>« la religion est facile »</em> (<span class=\"nom\">al-Bukhârî</span> 39) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (<span class=\"nom\">al-Bukhârî</span> 1975) ; <span class=\"nom\">Abû Juhayfa</span> (<span class=\"nom\">al-Bukhârî</span> 1968)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Anas</span> : le Prophète ﷺ fit détacher la corde de <span class=\"nom\">Zaynab</span> : <em>« que chacun prie tant qu'il a de l'entrain, et quand il est fatigué, qu'il s'asseye »</em> (<span class=\"nom\">al-Bukhârî</span> 1150) ; et <span class=\"nom\">'Umar</span> : <em>« Prier l'aube en groupe m'est plus cher que de prier une nuit jusqu'au matin »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 2011)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Je n'ai pas trouvé de hadith qui dise de se charger plus qu'on ne peut. Le Prophète ﷺ lui-même priait la nuit jusqu'à ce que ses pieds enflent, et disait : <em>« Ne serais-je pas un serviteur reconnaissant ? »</em> (<span class=\"nom\">al-Bukhârî</span> 1130, 4837) : prier beaucoup n'est donc pas reproché ; mais il disait aussi : <em>« Je prie et je dors »</em> (<span class=\"nom\">al-Bukhârî</span> 5063)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Â'isha</span>, par <span class=\"nom\">'Urwa</span>, puis deux élèves : <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Hishâm ibn <span class=\"nom\">'Urwa</span></span> ; et, sans compagnon, <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Abî Hakîm</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim </span>785 ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 43, 1151 ; <span class=\"nom\">an-Nasâ'î</span> 5035 ; <span class=\"nom\">Ibn Mâja</span> 4238 ; <span class=\"nom\">Ahmad</span> 26095-26097, 26309 ; <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Muwatta'</span> 257"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim</span>"
+       },
+       {
+        "html": "un seul compagnon, <span class=\"nom\">'Â'isha</span>, et un seul élève, <span class=\"nom\">'Urwa</span> ; puis deux élèves : <span class=\"nom\">az-Zuhrî</span> et son fils <span class=\"nom\">Hishâm</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Muslim </span>785</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ ﷺ، أَخْبَرَتْهُ أَنَّ الْحَوْلاَءَ بِنْتَ تُوَيْتِ بْنِ حَبِيبِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى مَرَّتْ بِهَا وَعِنْدَهَا رَسُولُ اللَّهِ ﷺ، فَقُلْتُ: هَذِهِ الْحَوْلاَءُ بِنْتُ تُوَيْتٍ، وَزَعَمُوا أَنَّهَا لاَ تَنَامُ اللَّيْلَ. فَقَالَ رَسُولُ اللَّهِ ﷺ: لاَ تَنَامُ اللَّيْلَ؟ خُذُوا مِنَ الْعَمَلِ مَا تُطِيقُونَ، فَوَاللَّهِ لاَ يَسْأَمُ اللَّهُ حَتَّى تَسْأَمُوا."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Akhbaranî <span class=\"nom\">'Ourwatou</span>-bnou-z-Zoubayr, anna <span class=\"nom\">'Â'ichata</span>, zawja-n-Nabiyyi ﷺ, akhbarathou anna-l-<span class=\"nom\">Hawlâ'a</span> binta Touwayti-bni <span class=\"nom\">Habîbi</span>-bni Asadi-bni <span class=\"nom\">'Abdi</span>-l-<span class=\"nom\">'Ouzzâ</span> marrat bihâ wa 'indahâ Rasoûlou-llâhi ﷺ, fa-qoult : hâdhihi-l-<span class=\"nom\">Hawlâ'ou</span> bintou Touwayt, wa za'amoû annahâ lâ tanâmou-l-layl. Fa-qâla Rasoûlou-llâhi ﷺ : lâ tanâmou-l-layl ? Khoudhoû mina-l-'amali mâ toutîqoûn, fa-wa-llâhi lâ yas'amou-llâhou hattâ tas'amoû."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\"><span class=\"nom\">'Urwa</span></span><span class=\"nom\"> ibn az-Zubayr</span> : <span class=\"nom\">'Â'isha</span>, la femme du Prophète ﷺ, lui raconta qu'<span class=\"nom\">al-Hawlâ' bint Tuwayt ibn <span class=\"nom\">Habîb</span> ibn Asad ibn 'Abd</span> al-'Uzzâ passa près d'elle, alors que le Messager d'Allah ﷺ était chez elle. [Elle dit :] <em>« Je dis : Voici <span class=\"nom\">al-Hawlâ' bint Tuwayt</span> ; on dit qu'elle ne dort pas la nuit. »</em> Le Messager d'Allah ﷺ dit : <em>« Elle ne dort pas la nuit ? Prenez des actes ce que vous pouvez supporter : par Allah, Allah ne se lasse pas avant que vous ne vous lassiez. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (version officielle)</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">'Â'isha</span> : le Prophète ﷺ entra chez elle alors qu'il y avait une femme avec elle. Il dit : <em>« Qui est-ce ? »</em> Elle dit : <em>« Une telle »</em>, et elle parla de sa prière. Il dit : <em>« Assez ! Tenez-vous à ce que vous pouvez supporter : par Allah, Allah ne se lasse pas avant que vous ne vous lassiez. »</em> Et la pratique religieuse qu'il aimait le plus était celle à laquelle on se tient avec constance. (<span class=\"nom\">al-Bukhârî</span> 43)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Ibn Ishâq</span>, d'après <span class=\"nom\">Hishâm</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … On lui dit : Ô Messager d'Allah, elle prie beaucoup la nuit, et quand le sommeil la gagne, elle s'attache à une corde et s'y suspend. »</em> Le Messager d'Allah ﷺ dit : <em>« Qu'elle prie tant qu'elle en a la force ; et quand elle a sommeil, qu'elle dorme. »</em> (<span class=\"nom\">Ahmad</span> 26309)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Hawlâ' bint Tuwayt</span> : une femme de <span class=\"nom\">Quraysh</span>, des <span class=\"nom\">Banû Asad</span> ; <span class=\"nom\">Ibn Sa'd</span> : elle devint musulmane et prêta serment [au Prophète ﷺ] (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">al-Isâba</span> n° 11072). <em>« Prenez des actes ce que vous pouvez supporter »</em> : occupez-vous des actes que vous pouvez faire avec constance (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 1/102). <em>« Assez ! »</em> (mah) : un mot pour dire <em>« arrête »</em> (<span class=\"nom\">al-Jawharî</span>, cité par <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 1/102)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« <span class=\"nom\">'Â'isha</span>, la femme du Prophète ﷺ, lui raconta qu'<span class=\"nom\">al-Hawlâ' bint Tuwayt ibn <span class=\"nom\">Habîb</span> ibn Asad ibn 'Abd</span> al-'Uzzâ passa près d'elle, alors que le Messager d'Allah ﷺ était chez elle. »</em> (<span class=\"nom\">Hishâm</span> : <em>« le Prophète ﷺ entra chez elle alors qu'il y avait une femme avec elle »</em> ; <em>« une femme des <span class=\"nom\">Banû Asad</span> »</em> : <span class=\"nom\">Abû Usâma</span> et <span class=\"nom\">Mâlik</span> ; <span class=\"nom\">Ibn Ishâq</span>, d'après <span class=\"nom\">Hishâm</span> : <em>« <span class=\"nom\">al-Hawlâ' bint Tuwayt</span> passa près du Messager d'Allah ﷺ »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">'Â'isha</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Hishâm</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Je dis : Voici <span class=\"nom\">al-Hawlâ' bint Tuwayt</span> ; on dit qu'elle ne dort pas la nuit. »</em> (<span class=\"nom\">Hishâm</span> : <em>« une telle »</em>, et elle parla de sa prière (<span class=\"nom\">al-Bukhârî</span> 43) ; <em>« une femme qui ne dort pas : elle prie »</em> (<span class=\"nom\">Muslim</span>) ; <em>« une telle, elle ne dort pas la nuit »</em> (<span class=\"nom\">al-Bukhârî</span> 1151) ; <span class=\"nom\">Ibn Ishâq</span> : <em>« elle prie beaucoup la nuit, et quand le sommeil la gagne, elle s'attache à une corde »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">'Â'isha</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Hishâm</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ dit : Elle ne dort pas la nuit ? Prenez des actes ce que vous pouvez supporter : »</em> (<span class=\"nom\">Hishâm</span> : <em>« Assez ! Tenez-vous à ce que vous pouvez supporter »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« Qu'elle prie tant qu'elle en a la force ; et quand elle a sommeil, qu'elle dorme »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">'Â'isha</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Hishâm</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« par Allah, Allah ne se lasse pas avant que vous ne vous lassiez. »</em> (<span class=\"nom\">Hishâm</span> ajoute, chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> : <em>« Et la pratique religieuse qu'il aimait le plus était celle à laquelle on se tient avec constance »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">'Â'isha</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Â'isha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Hishâm</span>"
+       }
+      ],
+      [
+       {
+        "html": "Sans compagnon : le Messager d'Allah ﷺ entendit une femme prier la nuit ; on lui dit que c'était <span class=\"nom\">al-Hawlâ'</span>, qui ne dormait pas la nuit. <em>« Il le détesta, au point qu'on vit le déplaisir sur son visage »</em> ; puis il dit : <em>« Allah ne se lasse pas avant que vous ne vous lassiez ; chargez-vous des actes que vous pouvez porter. »</em> (<span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Muwatta'</span> 257)"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Abî Hakîm</span> : <em>« il lui est parvenu que… »</em>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Les deux chaînes, jusqu'à l'auteur du recueil : en bleu, celle du texte de référence (<span class=\"nom\">Muslim</span>, par <span class=\"nom\">az-Zuhrî</span>) ; en violet, celle de la version officielle (<span class=\"nom\">al-Bukhârî</span>, par <span class=\"nom\">Hishâm</span>). Elles se rejoignent à <span class=\"nom\">'Urwa</span> : le même compagnon, <span class=\"nom\">'Â'isha</span>, et le même élève."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong><br>en bleu ·<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 785",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\"><span class=\"nom\">'Urwa</span></span><span class=\"nom\"> ibn az-Zubayr</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Yûnus</span> → <span class=\"nom\">Ibn Wahb</span> → <span class=\"nom\">Harmala ibn Yahyâ</span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span> →<span class=\"nom\"> Muslim</span>",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Version officielle</strong><br>en violet ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 43",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span> → <span class=\"nom\"><span class=\"nom\">'Urwa</span></span><span class=\"nom\"> ibn az-Zubayr</span> → son fils <span class=\"nom\">Hishâm</span> → <span class=\"nom\"><span class=\"nom\">Yahyâ</span></span><span class=\"nom\"> ibn <span class=\"nom\">Sa'îd</span> al-Qattân</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span> →<span class=\"nom\"> al-Bukhârî</span><br><span class=\"nom\">Muslim </span>(n° 785) la donne aussi par <span class=\"nom\">Hishâm</span>, avec deux élèves : <span class=\"nom\">Abû Usâma</span> et <span class=\"nom\">Yahyâ</span>.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "4ad06539-0e10",
+     "legende": "Arbre des chaînes · un compagnon, 'Â'isha ; un élève, 'Urwa, puis deux : az-Zuhrî (en bleu, le texte de référence) et Hishâm (en violet, la version officielle) ; à part, un récit sans compagnon chez Mâlik"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, <span class=\"nom\">'Â'isha</span>, et un seul élève, <span class=\"nom\">'Urwa</span> ; puis deux élèves : <span class=\"nom\">az-Zuhrî</span> (le nom d'<span class=\"nom\">al-Hawlâ'</span> et <em>« Prenez des actes… »</em> :<span class=\"nom\"> Muslim</span>, et <span class=\"nom\">Ahmad</span> par <span class=\"nom\">Yûnus</span>, <span class=\"nom\">an-Nu'mân</span> et <span class=\"nom\">Shu'ayb</span>) et son fils <span class=\"nom\">Hishâm</span> (<em>« Assez ! »</em> :<span class=\"nom\"> al-Bukhârî</span>, <span class=\"nom\">an-Nasâ'î</span>, <span class=\"nom\">Ibn Mâja</span> ; la phrase sur la constance :<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">an-Nasâ'î</span>, <span class=\"nom\">Ibn Mâja</span> ; la corde : <span class=\"nom\">Ahmad</span>, par <span class=\"nom\">Ibn Ishâq</span>). À part, chez <span class=\"nom\">Mâlik</span>, un récit sans compagnon : <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Abî Hakîm</span> dit qu'<em>« il lui est parvenu »</em>."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>785 (1er chemin)",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> (élève : <span class=\"nom\">Yûnus</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence : <span class=\"nom\">al-Hawlâ'</span> est nommée.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>43",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Â'isha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Hishâm</span> (élève : <span class=\"nom\">Yahyâ al-Qattân</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "C'est la version officielle : <em>« une telle »</em>, <em>« Assez ! Tenez-vous à ce que vous pouvez supporter »</em>, et la phrase sur la constance.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>785 (2e chemin) ; <span class=\"nom\">Ibn Mâja</span> 4238 ; <span class=\"nom\">an-Nasâ'î</span> 5035"
+       },
+       {
+        "html": "même chemin que la version officielle (élèves de <span class=\"nom\">Hishâm</span> : <span class=\"nom\">Abû Usâma</span>, <span class=\"nom\">Yahyâ</span>)"
+       },
+       {
+        "html": "<em>« Une femme qui ne dort pas : elle prie »</em> (<span class=\"nom\">Muslim </span>; <em>« une femme des <span class=\"nom\">Banû Asad</span> »</em>, dans le récit d'<span class=\"nom\">Abû Usâma</span>) ; <em>« une telle, elle ne dort pas »</em> et <em>« Assez ! »</em> (<span class=\"nom\">Ibn Mâja</span>, <span class=\"nom\">an-Nasâ'î</span> ; <em>« elle parla de sa piété »</em> : <span class=\"nom\">Ibn Mâja</span>) ; la phrase sur la constance (les trois)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>1151 (cité de son maître <span class=\"nom\">al-Qa'nabî</span>)"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Hishâm</span> : <span class=\"nom\">Mâlik</span>)"
+       },
+       {
+        "html": "<em>« Une femme des <span class=\"nom\">Banû Asad</span> »</em> ; <em>« une telle, elle ne dort pas la nuit »</em> ; <em>« Allah ne se lasse pas… »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 26095, 26096, 26097"
+       },
+       {
+        "html": "même chemin que le texte de référence (élèves d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Yûnus</span>, <span class=\"nom\">an-Nu'mân</span>, <span class=\"nom\">Shu'ayb</span>)"
+       },
+       {
+        "html": "Le même texte, avec le nom d'<span class=\"nom\">al-Hawlâ'</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 26309"
+       },
+       {
+        "html": "même chemin que la version officielle (élève de <span class=\"nom\">Hishâm</span> : <span class=\"nom\">Ibn Ishâq</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Hawlâ'</span> est nommée ; <em>« elle prie beaucoup la nuit, et quand le sommeil la gagne, elle s'attache à une corde »</em> ; <em>« Qu'elle prie tant qu'elle en a la force ; et quand elle a sommeil, qu'elle dorme. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-Muwatta'</span> 257"
+       },
+       {
+        "html": "sans compagnon : <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Abî Hakîm</span>, <em>« il lui est parvenu que… »</em> (non compté)"
+       },
+       {
+        "html": "<em>« Il le détesta, au point qu'on vit le déplaisir sur son visage »</em> ; <em>« chargez-vous des actes que vous pouvez porter »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Un seul compagnon, <span class=\"nom\">'Â'isha</span>, et un seul élève, <span class=\"nom\">'Urwa</span> ; puis deux élèves.</strong> <span class=\"nom\">Az-Zuhrî</span> (<span class=\"nom\">Muslim</span>, <span class=\"nom\">Ahmad</span>) et <span class=\"nom\">Hishâm</span> (<span class=\"nom\">al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">an-Nasâ'î</span>, <span class=\"nom\">Ibn Mâja</span>, <span class=\"nom\">Ahmad</span>). À part, un récit sans compagnon chez <span class=\"nom\">Mâlik</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour le problème : au moins 5 compagnons se chargeaient trop dans l'adoration</strong> : <span class=\"nom\">al-Hawlâ'</span> (ici) ; <span class=\"nom\">Zaynab</span> et sa corde (<span class=\"nom\">al-Bukhârî</span> 1150) ; <span class=\"nom\">'Uthmân ibn Maz'ûn</span>, qui jeûnait le jour et priait la nuit (<span class=\"nom\">Ahmad</span> 26308) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (<span class=\"nom\">al-Bukhârî</span> 1975, fiche 17.3) ; <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">al-Bukhârî</span> 1968, fiche 17.2) ; et l'un des trois hommes voulait prier la nuit, toujours (<span class=\"nom\">al-Bukhârî</span> 5063). <strong>Oui pour le conseil : au moins 5 compagnons rapportent qu'il ne faut pas se charger, dans l'adoration, de plus qu'on ne peut</strong> : <span class=\"nom\">'Â'isha</span> (ici ; et : <em>« si l'un de vous somnole en priant, qu'il dorme »</em>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 212) ; <span class=\"nom\">Anas</span> : la corde de <span class=\"nom\">Zaynab</span> (<span class=\"nom\">al-Bukhârî</span> 1150) et les trois hommes (<span class=\"nom\">al-Bukhârî</span> 5063) ; <span class=\"nom\">Abû Hurayra</span> : <em>« la religion est facile »</em> (<span class=\"nom\">al-Bukhârî</span> 39) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (<span class=\"nom\">al-Bukhârî</span> 1975) ; <span class=\"nom\">Abû Juhayfa</span>, pour <span class=\"nom\">Salmân</span> et <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">al-Bukhârî</span> 1968)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Hajar</span> : c'est la même histoire ; <span class=\"nom\">al-Hawlâ'</span> était chez <span class=\"nom\">'Â'isha</span>, se leva quand le Prophète ﷺ entra, et passa près de lui en sortant : il demanda qui elle était (<span class=\"nom\">Fath al-Bârî</span> 1/101). <span class=\"nom\">An-Nawawî</span> : par <em>« Elle ne dort pas la nuit ? »</em>, il voulait montrer qu'il n'approuvait pas qu'elle soit si dure avec elle-même ; et le récit de <span class=\"nom\">Mâlik</span> le montre : on vit le déplaisir sur son visage (<span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span> 6/73)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> le rapportent, par les deux élèves de <span class=\"nom\">'Urwa</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est celui qui nomme <span class=\"nom\">al-Hawlâ'</span>, comme Clara l'a cité (<span class=\"nom\">Muslim</span>, n° 785), et que l'essentiel de ce qu'il dit (la femme qui ne dort pas, <em>« Prenez des actes ce que vous pouvez supporter »</em>, <em>« Allah ne se lasse pas… »</em>) se trouve chez les deux élèves de <span class=\"nom\">'Urwa</span> ; la version officielle (<span class=\"nom\">al-Bukhârî</span>, n° 43) ajoute <em>« Assez ! »</em> et la phrase sur la constance."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Zaynab</span></strong><br><br><span class=\"nom\">al-Bukhârî </span>1150",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une corde était tendue entre les deux colonnes [de la mosquée] : c'était celle de <span class=\"nom\">Zaynab</span>, qui s'y tenait quand elle était fatiguée. Le Prophète ﷺ dit : <em>« Non, détachez-la ; que chacun prie tant qu'il a de l'entrain, et quand il est fatigué, qu'il s'asseye. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les trois hommes</strong><br><br><span class=\"nom\">al-Bukhârî </span>5063",
+        "fond": "jaune"
+       },
+       {
+        "html": "L'un dit : <em>« Moi, je prierai la nuit, toujours »</em> ; le Prophète ﷺ : <em>« Moi, je jeûne et je mange, je prie et je dors, et j'épouse des femmes ; celui qui se détourne de ma manière de faire n'est pas des miens. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">'Abd ar-Razzâq</span> 2011",
+        "fond": "jaune"
+       },
+       {
+        "html": "Chez <span class=\"nom\">ash-Shifâ'</span>, il trouva endormis deux hommes qui n'étaient pas venus prier avec lui : c'était en Ramadan, ils avaient prié jusqu'au matin, puis prié l'aube, et s'étaient endormis. Il dit : <em>« Prier l'aube en groupe m'est plus cher que de prier une nuit jusqu'au matin. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Hawlâ'</span></strong><br><br><span class=\"nom\">Ahmad</span> 26309",
+        "fond": "jaune"
+       },
+       {
+        "html": "Elle priait beaucoup la nuit, et s'attachait à une corde quand le sommeil la gagnait ; le Prophète ﷺ : <em>« Qu'elle prie tant qu'elle en a la force ; et quand elle a sommeil, qu'elle dorme. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Que chacun prie tant qu'il a de l'entrain »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>1150 · <span class=\"nom\">Anas</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Détachez-la ; que chacun prie tant qu'il a de l'entrain, et quand il est fatigué, qu'il s'asseye. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Si l'un de vous somnole en priant, qu'il dorme »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>212 · <span class=\"nom\">'Â'isha</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … car s'il prie en somnolant, il ne sait pas : il veut peut-être demander pardon, et il s'insulte lui-même. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« La religion est facile »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>39 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« La religion est facile ; personne ne s'y montrera trop dur sans qu'elle ne le vainque. Visez juste, approchez-vous [du but], et réjouissez-vous. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Faut-il se forcer à prier au-delà de ses forces, par exemple toute la nuit sans dormir ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ n'approuva pas ce que faisait <span class=\"nom\">al-Hawlâ'</span>, dont on disait qu'elle ne dormait pas la nuit : <em>« Prenez des actes ce que vous pouvez supporter »</em> ; il fit détacher la corde de <span class=\"nom\">Zaynab</span>, dit à celui qui somnole en priant d'aller dormir, et répondit aux trois hommes : <em>« Je prie et je dors. »</em> <span class=\"nom\">'Â'isha</span> rapporte que la pratique qu'il aimait le plus était celle qu'on garde avec constance.<br><br>Sources :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 785 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 43, 1150, 212, 5063"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Atâ'</span> : <em>« Assister à une prière obligatoire, quelle qu'elle soit, m'est plus cher que de prier une nuit et de jeûner un jour »</em> ; <span class=\"nom\">Yahyâ ibn Abî Kathîr</span> : on comptait la prière de l'aube en groupe comme une nuit entière de prière.<br><br>Sources : <span class=\"nom\">'Abd ar-Razzâq</span> 2014, 2015"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">An-Nawawî</span> (shâfi'ite) : prier toute la nuit est déconseillé, pour son école et pour un groupe de savants, ou la plupart ; un groupe des anciens n'y voyait pas de mal, et c'est un avis rapporté de <span class=\"nom\">Mâlik</span>, s'il ne manque pas la prière de l'aube. <span class=\"nom\">Ibn Hajar</span> : le hadith a été dit pour la prière, mais ses mots sont généraux, et c'est cela qui compte ; et un peu d'adoration qui dure vaut mieux, le plus souvent, que beaucoup qui s'arrête.<br><br>Sources : <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span> 6/73 · <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 1/102, 4/215"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Presque : aucun des savants cités ici ne dit de se charger au-delà de ses forces ; ils diffèrent seulement sur la prière de toute la nuit : déconseillée pour l'école d'<span class=\"nom\">an-Nawawî</span> et un groupe de savants, ou la plupart ; sans mal pour un groupe des anciens, et dans un avis de <span class=\"nom\">Mâlik</span> (<span class=\"nom\">an-Nawawî</span>).<br><br>Sources : <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span> 6/73"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique pour la plupart.</strong> On fait ce qu'on peut garder, avec entrain ; quand la fatigue ou le sommeil viennent, on se repose. Seule la prière de toute la nuit reste discutée.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Une seule histoire, ou deux ?</strong> Chez <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">al-Hawlâ'</span> passe près de <span class=\"nom\">'Â'isha</span> ; chez <span class=\"nom\">Hishâm</span>, elle est chez elle. <span class=\"nom\">Ibn Hajar</span> : c'est la même histoire ; elle était chez <span class=\"nom\">'Â'isha</span>, se leva quand le Prophète ﷺ entra, et passa près de lui en sortant, et il demanda qui elle était ; <span class=\"nom\">Ibn Ishâq</span>, d'après <span class=\"nom\">Hishâm</span>, dit aussi qu'elle passa près de lui (<span class=\"nom\">Fath al-Bârî</span> 1/101).<br><br><strong><span class=\"nom\">'Â'isha</span> la louait-elle devant elle ?</strong> <span class=\"nom\">Ibn at-Tîn</span> : peut-être, car elle ne craignait pas de la tenter. <span class=\"nom\">Ibn Hajar</span> : le récit de <span class=\"nom\">Hammâd ibn Salama</span> montre que <span class=\"nom\">'Â'isha</span> n'en parla qu'après le départ de la femme : <em>« C'est une telle, la plus grande adoratrice de Médine »</em> (<span class=\"nom\">Fath al-Bârî</span> 1/101).<br><br><strong>À qui s'adresse <em>« Assez ! »</em> ?</strong> <span class=\"nom\">Ibn Hajar</span> : peut-être à <span class=\"nom\">'Â'isha</span>, pour qu'elle ne loue pas la femme pour cela ; ou bien c'est l'acte lui-même qui est repris ; et des savants en ont tiré qu'il est déconseillé de prier toute la nuit (<span class=\"nom\">Fath al-Bârî</span> 1/102).<br><br><strong>Allah se lasse-t-il ?</strong> <span class=\"nom\">Ibn Hajar</span> : la lassitude est impossible pour Allah, tous les savants sont d'accord ; <span class=\"nom\">al-Qurtubî</span> : comme Il arrête de récompenser celui qui arrête l'acte par lassitude, on l'appelle <em>« lassitude »</em>, du nom de sa cause ; <span class=\"nom\">al-Harawî</span> : Il ne vous coupe pas Sa grâce avant que vous ne vous lassiez de Lui demander (<span class=\"nom\">Fath al-Bârî</span> 1/102).<br><br><strong>Pour la prière seulement ?</strong> <span class=\"nom\">Al-Qâdî <span class=\"nom\">'Iyâd</span></span> : peut-être pour la prière de la nuit, peut-être pour tous les actes. <span class=\"nom\">Ibn Hajar</span> : il a été dit pour la prière, mais ses mots sont généraux ; et il dit <em>« vous »</em> au masculin [en arabe], alors qu'il s'adressait à des femmes, pour que la règle soit pour tous (<span class=\"nom\">Fath al-Bârî</span> 1/102).<br><br><strong>Peu, mais toujours ?</strong> <span class=\"nom\">An-Nawawî</span> : un peu qui dure vaut mieux que beaucoup qui s'arrête, car avec ce peu durent l'obéissance, le rappel d'Allah, l'attention, l'intention, la sincérité et le cœur tourné vers Allah, et il finit par dépasser de loin le beaucoup qui s'arrête (<span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span> 6/71).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>On disait qu'<span class=\"nom\">al-Hawlâ'</span> ne dormait pas la nuit, pour prier. Le Prophète ﷺ n'approuva pas qu'elle soit si dure avec elle-même, et dit : « Prenez des actes ce que vous pouvez supporter. » Allah ne demande pas qu'on s'épuise : mieux vaut un peu d'adoration qu'on garde toujours, avec entrain, que beaucoup qu'on finit par abandonner.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non : partout, quand on lui parle de cette femme qui prie sans dormir, le Prophète ﷺ dit de faire ce qu'on peut supporter (chez <span class=\"nom\">Ibn Ishâq</span> : de prier tant qu'on en a la force, puis de dormir). Les versions diffèrent sur des détails : le nom d'<span class=\"nom\">al-Hawlâ'</span> (<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Ibn Ishâq</span>, et chez <span class=\"nom\">Mâlik</span>), « Assez ! » et la phrase sur la constance (<span class=\"nom\">Hishâm</span>) ; chez <span class=\"nom\">Ibn Ishâq</span>, la corde, et « qu'elle dorme » ; chez <span class=\"nom\">Mâlik</span>, le déplaisir sur son visage.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:17.1\"><em>« Prenez des actes ce que vous pouvez supporter »</em> : <span class=\"nom\">al-Hawlâ'</span>, qui ne dormait pas la nuit pour prier</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:17.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:17.1\"><span class=\"nom\">Muslim </span>785</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Différentes.</strong> C'est la même histoire, par le même compagnon. Le texte que je garde comme référence nomme la femme ; la version officielle dit <em>« une telle »</em>, ajoute <em>« Assez ! »</em> et la phrase sur la constance. <strong>Manipulation ?</strong> Non : c'est la même histoire ; chaque version garde des détails."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">'Â'isha</span> (un élève, <span class=\"nom\">'Urwa</span>, puis deux élèves : <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Hishâm</span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui pour le problème : au moins 5 compagnons se chargeaient trop dans l'adoration</strong> : <span class=\"nom\">al-Hawlâ'</span> (ici) ; <span class=\"nom\">Zaynab</span> et sa corde (<span class=\"nom\">al-Bukhârî</span> 1150) ; <span class=\"nom\">'Uthmân ibn Maz'ûn</span>, qui jeûnait le jour et priait la nuit (<span class=\"nom\">Ahmad</span> 26308) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (<span class=\"nom\">al-Bukhârî</span> 1975, fiche 17.3) ; <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">al-Bukhârî</span> 1968, fiche 17.2) ; et l'un des trois hommes voulait prier la nuit, toujours (<span class=\"nom\">al-Bukhârî</span> 5063). <strong>Oui pour le conseil : au moins 5 compagnons rapportent qu'il ne faut pas se charger, dans l'adoration, de plus qu'on ne peut</strong> : <span class=\"nom\">'Â'isha</span> (ici ; et : <em>« si l'un de vous somnole en priant, qu'il dorme »</em>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 212) ; <span class=\"nom\">Anas</span> : la corde de <span class=\"nom\">Zaynab</span> (<span class=\"nom\">al-Bukhârî</span> 1150) et les trois hommes (<span class=\"nom\">al-Bukhârî</span> 5063) ; <span class=\"nom\">Abû Hurayra</span> : <em>« la religion est facile »</em> (<span class=\"nom\">al-Bukhârî</span> 39) ; <span class=\"nom\">'Abdallah ibn 'Amr</span> (<span class=\"nom\">al-Bukhârî</span> 1975) ; <span class=\"nom\">Abû Juhayfa</span>, pour <span class=\"nom\">Salmân</span> et <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">al-Bukhârî</span> 1968)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\"><span class=\"nom\">'Urwa</span></span><span class=\"nom\"> ibn az-Zubayr</span> : <span class=\"nom\">'Â'isha</span>, la femme du Prophète ﷺ, lui raconta qu'<span class=\"nom\">al-Hawlâ' bint Tuwayt ibn <span class=\"nom\">Habîb</span> ibn Asad ibn 'Abd</span> al-'Uzzâ passa près d'elle, alors que le Messager d'Allah ﷺ était chez elle. [Elle dit :] <em>« Je dis : Voici <span class=\"nom\">al-Hawlâ' bint Tuwayt</span> ; on dit qu'elle ne dort pas la nuit. »</em> Le Messager d'Allah ﷺ dit : <em>« Elle ne dort pas la nuit ? Prenez des actes ce que vous pouvez supporter : par Allah, Allah ne se lasse pas avant que vous ne vous lassiez. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait admirer une femme qui ne dort pas la nuit pour prier. Ici, le Prophète ﷺ dit : prenez des actes ce que vous pouvez supporter, car Allah ne se lasse pas avant que vous ne vous lassiez. Oui, on peut trop en faire : mieux vaut peu, mais toujours."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Une seule histoire, ou deux ? <span class=\"nom\">'Â'isha</span> la louait-elle devant elle ? À qui s'adresse <em>« Assez ! »</em> ? Allah se lasse-t-il ? Pour la prière seulement ? Peu, mais toujours ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> faut-il se forcer à prier au-delà de ses forces, toute la nuit sans dormir ?<br><br><strong>Compagnons :</strong> le Prophète ﷺ n'approuve pas ce que fait <span class=\"nom\">al-Hawlâ'</span>, fait détacher la corde de <span class=\"nom\">Zaynab</span>, et dit aux trois hommes : <em>« Je prie et je dors »</em>.<br><br><strong>2e génération :</strong> <span class=\"nom\">'Atâ'</span> : assister à une prière obligatoire lui est plus cher que prier une nuit et jeûner un jour.<br><br><strong>Écoles :</strong> prier toute la nuit est déconseillé pour <span class=\"nom\">an-Nawawî</span> et beaucoup de savants ; un groupe des anciens n'y voyait pas de mal.<br><br><strong>Verdict : même pratique pour la plupart.</strong> On fait ce qu'on peut garder, et on se repose quand la fatigue vient."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>On disait qu'<span class=\"nom\">al-Hawlâ'</span> ne dormait pas la nuit, pour prier. Le Prophète ﷺ n'approuva pas qu'elle soit si dure avec elle-même, et dit : « Prenez des actes ce que vous pouvez supporter. » Allah ne demande pas qu'on s'épuise : mieux vaut un peu d'adoration qu'on garde toujours, avec entrain, que beaucoup qu'on finit par abandonner.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non : partout, quand on lui parle de cette femme qui prie sans dormir, le Prophète ﷺ dit de faire ce qu'on peut supporter (chez <span class=\"nom\">Ibn Ishâq</span> : de prier tant qu'on en a la force, puis de dormir). Les versions diffèrent sur des détails : le nom d'<span class=\"nom\">al-Hawlâ'</span> (<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Ibn Ishâq</span>, et chez <span class=\"nom\">Mâlik</span>), « Assez ! » et la phrase sur la constance (<span class=\"nom\">Hishâm</span>) ; chez <span class=\"nom\">Ibn Ishâq</span>, la corde, et « qu'elle dorme » ; chez <span class=\"nom\">Mâlik</span>, le déplaisir sur son visage.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "4ad06539-0e10"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "'Â'isha",
+     "mort": "57"
+    },
+    {
+     "nom": "'Urwa",
+     "mort": "94"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Hishâm",
+     "mort": "145 ou 146"
+    },
+    {
+     "nom": "Ismâ'îl ibn Abî Hakîm",
+     "mort": "130"
+    },
+    {
+     "nom": "Yûnus",
+     "mort": "159"
+    },
+    {
+     "nom": "an-Nu'mân",
+     "mort": "?"
+    },
+    {
+     "nom": "Shu'ayb",
+     "mort": "162 ou après"
+    },
+    {
+     "nom": "Yahyâ al-Qattân",
+     "mort": "198"
+    },
+    {
+     "nom": "Abû Usâma",
+     "mort": "201"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Ibn Ishâq",
+     "mort": "150"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 16 à 18"
+ }
+}

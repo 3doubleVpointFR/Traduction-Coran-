@@ -1,0 +1,1083 @@
+{
+ "num": "15.7",
+ "theme": 15,
+ "titre": "« Le remède de celui qui ne sait pas, c'est de demander » : le blessé à qui l'on ordonna de se laver",
+ "titre_html": "<em>« Le remède de celui qui ne sait pas, c'est de demander »</em> : le blessé à qui l'on ordonna de se laver",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ⚠️ chaîne : un maillon manque, l'autre chemin est faible · ⚠️ idée connue de quelques compagnons<br><strong>Incertain d'après mes critères : les deux chemins passent par <span class=\"nom\">'Atâ'</span>, l'un avec un maillon qui manque (un homme faible), l'autre par un homme faible. L'idée, demander quand on ne sait pas, et ne pas se mettre en danger, est sûre par le Coran (16:43 ; 5:6 ; 4:29).</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran demande de questionner ceux qui savent, et permet le tayammum au malade : le hadith blâme ceux qui ont répondu sans savoir.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 16:43-44</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Demandez donc aux gens du Rappel, si vous ne savez pas… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 8)<br><strong>Le contexte :</strong> Allah n'a envoyé que des hommes à qui Il faisait des révélations (16:43).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <em>« Le remède de celui qui ne sait pas, n'était-ce pas de demander ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:6 et 4:29</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Et si vous êtes malades, ou en voyage… et que vous ne trouvez pas d'eau, recherchez une terre propre… »</em> (5:6) ; <em>« … Et ne vous tuez pas vous-mêmes : Allah est Miséricordieux envers vous »</em> (4:29).<br><strong>Le contexte :</strong> 5:6 est le verset des ablutions ; 4:29 parle des biens qu'on ne mange pas injustement.<br><strong>Pourquoi il va dans le sens du hadith :</strong> le malade a une permission ; on a fait se laver un blessé, et il en mourut."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ un maillon manque<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Abû Dâwûd </span>337), du compagnon jusqu'à l'auteur,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> (m. 275 H). Entre <span class=\"nom\">'Atâ'</span> et <span class=\"nom\">al-Awzâ'î</span>, il manque quelqu'un. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br>(<span class=\"nom\">'Abdallah ibn 'Abbâs</span>)<br>m. 68 H · at-Tâ'if",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, cousin du Prophète ﷺ.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 1 660 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Atâ' ibn Abî Rabâh</span></strong><br>m. 114 H · La Mecque",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand juriste de La Mecque.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste, homme de bien ; mais il rapporte souvent sans dire de qui (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>❌ (un maillon qui manque)</strong><br>— · —",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> <span class=\"nom\">al-Awzâ'î</span> dit seulement <em>« il m'est parvenu »</em>. <span class=\"nom\">Abû Hâtim</span> et <span class=\"nom\">Abû Zur'a</span> nomment cet homme : <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Muslim</span>.<br><strong>Réputation :</strong> ❌ <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn<span class=\"nom\"> Muslim</span></span> est faible (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> —"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Awzâ'î</span></strong><br>(<span class=\"nom\">'Abd ar-Rahmân ibn 'Amr</span>)<br>m. 157 H · Beyrouth",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le grand juriste du Shâm.<br><strong>Réputation :</strong> ✅ digne de confiance, très respecté (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Shu'ayb ibn Shâbûr</span></strong><br>m. 200 H · Damas, puis Beyrouth",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">al-Awzâ'î</span>, mort à 84 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ sincère, ses écrits sont sûrs (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Nasr ibn <span class=\"nom\">'Âsim</span> al-Antâkî</span></strong><br>date de mort non donnée · Antioche",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">Abû Dâwûd</span>.<br><strong>Réputation :</strong> ⚠️ un peu faible (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> seulement (<span class=\"nom\">Ibn Hajar</span>) ; 6 autres passages chez Abû Dâwûd, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> deux compagnons,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Jâbir</span>, mais tout passe par <span class=\"nom\">'Atâ'</span>. Le chemin de <span class=\"nom\">Jâbir</span> passe par <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span>, <em>« faible »</em> (<span class=\"nom\">Ibn Hajar</span>) ; <span class=\"nom\">Ibn as-Sakan</span> l'a pourtant jugé authentique (cité par<span class=\"nom\"> Ibn Hajar</span>). <span class=\"nom\">Ad-Dâraqutnî</span> préfère le chemin d'<span class=\"nom\">al-Awzâ'î</span>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ⚠️ Quelques-uns",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>⚠️ quelques-uns",
+        "fond": "jaune"
+       },
+       {
+        "html": "3 compagnons connaissaient cette idée : quand l'eau peut tuer ou faire du mal, on fait le tayammum.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith, et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disait lui-même (<span class=\"nom\">ad-Dâraqutnî</span> 678, 679 ; <span class=\"nom\">al-Bayhaqî</span> 1067) ; <span class=\"nom\">'Amr ibn al-'Âs</span> le fit par une nuit froide, et le Prophète ﷺ rit, sans rien dire (<span class=\"nom\">Abû Dâwûd </span>334). Pour une blessure, <span class=\"nom\">Ibn 'Umar</span> lavait autour, ou passait la main sur le bandage (<span class=\"nom\">al-Bayhaqî</span> 1078-1081). Mais <span class=\"nom\">Ibn Mas'ûd</span> craignait qu'on fasse le tayammum <em>« quand l'eau semblerait froide »</em> (<span class=\"nom\">al-Bukhârî</span> 346)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">'Amr ibn al-'Âs</span> fit le tayammum par une nuit froide, de peur de mourir, et le Prophète ﷺ rit, sans rien dire (<span class=\"nom\">Abû Dâwûd </span>334)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Je n'ai pas trouvé de hadith qui dise le contraire. ⚠️ <span class=\"nom\">Ibn Mas'ûd</span>, lui, refusait le tayammum à celui qui est en état d'impureté majeure, de peur qu'on le fasse pour un rien (<span class=\"nom\">al-Bukhârî</span> 346)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn<span class=\"nom\"> 'Abbâs</span></span> (par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span> et <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span>) et <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> (par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span>) ; <span class=\"nom\">Abû Sa'îd</span>, par une chaîne extrêmement faible"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>336, 337 ; <span class=\"nom\">Ibn Mâja</span> 572 ;<span class=\"nom\"> Ahmad </span>3056 ; <span class=\"nom\">ad-Dârimî</span> 779 ; <span class=\"nom\">Ibn Khuzayma</span> 273 ; <span class=\"nom\">Ibn Hibbân</span> 1314 ; <span class=\"nom\">ad-Dâraqutnî</span> 729-736 ; <span class=\"nom\">al-Hâkim</span> 585, 630, 631 ; <span class=\"nom\">al-Bayhaqî</span> 1073-1075, 1077 ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 866, 867, 873 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 11472 ; <span class=\"nom\">Abû Ya'lâ</span> 2420, 2421"
+       },
+       {
+        "html": "discuté : <span class=\"nom\">Jâbir</span>, par un homme faible ;<span class=\"nom\"> Ibn 'Abbâs</span>, par un chemin coupé, mais <em>« <span class=\"nom\">'Atâ'</span> nous a raconté »</em> chez <span class=\"nom\">al-Hâkim</span> ; le chemin d'<span class=\"nom\">al-Walîd</span> : authentique pour <span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">Ibn Hibbân</span> et <span class=\"nom\">al-Hâkim</span> ; <em>« bon »</em> pour <span class=\"nom\">al-Albânî</span>"
+       },
+       {
+        "html": "deux compagnons, tous deux par <span class=\"nom\">'Atâ'</span> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : deux chemins après <span class=\"nom\">'Atâ'</span> (<span class=\"nom\">al-Awzâ'î</span>, <span class=\"nom\">al-Walîd</span>) ; <span class=\"nom\">Jâbir</span> : un chemin ; le reste est très faible, ou sans compagnon"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Abû Dâwûd </span>337</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، قَالَ: أَصَابَ رَجُلاً جُرْحٌ فِي عَهْدِ رَسُولِ اللَّهِ ﷺ، ثُمَّ احْتَلَمَ، فَأُمِرَ بِالاِغْتِسَالِ، فَاغْتَسَلَ فَمَاتَ، فَبَلَغَ رَسُولَ اللَّهِ ﷺ، فَقَالَ: <em>«قَتَلُوهُ، قَتَلَهُمُ اللَّهُ، أَلَمْ يَكُنْ شِفَاءُ الْعِيِّ السُّؤَالَ؟»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">'Atâ'i</span>-bni <span class=\"nom\">Abî Rabâh</span>, annahou sami'a <span class=\"nom\">'Abda</span>-llâhi-bna 'Abbâs, qâl : asâba rajoulan jourhoun fî 'ahdi Rasoûli-llâhi ﷺ, thoumma-htalam, fa-oumira bi-l-ightisâl, fa-ghtasala fa-mât, fa-balagha Rasoûla-llâhi ﷺ, fa-qâl : <em>« Qatalouh, qatalahoumou-llâh, a-lam yakoun chifâ'ou-l-'iyyi-s-sou'âl ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> : il entendit <span class=\"nom\">'Abdallah ibn<span class=\"nom\"> 'Abbâs</span></span> dire : un homme fut blessé, au temps du Messager d'Allah ﷺ ; puis il eut un rêve [qui le mit en état d'impureté majeure]. On lui ordonna de se laver ; il se lava, et il mourut. Cela parvint au Messager d'Allah ﷺ, qui dit : <em>« Ils l'ont tué ! Qu'Allah les tue ! Le remède de celui qui ne sait pas, n'était-ce pas de demander ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Jâbir</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>336 : l'homme demande à ses compagnons : <em>« Me trouvez-vous une permission de faire le tayammum ? »</em> Le Prophète ﷺ dit : <em>« Pourquoi n'ont-ils pas demandé, puisqu'ils ne savaient pas ? Le remède de celui qui ne sait pas, c'est de demander. Il lui suffisait de faire le tayammum, et de presser (ou : d'attacher) un morceau de tissu sur sa blessure, puis de passer la main dessus, et de laver le reste de son corps. »</em> Par un homme faible : voir <em>« Les versions »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>La fin, chez <span class=\"nom\">Ibn Mâja</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 572 : <em>« <span class=\"nom\">'Atâ'</span> dit : Il nous est parvenu que le Prophète ﷺ dit : S'il avait lavé son corps, et laissé sa tête, là où était la blessure ! »</em> C'est une parole de <span class=\"nom\">'Atâ'</span>, sans compagnon."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn<span class=\"nom\"> 'Abbâs</span></span> : le cousin du Prophète ﷺ, né trois ans avant l'Hégire (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> : un compagnon des Ansâr, qui fit dix-neuf expéditions (<span class=\"nom\">Taqrîb</span>). <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>, de La Mecque : <em>« digne de confiance, savant… mais il rapporte souvent sans nommer celui de qui il tient »</em> (<span class=\"nom\">Taqrîb</span>). <em>« Un rêve [qui le mit en état d'impureté majeure] »</em> (ihtalama) : un rêve après lequel il faut se laver tout le corps avant de prier. Le tayammum : sans eau, on frappe la terre de ses mains, et on s'essuie le visage et les mains (voir la fiche 15.6). <em>« Celui qui ne sait pas »</em> (al-'iyy) : ne pas savoir, ou ne pas savoir quoi dire ; le sens : ne pas savoir est une maladie, et son remède, c'est de demander et d'apprendre (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/367). Le hadith n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans <span class=\"nom\">Muslim</span>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un homme fut blessé, au temps du Messager d'Allah ﷺ »</em> (<span class=\"nom\">Jâbir</span> : <em>« Nous partîmes en voyage ; une pierre frappa un homme parmi nous, et le blessa à la tête »</em> (<span class=\"nom\">Abû Dâwûd </span>336) ; <span class=\"nom\">Ibn Abî l-'Ishrîn</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« une blessure à la tête »</em> (<span class=\"nom\">Ibn Mâja</span> 572) ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« des blessures »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 867), <em>« la variole »</em> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 11472) ; <span class=\"nom\">al-Walîd</span> : pas de blessure, mais <em>« en hiver »</em> (<span class=\"nom\">Ibn Khuzayma</span> 273))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« puis il eut un rêve [qui le mit en état d'impureté majeure]. »</em> (<span class=\"nom\">al-Walîd</span> : <em>« un homme fut en état d'impureté majeure, en hiver »</em> (<span class=\"nom\">Ibn Khuzayma</span> 273) ; <span class=\"nom\">Hiql</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« il fut en état d'impureté majeure »</em> (<span class=\"nom\">al-Hâkim</span> 631 ; <span class=\"nom\">ad-Dâraqutnî</span> 730))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 2 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« On lui ordonna de se laver ; »</em> (<span class=\"nom\">Jâbir</span> : il demanda à ses compagnons : <em>« Me trouvez-vous une permission de faire le tayammum ? »</em> Ils dirent : <em>« Nous ne te trouvons pas de permission, alors que l'eau est à ta portée »</em> (<span class=\"nom\">Abû Dâwûd </span>336) ; <span class=\"nom\">Hiql</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« il demanda un avis, et on lui dit de se laver »</em> (<span class=\"nom\">al-Hâkim</span> 631 ; <span class=\"nom\">ad-Dâraqutnî</span> 730) ; <span class=\"nom\">al-Walîd</span> : <em>« il demanda, et on lui ordonna de se laver »</em> (<span class=\"nom\">Ibn Khuzayma</span> 273) ; <span class=\"nom\">Bishr ibn Bakr</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : pas d'ordre, <em>« il se lava »</em> (<span class=\"nom\">al-Hâkim</span> 630))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 2 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« il se lava, et il mourut. »</em> (<span class=\"nom\">al-Walîd ibn Mazyad</span> et <span class=\"nom\">Ibn Abî l-'Ishrîn</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« il se lava, fut saisi par le froid, et mourut »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 733 ; <span class=\"nom\">Ibn Mâja</span> 572) ; <span class=\"nom\">Abû l-Mughîra</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : sans <em>« il se lava »</em> (<span class=\"nom\">Ahmad</span> 3056))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 2 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Cela parvint au Messager d'Allah ﷺ, »</em> (<span class=\"nom\">Jâbir</span> : <em>« Quand nous arrivâmes chez le Prophète ﷺ, on le lui raconta »</em> (<span class=\"nom\">Abû Dâwûd </span>336))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 2 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« qui dit : Ils l'ont tué ! Qu'Allah les tue ! »</em> (<span class=\"nom\">al-Walîd</span> : <em>« Qu'ont-ils ? Ils l'ont tué ! Qu'Allah les tue ! »</em>, trois fois (<span class=\"nom\">Ibn Khuzayma</span> 273 ; <span class=\"nom\">Ibn Hibbân</span> 1314 ; <span class=\"nom\">al-Hâkim</span> 585) ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« Vous l'avez tué ! Qu'Allah vous tue ! »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 867) ; par une chaîne très faible (<span class=\"nom\">Ibn Sam'ân</span>) : <em>« Qu'avez-vous ? Vous l'avez tué ! Qu'Allah vous tue ! »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 866))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 2 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le remède de celui qui ne sait pas, n'était-ce pas de demander ? »</em> (<span class=\"nom\">Jâbir</span> : <em>« Pourquoi n'ont-ils pas demandé, puisqu'ils ne savaient pas ? Le remède de celui qui ne sait pas, c'est de demander »</em> (<span class=\"nom\">Abû Dâwûd </span>336) ; <span class=\"nom\">al-Walîd</span> n'a pas cette parole (<span class=\"nom\">Ibn Khuzayma</span> 273))",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Jâbir</span> : <em>« Il lui suffisait de faire le tayammum »</em> (<span class=\"nom\">Abû Dâwûd </span>336). (<span class=\"nom\">al-Walîd</span>, d'après<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Allah a fait de la terre — ou : du tayammum — un moyen de se purifier »</em> (<span class=\"nom\">Ibn Khuzayma</span> 273 ; <span class=\"nom\">Ibn Hibbân</span> 1314 ; <span class=\"nom\">al-Hâkim</span> 585) ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span>, d'après <span class=\"nom\">al-Awzâ'î</span> : <em>« Pourquoi ne lui ont-ils pas fait faire le tayammum ? »</em> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 11472) ; sans compagnon : <em>« S'il avait fait le tayammum avec la terre ! »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 873))"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 2 · <span class=\"nom\">Jâbir</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ'</span> → son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Jâbir</span> : <em>« et de presser (ou : d'attacher) un morceau de tissu sur sa blessure, puis de passer la main dessus »</em> (<span class=\"nom\">Abû Dâwûd </span>336 : <span class=\"nom\">Mûsâ</span>, le maître d'<span class=\"nom\">Abû Dâwûd</span>, doutait entre <em>« presser »</em> et <em>« attacher »</em> ; <em>« attacher »</em>, sans doute, chez <span class=\"nom\">al-Bayhaqî</span> 1077)."
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Jâbir</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Jâbir</span> : <em>« et de laver le reste de son corps »</em> (<span class=\"nom\">Abû Dâwûd </span>336)."
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Jâbir</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Atâ'</span> : <em>« Il nous est parvenu que le Prophète ﷺ fut interrogé là-dessus ensuite, et dit : S'il avait lavé son corps, et laissé sa tête, là où était la blessure ! »</em> (<span class=\"nom\">ad-Dârimî</span> 779 ; <span class=\"nom\">ad-Dâraqutnî</span> 733 ; <span class=\"nom\">al-Hâkim</span> 630 ; <span class=\"nom\">Ibn Mâja</span> 572 : sans <em>« interrogé »</em>) ; <span class=\"nom\">Hiql</span> : <em>« … cela lui aurait suffi »</em> (<span class=\"nom\">al-Hâkim</span> 631 ; <span class=\"nom\">ad-Dâraqutnî</span> 730 ; <span class=\"nom\">Abû Ya'lâ</span> 2421) ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> : <em>« Lave-toi, et laisse la place des blessures »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 867). <span class=\"nom\">Ad-Dâraqutnî</span> : cette fin vient de <span class=\"nom\">'Atâ'</span>, sans compagnon : c'est le plus juste (n° 729) ; <span class=\"nom\">Ayyûb ibn Suwayd</span> la rattache à<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> (<span class=\"nom\">ad-Dâraqutnî</span> 732)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">'Atâ'</span>, sans compagnon → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span>, par une chaîne extrêmement faible : <em>« Un malade fut en état d'impureté majeure, par un jour froid… »</em> ; <em>« Qu'ont-ils ? Ils l'ont tué ! Qu'Allah les tue ! Le tayammum aurait suffi pour cela »</em> (<span class=\"nom\">Ibn al-Qattân</span>, cité dans <span class=\"nom\">al-Badr al-munîr</span> 2/620 ; <span class=\"nom\">ad-Dâraqutnî</span>, selon<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">at-Talkhîs al-habîr</span> 200)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Atiyya</span> → <span class=\"nom\">'Amr ibn Anas</span> → <span class=\"nom\">'Amr ibn Shamir</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 337",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> → (un maillon qui manque) → <span class=\"nom\">al-Awzâ'î</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Shu'ayb</span> → <span class=\"nom\">Nasr ibn <span class=\"nom\">'Âsim</span> al-Antâkî</span> →<span class=\"nom\"> Abû Dâwûd</span><br><span class=\"nom\">Al-Awzâ'î</span> dit seulement : <em>« il m'est parvenu »</em>. <span class=\"nom\">Abû Hâtim</span> et <span class=\"nom\">Abû Zur'a</span>, d'après un récit d'<span class=\"nom\">Ibn Abî l-'Ishrîn</span>, nomment le maillon qui manque : <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Muslim</span>, un homme <em>« faible »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>).",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "6bb6d3e1-81f7",
+     "legende": "Arbre des chaînes · deux compagnons, Ibn 'Abbâs et Jâbir, tous deux par 'Atâ' ; en bas, un récit sans compagnon, et Abû Sa'îd (chaîne extrêmement faible)"
+    },
+    {
+     "type": "p",
+     "html": "Tout passe par <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>. Pour<span class=\"nom\"> Ibn 'Abbâs</span>, deux chemins après lui : <span class=\"nom\">al-Awzâ'î</span>, qui ne l'a pas entendu de <span class=\"nom\">'Atâ'</span> lui-même, et au moins dix de ses élèves ; et <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span>, le neveu de <span class=\"nom\">'Atâ'</span>. Pour <span class=\"nom\">Jâbir</span>, un seul chemin : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span>. Le reste est très faible, ou sans compagnon."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>337",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span>, qui dit <em>« il m'est parvenu »</em> (élève : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Shu'ayb</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence. Chaîne coupée : <span class=\"nom\">al-Awzâ'î</span> ne dit pas de qui il le tient ; et, chez<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">Nasr ibn <span class=\"nom\">'Âsim</span></span> est <em>« faible »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; mais <span class=\"nom\">ad-Dâraqutnî</span> dit que <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Shu'ayb</span> le rapporte bien ainsi (n° 736).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>3056 ; <span class=\"nom\">ad-Dârimî</span> 779 ; <span class=\"nom\">ad-Dâraqutnî</span> 733, 735, 736 ; <span class=\"nom\">al-Bayhaqî</span> 1074"
+       },
+       {
+        "html": "même chemin, avec <em>« il m'est parvenu »</em> (élèves d'<span class=\"nom\">al-Awzâ'î</span> : <span class=\"nom\">Abû l-Mughîra</span>, <span class=\"nom\">al-Walîd ibn Mazyad</span>, <span class=\"nom\">Yahyâ ibn <span class=\"nom\">'Abdallah</span></span> ; et, selon <span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Yazîd ibn Samâ'a</span>)"
+       },
+       {
+        "html": "<em>« Il eut un rêve »</em> ; <span class=\"nom\">Abû l-Mughîra</span>, chez<span class=\"nom\"> Ahmad </span>: sans <em>« il se lava »</em> ; <span class=\"nom\">al-Walîd ibn Mazyad</span> : <em>« il se lava, fut saisi par le froid, et mourut »</em> ; puis, chez <span class=\"nom\">ad-Dârimî</span>, <span class=\"nom\">ad-Dâraqutnî</span> et <span class=\"nom\">al-Bayhaqî</span>, la fin de <span class=\"nom\">'Atâ'</span> : <em>« Il nous est parvenu que le Prophète ﷺ fut interrogé là-dessus, et dit : S'il avait lavé son corps, et laissé sa tête, là où était la blessure ! »</em> L'éditeur d'<span class=\"nom\">ad-Dârimî</span>, <span class=\"nom\">Husayn Asad</span> : <em>« chaîne coupée, mais le hadith est authentique »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 630"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span>, qui dit <em>« <span class=\"nom\">'Atâ'</span> nous a raconté »</em> (élève : <span class=\"nom\">Bishr ibn Bakr</span>)"
+       },
+       {
+        "html": "<em>« Il se lava, et mourut »</em>, sans <em>« on lui ordonna »</em> ; puis la fin de <span class=\"nom\">'Atâ'</span>. <span class=\"nom\">Adh-Dhahabî</span> : <em>« selon les conditions d<span class=\"nom\">'al-Bukhârî</span> et de<span class=\"nom\"> Muslim </span>»</em> ; <span class=\"nom\">Ibn al-Mulaqqin</span> : <em>« bonne, sans défaut »</em> (<span class=\"nom\">al-Badr al-munîr</span> 2/619) ; mais <span class=\"nom\">al-Hâkim</span> note que <span class=\"nom\">Hiql</span>, un des élèves les plus sûrs d'<span class=\"nom\">al-Awzâ'î</span>, ne dit pas qu'<span class=\"nom\">al-Awzâ'î</span> l'a entendu de <span class=\"nom\">'Atâ'</span>. <span class=\"nom\">Ibn 'Abd al-Barr</span> le cite aussi avec <em>« <span class=\"nom\">'Atâ'</span> nous a raconté »</em>, par <span class=\"nom\">Ibn Abî l-'Ishrîn</span> (<span class=\"nom\">Jâmi'</span> bayân al-'ilm 526)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 572"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span>, <em>« d'après <span class=\"nom\">'Atâ'</span> »</em> (élève :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-Hamîd ibn Abî l-'Ishrîn</span>)"
+       },
+       {
+        "html": "<em>« Une blessure à la tête »</em> ; <em>« il se lava, fut saisi par le froid, et mourut »</em> ; <em>« Le remède de celui qui ne sait pas, n'était-ce pas de demander ? »</em> ; puis la fin de <span class=\"nom\">'Atâ'</span>. <span class=\"nom\">Abû Hâtim</span> et <span class=\"nom\">Abû Zur'a</span> : <span class=\"nom\">Ibn Abî l-'Ishrîn</span> le rapporte aussi d'<span class=\"nom\">al-Awzâ'î</span>, d'après <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Muslim</span>, d'après <span class=\"nom\">'Atâ'</span>, <em>« et il a gâté le hadith »</em> (<span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">al-'Ilal</span> 77) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <span class=\"nom\">al-Awzâ'î</span> ne l'a donc pas entendu de <span class=\"nom\">'Atâ'</span> lui-même, mais d'<span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn<span class=\"nom\"> Muslim</span></span> (<span class=\"nom\">at-Talkhîs al-habîr</span> 200). <span class=\"nom\">Ibn Abî l-'Ishrîn</span> : <em>« véridique, il se trompait parfois »</em> (<span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 631 ; <span class=\"nom\">ad-Dâraqutnî</span> 730, 731 ; <span class=\"nom\">Abû Ya'lâ</span> 2420, 2421"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span>, qui dit <em>« <span class=\"nom\">'Atâ'</span> a dit »</em> (élève : <span class=\"nom\">Hiql ibn Ziyâd</span>)"
+       },
+       {
+        "html": "<em>« Il fut en état d'impureté majeure ; il demanda un avis, et on lui dit de se laver »</em> ; <em>« … n'était-ce pas de demander ? »</em> ; <span class=\"nom\">'Atâ'</span> : <em>« Il m'est parvenu que le Prophète ﷺ fut interrogé là-dessus ensuite, et dit : S'il avait lavé son corps, et laissé sa tête, là où était la blessure, cela lui aurait suffi. »</em> <span class=\"nom\">Hiql</span> : <em>« digne de confiance »</em> (<span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 732"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span> (élève : <span class=\"nom\">Ayyûb ibn Suwayd</span>)"
+       },
+       {
+        "html": "Comme <span class=\"nom\">Hiql</span>, mais toute la fin est rattachée à<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et au Prophète ﷺ. <span class=\"nom\">Ad-Dâraqutnî</span> : le plus juste, c'est que cette fin vient de <span class=\"nom\">'Atâ'</span>, sans compagnon (n° 729). <span class=\"nom\">Ayyûb</span> : <em>« véridique, il se trompe »</em> (<span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 867 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 11472"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis <em>« un homme »</em>, puis <span class=\"nom\">al-Awzâ'î</span> (élève :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span>)"
+       },
+       {
+        "html": "<em>« Un homme avait des blessures… on lui ordonna [de se laver] »</em> ; <em>« Vous l'avez tué ! Qu'Allah vous tue ! Le remède… n'était-ce pas de demander ? »</em> ; <span class=\"nom\">'Atâ'</span> : <em>« Il m'est parvenu que le Prophète ﷺ dit : Lave-toi, et laisse la place des blessures. »</em> Chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, par le même<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> (<em>« je l'ai entendu d'<span class=\"nom\">al-Awzâ'î</span>, ou on me l'a rapporté »</em>) : <em>« la variole »</em> ; <em>« il fut saisi par le froid »</em> ; et : <em>« Pourquoi ne lui ont-ils pas fait faire le tayammum ? »</em> <span class=\"nom\">Ibn 'Abd al-Barr</span> :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> est plus sûr qu'<span class=\"nom\">Ibn Abî l-'Ishrîn</span> (<span class=\"nom\">Jâmi'</span> bayân al-'ilm 526)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Khuzayma</span> 273 ; <span class=\"nom\">Ibn Hibbân</span> 1314 ; <span class=\"nom\">al-Hâkim</span> 585 ; <span class=\"nom\">al-Bayhaqî</span> 1073"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis son neveu <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span> ibn <span class=\"nom\">Abî Rabâh</span></span> (élève : <span class=\"nom\">Hafs ibn Ghiyâth</span>)"
+       },
+       {
+        "html": "<em>« Un homme fut en état d'impureté majeure, en hiver ; il demanda, et on lui ordonna de se laver ; il se lava, et mourut. »</em> <em>« Qu'ont-ils ? Ils l'ont tué ! Qu'Allah les tue ! »</em> (trois fois) ; <em>« Allah a fait de la terre — ou : du tayammum — un moyen de se purifier. »</em> Ici, pas de blessure, et pas de <em>« remède »</em>. Un rapporteur doutait d'abord qu'il venait d<span class=\"nom\">'Ibn 'Abbâs</span>, puis il l'affirma (<span class=\"nom\">Ibn Khuzayma</span> 273). <span class=\"nom\">Al-Hâkim</span> : <em>« authentique »</em> ; <span class=\"nom\">al-Walîd</span> : <em>« digne de confiance »</em> pour <span class=\"nom\">Ibn Ma'în</span> (<span class=\"nom\">al-Jarh</span> wa-t-ta'dîl 9/9), <em>« faible »</em> pour <span class=\"nom\">ad-Dâraqutnî</span> (n° 3064). <span class=\"nom\">Al-Bayhaqî</span> : <em>« chaîne reliée ; la suite de l'histoire est dans le récit qu'<span class=\"nom\">al-Awzâ'î</span> rapporte de <span class=\"nom\">'Atâ'</span> »</em> par une chaîne coupée (n° 1073)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 866"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par un homme non nommé, puis <span class=\"nom\">'Abdallah ibn <span class=\"nom\">'Abd ar-Rahmân</span> al-Ansârî</span> (élève : <span class=\"nom\">Ibn Sam'ân</span>)"
+       },
+       {
+        "html": "<em>« Un homme avait des blessures ; il eut un rêve, demanda un avis, et on lui ordonna de se laver ; il se lava, et mourut. »</em> <em>« Qu'avez-vous ? Vous l'avez tué ! Qu'Allah vous tue ! »</em> Chaîne très faible : <span class=\"nom\">Ibn Sam'ân</span> est <em>« abandonné »</em>, et<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> et d'autres l'accusent de mentir (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>336 ; <span class=\"nom\">ad-Dâraqutnî</span> 729 ; <span class=\"nom\">al-Bayhaqî</span> 1075, 1077"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> (élève : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Salama</span>)"
+       },
+       {
+        "html": "<em>« Nous partîmes en voyage ; une pierre frappa un homme parmi nous, et le blessa à la tête ; puis il eut un rêve. Il demanda à ses compagnons : Me trouvez-vous une permission de faire le tayammum ? Ils dirent : Nous ne te trouvons pas de permission, alors que l'eau est à ta portée. Il se lava, et mourut. Quand nous arrivâmes chez le Prophète ﷺ, on le lui raconta. Il dit : Ils l'ont tué ! Qu'Allah les tue ! Pourquoi n'ont-ils pas demandé, puisqu'ils ne savaient pas ? Le remède de celui qui ne sait pas, c'est de demander. Il lui suffisait de faire le tayammum, et de presser (ou : d'attacher) un morceau de tissu sur sa blessure, puis de passer la main dessus, et de laver le reste de son corps. »</em> <span class=\"nom\">Ibn Abî<span class=\"nom\"> Dâwûd</span></span> : <em>« une sunna que seuls les gens de La Mecque ont, et que les gens de la Jazîra ont transmise »</em> ; <span class=\"nom\">ad-Dâraqutnî</span> : seul <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> le rapporte ainsi, et il <em>« n'est pas fort »</em> (n° 729) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« faible »</em> (<span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 873"
+       },
+       {
+        "html": "sans compagnon : <span class=\"nom\">an-Nu'mân ibn Râshid</span>, d'après <em>« <span class=\"nom\">Zayd ibn Anîs</span> »</em> (nom tel qu'il est écrit ; on n'a pas trouvé qui il est), puis <span class=\"nom\">Jarîr ibn Hâzim</span> et <span class=\"nom\">Ibn al-Mubârak</span>"
+       },
+       {
+        "html": "<em>« Un homme avait la variole ; il fut en état d'impureté majeure, et on lui ordonna [de se laver] ; il se lava, sa chair se défit, et il mourut. »</em> <em>« Ils l'ont tué ! Qu'Allah les tue ! Le remède… n'était-ce pas de demander ? S'il avait fait le tayammum avec la terre ! »</em>"
+       }
+      ],
+      [
+       {
+        "html": "cité par <span class=\"nom\">Ibn al-Qattân</span> (<span class=\"nom\">al-Badr al-munîr</span> 2/620) ; <span class=\"nom\">ad-Dâraqutnî</span>, selon<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> (<span class=\"nom\">at-Talkhîs al-habîr</span> 200)"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span>, par <span class=\"nom\">'Atiyya</span>, puis <span class=\"nom\">'Amr ibn Anas</span> (élève : <span class=\"nom\">'Amr ibn Shamir</span>) ; non compté"
+       },
+       {
+        "html": "<em>« Un malade fut en état d'impureté majeure, par un jour froid, au temps du Messager d'Allah ﷺ… »</em> ; <em>« Qu'ont-ils ? Ils l'ont tué ! Qu'Allah les tue ! Le tayammum aurait suffi pour cela. »</em> <span class=\"nom\">Ibn al-Qattân</span> : une chaîne <em>« au plus bas de la faiblesse »</em>, <span class=\"nom\">'Amr ibn Shamir</span> est <em>« un des hommes perdus »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« très faible »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Deux compagnons, mais un seul passage : <span class=\"nom\">'Atâ'</span>.</strong><span class=\"nom\"> Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>, puis deux chemins : <span class=\"nom\">al-Awzâ'î</span>, qui ne l'a pas entendu de <span class=\"nom\">'Atâ'</span> lui-même, et au moins dix de ses élèves (<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Shu'ayb</span>, <span class=\"nom\">Abû l-Mughîra</span>, <span class=\"nom\">al-Walîd ibn Mazyad</span>, <span class=\"nom\">Yahyâ ibn <span class=\"nom\">'Abdallah</span></span>, <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Yazîd ibn Samâ'a</span>, <span class=\"nom\">Ibn Abî l-'Ishrîn</span>, <span class=\"nom\">Bishr ibn Bakr</span>, <span class=\"nom\">Hiql ibn Ziyâd</span>, <span class=\"nom\">Ayyûb ibn Suwayd</span>,<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> ; et <span class=\"nom\"><span class=\"nom\">al-Walîd</span></span><span class=\"nom\"> ibn Muslim</span>, selon <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>) ; et <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span>, le neveu de <span class=\"nom\">'Atâ'</span>. <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> seul. C'est donc un hadith <strong>gharîb</strong>, <em>« rare »</em> : à une étape, tout passe par un seul homme, <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>. Le reste est très faible (un homme non nommé, d'après<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> ; <span class=\"nom\">Abû Sa'îd</span>), ou sans compagnon (<span class=\"nom\">'Abd ar-Razzâq</span> 873)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Quelques-uns : 3 compagnons connaissaient cette idée</strong> : quand l'eau peut tuer ou faire du mal, on fait le tayammum.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith, et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disait lui-même (<span class=\"nom\">ad-Dâraqutnî</span> 678, 679 ; <span class=\"nom\">al-Bayhaqî</span> 1067) ; <span class=\"nom\">'Amr ibn al-'Âs</span> le fit par une nuit froide, et le Prophète ﷺ rit, sans rien dire (<span class=\"nom\">Abû Dâwûd </span>334). Pour une blessure, <span class=\"nom\">Ibn 'Umar</span> lavait autour, ou passait la main sur le bandage (<span class=\"nom\">al-Bayhaqî</span> 1078-1081). Mais <span class=\"nom\">Ibn Mas'ûd</span> craignait qu'on fasse le tayammum <em>« quand l'eau semblerait froide »</em> (<span class=\"nom\">al-Bukhârî</span> 346)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ad-Dâraqutnî</span> : seul <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> le rapporte de <span class=\"nom\">'Atâ'</span>, d'après <span class=\"nom\">Jâbir</span>, et il <em>« n'est pas fort »</em> ; <span class=\"nom\">al-Awzâ'î</span>, lui, le rapporte de <span class=\"nom\">'Atâ'</span>, d'après<span class=\"nom\"> Ibn 'Abbâs</span>, et dit la fin (<em>« s'il avait lavé son corps… »</em>) de la part de <span class=\"nom\">'Atâ'</span>, sans compagnon : <em>« c'est le plus juste »</em> (n° 729). <span class=\"nom\">Abû Hâtim</span> et <span class=\"nom\">Abû Zur'a</span> : <span class=\"nom\">al-Awzâ'î</span> le tenait d'<span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Muslim</span>, d'après <span class=\"nom\">'Atâ'</span> (<span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">al-'Ilal</span> 77 ; <span class=\"nom\">at-Talkhîs al-habîr</span> 200). <span class=\"nom\">Al-Bayhaqî</span> : sur le fait de passer la main sur un bandage, rien n'est sûr, du Prophète ﷺ ; le plus juste, c'est ce hadith de <span class=\"nom\">'Atâ'</span>, <em>« et il n'est pas fort »</em> (n° 1082).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : le tayammum n'est pas dans le récit de <span class=\"nom\">'Atâ'</span> d'après<span class=\"nom\"> Ibn 'Abbâs</span>, sauf chez son neveu <span class=\"nom\">al-Walîd</span> ; et le tissu sur la blessure n'est que chez <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> (<span class=\"nom\">at-Talkhîs al-habîr</span> 200)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Discuté. Le chemin de <span class=\"nom\">Jâbir</span> passe par <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span>, <em>« faible »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; <span class=\"nom\">Ibn as-Sakan</span> l'a pourtant jugé authentique (cité par<span class=\"nom\"> Ibn Hajar</span>), et <span class=\"nom\">Ibn al-Mulaqqin</span> dit que tous ses hommes sont dignes de confiance (<span class=\"nom\">al-Badr al-munîr</span> 2/615). Le chemin d'<span class=\"nom\">al-Awzâ'î</span> a un maillon qui manque ; mais <span class=\"nom\">al-Hâkim</span> le donne avec <em>« <span class=\"nom\">'Atâ'</span> nous a raconté »</em> (n° 630 ; <span class=\"nom\">adh-Dhahabî</span> : <em>« selon les conditions d<span class=\"nom\">'al-Bukhârî</span> et de<span class=\"nom\"> Muslim </span>»</em>), et <span class=\"nom\">Ibn al-Mulaqqin</span> le trouve <em>« bon, sans défaut »</em> (2/619). Le chemin d'<span class=\"nom\">al-Walîd</span> : authentique pour <span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">Ibn Hibbân</span> et <span class=\"nom\">al-Hâkim</span>. De nos jours : <em>« bon »</em> (hasan) pour <span class=\"nom\">al-Albânî</span> ; <em>« faible »</em> pour <span class=\"nom\">Shu'ayb al-Arna'ût</span>, sur le chemin de <span class=\"nom\">Jâbir</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est la part commune aux deux compagnons : la blessure, le rêve, l'ordre de se laver, la mort, et la parole <em>« Ils l'ont tué ! Qu'Allah les tue ! »</em> ; <em>« le remède… de demander »</em> est aussi chez <span class=\"nom\">Jâbir</span>. Les détails de <span class=\"nom\">Jâbir</span> (la question sur le tayammum, le tissu sur la blessure, laver le reste du corps) ne sont que dans sa seule chaîne, par un homme faible : ils vont dans le récit et dans les versions. Parmi les récits d<span class=\"nom\">'Ibn 'Abbâs</span>, celui d'<span class=\"nom\">Abû Dâwûd </span>est le plus court, sans la fin de <span class=\"nom\">'Atâ'</span>. Le hadith n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans<span class=\"nom\"> Muslim </span>: le texte de référence est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">ad-Dâraqutnî</span> 678, 679 · <span class=\"nom\">al-Bayhaqî</span> 1066, 1067 · <span class=\"nom\">Ibn Khuzayma</span> 272",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sur le verset <em>« Et si vous êtes malades, ou en voyage… »</em> : <em>« Quand un homme a des blessures, reçues sur le chemin d'Allah, ou des plaies, ou la variole, et qu'il est en état d'impureté majeure et craint de mourir s'il se lave, qu'il fasse le tayammum »</em> ; et : <em>« On a permis au malade le tayammum avec la terre. »</em> Tout passe par <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>, dont la mémoire s'est embrouillée (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; <span class=\"nom\">Ibn Khuzayma</span> : lui seul en fait une parole du Prophète ﷺ (n° 272)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">al-Bayhaqî</span> 1078-1081",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« S'il n'y a pas de bandage sur la blessure, il lave autour, et ne la lave pas »</em> ; <em>« Celui qui a une blessure bandée fait ses ablutions, passe la main sur les bandages, et lave autour »</em> ; son gros orteil blessé, il l'enveloppa dans une vésicule [de bête], et faisait ses ablutions par-dessus ; et il fit ses ablutions la main bandée : il passa la main sur les bandages, et lava le reste. <span class=\"nom\">Al-Bayhaqî</span> : <em>« c'est authentique, d'<span class=\"nom\">Ibn 'Umar</span> »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn Mas'ûd</span></strong><br><br><span class=\"nom\">Muslim </span>368 (1re version) ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 346",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il refusait le tayammum à celui qui est en état d'impureté majeure, même sans eau pendant un mois : <em>« Si on leur permettait cela, bientôt, quand l'eau leur semblerait froide, ils feraient le tayammum »</em> (voir la fiche 15.6)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Par une nuit froide</strong><br><br><span class=\"nom\">Abû Dâwûd </span>334 · <span class=\"nom\">'Amr ibn al-'Âs</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Par une nuit froide, pendant l'expédition de Dhât <span class=\"nom\">as-Salâsil</span>, un rêve me mit en état d'impureté majeure ; j'eus peur de mourir si je me lavais : je fis le tayammum, et je dirigeai la prière du matin pour mes compagnons. »</em> Le Prophète ﷺ dit : <em>« Ô <span class=\"nom\">'Amr</span>, tu as dirigé la prière pour tes compagnons en état d'impureté majeure ? »</em> Il lui dit ce qui l'en avait empêché, et le verset : <em>« Et ne vous tuez pas vous-mêmes : Allah est très miséricordieux envers vous. »</em> Le Prophète ﷺ rit, et ne dit rien. <span class=\"nom\">Al-Bukhârî</span> en fait le titre d'un chapitre : <em>« Si celui qui est en état d'impureté majeure craint pour lui la maladie ou la mort, ou craint la soif, il fait le tayammum »</em> (avant le n° 345)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Il te suffisait de faire ainsi »</em></strong><br><br><span class=\"nom\">Muslim </span>368 · <span class=\"nom\">'Ammâr</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sans eau, <span class=\"nom\">'Ammâr</span> se roula dans la terre ; le Prophète ﷺ lui montra qu'il suffisait de frapper la terre de ses mains, et de s'essuyer le visage et les mains (voir la fiche 15.6)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>La variole</strong><br><br><span class=\"nom\">'Abd ar-Razzâq</span> 864 · <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Jurayj</span> demanda à <span class=\"nom\">'Atâ'</span> si celui qui a la variole a une permission ; <span class=\"nom\">'Atâ'</span> : le verset ne vaut que <em>« s'ils ne trouvent pas d'eau ; s'ils en trouvent, qu'ils se purifient »</em> ; <em>« si celui qui a la variole a un rêve, il doit se laver ; par Allah, j'ai eu un rêve, une fois, alors que j'avais la variole, et je me suis lavé »</em>. C'est pourtant par lui que passe ce hadith."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le blessé ou le malade en état d'impureté majeure, qui a de l'eau mais craint qu'elle lui fasse du mal, fait-il le tayammum ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>: celui qui craint de mourir en se lavant fait le tayammum ; <span class=\"nom\">'Amr ibn al-'Âs</span> le fit, par une nuit froide, et le Prophète ﷺ rit, sans rien dire. Pour une blessure, <span class=\"nom\">Ibn 'Umar</span> lavait autour, ou passait la main sur le bandage. Mais <span class=\"nom\">Ibn Mas'ûd</span> craignait qu'on fasse le tayammum <em>« quand l'eau semblerait froide »</em>.<br><br>Sources : <span class=\"nom\">ad-Dâraqutnî</span> 678, 679 · <span class=\"nom\">al-Bayhaqî</span> 1067, 1078-1081 ·<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 334 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 346"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâhid</span> : une permission pour le malade qui a la variole, et ce qui y ressemble ; <span class=\"nom\">Sa'îd ibn Jubayr</span> aussi ; <span class=\"nom\">Tâwûs</span> : pour le très malade ; et, pour une égratignure bandée, il passe la main sur le tissu s'il a peur, sinon il le lave. <span class=\"nom\">'Ubayd ibn 'Umayr</span> : il lave autour de la blessure. Mais <span class=\"nom\">'Atâ'</span>, par qui passe ce hadith, disait : s'il y a de l'eau, on se lave, même avec la variole ; <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> aussi (<span class=\"nom\">Ibn Qudâma</span>) ; <span class=\"nom\">Ibn Raslân</span> : pour eux deux, <em>« même s'il doit en mourir »</em>.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 862-865, 868 · <span class=\"nom\">al-Bayhaqî</span> 1083, 1084 · <span class=\"nom\">al-Mughnî</span> 1/189 · <span class=\"nom\">'Awn al-Ma'bûd</span> 1/365"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Déjà<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> titre un chapitre : <em>« Si celui qui est en état d'impureté majeure craint pour lui la maladie ou la mort, ou craint la soif, il fait le tayammum »</em> ; et <span class=\"nom\">Ibn Khuzayma</span> : <em>« … même s'il y a de l'eau »</em>. <span class=\"nom\">Ibn Qudâma</span> : la plupart des savants le permettent à celui qui craint pour lui, dont <span class=\"nom\">Mâlik</span> et <span class=\"nom\">ash-Shâfi'î</span> ; chez<span class=\"nom\"> Ahmad</span>, une parole le limite à la peur de mourir (comme un des deux avis d'<span class=\"nom\">ash-Shâfi'î</span>), mais l'avis connu de l'école, comme celui d'<span class=\"nom\">Abû Hanîfa</span>, le permet aussi s'il craint que la maladie augmente ou dure. Celui qui peut laver une partie de son corps : pour <span class=\"nom\">ash-Shâfi'î</span> et<span class=\"nom\"> Ahmad</span>, il la lave, et fait le tayammum pour le reste ; pour <span class=\"nom\">Abû Hanîfa</span> et <span class=\"nom\">Mâlik</span>, il lave si la plus grande partie est saine, sinon il fait le tayammum seul. <span class=\"nom\">Ibn Hazm</span> : on ne passe pas la main sur un bandage ; <span class=\"nom\">Abû Hanîfa</span>, <span class=\"nom\">Mâlik</span> et <span class=\"nom\">ash-Shâfi'î</span> le permettaient.<br><br>Sources :<span class=\"nom\"> al-Bukhârî</span>, avant le n° 345 · <span class=\"nom\">Ibn Khuzayma</span>, avant le n° 272 · <span class=\"nom\">al-Mughnî</span> 1/189-190 · <span class=\"nom\">al-Muhallâ</span> 1/316-318"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : les savants ne sont pas d'accord sur la peur de la maladie, alors qu'ils le sont sur la peur de la soif (<span class=\"nom\">Fath al-Bârî</span> 1/454). Et les écoles se divisent encore sur la façon : laver ce qui est sain et faire le tayammum, ou l'un des deux seulement. <span class=\"nom\">Al-Bayhaqî</span> : la parole de <span class=\"nom\">'Atâ'</span> demande de laver ce qui est sain, et le récit d'<span class=\"nom\">al-Walîd</span>, le tayammum ; pour ceux qui demandent les deux, ils ne se contredisent pas, sauf que la parole de <span class=\"nom\">'Atâ'</span> est sans compagnon ; et le récit de <span class=\"nom\">Jâbir</span> réunit les deux, mais par une autre chaîne.<br><br>Sources : <span class=\"nom\">Fath al-Bârî</span> 1/454 · <span class=\"nom\">al-Mughnî</span> 1/190 · <span class=\"nom\">al-Bayhaqî</span> 1074, 1075"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong><span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le permettait, et <span class=\"nom\">'Amr ibn al-'Âs</span> le fit, quand l'eau pouvait tuer ; <span class=\"nom\">Ibn Mas'ûd</span> craignait cette facilité ; et <span class=\"nom\">'Atâ'</span>, par qui passe le hadith, disait de se laver. Ensuite, la plupart des savants l'ont permis (<span class=\"nom\">Ibn Qudâma</span>), mais ils discutent encore de la façon.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Pourquoi des mots si durs : <em>« Qu'Allah les tue ! »</em> ?</strong> <span class=\"nom\">Al-Khattâbî</span> : il leur reproche d'avoir répondu sans savoir, et il les menace en disant ces mots contre eux : dans la faute, ce sont eux qui l'ont tué (cité dans <span class=\"nom\">'Awn al-Ma'bûd</span> 1/367). <span class=\"nom\">Al-Qârî</span> : ils ont causé sa mort, en l'obligeant à utiliser l'eau malgré sa blessure ; <em>« Qu'Allah les tue ! »</em> est un reproche et une menace ; on en a tiré que celui qui donne un avis, même faux, ne doit ni sa vie ni une compensation ; et ils n'ont pas réfléchi au verset <em>« Allah ne veut pas vous mettre dans la gêne »</em> (<span class=\"nom\">Mirqât al-mafâtîh</span>, n° 531). Ce verset est celui-là même qui donne le tayammum à celui qui est malade, ou qui n'a pas d'eau (5:6).<br><br><strong>Demander : quand est-ce bien, quand est-ce mal ?</strong> Les autres fiches de ce thème montrent le Prophète ﷺ fâché par des questions ; ici, il reproche à des gens de ne pas avoir demandé. <span class=\"nom\">Ibn 'Abd al-Barr</span> range ce hadith dans un chapitre <em>« Louer la question, et l'insistance pour apprendre »</em>, avec la parole de <span class=\"nom\">'Âisha</span> sur les femmes des Ansâr, que la pudeur n'empêchait pas de demander (<span class=\"nom\">Jâmi'</span> bayân al-'ilm, n° 519-526). Et il fait la différence : le Prophète ﷺ détestait les questions nombreuses ; mais aujourd'hui, une question ne risque plus de faire descendre un interdit ou une permission ; celui qui demande pour comprendre, pour ne plus être ignorant, sur ce qu'il doit savoir de sa religion, peut demander, car <em>« le remède de celui qui ne sait pas, c'est de demander »</em> ; celui qui demande pour mettre dans l'embarras, sans vouloir apprendre, ne doit demander ni peu ni beaucoup (<span class=\"nom\">at-Tamhîd</span> 21/292). Le Coran dit deux fois : <em>« Demandez donc aux gens du Rappel, si vous ne savez pas »</em> (16:43 ; 21:7) ; là, le verset parle des messagers d'avant : <em>« Nous n'avons envoyé avant toi que des hommes, à qui Nous révélions »</em>.<br><br><strong>Le tayammum, ou laver le corps en laissant la blessure ?</strong> Les récits ne disent pas la même chose : chez <span class=\"nom\">Jâbir</span>, faire le tayammum, mettre un tissu sur la blessure, et laver le reste ; chez <span class=\"nom\">al-Walîd</span>, le tayammum ; chez <span class=\"nom\">'Atâ'</span>, sans compagnon, laver le corps en laissant la blessure. <span class=\"nom\">Al-Bayhaqî</span> les accorde, pour ceux qui demandent les deux (n° 1074, 1075). Mais <span class=\"nom\">al-'Azîmâbâdî</span> : réunir le tayammum et le lavage, seul <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> le rapporte, et il contredit tous les autres élèves de <span class=\"nom\">'Atâ'</span> : on ne bâtit pas de règle sur ce récit (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/367). <span class=\"nom\">Al-Qârî</span> : le hadith est faible, et réunir les deux va contre le raisonnement par comparaison (<span class=\"nom\">Mirqât al-mafâtîh</span>, n° 531). <span class=\"nom\">Ash-Shîrâzî</span> : <span class=\"nom\">ash-Shâfi'î</span>, dans son ancien avis, ne demandait pas le tayammum en plus du passage de la main sur le bandage ; dans <span class=\"nom\">al-<span class=\"nom\">Umm</span></span>, il le demande, à cause du hadith de <span class=\"nom\">Jâbir</span> (<span class=\"nom\">al-Majmû'</span> 2/323).<br><br><strong><span class=\"nom\">'Atâ'</span> pensait autrement.</strong> Tous les récits passent par <span class=\"nom\">'Atâ'</span> ; or lui-même disait : s'il y a de l'eau, celui qui a la variole se lave ; et il l'a fait (<span class=\"nom\">'Abd ar-Razzâq</span> 864). <span class=\"nom\">Ibn Qudâma</span> : <span class=\"nom\">'Atâ'</span> ne permettait le tayammum que sans eau, à cause du sens apparent du verset (<span class=\"nom\">al-Mughnî</span> 1/189). Les livres lus ici ne disent pas pourquoi il pensait autrement que le hadith qu'il rapporte.<br><br><strong>Passer la main sur un bandage.</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : le tissu sur la blessure n'est que dans le récit d'<span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span> (<span class=\"nom\">at-Talkhîs al-habîr</span> 200). Le hadith de <span class=\"nom\">'Alî</span> (<em>« Passe la main sur les attelles »</em>) vient d'un menteur, <span class=\"nom\">'Amr ibn Khâlid</span> (<span class=\"nom\">al-Bayhaqî</span> 1082 ; <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Majmû'</span> 2/324) ; <span class=\"nom\">ash-Shâfi'î</span> : <em>« Si je savais que sa chaîne est sûre, je le suivrais »</em> (<span class=\"nom\">al-Bayhaqî</span> 1081). <span class=\"nom\">Al-Bayhaqî</span> : rien n'est sûr, du Prophète ﷺ, sur ce point ; mais c'est authentique d'<span class=\"nom\">Ibn 'Umar</span>, et c'est l'avis de savants de la génération suivante : <span class=\"nom\">'Ubayd ibn 'Umayr</span>, <span class=\"nom\">'Atâ'</span>, <span class=\"nom\">Tâwûs</span>, <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>, <span class=\"nom\">Abû Mijlaz</span>, <span class=\"nom\">an-Nakha'î</span>, <span class=\"nom\">Qatâda</span> (<span class=\"nom\">Ma'rifat as-sunan</span>, n° 1660-1665). <span class=\"nom\">Ibn Hazm</span> : ce qu'on ne peut pas laver tombe, sans rien à la place, car <em>« Allah n'impose à personne que selon ses moyens »</em> (<span class=\"nom\">al-Muhallâ</span> 1/316).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un blessé avait besoin de se laver ; ceux qui l'entouraient ne savaient pas, mais ils lui dirent quand même de se laver, et il en mourut ; le Prophète ﷺ leur reprocha d'avoir répondu sans savoir. Quand on ne sait pas, on demande : le remède de celui qui ne sait pas, c'est de demander. C'est l'autre face de ce thème : le Prophète ﷺ n'aimait pas qu'on multiplie les questions, mais ici il reproche à des gens de ne pas avoir demandé ; <span class=\"nom\">Ibn 'Abd al-Barr</span> fait la différence entre la question pour apprendre et celle qui veut mettre dans l'embarras. Et la façon exacte de faire (le tayammum, le tissu sur la blessure) ne vient que par des chaînes discutées.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Pas sur le reproche : partout, l'homme meurt d'avoir dû se laver, et le Prophète ﷺ dit « Ils l'ont tué ! Qu'Allah les tue ! » ; « le remède… de demander » est chez <span class=\"nom\">Jâbir</span> et dans le chemin d'<span class=\"nom\">al-Awzâ'î</span>. Mais elles diffèrent sur ce qu'il aurait fallu faire : chez <span class=\"nom\">Jâbir</span>, faire le tayammum, mettre un tissu sur la blessure et laver le reste ; chez <span class=\"nom\">al-Walîd</span>, le tayammum seulement ; chez <span class=\"nom\">'Atâ'</span>, sans compagnon, laver le corps en laissant la blessure. C'est sur ce point que les écoles se divisent.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.7\"><em>« Le remède de celui qui ne sait pas, c'est de demander »</em> : le blessé à qui l'on ordonna de se laver</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ⚠️ chaîne discutée · ⚠️ idée connue de quelques-uns : <strong>chaîne discutée, idée sûre d'après mes critères</strong> (<a href=\"authenticite:15.7\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.7\"><span class=\"nom\">Abû Dâwûd </span>337</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Discuté : <span class=\"nom\">Jâbir</span>, par un homme faible ;<span class=\"nom\"> Ibn 'Abbâs</span>, par un chemin coupé, mais <em>« <span class=\"nom\">'Atâ'</span> nous a raconté »</em> chez <span class=\"nom\">al-Hâkim</span> ; le chemin d'<span class=\"nom\">al-Walîd</span> : authentique pour <span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">Ibn Hibbân</span> et <span class=\"nom\">al-Hâkim</span> ; <em>« bon »</em> (hasan) pour <span class=\"nom\">al-Albânî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Ibn 'Abbâs </span>(par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">al-Awzâ'î</span> et <span class=\"nom\">al-Walîd ibn <span class=\"nom\">'Ubaydallâh</span></span>) et <span class=\"nom\">Jâbir</span> (par <span class=\"nom\">'Atâ'</span>, puis <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn Khurayq</span>) : tout passe par <span class=\"nom\">'Atâ'</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Quelques-uns : 3 compagnons connaissaient cette idée</strong> : quand l'eau peut tuer ou faire du mal, on fait le tayammum.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith, et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disait lui-même (<span class=\"nom\">ad-Dâraqutnî</span> 678, 679 ; <span class=\"nom\">al-Bayhaqî</span> 1067) ; <span class=\"nom\">'Amr ibn al-'Âs</span> le fit par une nuit froide, et le Prophète ﷺ rit, sans rien dire (<span class=\"nom\">Abû Dâwûd </span>334). Pour une blessure, <span class=\"nom\">Ibn 'Umar</span> lavait autour, ou passait la main sur le bandage (<span class=\"nom\">al-Bayhaqî</span> 1078-1081). Mais <span class=\"nom\">Ibn Mas'ûd</span> craignait qu'on fasse le tayammum <em>« quand l'eau semblerait froide »</em> (<span class=\"nom\">al-Bukhârî</span> 346)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> : il entendit <span class=\"nom\">'Abdallah ibn<span class=\"nom\"> 'Abbâs</span></span> dire : un homme fut blessé, au temps du Messager d'Allah ﷺ ; puis il eut un rêve [qui le mit en état d'impureté majeure]. On lui ordonna de se laver ; il se lava, et il mourut. Cela parvint au Messager d'Allah ﷺ, qui dit : <em>« Ils l'ont tué ! Qu'Allah les tue ! Le remède de celui qui ne sait pas, n'était-ce pas de demander ? »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que la règle du lavage s'applique à tous, sans question. Ici, des gens ordonnent à un blessé de se laver, sans savoir ; il en meurt, et le Prophète ﷺ dit que le remède de celui qui ne sait pas, c'est de demander. Il faut poser les questions dont on a vraiment besoin."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Pourquoi des mots si durs ? Demander : quand est-ce bien, quand est-ce mal ? Le tayammum, ou laver le corps en laissant la blessure ? <span class=\"nom\">'Atâ'</span> pensait autrement. Passer la main sur un bandage."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> le blessé ou le malade en état d'impureté majeure, qui a de l'eau mais craint qu'elle lui fasse du mal, fait-il le tayammum ?<br><br><strong>Compagnons :</strong><span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">'Amr ibn al-'Âs</span> : oui ; <span class=\"nom\">Ibn 'Umar</span> lavait autour de la blessure ; <span class=\"nom\">Ibn Mas'ûd</span> craignait cette facilité.<br><br><strong>2e génération :</strong> <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">Tâwûs</span> : oui ; <span class=\"nom\">'Atâ'</span> et <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> : il se lave.<br><br><strong>Écoles :</strong> la plupart : oui, s'il craint pour lui ; on discute de la façon (<span class=\"nom\">Ibn Qudâma</span>).<br><br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Ensuite, la plupart des savants l'ont permis, mais ils discutent encore de la façon."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Un blessé avait besoin de se laver ; ceux qui l'entouraient ne savaient pas, mais ils lui dirent quand même de se laver, et il en mourut ; le Prophète ﷺ leur reprocha d'avoir répondu sans savoir. Quand on ne sait pas, on demande : le remède de celui qui ne sait pas, c'est de demander. C'est l'autre face de ce thème : le Prophète ﷺ n'aimait pas qu'on multiplie les questions, mais ici il reproche à des gens de ne pas avoir demandé ; <span class=\"nom\">Ibn 'Abd al-Barr</span> fait la différence entre la question pour apprendre et celle qui veut mettre dans l'embarras. Et la façon exacte de faire (le tayammum, le tissu sur la blessure) ne vient que par des chaînes discutées.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Pas sur le reproche : partout, l'homme meurt d'avoir dû se laver, et le Prophète ﷺ dit « Ils l'ont tué ! Qu'Allah les tue ! » ; « le remède… de demander » est chez <span class=\"nom\">Jâbir</span> et dans le chemin d'<span class=\"nom\">al-Awzâ'î</span>. Mais elles diffèrent sur ce qu'il aurait fallu faire : chez <span class=\"nom\">Jâbir</span>, faire le tayammum, mettre un tissu sur la blessure et laver le reste ; chez <span class=\"nom\">al-Walîd</span>, le tayammum seulement ; chez <span class=\"nom\">'Atâ'</span>, sans compagnon, laver le corps en laissant la blessure. C'est sur ce point que les écoles se divisent.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "6bb6d3e1-81f7"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "'Atâ'",
+     "mort": "114"
+    },
+    {
+     "nom": "al-Awzâ'î",
+     "mort": "157"
+    },
+    {
+     "nom": "Muhammad ibn Shu'ayb",
+     "mort": "200"
+    },
+    {
+     "nom": "Abû l-Mughîra",
+     "mort": "212"
+    },
+    {
+     "nom": "Bishr ibn Bakr",
+     "mort": "205 (ou 200)"
+    },
+    {
+     "nom": "Ibn Abî l-'Ishrîn",
+     "mort": "?"
+    },
+    {
+     "nom": "Hiql",
+     "mort": "179 ou après"
+    },
+    {
+     "nom": "Ayyûb ibn Suwayd",
+     "mort": "193 ou 202"
+    },
+    {
+     "nom": "al-Walîd ibn 'Ubaydallâh",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn Sam'ân",
+     "mort": "?"
+    },
+    {
+     "nom": "Jâbir",
+     "mort": "après 70"
+    },
+    {
+     "nom": "az-Zubayr ibn Khurayq",
+     "mort": "?"
+    },
+    {
+     "nom": "Zayd ibn Anîs",
+     "mort": "?"
+    },
+    {
+     "nom": "an-Nu'mân ibn Râshid",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Sa'îd",
+     "mort": "63 à 65, ou 74"
+    },
+    {
+     "nom": "'Atiyya",
+     "mort": "111"
+    },
+    {
+     "nom": "'Amr ibn Shamir",
+     "mort": "?"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Ya'lâ",
+     "mort": "307"
+    },
+    {
+     "nom": "'Abd ar-Razzâq",
+     "mort": "211"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "Ibn Khuzayma",
+     "mort": "311"
+    },
+    {
+     "nom": "Ibn Hibbân",
+     "mort": "354"
+    },
+    {
+     "nom": "adh-Dhahabî",
+     "mort": "748"
+    },
+    {
+     "nom": "Ibn al-Qattân",
+     "mort": "628"
+    },
+    {
+     "nom": "Ibn Hajar",
+     "mort": "852"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

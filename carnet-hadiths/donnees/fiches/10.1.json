@@ -1,0 +1,945 @@
+{
+ "num": "10.1",
+ "theme": 10,
+ "titre": "« Va la voir » : regarder avant de se marier",
+ "titre_html": "<em>« Va la voir »</em> : regarder avant de se marier",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran (⚠️ à bien comprendre avec <em>« baissez vos regards »</em>) · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui · ⚠️ à bien comprendre<br>Le Coran permet de s'approcher du mariage, et demande en même temps de baisser le regard : le hadith fait du regard avant le mariage une permission à part.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:235</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il ne vous est pas reproché de faire allusion à une demande en mariage… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 3)<br><strong>Le contexte :</strong> juste avant, le temps d'attente de la veuve (2:234).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran permet de préparer un mariage ; regarder celle qu'on veut épouser, pour que l'entente dure, va dans ce sens."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 24:30</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Dis aux croyants de baisser leurs regards et de garder leur chasteté… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> c'est la règle donnée aux hommes, puis aux femmes (24:30-31).<br><strong>Ce qu'il dit pour ce hadith :</strong> la règle générale est de baisser le regard ; le hadith permet un regard précis, pour un mariage."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3235), du compagnon jusqu'à l'auteur, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (m. 303 H). La version officielle est celle d'<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim</span> 1424). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Shu'ba</span></span></strong><br>m. 50 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, devenu musulman avant al-Hudaybiya ; gouverneur de Basra, puis de Kûfa (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Bakr ibn <span class=\"nom\">'Abdallah</span> al-Muzanî</span></strong><br>m. 106 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand savant de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance, solide, respecté (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span></strong><br>(<span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn Sulaymân</span>)<br>m. après 140 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hafs ibn Ghiyâth</span></strong><br>m. 194 ou 195 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juge de Kûfa.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste ; sa mémoire changea un peu à la fin (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Muhammad ibn 'Abd al-'Azîz ibn Abî</span> <span class=\"nom\">Rizma</span></strong><br>m. 241 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> six compagnons rapportent qu'on peut regarder celle qu'on veut épouser ; <span class=\"nom\">Muslim</span> donne le récit d'<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim</span> 1424). <span class=\"nom\">At-Tirmidhî</span> juge celui d'<span class=\"nom\">al-Mughîra</span> bon (hasan), et <span class=\"nom\">al-Albânî</span> authentique.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 7 compagnons connaissaient cette pratique, regarder celle qu'on veut épouser : six la rapportent (<span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span>), et <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Muhammad ibn Maslama</span> le faisaient (<span class=\"nom\">Abû Dâwûd</span> 2082 ; <span class=\"nom\">Ibn Mâja</span> 1864). ⚠️ Mais tous n'y étaient pas habitués : <span class=\"nom\">Sahl ibn Abî Hathma</span> s'étonna de voir <span class=\"nom\">Muhammad ibn Maslama</span> le faire (voir la fiche)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <em>« As-tu regardé ? Va la regarder »</em> (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Muslim</span> 1424) ; et <span class=\"nom\">Jâbir</span> regardait en cachette celle qu'il voulait épouser (<span class=\"nom\">Abû Dâwûd</span> 2082)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ne fais pas suivre un regard par un autre : le premier est pour toi, pas le second »</em> (<span class=\"nom\">Burayda</span>, <span class=\"nom\">Abû Dâwûd</span> 2149) : il parle du regard qui tombe sans le vouloir ; regarder pour se marier est une permission à part."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Shu'ba</span></span> (le texte de référence), <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 3234 et 3235 ; <span class=\"nom\">Tirmidhî</span> 1087 ; <span class=\"nom\">Ibn Mâja</span> 1864 à 1866 ; <span class=\"nom\">Muslim</span> 1424 ; <span class=\"nom\">Abû Dâwûd</span> 2082 ; <span class=\"nom\">Ahmad</span> 14869, 16028, 17976, 17977, 17981 et 23602"
+       },
+       {
+        "html": "authentique (sahîh) : <span class=\"nom\">Muslim</span> pour <span class=\"nom\">Abû Hurayra</span> ; <span class=\"nom\">al-Albânî</span> juge authentiques les récits d'<span class=\"nom\">al-Mughîra</span> et d'<span class=\"nom\">Anas</span>"
+       },
+       {
+        "html": "six compagnons, chacun par sa chaîne ; la raison <em>« c'est plus à même de faire durer l'entente entre vous »</em> vient d'<span class=\"nom\">al-Mughîra</span> et d'<span class=\"nom\">Anas</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Nasâ'î</span> 3235</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: خَطَبْتُ امْرَأَةً عَلَى عَهْدِ رَسُولِ اللَّهِ ﷺ، فَقَالَ النَّبِيُّ ﷺ: <em>«أَنَظَرْتَ إِلَيْهَا؟»</em> قُلْتُ: لَا. قَالَ: <em>«فَانْظُرْ إِلَيْهَا، فَإِنَّهُ أَجْدَرُ أَنْ يُؤْدَمَ بَيْنَكُمَا»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'Ani-l-<span class=\"nom\">Moughîrati</span>-bni <span class=\"nom\">Chou'bata</span> radiya-llâhou 'anhou qâl : khatabtou-mra'atan 'alâ 'ahdi rasouli-llâhi ﷺ, fa-qâla-n-nabiyyou ﷺ : <em>« A-nazarta ilayhâ ? »</em> Qoultou : lâ. Qâl : <em>« Fa-nzour ilayhâ, fa-innahou ajdarou an you'dama baynakoumâ. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Shu'ba</span></span> : j'ai demandé une femme en mariage, du temps du Messager d'Allah ﷺ. Le Prophète ﷺ me dit : <em>« L'as-tu regardée ? »</em> Je dis : <em>« Non. »</em> Il dit : <em>« Alors regarde-la : c'est plus à même de faire durer l'entente entre vous. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Yu'dam baynakumâ : mot à mot <em>« que l'accord soit mis entre vous »</em>, comme le condiment (idâm) qui rend le pain bon. <span class=\"nom\">Tirmidhî</span> l'explique ainsi : <em>« que l'affection dure entre vous »</em>. Le khidr : le rideau derrière lequel une jeune fille restait, dans la maison de ses parents. Une once (ûqiyya) d'argent : quarante dirhams."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Al-Mughîra</span> demanda une femme en mariage (<span class=\"nom\">Ibn Mâja</span> 1866 : il vint parler au Prophète ﷺ d'une femme qu'il voulait demander) ; chez <span class=\"nom\">Abû Hurayra</span>, un homme vient dire qu'il a épousé (<span class=\"nom\">Nasâ'î</span> : demandé) une femme des Ansâr.",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Anas</span> : 1 / 1 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span><br><span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ demanda : <em>« L'as-tu regardée ? »</em> — <em>« Non. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span> (une version seulement)<br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Alors regarde-la »</em> (<span class=\"nom\">Ibn Mâja</span> et <span class=\"nom\">Abû Hurayra</span> : <em>« Va la regarder »</em>). <span class=\"nom\">Jâbir</span> : <em>« Quand l'un de vous demande une femme en mariage, s'il peut voir ce qui l'attire vers ce mariage, qu'il le fasse. »</em> <span class=\"nom\">Muhammad ibn Maslama</span> : <em>« Quand Allah met dans le cœur d'un homme [l'envie de] demander une femme, il n'y a pas de mal à ce qu'il la regarde. »</em> <span class=\"nom\">Abû Humayd</span> : <em>« … même si elle ne le sait pas. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "6 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Anas</span> : 1 / 1 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1 · <span class=\"nom\">Jâbir</span> : 1 / 1 · <span class=\"nom\">Muhammad ibn Maslama</span> : 2 / 2 · <span class=\"nom\">Abû Humayd</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span><br><span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Wâqid ibn 'Amr</span> → <span class=\"nom\">Dâwûd ibn al-Husayn</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Muhammad ibn Maslama</span> → <span class=\"nom\">Sahl ibn Abî Hathma</span> → son neveu <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Sulaymân</span> → <span class=\"nom\">Hajjâj ibn Artât</span><br><span class=\"nom\">Muhammad ibn Maslama</span> → un homme de Basra, non nommé → <span class=\"nom\">Thawr</span> → <span class=\"nom\">Wakî'</span> (la parole seule)<br><span class=\"nom\">Abû Humayd</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">'Abdallah</span> ibn Yazîd</span> → <span class=\"nom\">'Abdallah ibn 'Îsâ</span> → <span class=\"nom\">Zuhayr</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« C'est plus à même de faire durer l'entente entre vous. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 2 / 2 · <span class=\"nom\">Anas</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span><br><span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit al-Bunânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> : <em>« … car il y a quelque chose dans les yeux des Ansâr. »</em>"
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Al-Mughîra</span> alla chez une femme des Ansâr, la demanda à ses parents et leur répéta la parole du Prophète ﷺ ; ils n'eurent pas l'air d'aimer cela."
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "La jeune femme entendit, derrière son rideau, et dit : <em>« Si le Messager d'Allah ﷺ t'a ordonné de regarder, regarde ; sinon, je t'en conjure… »</em>, comme si elle trouvait la chose grave."
+       },
+       {
+        "html": "1 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il la regarda et l'épousa, et il parla de leur bonne entente."
+       },
+       {
+        "html": "2 / 6 compagnons<br><span class=\"nom\">al-Mughîra</span> : 1 / 2 · <span class=\"nom\">Anas</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span> → <span class=\"nom\">Bakr al-Muzanî</span> → <span class=\"nom\">Thâbit al-Bunânî</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit al-Bunânî</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Les deux chaînes principales, du Prophète ﷺ jusqu'à l'auteur du recueil : en bleu, celle du texte de référence ; en violet, celle de la version officielle."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong><br>en bleu · <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3235",
+        "fond": "bleu"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Shu'ba</span></span> → <span class=\"nom\">Bakr ibn <span class=\"nom\">'Abdallah</span> al-Muzanî</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span> → <span class=\"nom\">Hafs ibn Ghiyâth</span> → <span class=\"nom\">Muhammad ibn 'Abd al-'Azîz ibn Abî</span> <span class=\"nom\">Rizma</span> → <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Version officielle</strong><br>en violet · <span class=\"nom\">Muslim</span> 1424 (1re version)",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Hâzim</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span> → <span class=\"nom\"><span class=\"nom\">Sufyân</span></span><span class=\"nom\"> ibn 'Uyayna</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Muslim</span>",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "1c01885e-25de",
+     "legende": "Arbre des chaînes · 6 compagnons"
+    },
+    {
+     "type": "p",
+     "html": "<span class=\"nom\">Bakr al-Muzanî</span> transmet aussi le récit d'<span class=\"nom\">al-Mughîra</span> à <span class=\"nom\">Thâbit al-Bunânî</span> (<span class=\"nom\">Ibn Mâja</span> 1866), et <span class=\"nom\">Anas</span> le raconte de son côté à <span class=\"nom\">Thâbit</span> (<span class=\"nom\">Ibn Mâja</span> 1865). <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Abû Humayd</span> ont chacun leur chaîne ; <span class=\"nom\">Muhammad ibn Maslama</span> en a deux : <span class=\"nom\">Sahl ibn Abî Hathma</span>, et un homme de Basra qu'on ne nomme pas (<span class=\"nom\">Ahmad</span> 17981)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 3235",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par <span class=\"nom\">Bakr ibn <span class=\"nom\">'Abdallah</span> al-Muzanî</span>, puis <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> al-Ahwal</span> et <span class=\"nom\">Hafs ibn Ghiyâth</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 1087"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par <span class=\"nom\">Bakr al-Muzanî</span> et <span class=\"nom\">'Âsim</span>, comme chez <span class=\"nom\">Nasâ'î</span>, puis <span class=\"nom\">Ibn Abî Zâ'ida</span>"
+       },
+       {
+        "html": "<em>« Regarde-la : c'est plus à même… »</em>, sans la question. <span class=\"nom\">Tirmidhî</span> : hasan. Il ajoute que des savants, dont <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span>, disent qu'on peut la regarder tant qu'on ne voit rien d'interdit, et que la phrase veut dire <em>« que l'affection dure entre vous »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1866"
+       },
+       {
+        "html": "<span class=\"nom\">al-Mughîra</span>, par <span class=\"nom\">Bakr al-Muzanî</span>, puis <span class=\"nom\">Thâbit</span>, <span class=\"nom\">Ma'mar</span> et <span class=\"nom\">'Abd ar-Razzâq</span>"
+       },
+       {
+        "html": "Toute l'histoire : les parents qui n'aiment pas l'idée, la jeune femme derrière son rideau (<em>« Si le Messager d'Allah ﷺ t'a ordonné de regarder, regarde ; sinon, je t'en conjure… »</em>), le regard, le mariage et la bonne entente. <span class=\"nom\">Al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span> : authentique."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1865"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Thâbit</span>, puis <span class=\"nom\">Ma'mar</span> et <span class=\"nom\">'Abd ar-Razzâq</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Mughîra</span> voulait se marier : <em>« Va la regarder : c'est plus à même… »</em> Il le fit, l'épousa, et parla de leur bonne entente. <span class=\"nom\">Al-Albânî</span> : authentique."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 1424 (1re version) ; <span class=\"nom\">Nasâ'î</span> 3234",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Hâzim</span>, puis <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Kaysân</span></span>",
+        "fond": "violet"
+       },
+       {
+        "html": "Un homme a épousé (<span class=\"nom\">Nasâ'î</span> : demandé) une femme des Ansâr. <em>« L'as-tu regardée ? »</em> — <em>« Non. »</em> — <em>« Va la regarder, car il y a quelque chose dans les yeux des Ansâr. »</em>",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 1424 (2e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par la même chaîne (<span class=\"nom\">Marwân ibn Mu'âwiya</span>)"
+       },
+       {
+        "html": "Même question, même raison (<em>« il y a quelque chose dans les yeux des Ansâr »</em>), mais l'homme l'a déjà regardée. Le Prophète ﷺ lui demande alors la dot : <em>« Quatre onces ? On dirait que vous taillez l'argent dans le flanc de cette montagne ! Nous n'avons rien à te donner. »</em> Puis il l'envoie dans une expédition, chez les <span class=\"nom\">Banû 'Abs</span>, où il pourra gagner quelque chose."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 2082 ; <span class=\"nom\">Ahmad</span> 14869"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Wâqid ibn 'Amr</span>, de la famille de <span class=\"nom\">Sa'd ibn <span class=\"nom\">Mu'âdh</span></span> (<span class=\"nom\">Abû Dâwûd</span> l'appelle <span class=\"nom\">Wâqid ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>), puis <span class=\"nom\">Dâwûd ibn al-Husayn</span> et <span class=\"nom\">Ibn Ishâq</span>"
+       },
+       {
+        "html": "<em>« Quand l'un de vous demande une femme en mariage, s'il peut voir ce qui l'attire vers ce mariage, qu'il le fasse. »</em> Chez <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">Jâbir</span> ajoute qu'il s'est caché pour voir la jeune fille qu'il demandait, puis l'a épousée. <span class=\"nom\">Al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span> : hasan."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1864 ; <span class=\"nom\">Ahmad</span> 16028, 17976 et 17977"
+       },
+       {
+        "html": "<span class=\"nom\">Muhammad ibn Maslama</span>, par <span class=\"nom\">Sahl ibn Abî Hathma</span>, puis son neveu <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Sulaymân</span> et <span class=\"nom\">Hajjâj ibn Artât</span>"
+       },
+       {
+        "html": "Il se cachait pour voir une femme qu'il voulait demander, et la vit dans une palmeraie à elle (<span class=\"nom\">Ahmad</span> : <span class=\"nom\">Thubayta bint ad-Dahhâk</span>, sur un toit). On lui dit (<span class=\"nom\">Ahmad</span> : c'est <span class=\"nom\">Sahl</span> qui parle) : <em>« Tu fais cela, toi, un compagnon du Messager d'Allah ﷺ ? »</em> Il répond par la parole du Prophète ﷺ. <span class=\"nom\">Al-Albânî</span> : authentique ; <span class=\"nom\">Shu'ayb al-Arna'ût</span> et <span class=\"nom\">Zubair <span class=\"nom\">'Alî</span> Za'î</span> : chaîne faible (<span class=\"nom\">Hajjâj ibn Artât</span>, et un transmetteur mal connu). <span class=\"nom\">Ahmad</span> 17981 donne la parole seule, sans l'histoire, par un homme de Basra qu'on ne nomme pas (élèves : <span class=\"nom\">Thawr</span>, puis <span class=\"nom\">Wakî'</span>) : <em>« Quand Allah jette dans le cœur d'un homme [l'envie de] demander une femme en mariage, il n'y a pas de mal à ce qu'il la regarde. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 23602 et 23603"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Humayd</span> (ou <span class=\"nom\">Abû Humayda</span> : <span class=\"nom\">Zuhayr</span> hésite), par <span class=\"nom\">Mûsâ ibn <span class=\"nom\">'Abdallah</span> ibn Yazîd</span>, puis <span class=\"nom\">'Abdallah ibn 'Îsâ</span> et <span class=\"nom\">Zuhayr</span>"
+       },
+       {
+        "html": "<em>« Quand l'un de vous demande une femme en mariage, il n'y a pas de faute à ce qu'il la regarde, s'il ne la regarde que pour cette demande, même si elle ne le sait pas. »</em> <span class=\"nom\">Shu'ayb al-Arna'ût</span> : chaîne authentique."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes.</strong> Six compagnons rapportent qu'on peut regarder celle qu'on veut épouser : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span>, chacun par sa chaîne."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 7 compagnons connaissaient cette pratique</strong> : regarder celle qu'on veut épouser. Six la rapportent : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span> ; <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Muhammad ibn Maslama</span> le faisaient (<span class=\"nom\">Abû Dâwûd</span> 2082 ; <span class=\"nom\">Ibn Mâja</span> 1864). Mais tous n'y étaient pas habitués : <span class=\"nom\">Sahl ibn Abî Hathma</span> s'étonna de voir <span class=\"nom\">Muhammad ibn Maslama</span> le faire (<span class=\"nom\">Ibn Mâja</span> 1864), et les parents de la jeune femme d'<span class=\"nom\">al-Mughîra</span> hésitèrent (<span class=\"nom\">Ibn Mâja</span> 1866)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le conseil de regarder est <strong>mashhûr</strong>, <em>« connu »</em> : plusieurs compagnons, puis plusieurs transmetteurs. <span class=\"nom\">Tirmidhî</span>, après le récit d'<span class=\"nom\">al-Mughîra</span>, cite lui-même les cinq autres compagnons. La raison <em>« c'est plus à même de faire durer l'entente entre vous »</em> vient seulement d'<span class=\"nom\">al-Mughîra</span> et d'<span class=\"nom\">Anas</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui, authentique (sahîh).</strong> <span class=\"nom\">Muslim</span> rapporte le récit d'<span class=\"nom\">Abû Hurayra</span>. <span class=\"nom\">Tirmidhî</span> juge celui d'<span class=\"nom\">al-Mughîra</span> hasan ; <span class=\"nom\">al-Albânî</span> juge authentiques ceux d'<span class=\"nom\">al-Mughîra</span> et d'<span class=\"nom\">Anas</span>, et hasan celui de <span class=\"nom\">Jâbir</span>. <span class=\"nom\">Shu'ayb al-Arna'ût</span> juge authentique la chaîne d'<span class=\"nom\">Abû Humayd</span>, et faible celle de <span class=\"nom\">Muhammad ibn Maslama</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Regarde-la »</em> a six témoins ; la question <em>« L'as-tu regardée ? — Non »</em> en a deux (<span class=\"nom\">al-Mughîra</span> et <span class=\"nom\">Abû Hurayra</span>), et <em>« c'est plus à même de faire durer l'entente entre vous »</em> aussi (<span class=\"nom\">al-Mughîra</span> et <span class=\"nom\">Anas</span>). La version d'<span class=\"nom\">al-Mughîra</span> chez <span class=\"nom\">Nasâ'î</span> dit ces trois choses. L'histoire de la jeune femme derrière son rideau n'a qu'un témoin : elle est dans le récit."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Jâbir</span></strong><br><span class=\"nom\">Abû Dâwûd</span> 2082",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il demanda une jeune fille en mariage : <em>« Je me cachais pour la voir, jusqu'à voir d'elle ce qui m'attira vers ce mariage, et je l'épousai. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Muhammad ibn Maslama</span></strong><br><span class=\"nom\">Ibn Mâja</span> 1864 ; <span class=\"nom\">Ahmad</span> 16028, 17976 et 17977",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Sahl ibn Abî Hathma</span> le vit chercher à apercevoir <span class=\"nom\">Thubayta bint ad-Dahhâk</span>, qu'il voulait demander : <em>« Tu fais cela, toi, un compagnon du Messager d'Allah ﷺ ? »</em> Il répondit en citant la parole du Prophète ﷺ : pas de mal à la regarder, quand on veut la demander. La chaîne de ce récit est faible (<span class=\"nom\">Shu'ayb al-Arna'ût</span>) ; <span class=\"nom\">al-Albânî</span> le juge authentique."
+       }
+      ],
+      [
+       {
+        "html": "<strong>La jeune femme d'<span class=\"nom\">al-Mughîra</span></strong><br><span class=\"nom\">Ibn Mâja</span> 1866",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ses parents n'aimaient pas l'idée. Elle, derrière son rideau, dit : <em>« Si le Messager d'Allah ﷺ t'a ordonné de regarder, regarde ; sinon, je t'en conjure… »</em> Elle trouvait la chose grave, mais accepta devant la parole du Prophète ﷺ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le regard qui tombe par hasard</strong><br><span class=\"nom\">Muslim</span> 2159 (récit de <span class=\"nom\">Jarîr ibn <span class=\"nom\">'Abdallah</span></span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« J'ai interrogé le Messager d'Allah ﷺ sur le regard soudain (qui tombe sur une femme sans le vouloir) : il m'ordonna de détourner les yeux. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Ne fais pas suivre un regard par un autre »</em></strong><br><span class=\"nom\">Abû Dâwûd</span> 2149 ; <span class=\"nom\">Tirmidhî</span> 2777 (récit de <span class=\"nom\">Burayda</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ dit à <span class=\"nom\">'Alî</span> : <em>« Ne fais pas suivre un regard par un autre : le premier est pour toi, le second n'est pas pour toi. »</em> <span class=\"nom\">Al-Albânî</span> : hasan ; <span class=\"nom\">Tirmidhî</span> : hasan gharîb."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Celui qui veut épouser une femme peut-il la regarder avant ? Que peut-il voir ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils le faisaient. <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Muhammad ibn Maslama</span> se cachaient pour apercevoir celle qu'ils voulaient demander. Mais tout le monde n'y était pas habitué : les parents de la jeune femme d'<span class=\"nom\">al-Mughîra</span> n'aimaient pas l'idée, et <span class=\"nom\">Sahl ibn Abî Hathma</span> s'étonna de voir <span class=\"nom\">Muhammad ibn Maslama</span> le faire. <span class=\"nom\">Muhammad ibn Maslama</span> répondit par la parole du Prophète ﷺ, et la jeune femme accepta devant cette parole.<br><br>Sources : <span class=\"nom\">Abû Dâwûd</span> 2082 · <span class=\"nom\">Ibn Mâja</span> 1864 et 1866 · <span class=\"nom\">Ahmad</span> 16028 et 17976"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Je n'ai pas trouvé de parole vérifiée d'un élève des compagnons sur cette question. Plus tard, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> disent, selon <span class=\"nom\">Tirmidhî</span> : on peut la regarder, tant qu'on ne voit rien d'interdit.<br><br>Sources : <span class=\"nom\">Tirmidhî</span> 1087"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ibn Qudâma</span></strong> (hanbalite) : <em>« Nous ne connaissons pas de désaccord entre les savants sur la permission de regarder la femme qu'on veut épouser. »</em> <strong><span class=\"nom\">An-Nawawî</span></strong> (shâfi'ite) : c'est même recommandé, selon les shâfi'ites, <span class=\"nom\">Mâlik</span>, <span class=\"nom\">Abû Hanîfa</span>, <span class=\"nom\">Ahmad</span> et la grande majorité ; <span class=\"nom\">al-Qâdî <span class=\"nom\">'Iyâd</span></span> rapporte que certains le déconseillaient, et <span class=\"nom\">an-Nawawî</span> répond que c'est une erreur, contraire au hadith. Ce qu'on peut voir : le visage et les mains pour la plupart ; les hanafites ajoutent les pieds ; <span class=\"nom\">Ahmad</span>, dans un de ses deux avis, ce qui se voit d'habitude, comme le cou ; <span class=\"nom\">al-Awzâ'î</span> et <span class=\"nom\">Dâwûd az-Zâhirî</span> vont plus loin. Pour la majorité, elle n'a pas besoin de le savoir ; on rapporte de <span class=\"nom\">Mâlik</span> qu'il fallait sa permission. <span class=\"nom\">Ibn Qudâma</span> ajoute qu'il ne doit pas rester seul avec elle.<br><br>Sources : <span class=\"nom\">Ibn Qudâma</span>, <span class=\"nom\">al-Mughnî</span> · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Sahîh</span> <span class=\"nom\">Muslim</span></span>, sur le hadith 1424 · <span class=\"nom\">ash-Shawkânî</span>, cité dans <span class=\"nom\">'Awn al-ma'bûd</span> · IslamQA 2572 (<span class=\"nom\">Ibn 'Âbidîn</span>, <span class=\"nom\">Ibn Qudâma</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sur le principe, oui : les quatre écoles permettent de la regarder, et beaucoup le recommandent ; <span class=\"nom\">al-Qâdî <span class=\"nom\">'Iyâd</span></span> ne signale que <em>« certains »</em> qui le déconseillaient. Sur ce qu'on peut voir, non : le visage et les mains pour la plupart, davantage pour d'autres. Sur sa permission non plus : la majorité ne la demande pas ; on rapporte de <span class=\"nom\">Mâlik</span> le contraire.<br><br>Sources : <span class=\"nom\">Ibn Qudâma</span>, <span class=\"nom\">al-Mughnî</span> · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Sahîh</span> <span class=\"nom\">Muslim</span></span> · <span class=\"nom\">ash-Shawkânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique.</strong> Les compagnons regardaient déjà celle qu'ils voulaient épouser, et la règle d'aujourd'hui le permet. Ce qu'on peut voir, et faut-il qu'elle le sache : là-dessus, les savants discutent.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Pourquoi regarder ? Le Prophète ﷺ donne la raison lui-même : <em>« c'est plus à même de faire durer l'entente entre vous »</em>. Le regard n'est pas un caprice : il sert à se marier en connaissant l'autre, pour éviter les regrets.<br><br>Que peut-on voir ? Le texte ne le dit pas. Dans le récit de <span class=\"nom\">Jâbir</span>, le Prophète ﷺ parle de <em>« ce qui l'attire vers ce mariage »</em>. Pour <span class=\"nom\">an-Nawawî</span> et la plupart des savants, c'est le visage et les mains ; les hanafites ajoutent les pieds ; <span class=\"nom\">Ahmad</span>, dans un de ses avis, ce qui se voit d'habitude ; <span class=\"nom\">al-Awzâ'î</span> et <span class=\"nom\">Dâwûd az-Zâhirî</span> vont plus loin. <span class=\"nom\">Ibn Qudâma</span> précise qu'il ne doit pas rester seul avec elle.<br><br>Faut-il qu'elle le sache ? <span class=\"nom\">Abû Humayd</span> rapporte : <em>« même si elle ne le sait pas »</em>, et <span class=\"nom\">Jâbir</span> comme <span class=\"nom\">Muhammad ibn Maslama</span> se cachaient. Pour la majorité, elle n'a donc pas besoin de le savoir ; on rapporte pourtant de <span class=\"nom\">Mâlik</span> qu'il fallait sa permission (<span class=\"nom\">ash-Shawkânî</span>). Dans l'histoire d'<span class=\"nom\">al-Mughîra</span>, la jeune femme le sait, et c'est elle qui accepte.<br><br>Ce qui se perd parfois : la jeune femme derrière son rideau n'est pas muette. Elle entend, elle donne son avis, elle pose sa condition (<em>« si le Messager d'Allah ﷺ t'a ordonné de regarder, regarde »</em>). Et chez <span class=\"nom\">Abû Hurayra</span>, le Prophète ﷺ trouve trop lourde une dot de quatre onces d'argent.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em><span class=\"nom\">Al-Mughîra</span> a demandé une femme en mariage sans l'avoir vue. Le Prophète ﷺ lui dit : « Regarde-la », et il donne lui-même la raison : pour que l'entente dure entre eux. Le mariage n'est pas un pari les yeux fermés : on se voit d'abord, pour que l'accord dure. Ce regard a un but précis, ce n'est pas un jeu. Et dans l'histoire d'<span class=\"nom\">al-Mughîra</span>, la jeune femme, derrière son rideau, a son mot à dire : c'est elle qui accepte d'être vue.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non pour l'essentiel : toutes disent qu'on peut regarder celle qu'on veut épouser. Mais chacune ajoute quelque chose. <span class=\"nom\">Al-Mughîra</span> et <span class=\"nom\">Anas</span> donnent la raison, l'entente qui dure ; <span class=\"nom\">Abû Hurayra</span> en donne une autre (« il y a quelque chose dans les yeux des Ansâr ») ; <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span> en font une règle pour tous, et <span class=\"nom\">Abû Humayd</span> ajoute « même si elle ne le sait pas ». La version longue d'<span class=\"nom\">al-Mughîra</span> montre la jeune femme qui accepte elle-même.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:10.1\"><em>« Va la voir »</em> : regarder avant de se marier</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran (⚠️ à bien comprendre) · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:10.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:10.1\"><span class=\"nom\">Nasâ'î</span> 3235</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Différentes.</strong> Le texte que je garde comme référence n'est pas dans les deux grands recueils. La version officielle vient d'un autre compagnon : le même conseil, <em>« Va la regarder »</em>, mais avec une autre raison, <em>« car il y a quelque chose dans les yeux des Ansâr »</em>, et sans <em>« c'est plus à même de faire durer l'entente entre vous »</em>, que rapportent deux autres compagnons. <strong>Manipulation ?</strong> Non : le conseil est le même ; seule la raison change."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) : <span class=\"nom\">Muslim</span> 1424 (<span class=\"nom\">Abû Hurayra</span>) ; <span class=\"nom\">al-Albânî</span> juge authentiques les récits d'<span class=\"nom\">al-Mughîra</span> et d'<span class=\"nom\">Anas</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "6 compagnons : <span class=\"nom\">al-Mughîra</span> (le texte de référence), <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 7 compagnons connaissaient cette pratique</strong> : regarder celle qu'on veut épouser. Six la rapportent : <span class=\"nom\">al-Mughîra</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span> ; <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Muhammad ibn Maslama</span> le faisaient (<span class=\"nom\">Abû Dâwûd</span> 2082 ; <span class=\"nom\">Ibn Mâja</span> 1864). Mais tous n'y étaient pas habitués : <span class=\"nom\">Sahl ibn Abî Hathma</span> s'étonna de voir <span class=\"nom\">Muhammad ibn Maslama</span> le faire (<span class=\"nom\">Ibn Mâja</span> 1864), et les parents de la jeune femme d'<span class=\"nom\">al-Mughîra</span> hésitèrent (<span class=\"nom\">Ibn Mâja</span> 1866)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">al-Mughîra ibn <span class=\"nom\">Shu'ba</span></span> : j'ai demandé une femme en mariage, du temps du Messager d'Allah ﷺ. Le Prophète ﷺ me dit : <em>« L'as-tu regardée ? »</em> Je dis : <em>« Non. »</em> Il dit : <em>« Alors regarde-la : c'est plus à même de faire durer l'entente entre vous. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire qu'un homme ne doit pas regarder une femme qu'il ne connaît pas. Ici, le Prophète ﷺ demande à l'homme qui veut se marier de la regarder d'abord : avant le mariage, se voir est permis, et même conseillé."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Que peut-on voir ? Le visage et les mains pour la plupart (<span class=\"nom\">an-Nawawî</span>), davantage pour d'autres. Faut-il qu'elle le sache ? Non pour la majorité ; on rapporte de <span class=\"nom\">Mâlik</span> qu'il fallait sa permission."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> celui qui veut épouser une femme peut-il la regarder avant ?<br><strong>Compagnons :</strong> <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Muhammad ibn Maslama</span> le faisaient ; certains s'en étonnaient, et on leur répondait par la parole du Prophète ﷺ.<br><strong>2e génération :</strong> rien de vérifié trouvé ; plus tard, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> le permettent.<br><strong>Écoles :</strong> les quatre écoles le permettent, beaucoup le recommandent ; elles discutent de ce qu'on peut voir.<br><strong>Verdict : même pratique.</strong> Les compagnons regardaient déjà celle qu'ils voulaient épouser."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em><span class=\"nom\">Al-Mughîra</span> a demandé une femme en mariage sans l'avoir vue. Le Prophète ﷺ lui dit : « Regarde-la », et il donne lui-même la raison : pour que l'entente dure entre eux. Le mariage n'est pas un pari les yeux fermés : on se voit d'abord, pour que l'accord dure. Ce regard a un but précis, ce n'est pas un jeu. Et dans l'histoire d'<span class=\"nom\">al-Mughîra</span>, la jeune femme, derrière son rideau, a son mot à dire : c'est elle qui accepte d'être vue.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non pour l'essentiel : toutes disent qu'on peut regarder celle qu'on veut épouser. Mais chacune ajoute quelque chose. <span class=\"nom\">Al-Mughîra</span> et <span class=\"nom\">Anas</span> donnent la raison, l'entente qui dure ; <span class=\"nom\">Abû Hurayra</span> en donne une autre (« il y a quelque chose dans les yeux des Ansâr ») ; <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Muhammad ibn Maslama</span> et <span class=\"nom\">Abû Humayd</span> en font une règle pour tous, et <span class=\"nom\">Abû Humayd</span> ajoute « même si elle ne le sait pas ». La version longue d'<span class=\"nom\">al-Mughîra</span> montre la jeune femme qui accepte elle-même.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "1c01885e-25de"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "al-Mughîra ibn Shu'ba",
+     "mort": "50"
+    },
+    {
+     "nom": "Anas",
+     "mort": "92 ou 93"
+    },
+    {
+     "nom": "Abû Hurayra",
+     "mort": "57 à 59"
+    },
+    {
+     "nom": "Jâbir",
+     "mort": "après 70"
+    },
+    {
+     "nom": "Muhammad ibn Maslama",
+     "mort": "après 40"
+    },
+    {
+     "nom": "Abû Humayd",
+     "mort": "vers 60"
+    },
+    {
+     "nom": "Bakr al-Muzanî",
+     "mort": "106"
+    },
+    {
+     "nom": "'Âsim al-Ahwal",
+     "mort": "après 140"
+    },
+    {
+     "nom": "Thâbit al-Bunânî",
+     "mort": "années 120"
+    },
+    {
+     "nom": "Ma'mar",
+     "mort": "154"
+    },
+    {
+     "nom": "Abû Hâzim",
+     "mort": "vers 100"
+    },
+    {
+     "nom": "Yazîd ibn Kaysân",
+     "mort": "?"
+    },
+    {
+     "nom": "Wâqid ibn 'Amr",
+     "mort": "120"
+    },
+    {
+     "nom": "Dâwûd ibn al-Husayn",
+     "mort": "135"
+    },
+    {
+     "nom": "Sahl ibn Abî Hathma",
+     "mort": "sous le calife Mu'âwiya (41-60)"
+    },
+    {
+     "nom": "son neveu Muhammad",
+     "mort": "?"
+    },
+    {
+     "nom": "Mûsâ ibn 'Abdallah",
+     "mort": "?"
+    },
+    {
+     "nom": "'Abdallah ibn 'Îsâ",
+     "mort": "130"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

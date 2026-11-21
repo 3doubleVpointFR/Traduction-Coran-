@@ -1,0 +1,959 @@
+{
+ "num": "15.11",
+ "theme": 15,
+ "titre": "« Ils ne posaient que des questions utiles » : les treize questions des compagnons",
+ "titre_html": "<em>« Ils ne posaient que des questions utiles »</em> : les treize questions des compagnons",
+ "copie_de": null,
+ "note_haut": [
+  {
+   "type": "p",
+   "html": "<em>Cette fiche répond directement à la question du thème : les compagnons ne posaient au Prophète ﷺ que les questions qui leur servaient.</em>"
+  }
+ ],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ⚠️ chaîne faible : un maillon avait perdu la mémoire · ✅ idée connue<br><strong>Incertain pour les mots, d'après mes critères : <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> avait perdu la mémoire quand <span class=\"nom\">Ibn Fudayl</span> l'a entendu. L'idée est sûre : ne poser que des questions utiles (<span class=\"nom\">Muslim</span> 12 ; Coran 5:101). C'est une parole d'<span class=\"nom\">Ibn 'Abbâs</span>, pas du Prophète ﷺ.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran garde les questions des compagnons, <em>« Ils t'interrogent sur… »</em>, et demande de ne pas poser de questions qui déplairaient.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:189</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ils t'interrogent sur les croissants de lune. Dis : Ce sont des repères de temps pour les gens et pour le pèlerinage… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 4)<br><strong>Le contexte :</strong> la suite parle de la vraie piété.<br><strong>Pourquoi il va dans le sens du récit :</strong> c'est une des questions <em>« Ils t'interrogent sur… »</em> que le Coran garde ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> en cite d'autres (2:217 ; 2:222)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:101-102</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, des gens avant vous ont posé ces questions (5:102).<br><strong>Pourquoi il va dans le sens du récit :</strong> <em>« ils ne posaient de questions que sur ce qui leur était utile »</em>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ un maillon avait perdu la mémoire<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">ad-Dârimî</span> 127), du compagnon jusqu'à l'auteur, <span class=\"nom\">ad-Dârimî</span> (m. 255 H). C'est une parole d'<span class=\"nom\">Ibn 'Abbâs</span>, pas du Prophète ﷺ. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br>(<span class=\"nom\">'Abdallah ibn 'Abbâs</span>)<br>m. 68 H · at-Tâ'if",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, cousin du Prophète ﷺ.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 1 660 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sa'îd ibn Jubayr</span></strong><br>m. 95 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">Ibn 'Abbâs </span>; tué par <span class=\"nom\">al-<span class=\"nom\">Hajjâj</span></span>, avant 50 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span></strong><br>m. 136 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Kûfa.<br><strong>Réputation :</strong> ⚠️ sincère, mais il perdit la mémoire (<span class=\"nom\">Ibn Hajar</span>) ; <span class=\"nom\">Ibn Fudayl</span> l'a entendu après (d'après<span class=\"nom\"> Ahmad</span>, <span class=\"nom\">Ibn Ma'în</span> et <span class=\"nom\">Abû Hâtim</span>, voir la fiche).<br><strong>Hadiths :</strong> chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Fudayl</span></strong><br>m. 195 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Kûfa.<br><strong>Réputation :</strong> ✅ sincère, connaisseur ; on l'accusait de chiisme (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr ibn Abî Shayba</span></strong><br>(<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Muhammad</span>)<br>m. 235 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> auteur du grand recueil <span class=\"nom\">al-Musannaf</span> ; maître d'<span class=\"nom\">ad-Dârimî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, auteur de livres (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>, <span class=\"nom\">Muslim</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, et une seule personne à chaque étape. <span class=\"nom\">Al-Haythamî</span> : <em>« <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> est digne de confiance, mais il a perdu la mémoire »</em> ; l'éditeur d'<span class=\"nom\">ad-Dârimî</span> : <em>« chaîne faible »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 11 compagnons connaissaient cette idée : ne poser que des questions utiles.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le dit ; <span class=\"nom\">Anas</span> et <span class=\"nom\">an-Nawwâs</span> racontent qu'on évitait d'interroger le Prophète ﷺ (<span class=\"nom\">Muslim</span> 12, 2553) ; <span class=\"nom\">Abû Hurayra</span> rapporte : <em>« Ceux d'avant vous ont péri à cause de leurs nombreuses questions »</em> (<span class=\"nom\">Muslim</span> 1337) ; <span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span> et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> refusaient les questions sur ce qui n'est pas arrivé (<span class=\"nom\">ad-Dârimî</span> 123-126). ⚠️ Mais <span class=\"nom\">Râfi'</span> et <span class=\"nom\">Hudhayfa</span> demandaient ce qui allait arriver, pour s'y préparer (<span class=\"nom\">al-Bukhârî</span> 5509, 3606)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Anas</span> : <em>« Il nous avait été défendu d'interroger le Messager d'Allah ﷺ sur quoi que ce soit ; nous aimions qu'un homme du désert, intelligent, vienne l'interroger »</em> (<span class=\"nom\">Muslim</span> 12)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Râfi'</span> demanda : <em>« Nous rencontrerons l'ennemi demain, et nous n'avons pas de couteaux »</em> (<span class=\"nom\">al-Bukhârî</span> 5509), et <span class=\"nom\">Hudhayfa</span> interrogeait sur le mal, pour s'en garder (<span class=\"nom\">al-Bukhârî</span> 3606) : des questions utiles, sur ce qui allait arriver."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "Un seul compagnon,<span class=\"nom\"> Ibn 'Abbâs</span>, qui parle lui-même (un athar) ; puis une seule chaîne : <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>, puis <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Fudayl</span> (et <span class=\"nom\">Jarîr</span>, selon <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">ad-Dârimî</span> 127 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 12288 ; <span class=\"nom\">al-Bazzâr</span> 5065 ; <span class=\"nom\">al-Khatîb</span>, <span class=\"nom\">Târîkh</span> Baghdâd (vie de <span class=\"nom\">'Alî ibn 'Îsâ</span>, n° 6329) ; <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">Jâmi'</span> bayân al-'ilm 2053"
+       },
+       {
+        "html": "chaîne faible : <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> avait perdu la mémoire quand <span class=\"nom\">Ibn Fudayl</span> et <span class=\"nom\">Jarîr</span> l'ont entendu (<span class=\"nom\">Ahmad</span>, <span class=\"nom\">Ibn Ma'în</span>, <span class=\"nom\">Abû Hâtim</span>) ; <em>« faible »</em> pour l'éditeur d'<span class=\"nom\">ad-Dârimî</span>"
+       },
+       {
+        "html": "une seule chaîne jusqu'à <span class=\"nom\">Ibn Fudayl</span>, puis quatre élèves"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">ad-Dârimî</span> 127</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: مَا رَأَيْتُ قَوْمًا كَانُوا خَيْرًا مِنْ أَصْحَابِ رَسُولِ اللَّهِ ﷺ، مَا سَأَلُوهُ إِلَّا عَنْ ثَلَاثَ عَشْرَةَ مَسْأَلَةً حَتَّى قُبِضَ، كُلُّهُنَّ فِي الْقُرْآنِ، مِنْهُنَّ: ﴿يَسْأَلُونَكَ عَنِ الشَّهْرِ الْحَرَامِ﴾، وَ﴿وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ﴾. قَالَ: مَا كَانُوا يَسْأَلُونَ إِلَّا عَمَّا يَنْفَعُهُمْ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'Ani-bni <span class=\"nom\">'Abbâsin</span> radiya-llâhou 'anhoumâ qâl : mâ ra'aytou qawman kânoû khayran min ashâbi Rasoûli-llâhi ﷺ, mâ sa'aloûhou illâ 'an thalâtha 'ashrata mas'alatan hattâ qoubid, koullouhounna fi-l-qour'ân, minhounna : <em>« yas'aloûnaka 'ani-ch-chahri-l-harâm »</em>, wa <em>« wa yas'aloûnaka 'ani-l-mahîd »</em>. Qâl : mâ kânoû yas'aloûna illâ 'ammâ yanfa'ouhoum."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Je n'ai pas vu de gens meilleurs que les compagnons du Messager d'Allah ﷺ. Ils ne l'ont interrogé que sur treize questions, jusqu'à sa mort, toutes dans le Coran ; parmi elles : <em>« Ils t'interrogent sur le mois sacré »</em> (2:217) et <em>« Ils t'interrogent sur les règles des femmes »</em> (2:222). »</em> Il dit encore : <em>« Ils ne posaient de questions que sur ce qui leur était utile. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn<span class=\"nom\"> 'Abbâs</span></span> : le cousin du Prophète ﷺ, né trois ans avant l'Hégire ; il avait donc environ treize ans à la mort du Prophète ﷺ. Le Prophète ﷺ avait prié pour qu'il comprenne le Coran : on l'appelait <em>« la mer »</em> et <em>« le savant »</em>, tant il savait de choses ; il mourut à Tâ'if en l'an 68 (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span> 3409). Ce sont ses propres mots, pas ceux du Prophète ﷺ : on appelle cela un athar. Les questions <em>« dans le Coran »</em> sont celles que le Coran rapporte avec les mots <em>« Ils t'interrogent sur… »</em>, suivis de la réponse d'Allah."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Je n'ai pas vu de gens meilleurs que les compagnons du Messager d'Allah ﷺ »</em> (<span class=\"nom\">Ibn al-Muthannâ</span> : <em>« de <span class=\"nom\">Muhammad</span> ﷺ »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils ne l'ont interrogé que sur treize questions »</em> (<span class=\"nom\">Ibn al-Muthannâ</span> : <em>« douze »</em> ; <span class=\"nom\">Ibn Budayl</span> : <em>« une dizaine et quelques »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Jusqu'à sa mort »</em>.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Toutes dans le Coran »</em> (<span class=\"nom\">Ibn Budayl</span> : <em>« toutes tirées du Coran »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Parmi elles : <em>« Ils t'interrogent sur le mois sacré »</em> (2:217).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils t'interrogent sur le vin et les jeux de hasard »</em> (2:219)."
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 3 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils t'interrogent sur les orphelins »</em> (2:220)."
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 3 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn al-Muthannâ</span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils t'interrogent sur les règles des femmes »</em> (2:222).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils t'interrogent sur le butin »</em> (8:1) et <em>« Ils t'interrogent sur ce qu'ils doivent dépenser »</em> (2:215 ou 2:219)."
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Il dit : <em>« Ils ne posaient de questions que sur ce qui leur était utile. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>, <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>, <span class=\"nom\">Ibn Budayl</span><br><br><span class=\"nom\">Jarîr</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (cités sans chaîne par <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Quand fut révélé <em>« N'approchez pas des biens de l'orphelin »</em>, les compagnons mirent leur nourriture à part de celle des orphelins ; alors fut révélé : <em>« Si vous vous mêlez à eux, ce sont vos frères ; Allah distingue celui qui gâche de celui qui arrange »</em> (2:220)."
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Ibn al-Muthannâ</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il dit aussi : <em>« Les premiers à tourner autour de la Maison (la Kaaba) furent les anges. Entre la Pierre noire et l'angle yéménite, il y a des tombes de prophètes : quand un prophète était maltraité par son peuple, il le quittait et venait adorer Allah là, jusqu'à sa mort. »</em>"
+       },
+       {
+        "html": "1 / 1 compagnon<br><br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ'</span> → <span class=\"nom\">Ibn Fudayl</span> → <span class=\"nom\">Ibn <span class=\"nom\">Abân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Abd al-Barr</span> : <em>« Il n'y a, dans ce hadith, que trois des treize questions. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "remarque d'<span class=\"nom\">Ibn 'Abd al-Barr</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br><br>pareils · <span class=\"nom\">ad-Dârimî</span> 127",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Fudayl</span> → <span class=\"nom\">Abû Bakr ibn Abî Shayba</span> → <span class=\"nom\">ad-Dârimî</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "120bf7b1-d898",
+     "legende": "Arbre des chaînes · un seul compagnon, Ibn 'Abbâs, et une seule chaîne jusqu'à Ibn Fudayl"
+    },
+    {
+     "type": "p",
+     "html": "Tout passe par <span class=\"nom\">Sa'îd ibn Jubayr</span>, puis par <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>, puis par <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Fudayl</span>, dont quatre élèves rapportent le texte : <span class=\"nom\">Abû Bakr ibn Abî Shayba</span> (<span class=\"nom\">ad-Dârimî</span>), <span class=\"nom\">'Abdallah ibn 'Umar ibn Abân</span> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>), <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span> (<span class=\"nom\">al-Bazzâr</span>) et<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Budayl</span> (<span class=\"nom\">al-Khatîb</span>). <span class=\"nom\">Ibn 'Abd al-Barr</span> cite aussi <span class=\"nom\">Jarîr ibn 'Abd al-Hamîd</span>, avec <span class=\"nom\">Ibn Fudayl</span>, sans donner sa chaîne. Or <span class=\"nom\">'Atâ'</span> avait perdu la mémoire à la fin de sa vie, et <span class=\"nom\">Ibn Fudayl</span> comme <span class=\"nom\">Jarîr</span> l'ont entendu après."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dârimî</span> 127",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">'Atâ'</span> et <span class=\"nom\">Ibn Fudayl</span> (élève : <span class=\"nom\">Abû Bakr ibn Abî Shayba</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 12288"
+       },
+       {
+        "html": "même chaîne jusqu'à <span class=\"nom\">Ibn Fudayl</span> (élève : <span class=\"nom\">'Abdallah ibn 'Umar ibn Abân</span>)"
+       },
+       {
+        "html": "Six versets : le mois sacré, le vin et les jeux de hasard, les orphelins, les règles des femmes, le butin, ce qu'il faut dépenser. Puis une autre parole : les premiers à tourner autour de la Kaaba furent les anges ; entre la Pierre noire et l'angle yéménite, des tombes de prophètes, venus y adorer Allah quand leur peuple les maltraitait. <span class=\"nom\">Al-Haythamî</span> : <em>« <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> est digne de confiance, mais il a perdu la mémoire ; les autres sont dignes de confiance »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bazzâr</span> 5065"
+       },
+       {
+        "html": "même chaîne jusqu'à <span class=\"nom\">Ibn Fudayl</span> (élève : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span>)"
+       },
+       {
+        "html": "<em>« Douze questions »</em> ; trois versets (le vin et les jeux de hasard, le mois sacré, les orphelins), puis l'histoire des orphelins : les compagnons mirent leur nourriture à part, et le verset <em>« si vous vous mêlez à eux, ce sont vos frères »</em> fut révélé. Ni <em>« jusqu'à sa mort »</em>, ni <em>« ce qui leur était utile »</em>. <span class=\"nom\">Al-Bazzâr</span> : <em>« il y a, dans ce hadith, d'autres paroles »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Khatîb</span>, <span class=\"nom\">Târîkh</span> Baghdâd (n° 6329)"
+       },
+       {
+        "html": "même chaîne jusqu'à <span class=\"nom\">Ibn Fudayl</span> (élève :<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Budayl</span>)"
+       },
+       {
+        "html": "<em>« Une dizaine et quelques questions »</em> (bid'a 'ashar) ; <em>« toutes tirées du Coran »</em> ; quatre versets (le mois sacré, le vin et les jeux de hasard, les orphelins, les règles des femmes)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">Jâmi'</span> bayân al-'ilm 2053"
+       },
+       {
+        "html": "<span class=\"nom\">Jarîr ibn 'Abd al-Hamîd</span> et <span class=\"nom\">Ibn Fudayl</span>, d'après <span class=\"nom\">'Atâ'</span> (sans chaîne jusqu'à eux)"
+       },
+       {
+        "html": "Trois versets (les règles des femmes, le mois sacré, les orphelins). <span class=\"nom\">Ibn 'Abd al-Barr</span> remarque : <em>« il n'y a, dans ce hadith, que trois des treize questions »</em>. Il le cite parmi les arguments de ceux qu'il appelle <em>« la plupart des savants »</em>, contre ceux qui raisonnent sur des cas avant qu'ils n'arrivent (n° 2035)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne, et fragile.</strong> Un seul compagnon,<span class=\"nom\"> Ibn 'Abbâs</span>, qui parle lui-même : c'est un athar, pas une parole du Prophète ﷺ. Puis une seule personne à chaque étape : <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>, <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Fudayl</span> (et <span class=\"nom\">Jarîr</span>) : c'est une parole <em>« rare »</em> (gharîb). Ensuite, quatre élèves d'<span class=\"nom\">Ibn Fudayl</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 11 compagnons connaissaient cette idée</strong> : ne poser que des questions utiles.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le dit ; <span class=\"nom\">Anas</span> et <span class=\"nom\">an-Nawwâs</span> racontent qu'on évitait d'interroger le Prophète ﷺ (<span class=\"nom\">Muslim</span> 12, 2553) ; <span class=\"nom\">Abû Hurayra</span> rapporte : <em>« Ceux d'avant vous ont péri à cause de leurs nombreuses questions »</em> (<span class=\"nom\">Muslim</span> 1337) ; <span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span> et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> refusaient les questions sur ce qui n'est pas arrivé (<span class=\"nom\">ad-Dârimî</span> 123-126). Mais <span class=\"nom\">Râfi'</span> et <span class=\"nom\">Hudhayfa</span> demandaient ce qui allait arriver, pour s'y préparer (<span class=\"nom\">Bukhârî</span> 5509, 3606)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Haythamî</span> : <em>« <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> est digne de confiance, mais il a perdu la mémoire ; les autres sont dignes de confiance. »</em> L'éditeur d'<span class=\"nom\">ad-Dârimî</span>, <span class=\"nom\">Husayn Asad</span> : <em>« chaîne faible »</em>. Sur <span class=\"nom\">'Atâ'</span> : pour<span class=\"nom\"> Ahmad</span>, ceux qui l'ont entendu tôt (<span class=\"nom\">Sufyân</span>, <span class=\"nom\">Shu'ba</span>) ont un texte sûr, ceux qui l'ont entendu tard, comme <span class=\"nom\">Jarîr</span>, non ; et il faisait remonter, d'après <span class=\"nom\">Sa'îd ibn Jubayr</span>, des paroles que Sa'îd ne faisait pas remonter. <span class=\"nom\">Ibn Ma'în</span> : ce que <span class=\"nom\">Jarîr</span> a entendu de lui n'est pas sûr. <span class=\"nom\">Abû Hâtim</span> : dans ce qu'<span class=\"nom\">Ibn Fudayl</span> rapporte de lui, il y a des erreurs ; il attribuait à des compagnons des paroles de leurs élèves (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span> 7/204-205). Les transmetteurs : <span class=\"nom\">Sa'îd ibn Jubayr</span> est <em>« digne de confiance, très sûr, juriste »</em> ; <span class=\"nom\">'Atâ'</span>, <em>« véridique, mais il a perdu la mémoire »</em> ; <span class=\"nom\">Ibn Fudayl</span>, <em>« véridique »</em> ; <span class=\"nom\">Jarîr</span>, <em>« digne de confiance »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span> 2278, 4592, 6227, 916)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "La chaîne est faible, à cause de <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>. Le fond rejoint pourtant des textes sûrs : <span class=\"nom\">Anas</span> dit qu'il leur était défendu d'interroger le Prophète ﷺ, et qu'ils aimaient qu'un homme du désert vienne le faire (<span class=\"nom\">Muslim</span> 12)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un seul compagnon et une seule chaîne jusqu'à <span class=\"nom\">Ibn Fudayl</span> : on compare ses quatre élèves. <em>« Treize questions »</em> est dit par deux (et par <span class=\"nom\">Ibn 'Abd al-Barr</span>), <em>« douze »</em> et <em>« une dizaine et quelques »</em> par un seul chacun ; <em>« jusqu'à sa mort »</em> et <em>« ce qui leur était utile »</em> par trois ; <em>« le mois sacré »</em> par les quatre, <em>« les règles des femmes »</em> par trois. Le texte d'<span class=\"nom\">ad-Dârimî</span> ne contient que des passages dits par la plupart. Il ne cite pas deux autres versets que trois élèves citent aussi (le vin, les orphelins) : ils sont dans le récit."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Anas</span></strong><br><br><span class=\"nom\">Muslim </span>12",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il nous avait été défendu d'interroger le Messager d'Allah ﷺ sur quoi que ce soit. Nous aimions qu'un homme du désert, intelligent, vienne l'interroger, et nous écoutions. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">An-Nawwâs ibn Sam'ân</span></strong><br><br><span class=\"nom\">Muslim </span>2553 (2e version)",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Je suis resté un an à Médine avec le Messager d'Allah ﷺ ; seules les questions m'empêchaient d'émigrer : quand l'un de nous avait émigré, il n'interrogeait plus le Prophète ﷺ sur rien. »</em> Il lui demanda alors ce qu'est le bien et le mal."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">ad-Dârimî</span> 123, 126",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> : <em>« Ne demande pas ce qui n'est pas arrivé : j'ai entendu <span class=\"nom\">'Umar</span> maudire celui qui demande ce qui n'est pas arrivé »</em> (chaîne bonne selon l'éditeur). Et <span class=\"nom\">'Umar</span>, sur le minbar : <em>« Par Allah, j'interdis à chacun de demander ce qui n'est pas arrivé : Allah a déjà expliqué ce qui doit arriver »</em> (rapporté par <span class=\"nom\">Tâwûs</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span>, <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span></strong><br><br><span class=\"nom\">ad-Dârimî</span> 124, 125 · <span class=\"nom\">Ibn 'Abd al-Barr</span> 2057",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand on les interrogeait : <em>« Est-ce déjà arrivé ? »</em> Si l'on répondait non : <em>« Laissez cela jusqu'à ce que cela arrive »</em> ; <span class=\"nom\">'Ammâr</span> ajoutait : <em>« quand ce sera arrivé, nous nous en chargerons pour vous »</em>. Pour <span class=\"nom\">Zayd</span>, <span class=\"nom\">az-Zuhrî</span> dit seulement <em>« il nous est parvenu »</em> ; pour <span class=\"nom\">'Ammâr</span>, la chaîne est coupée."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Râfi' ibn Khadîj</span> et <span class=\"nom\">Hudhayfa</span></strong><br><br><span class=\"nom\">Bukhârî </span>5509, 3606",
+        "fond": "jaune"
+       },
+       {
+        "html": "Mais ils demandaient aussi ce qui allait arriver, pour savoir quoi faire. <span class=\"nom\">Râfi'</span> : <em>« Nous rencontrerons l'ennemi demain, et nous n'avons pas de couteaux »</em> (pour égorger les bêtes). <span class=\"nom\">Hudhayfa</span> : <em>« Les gens interrogeaient le Messager d'Allah ﷺ sur le bien, et moi je l'interrogeais sur le mal, de peur qu'il ne m'atteigne. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">Tirmidhî</span> 861",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme lui demande comment toucher la Pierre noire ; il répond : <em>« J'ai vu le Prophète ﷺ la toucher et l'embrasser. »</em> L'homme insiste : <em>« Et si la foule m'en empêche ? »</em> <span class=\"nom\">Ibn 'Umar</span> : <em>« Mets ton <em>« et si… »</em> au Yémen ! J'ai vu le Prophète ﷺ la toucher et l'embrasser. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umayr ibn Ishâq</span></strong><br><br><span class=\"nom\">ad-Dârimî</span> 128 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« J'ai connu plus de compagnons du Messager d'Allah ﷺ qu'il n'en était mort avant moi : je n'ai jamais vu de gens plus simples dans leur conduite, ni moins durs. »</em> Chaîne bonne selon l'éditeur."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Ubâda ibn Nusay</span></strong><br><br><span class=\"nom\">ad-Dârimî</span> 129 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« J'ai connu des gens qui n'étaient pas durs comme vous, et qui ne posaient pas vos questions. »</em> Chaîne authentique selon l'éditeur."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Qâsim ibn Muhammad</span></strong><br><br><span class=\"nom\">ad-Dârimî</span> 120 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Vous nous interrogez sur des choses dont nous ne nous interrogions pas, et vous fouillez des choses que nous ne fouillions pas. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Tâwûs</span></strong><br><br><span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/246 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme l'interroge ; il le gronde : <em>« Est-ce arrivé ? »</em> et lui fait jurer que oui avant de répondre. Puis il cite <span class=\"nom\">Mu'âdh ibn Jabal</span> : <em>« Ne pressez pas l'épreuve avant qu'elle n'arrive. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Peut-on poser des questions sur des cas qui ne sont pas encore arrivés ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ceux qui en parlent n'aimaient pas cela : <span class=\"nom\">Ibn 'Umar</span> rapporte que <span class=\"nom\">'Umar</span> maudissait celui qui demande ce qui n'est pas arrivé ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span> et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> répondaient : <em>« Est-ce arrivé ? Laissez cela jusqu'à ce que cela arrive. »</em> <span class=\"nom\">Anas</span> et <span class=\"nom\">an-Nawwâs</span> disent qu'on évitait d'interroger le Prophète ﷺ. Mais on demandait ce qui allait arriver quand il fallait s'y préparer (<span class=\"nom\">Râfi'</span> : égorger sans couteau ; <span class=\"nom\">Hudhayfa</span> : les épreuves à venir).<br><br>Sources : <span class=\"nom\">ad-Dârimî</span> 123-126 · <span class=\"nom\">Ibn 'Abd al-Barr</span> 2057 ·<span class=\"nom\"> Muslim </span>12, 2553 ·<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 5509, 3606"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Même réserve : <span class=\"nom\">Tâwûs</span> grondait celui qui l'interrogeait et lui faisait jurer que le cas était arrivé ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> : <em>« vous nous interrogez sur des choses dont nous ne nous interrogions pas »</em> ; <span class=\"nom\">'Ubâda ibn Nusay</span> : <em>« j'ai connu des gens qui ne posaient pas vos questions »</em>.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/246 · <span class=\"nom\">ad-Dârimî</span> 120, 129"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mâlik</span> : <em>« J'ai connu cette ville (Médine) : on y détestait les nombreuses questions que les gens posent aujourd'hui. »</em><span class=\"nom\"> Ahmad</span>, quand on l'interrogeait : <em>« Cette question est-elle arrivée ? Y avez-vous été confrontés ? »</em>, et : <em>« Laissez-nous de ces questions nouvelles. »</em> À l'inverse, des juristes <em>« du raisonnement »</em> (ahl ar-ra'y) ont multiplié les questions sur des cas qui pourraient arriver, pour y répondre à l'avance. <span class=\"nom\">Ibn Rajab</span>, hanbalite, blâme deux excès : ceux qui ferment la porte des questions au point de mal comprendre la religion, et ceux qui inventent des cas pour se disputer.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/247-249"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Les savants blâment les questions faites pour se disputer ou pour piéger ; mais pour les cas qui ne sont pas encore arrivés, des juristes en ont fait une méthode, que d'autres, comme <span class=\"nom\">Mâlik</span> et<span class=\"nom\"> Ahmad</span>, n'aimaient pas.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/248 · <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">Jâmi'</span> bayân al-'ilm 2035"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>La règle est venue plus tard.</strong> Les compagnons qui en parlent évitaient les questions sur ce qui n'était pas arrivé, sauf pour se préparer à agir ; c'est plus tard que des juristes ont multiplié ces questions, tandis que <span class=\"nom\">Mâlik</span> et<span class=\"nom\"> Ahmad </span>gardaient la réserve des compagnons.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Treize, douze, ou une dizaine ?</strong> Les quatre élèves d'<span class=\"nom\">Ibn Fudayl</span> ne donnent pas le même nombre : treize (<span class=\"nom\">ad-Dârimî</span>, <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, et <span class=\"nom\">Ibn 'Abd al-Barr</span>), douze (<span class=\"nom\">al-Bazzâr</span>), <em>« une dizaine et quelques »</em> (<span class=\"nom\">al-Khatîb</span>). Et aucun ne cite les treize : de deux à six versets seulement. <span class=\"nom\">Ibn 'Abd al-Barr</span> le remarque : <em>« il n'y a, dans ce hadith, que trois des treize questions »</em> (<span class=\"nom\">Jâmi'</span> bayân al-'ilm 2054).<br><br><strong>Une chaîne fragile.</strong> Tout passe par <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>, qui a perdu la mémoire à la fin de sa vie ; <span class=\"nom\">Ibn Fudayl</span> et <span class=\"nom\">Jarîr</span> l'ont entendu après. Pour <span class=\"nom\">Abû Hâtim</span>, dans ce qu'<span class=\"nom\">Ibn Fudayl</span> rapporte de lui, il y a des erreurs, et il attribuait à des compagnons des paroles de leurs élèves ; pour<span class=\"nom\"> Ahmad</span>, il faisait remonter des paroles que <span class=\"nom\">Sa'îd ibn Jubayr</span> ne faisait pas remonter (<span class=\"nom\">Tahdhîb at-Tahdhîb</span> 7/204-205). On ne peut donc pas être sûr que ces mots soient ceux d<span class=\"nom\">'Ibn 'Abbâs</span>.<br><br><strong>Si peu de questions ?</strong> Les compagnons ont posé bien d'autres questions au Prophète ﷺ : les recueils de hadiths en sont pleins. <span class=\"nom\">Ibn Rajab</span> cite pourtant ce texte parmi ceux qui montrent que le Prophète ﷺ ne permettait guère les questions qu'aux bédouins et aux délégations, et que les compagnons installés à Médine évitaient de questionner ; <span class=\"nom\">al-Barâ'</span> dit qu'il restait parfois un an à vouloir poser une question, sans oser (<span class=\"nom\">Jâmi' al-'ulûm</span> 1/241-243).<br><br><strong>Qu'est-ce qu'une question <em>« utile »</em> ?</strong> Pour <span class=\"nom\">Ibn Rajab</span>, une question est louable quand elle sert à agir, pas à discuter : les compagnons demandaient ce qui allait arriver quand ils devaient s'y préparer (<span class=\"nom\">Râfi'</span>, <span class=\"nom\">Hudhayfa</span>). <span class=\"nom\">Ibn 'Umar</span>, lui, répondait <em>« Mets ton <em>« et si… »</em> au Yémen ! »</em> à celui qui imaginait d'avance ce qui pourrait l'empêcher de toucher la Pierre noire : pour <span class=\"nom\">Ibn Rajab</span>, il voulait dire : ne pense qu'à suivre le Prophète ﷺ, sans te figurer à l'avance que tu n'y arriveras pas (<span class=\"nom\">Tirmidhî</span> 861 ; <span class=\"nom\">Jâmi' al-'ulûm</span> 1/243-244).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em><span class=\"nom\">Ibn 'Abbâs </span>admirait les compagnons : ils ne posaient pas des questions pour discuter ou pour compliquer la religion, mais pour ce qui leur servait. Une bonne question est celle qui aide à vivre et à agir. On peut demander pour se préparer, mais pas pour inventer des cas qui n'arriveront peut-être jamais, ni pour imaginer d'avance ce qui pourrait nous empêcher d'agir. Mais ce texte a une chaîne fragile, ses chiffres changent, et les compagnons ont posé bien d'autres questions au Prophète ﷺ.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. Le nombre change (treize, douze, une dizaine et quelques) et la liste des versets aussi, mais l'idée reste la même : les compagnons posaient peu de questions, et seulement des questions utiles. <span class=\"nom\">Al-Bazzâr</span> ajoute l'histoire des orphelins ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, une parole sur les anges et la Kaaba, qui parle d'autre chose.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.11\"><em>« Ils ne posaient que des questions utiles »</em> : les treize questions des compagnons</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ⚠️ chaîne faible · ✅ idée connue : <strong>mots incertains, idée sûre d'après mes critères</strong> (<a href=\"authenticite:15.11\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.11\"><span class=\"nom\">ad-Dârimî</span> 127</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce récit n'est dans aucun des grands recueils ; la version officielle est le texte de référence lui-même. <strong>Manipulation ?</strong> Non : il n'y a qu'un seul texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Chaîne faible : <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> avait perdu la mémoire quand <span class=\"nom\">Ibn Fudayl</span> l'a entendu (<span class=\"nom\">al-Haythamî</span> ; <em>« faible »</em> pour l'éditeur d'<span class=\"nom\">ad-Dârimî</span>)."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Ibn 'Abbâs </span>(un seul compagnon ; ce sont ses propres mots)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 11 compagnons connaissaient cette idée</strong> : ne poser que des questions utiles.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le dit ; <span class=\"nom\">Anas</span> et <span class=\"nom\">an-Nawwâs</span> racontent qu'on évitait d'interroger le Prophète ﷺ (<span class=\"nom\">Muslim</span> 12, 2553) ; <span class=\"nom\">Abû Hurayra</span> rapporte : <em>« Ceux d'avant vous ont péri à cause de leurs nombreuses questions »</em> (<span class=\"nom\">Muslim</span> 1337) ; <span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span> et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> refusaient les questions sur ce qui n'est pas arrivé (<span class=\"nom\">ad-Dârimî</span> 123-126). Mais <span class=\"nom\">Râfi'</span> et <span class=\"nom\">Hudhayfa</span> demandaient ce qui allait arriver, pour s'y préparer (<span class=\"nom\">Bukhârî</span> 5509, 3606)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Je n'ai pas vu de gens meilleurs que les compagnons du Messager d'Allah ﷺ. Ils ne l'ont interrogé que sur treize questions, jusqu'à sa mort, toutes dans le Coran ; parmi elles : <em>« Ils t'interrogent sur le mois sacré »</em> (2:217) et <em>« Ils t'interrogent sur les règles des femmes »</em> (2:222). »</em> Il dit encore : <em>« Ils ne posaient de questions que sur ce qui leur était utile. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que les meilleurs croyants posaient le plus de questions. Ici, un compagnon dit que les compagnons du Prophète ﷺ ne lui ont posé que treize questions, et seulement sur ce qui leur était utile. Une bonne question aide à vivre et à agir."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Treize, douze, ou une dizaine ? Une chaîne fragile. Si peu de questions ? Qu'est-ce qu'une question <em>« utile »</em> ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> peut-on poser des questions sur des cas qui ne sont pas encore arrivés ?<br><br><strong>Compagnons :</strong> ceux qui en parlent (<span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">'Ammâr</span>, <span class=\"nom\">Ubayy</span>) n'aimaient pas ces questions : <em>« Est-ce arrivé ? Laissez cela »</em> ; mais on demandait pour se préparer à agir.<br><br><strong>2e génération :</strong> même réserve (<span class=\"nom\">Tâwûs</span>, <span class=\"nom\">al-Qâsim</span>, <span class=\"nom\">'Ubâda ibn Nusay</span>).<br><br><strong>Écoles :</strong> <span class=\"nom\">Mâlik</span> et<span class=\"nom\"> Ahmad </span>n'aimaient pas ces questions ; des juristes du raisonnement les ont multipliées.<br><br><strong>Verdict : la règle est venue plus tard.</strong> Les questions sur des cas imaginés se sont multipliées après les compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em><span class=\"nom\">Ibn 'Abbâs </span>admirait les compagnons : ils ne posaient pas des questions pour discuter ou pour compliquer la religion, mais pour ce qui leur servait. Une bonne question est celle qui aide à vivre et à agir. On peut demander pour se préparer, mais pas pour inventer des cas qui n'arriveront peut-être jamais, ni pour imaginer d'avance ce qui pourrait nous empêcher d'agir. Mais ce texte a une chaîne fragile, ses chiffres changent, et les compagnons ont posé bien d'autres questions au Prophète ﷺ.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. Le nombre change (treize, douze, une dizaine et quelques) et la liste des versets aussi, mais l'idée reste la même : les compagnons posaient peu de questions, et seulement des questions utiles. <span class=\"nom\">Al-Bazzâr</span> ajoute l'histoire des orphelins ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, une parole sur les anges et la Kaaba, qui parle d'autre chose.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "120bf7b1-d898"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Sa'îd ibn Jubayr",
+     "mort": "95"
+    },
+    {
+     "nom": "'Atâ' ibn as-Sâ'ib",
+     "mort": "136"
+    },
+    {
+     "nom": "Ibn Fudayl",
+     "mort": "195"
+    },
+    {
+     "nom": "Abû Bakr ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "'Abdallah ibn Abân",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn al-Muthannâ",
+     "mort": "252"
+    },
+    {
+     "nom": "Ahmad ibn Budayl",
+     "mort": "258"
+    },
+    {
+     "nom": "Jarîr",
+     "mort": "188"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "al-Bazzâr",
+     "mort": "292"
+    },
+    {
+     "nom": "al-Khatîb",
+     "mort": "463"
+    },
+    {
+     "nom": "Ibn 'Abd al-Barr",
+     "mort": "463"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

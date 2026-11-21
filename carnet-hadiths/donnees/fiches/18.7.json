@@ -1,0 +1,966 @@
+{
+ "num": "18.7",
+ "theme": 18,
+ "titre": "« Il n'y a pas de négligence dans le sommeil » : la prière manquée en dormant",
+ "titre_html": "<em>« Il n'y a pas de négligence dans le sommeil »</em> : la prière manquée en dormant",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran dit qu'Allah reprend les âmes pendant le sommeil, puis les renvoie, et lie la prière au souvenir d'Allah : le dormeur n'est pas négligent, et il prie quand il se réveille ou se souvient.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 39:42</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Allah reprend les âmes au moment de leur mort, et celles qui ne meurent pas, pendant leur sommeil : Il retient celles dont Il a décrété la mort, et renvoie les autres jusqu'à un terme fixé. Il y a là des signes pour des gens qui réfléchissent. »</em><br><strong>Le contexte :</strong> juste avant : <em>« Nous avons fait descendre sur toi le Livre pour les gens, avec la vérité : celui qui suit la bonne voie le fait pour lui-même… »</em> (39:41).<br><strong>Pourquoi il va dans le sens du hadith :</strong> chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (n° 595), le Prophète ﷺ dit : <em>« Allah a pris vos âmes quand Il a voulu, et vous les a rendues quand Il a voulu »</em> : le sommeil vient d'Allah, ce n'est pas une négligence."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 20:14</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Adore-Moi donc, et accomplis la prière pour te souvenir de Moi. »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 6)<br><strong>Le contexte :</strong> c'est <span class=\"nom\">Moïse</span>, appelé dans la vallée sacrée (20:9-13).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran lie la prière au souvenir d'Allah ; le hadith dit : <em>« qu'il la prie quand il s'en souvient »</em>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence (<span class=\"nom\">at-Tirmidhî</span> 177), du compagnon jusqu'à l'auteur, <span class=\"nom\">at-Tirmidhî</span> (m. 279 H). La version officielle est celle de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (681), par un autre élève de <span class=\"nom\">Thâbit</span>, <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span>. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Qatâda al-Ansârî</span></strong><br>(<span class=\"nom\">al-Hârith ibn Rib'î</span> ; on dit aussi <span class=\"nom\">'Amr</span> ou <span class=\"nom\">an-Nu'mân</span>)<br>m. 54 H (on dit aussi 38 ; 54 est le plus juste) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr ; il prit part à Uhud et aux batailles suivantes, mais sa présence à Badr n'est pas sûre (<span class=\"nom\">Ibn Hajar</span>) ; c'est lui qui raconte.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Rabâh al-Ansârî</span></strong><br>date de mort non donnée · Médine, puis Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> il fut tué par les <span class=\"nom\">Azâriqa</span>, des Khârijites (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Thâbit al-Bunânî</span></strong><br>(<span class=\"nom\">Thâbit ibn Aslam</span>)<br>m. dans les années 120 H, à 86 ans · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance, grand adorateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hammâd ibn Zayd</span></strong><br>m. 179 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand savant de Basra, mort à 81 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qutayba ibn Sa'îd</span></strong><br>m. 240 H · Baghlân",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">at-Tirmidhî</span>, mort à 90 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, <span class=\"nom\">Abû Qatâda</span>, et pour la parole sur la négligence, un seul élève, <span class=\"nom\">'Abdallah ibn Rabâh</span> ; puis trois élèves. <span class=\"nom\">'Imrân ibn Husayn</span>, qui était du voyage, l'entendit raconter et n'y trouva rien à redire (<span class=\"nom\">Muslim </span>681). <span class=\"nom\">At-Tirmidhî</span> : <em>« hasan sahîh »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour le problème : au moins 5 compagnons racontent qu'ils ont dormi et manqué la prière de l'aube : <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Imrân ibn Husayn</span> (<span class=\"nom\">al-Bukhârî</span> 344) ; <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680) ; <span class=\"nom\">'Amr ibn Umayya ad-Damrî</span> (<span class=\"nom\">Abû Dâwûd</span> 444) ; <span class=\"nom\">Dhû Mikhbar</span> (<span class=\"nom\">Abû Dâwûd</span> 445) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Abû Dâwûd</span> 447) ; <span class=\"nom\">Jubayr ibn Mut'im</span> (<span class=\"nom\">an-Nasâ'î</span> 624). Oui pour le geste : ils racontent qu'ils l'ont priée au réveil, le jour même ; et la règle <em>« qu'il la prie quand il s'en souvient »</em> vient aussi d'<span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span> 597) et d'<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Ibn Mas'ûd</span> : ils dormirent jusqu'au lever du soleil ; le Prophète ﷺ dit : <em>« Faites comme vous faisiez »</em>, puis : <em>« Faites ainsi, vous aussi, pour celui qui dort ou qui oublie »</em> (<span class=\"nom\">Abû Dâwûd</span> 447)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ un détail",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas sur le fond : dans le sommeil, pas de faute, et l'on prie au réveil. Sur un détail, <span class=\"nom\">Abû Dâwûd</span> (n° 438) a <em>« qu'il en prie une autre semblable avec elle »</em> : <span class=\"nom\">Ibn Hajar</span> y voit une erreur d'un rapporteur, et <span class=\"nom\">al-Khattâbî</span> et <span class=\"nom\">Ibn Hajar</span> disent que les musulmans sont d'accord : on n'est pas obligé de la refaire."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Qatâda al-Ansârî</span>, par <span class=\"nom\">'Abdallah ibn Rabâh</span> (puis <span class=\"nom\">Thâbit al-Bunânî</span>, <span class=\"nom\">Bakr al-Muzanî</span> et <span class=\"nom\">Khâlid ibn Sumayr</span>) et par son fils <span class=\"nom\">'Abdallah</span>"
+       },
+       {
+        "html": "<span class=\"nom\">at-Tirmidhî</span> 177 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 681 ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 595 ; <span class=\"nom\">Abû Dâwûd</span> 437, 438, 439, 440, 441 ; <span class=\"nom\">an-Nasâ'î</span> 615, 616 ; <span class=\"nom\">Ibn Mâja</span> 698 ; <span class=\"nom\">Ahmad</span> 22546, 22600, 22611"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ; <span class=\"nom\">at-Tirmidhî</span> : <em>« hasan sahîh »</em> ; l'histoire du sommeil, aussi chez<span class=\"nom\"> al-Bukhârî</span>"
+       },
+       {
+        "html": "un seul compagnon ; pour la parole sur la négligence, un seul élève, <span class=\"nom\">'Abdallah ibn Rabâh</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">at-Tirmidhî</span> 177</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي قَتَادَةَ، قَالَ: ذَكَرُوا لِلنَّبِيِّ ﷺ نَوْمَهُمْ عَنِ الصَّلاَةِ فَقَالَ: إِنَّهُ لَيْسَ فِي النَّوْمِ تَفْرِيطٌ، إِنَّمَا التَّفْرِيطُ فِي الْيَقَظَةِ، فَإِذَا نَسِيَ أَحَدُكُمْ صَلاَةً أَوْ نَامَ عَنْهَا، فَلْيُصَلِّهَا إِذَا ذَكَرَهَا."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Qatâda</span>, qâla : dhakaroû li-n-nabiyyi ﷺ nawmahoum 'ani-s-salâti, fa qâla : innahou laysa fi-n-nawmi tafrît, innamâ-t-tafrîtou fi-l-yaqaza, fa idhâ nasiya ahadoukoum salâtan aw nâma 'anhâ, fal-yousallihâ idhâ dhakarahâ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Qatâda</span> : ils parlèrent au Prophète ﷺ de leur sommeil, qui leur avait fait manquer la prière. Il dit : <em>« Il n'y a pas de négligence dans le sommeil ; la négligence, c'est quand on est éveillé. Alors, si l'un de vous oublie une prière, ou s'endort et la manque, qu'il la prie quand il s'en souvient. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (n° 681), la version officielle, dans le long récit du voyage</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "… Nous nous mîmes à nous dire tout bas : <em>« Quelle est la réparation de ce que nous avons fait, par notre négligence dans notre prière ? »</em> Il dit : <em>« Ne trouvez-vous pas en moi un modèle ? »</em> Puis il dit : <em>« Sachez-le : il n'y a pas de négligence dans le sommeil ; la négligence, c'est pour celui qui ne prie pas une prière jusqu'à ce que vienne le temps de la suivante. Celui à qui cela arrive, qu'il la prie quand il s'en rend compte ; et quand viendra le lendemain, qu'il la prie à son heure. »</em> (<span class=\"nom\">Muslim </span>681)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (n° 595), par son fils <span class=\"nom\">'Abdallah</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Nous marchions une nuit avec le Prophète ﷺ. Quelqu'un dit : « Si tu nous faisais faire halte, ô Messager d'Allah ! » Il dit : <em>« J'ai peur que vous dormiez et manquiez la prière. »</em> <span class=\"nom\">Bilâl</span> dit : « Moi, je vous réveillerai. » Ils se couchèrent ; <span class=\"nom\">Bilâl</span> appuya son dos contre sa monture, ses yeux l'emportèrent et il s'endormit. Le Prophète ﷺ se réveilla quand le bord du soleil s'était levé : « Ô <span class=\"nom\">Bilâl</span>, où est ce que tu as dit ? » — <em>« Jamais un tel sommeil ne m'était tombé dessus. »</em> Il dit : <em>« Allah a pris vos âmes quand Il a voulu, et vous les a rendues quand Il a voulu. Ô <span class=\"nom\">Bilâl</span>, lève-toi et appelle les gens à la prière. »</em> Il fit les ablutions ; puis, quand le soleil fut monté et devenu blanc, il se leva et pria. »</em> (<span class=\"nom\">al-Bukhârî</span> 595)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "La négligence (at-tafrît) : laisser passer quelque chose par sa faute. Le hadith fait partie d'un long récit : pendant un voyage de nuit, le Prophète ﷺ s'écarte du chemin avec un petit groupe — <em>« nous étions sept cavaliers »</em> — pour dormir à la fin de la nuit ; ils ne se réveillent qu'avec le soleil (<span class=\"nom\">Muslim </span>681)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« ils parlèrent au Prophète ﷺ de leur sommeil, qui leur avait fait manquer la prière. »</em> (dans les longs récits — <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span> et <span class=\"nom\">Hammâd ibn Salama</span>, d'après <span class=\"nom\">Thâbit</span> ; <span class=\"nom\">Khâlid ibn Sumayr</span> ; et son fils <span class=\"nom\">'Abdallah</span> — ils dorment jusqu'au lever du soleil ; chez<span class=\"nom\"> Muslim</span>, ils se disent tout bas : <em>« quelle est la réparation de notre négligence dans notre prière ? »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> et <span class=\"nom\">Khâlid ibn Sumayr</span><br><span class=\"nom\">Abû Qatâda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">Husayn ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il n'y a pas de négligence dans le sommeil ; »</em> (tous les chemins de <span class=\"nom\">Thâbit</span> et de <span class=\"nom\">Bakr</span>, avec presque les mêmes mots)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> et <span class=\"nom\">Bakr al-Muzanî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« la négligence, c'est quand on est éveillé. »</em> (<span class=\"nom\">Hammâd ibn Zayd</span>, <span class=\"nom\">Hammâd ibn Salama</span>, <span class=\"nom\">Bakr</span>, et <span class=\"nom\">Sulaymân</span> chez <span class=\"nom\">Abû Dâwûd</span> 441 : <em>« … c'est de retarder une prière jusqu'à ce qu'entre le temps d'une autre »</em> ; chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et <span class=\"nom\">an-Nasâ'î</span> 616, autrement : voir plus bas)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> et <span class=\"nom\">Bakr al-Muzanî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Alors, si l'un de vous oublie une prière, ou s'endort et la manque, qu'il la prie quand il s'en souvient. »</em> (<span class=\"nom\">Hammâd ibn Salama</span> : <em>« si l'un de vous oublie une prière, qu'il la prie quand il s'en souvient »</em> ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> : <em>« celui à qui cela arrive, qu'il la prie quand il s'en rend compte »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : <em>« la négligence, c'est pour celui qui ne prie pas une prière jusqu'à ce que vienne le temps de la suivante »</em> (<span class=\"nom\">Muslim </span>681 ; <span class=\"nom\">an-Nasâ'î</span> 616)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : <em>« et le lendemain, qu'il la prie à son heure »</em> (<span class=\"nom\">Muslim </span>: <em>« quand viendra le lendemain, qu'il la prie à son heure »</em> ; <span class=\"nom\">Hammâd ibn Salama</span> : <em>« et le lendemain, à l'heure »</em> ; <span class=\"nom\">Ibn Mâja</span> 698 : <em>« et à son heure, le lendemain »</em>)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Sulaymân</span>, <span class=\"nom\">Hammâd ibn Salama</span>, et <span class=\"nom\">Hammâd ibn Zayd</span> chez <span class=\"nom\">Ibn Mâja</span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : l'histoire du voyage — ils dorment jusqu'au lever du soleil, attendent que le soleil soit monté ; <span class=\"nom\">Bilâl</span> fait l'adhân ; ils prient les deux rak'as de l'aube, puis la prière du matin, <em>« comme chaque jour »</em> (<span class=\"nom\">Muslim </span>681 ; <span class=\"nom\">Abû Dâwûd</span> 437, 438 ; <span class=\"nom\">Ahmad</span> 22546 ; et, par son fils <span class=\"nom\">'Abdallah</span>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 595 : <span class=\"nom\">Bilâl</span> promet de les réveiller, puis s'endort)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> et <span class=\"nom\">Khâlid ibn Sumayr</span><br><span class=\"nom\">Abû Qatâda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">Husayn ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : <em>« Allah a pris vos âmes quand Il a voulu, et vous les a rendues quand Il a voulu »</em> (<span class=\"nom\">al-Bukhârî</span> 595 ; <span class=\"nom\">Abû Dâwûd</span> 439 ; <span class=\"nom\">Ahmad</span> 22611 ; chez <span class=\"nom\">Abû Dâwûd</span> 438, par <span class=\"nom\">Khâlid ibn Sumayr</span> : <em>« nos âmes étaient dans la main d'Allah ; Il les a lâchées quand Il a voulu »</em>)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 2 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">Husayn ibn <span class=\"nom\">'Abd ar-Rahmân</span></span><br><span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Khâlid ibn Sumayr</span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : le petit récipient d'eau d'<span class=\"nom\">Abû Qatâda</span>, qui abreuve tout le monde : <em>« celui qui sert à boire aux gens boit le dernier »</em> (<span class=\"nom\">Muslim </span>681)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Pas dans le texte d'<span class=\"nom\">at-Tirmidhî</span> : <em>« que celui qui atteint la prière du matin, le lendemain, en bonne santé, en prie une autre semblable avec elle »</em> (<span class=\"nom\">Abû Dâwûd</span> 438 ; une erreur d'un rapporteur, d'après <span class=\"nom\">Ibn Hajar</span>)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Qatâda</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Khâlid ibn Sumayr</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne, jusqu'à l'auteur du recueil : en bleu, le texte de référence (<span class=\"nom\">at-Tirmidhî</span> 177) ; en violet, la version officielle (<span class=\"nom\">Muslim </span>681)."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong><br>en bleu · <span class=\"nom\">at-Tirmidhî</span> 177",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit al-Bunânî</span> → <span class=\"nom\">Hammâd ibn Zayd</span> → <span class=\"nom\">Qutayba</span> → <span class=\"nom\">at-Tirmidhî</span>",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Version officielle</strong><br>en violet ·<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 681",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span> → <span class=\"nom\">'Abdallah ibn Rabâh</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Shaybân ibn Farrûkh</span> →<span class=\"nom\"> Muslim</span><br><span class=\"nom\">Abû Dâwûd</span> (n° 441) et <span class=\"nom\">an-Nasâ'î</span> (n° 616) ont le même chemin jusqu'à <span class=\"nom\">Sulaymân</span>, mais en court.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "a6108e29-aef5",
+     "legende": "Arbre des chaînes · un seul compagnon, Abû Qatâda : en bleu, le texte de référence (at-Tirmidhî 177) ; en violet, la version officielle (Muslim 681)"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, <span class=\"nom\">Abû Qatâda</span>. La parole sur la négligence ne vient que par <span class=\"nom\">'Abdallah ibn Rabâh</span>, puis surtout par <span class=\"nom\">Thâbit al-Bunânî</span>, qui l'a transmise à <span class=\"nom\">Hammâd ibn Zayd</span>, <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span> et <span class=\"nom\">Hammâd ibn Salama</span> ; <span class=\"nom\">Bakr al-Muzanî</span> la donne aussi, en très court. <span class=\"nom\">An-Nasâ'î</span> (n° 615) a exactement le chemin et les mots d'<span class=\"nom\">at-Tirmidhî</span>. Son fils <span class=\"nom\">'Abdallah</span> ne raconte que l'histoire du sommeil."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tirmidhî</span> 177 ; <span class=\"nom\">an-Nasâ'î</span> 615",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span>, par <span class=\"nom\">'Abdallah ibn Rabâh</span>, puis <span class=\"nom\">Thâbit</span> (élève : <span class=\"nom\">Hammâd ibn Zayd</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence. <span class=\"nom\">At-Tirmidhî</span> : <em>« hasan sahîh »</em>.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 698"
+       },
+       {
+        "html": "même chemin (élève : <span class=\"nom\">Hammâd ibn Zayd</span>)"
+       },
+       {
+        "html": "<em>« Ils dormirent jusqu'au lever du soleil »</em> ; à la fin : <em>« et à son heure, le lendemain »</em>. <span class=\"nom\">'Abdallah ibn Rabâh</span> : <span class=\"nom\">'Imrân ibn Husayn</span> m'entendit le raconter, et n'y trouva rien à redire."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>681",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin jusqu'à <span class=\"nom\">Thâbit</span> (élève : <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "C'est la version officielle, dans le long récit du voyage : <em>« Ne trouvez-vous pas en moi un modèle ? … la négligence, c'est pour celui qui ne prie pas une prière jusqu'à ce que vienne le temps de la suivante ; celui à qui cela arrive, qu'il la prie quand il s'en rend compte ; et quand viendra le lendemain, qu'il la prie à son heure. »</em> Puis l'eau du petit récipient, qui abreuve tout le monde.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 441 ; <span class=\"nom\">an-Nasâ'î</span> 616"
+       },
+       {
+        "html": "même chemin (élève : <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span>)"
+       },
+       {
+        "html": "Court : <em>« la négligence, c'est quand on est éveillé : retarder une prière jusqu'à ce qu'entre le temps d'une autre »</em> (<span class=\"nom\">Abû Dâwûd</span>) ; <em>« … pour celui qui ne prie pas la prière jusqu'à ce que vienne le temps de la suivante »</em> (<span class=\"nom\">an-Nasâ'î</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 437 ; <span class=\"nom\">Ahmad</span> 22546"
+       },
+       {
+        "html": "même chemin (élève : <span class=\"nom\">Hammâd ibn Salama</span>)"
+       },
+       {
+        "html": "Le long récit : <em>« Nous avons été négligents dans notre prière »</em>, se disent-ils ; il dit : <em>« Il n'y a pas de négligence dans le sommeil ; la négligence, c'est quand on est éveillé ; si l'un de vous oublie une prière, qu'il la prie quand il s'en souvient, et le lendemain, à l'heure. »</em> Chez <span class=\"nom\">Ahmad</span> : <em>« Si c'est une affaire de ce monde, c'est la vôtre ; si c'est une affaire de votre religion, venez à moi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 22600"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn Rabâh</span> (élève : <span class=\"nom\">Bakr al-Muzanî</span>, puis <span class=\"nom\">al-Mubârak</span>)"
+       },
+       {
+        "html": "Très court : <em>« La négligence n'est pas dans le sommeil ; la négligence est quand on est éveillé. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 438"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn Rabâh</span> (élève : <span class=\"nom\">Khâlid ibn Sumayr</span>)"
+       },
+       {
+        "html": "<em>« L'armée des émirs »</em> : ils se réveillent avec le soleil ; <em>« Doucement, doucement »</em> ; <em>« que celui qui prie d'habitude les deux rak'as de l'aube les prie »</em>, et tous les prient ; puis la prière : <em>« Ce n'est pas une affaire de ce monde qui nous a détournés de notre prière, mais nos âmes étaient dans la main d'Allah ; Il les a lâchées quand Il a voulu. Que celui qui atteint la prière du matin, le lendemain, en bonne santé, en prie une autre semblable avec elle. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>595 ; <span class=\"nom\">Abû Dâwûd</span> 439, 440 ; <span class=\"nom\">Ahmad</span> 22611"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Qatâda</span>, par son fils <span class=\"nom\">'Abdallah</span> (élève : <span class=\"nom\">Husayn ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>)"
+       },
+       {
+        "html": "Sans la parole sur la négligence : <span class=\"nom\">Bilâl</span> promet de les réveiller, et s'endort ; <em>« Allah a pris vos âmes quand Il a voulu, et vous les a rendues quand Il a voulu »</em> ; il fit les ablutions, et pria quand le soleil fut monté et devenu blanc."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Un seul compagnon, et pour la parole sur la négligence, un seul élève.</strong> <span class=\"nom\">Abû Qatâda</span>, par <span class=\"nom\">'Abdallah ibn Rabâh</span>, que suivent <span class=\"nom\">Thâbit al-Bunânî</span> (élèves : <span class=\"nom\">Hammâd ibn Zayd</span> — <span class=\"nom\">at-Tirmidhî</span> 177, <span class=\"nom\">an-Nasâ'î</span> 615, <span class=\"nom\">Ibn Mâja</span> 698 ; <span class=\"nom\">Sulaymân ibn al-<span class=\"nom\">Mughîra</span></span> —<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 681, <span class=\"nom\">Abû Dâwûd</span> 441, <span class=\"nom\">an-Nasâ'î</span> 616 ; <span class=\"nom\">Hammâd ibn Salama</span> — <span class=\"nom\">Abû Dâwûd</span> 437, <span class=\"nom\">Ahmad</span> 22546), <span class=\"nom\">Bakr al-Muzanî</span> (<span class=\"nom\">Ahmad</span> 22600) et <span class=\"nom\">Khâlid ibn Sumayr</span> (<span class=\"nom\">Abû Dâwûd</span> 438). Son fils <span class=\"nom\">'Abdallah</span> ne rapporte que l'histoire du sommeil, sans cette parole (<span class=\"nom\">al-Bukhârî</span> 595 ; <span class=\"nom\">Abû Dâwûd</span> 439, 440 ; <span class=\"nom\">Ahmad</span> 22611)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour le problème : au moins 5 compagnons racontent qu'ils ont dormi et manqué la prière de l'aube</strong> : <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Imrân ibn Husayn</span> (<span class=\"nom\">al-Bukhârî</span> 344) ; <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680) ; <span class=\"nom\">'Amr ibn Umayya ad-Damrî</span> (<span class=\"nom\">Abû Dâwûd</span> 444) ; <span class=\"nom\">Dhû Mikhbar</span> (<span class=\"nom\">Abû Dâwûd</span> 445) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Abû Dâwûd</span> 447) ; <span class=\"nom\">Jubayr ibn Mut'im</span> (<span class=\"nom\">an-Nasâ'î</span> 624). <strong>Oui pour le geste : ces mêmes compagnons racontent qu'ils l'ont priée après le réveil, le jour même</strong> ; et la règle <em>« qu'il la prie quand il s'en souvient »</em> : <span class=\"nom\">Abû Qatâda</span>, <span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span> 597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684), <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680), et, d'après <span class=\"nom\">Ibn Mas'ûd</span> : <em>« faites ainsi pour celui qui dort ou qui oublie »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : <em>« hasan sahîh »</em> (n° 177) ; <span class=\"nom\">Ibn Hajar</span> : sa chaîne remplit les conditions de<span class=\"nom\"> Muslim</span>. Sur <em>« qu'il en prie une autre semblable »</em> (<span class=\"nom\">Abû Dâwûd</span> 438) : une erreur d'un rapporteur, d'après <span class=\"nom\">Ibn Hajar</span>, qui dit qu'<span class=\"nom\">at-Tirmidhî</span> le rapporte aussi d<span class=\"nom\">'al-Bukhârî</span> (cités par <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> le rapporte dans le long récit, et <span class=\"nom\">at-Tirmidhî</span> le dit <em>« hasan sahîh »</em>. Et <span class=\"nom\">'Imrân ibn Husayn</span>, qui était du voyage, l'a entendu raconter et n'y a rien trouvé à redire (<span class=\"nom\">Muslim </span>681 ; <span class=\"nom\">Ibn Mâja</span> 698)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est ce que disent presque tous les chemins de <span class=\"nom\">'Abdallah ibn Rabâh</span> : <em>« la négligence, c'est quand on est éveillé »</em> (<span class=\"nom\">Hammâd ibn Zayd</span>, <span class=\"nom\">Hammâd ibn Salama</span>, <span class=\"nom\">Bakr</span>, et <span class=\"nom\">Sulaymân</span> chez <span class=\"nom\">Abû Dâwûd</span>), et <em>« qu'il la prie quand il s'en souvient »</em>. Le texte de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> dit la même chose avec d'autres mots, dans un long récit : c'est la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Bilâl</span></strong><br><br><span class=\"nom\">al-Bukhârî </span>595",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Moi, je vous réveillerai. »</em> Il appuya son dos contre sa monture, ses yeux l'emportèrent et il s'endormit. Au réveil : <em>« Jamais un tel sommeil ne m'était tombé dessus. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons, au réveil</strong><br><br><span class=\"nom\">Muslim </span>681",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils se dirent tout bas : <em>« Quelle est la réparation de ce que nous avons fait, par notre négligence dans notre prière ? »</em> Il dit : <em>« Ne trouvez-vous pas en moi un modèle ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Imrân ibn Husayn</span></strong><br><br><span class=\"nom\">Muslim </span>681 ; <span class=\"nom\">Ibn Mâja</span> 698",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand <span class=\"nom\">'Abdallah ibn Rabâh</span> raconta ce hadith à la grande mosquée, <span class=\"nom\">'Imrân</span> lui dit : <em>« Fais attention à ce que tu racontes, jeune homme : j'étais un des cavaliers cette nuit-là. »</em> Puis : <em>« Je ne pensais pas que quelqu'un l'avait retenu aussi bien que toi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Qu'il la prie quand il s'en souvient »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684 · <span class=\"nom\">Anas</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Celui qui oublie une prière, qu'il la prie quand il s'en souvient : il n'y a pas d'autre réparation que cela. »</em> Chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> : <em>« Celui qui oublie une prière, ou qui s'endort et la manque… »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le retour de Khaybar</strong><br><br><span class=\"nom\">Muslim </span>680 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Personne ne se réveilla avant que le soleil ne les frappe. <em>« Que chacun prenne sa monture par la tête : c'est un endroit où le diable est venu à nous. »</em> Puis il pria, et dit : <em>« Celui qui oublie la prière, qu'il la prie quand il s'en souvient. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Faites comme vous faisiez »</em></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 447 · <span class=\"nom\">Ibn Mas'ûd</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils dormirent jusqu'au lever du soleil. Le Prophète ﷺ se réveilla et dit : <em>« Faites comme vous faisiez. »</em> Nous le fîmes. Il dit : <em>« Faites ainsi, vous aussi, pour celui qui dort ou qui oublie. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Manquer la prière en dormant, est-ce une faute ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : le Prophète ﷺ et ses compagnons dorment jusqu'au lever du soleil, puis prient au réveil, comme d'habitude, avec l'adhân, l'iqâma et les deux rak'as de l'aube (<span class=\"nom\">Abû Qatâda</span>, <span class=\"nom\">'Imrân ibn Husayn</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Jubayr ibn Mut'im</span>…). Et, d'après <span class=\"nom\">Ibn Mas'ûd</span> : <em>« Faites ainsi, vous aussi, pour celui qui dort ou qui oublie. »</em><br><br>Sources :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 680, 681 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 344, 595 · <span class=\"nom\">Abû Dâwûd</span> 447 · <span class=\"nom\">an-Nasâ'î</span> 624"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibrâhîm an-Nakha'î</span> : <em>« Celui qui a laissé une seule prière pendant vingt ans ne refait que cette seule prière. »</em><br><br>Sources :<span class=\"nom\"> al-Bukhârî</span>, avant le n° 597"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pendant qu'il dort, le dormeur n'est chargé d'aucune obligation : c'est un accord (<span class=\"nom\">ash-Shawkânî</span>). On n'est pas obligé de refaire la prière le lendemain : accord des musulmans, d'après <span class=\"nom\">al-Khattâbî</span> et <span class=\"nom\">Ibn Hajar</span>. Au lever ou au coucher du soleil : <span class=\"nom\">Ahmad</span>, <span class=\"nom\">Ishâq</span>, <span class=\"nom\">ash-Shâfi'î</span> et <span class=\"nom\">Mâlik</span> la font prier tout de suite ; d'autres font attendre (<span class=\"nom\">at-Tirmidhî</span> 177).<br><br>Sources : <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> · <span class=\"nom\">at-Tirmidhî</span> 177"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui sur le fond : pas de faute dans le sommeil, et pas d'obligation de la refaire. Non sur le moment : prier tout de suite, même au lever ou au coucher du soleil, ou attendre.<br><br>Sources : <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> · <span class=\"nom\">at-Tirmidhî</span> 177"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>C'était déjà leur règle.</strong> Dormir n'est pas une faute ; on prie au réveil, comme d'habitude, une seule fois.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Faut-il la prier deux fois ?</strong><span class=\"nom\"> <span class=\"nom\">Muslim</span></span> : <em>« quand viendra le lendemain, qu'il la prie à son heure »</em> ; <span class=\"nom\">Abû Dâwûd</span> 438 : <em>« qu'il en prie une autre semblable avec elle »</em>. Mais quand des compagnons demandent <em>« ne la referons-nous pas demain, à son heure ? »</em>, il répond : <em>« Votre Seigneur vous interdirait-Il l'usure, pour l'accepter de vous ? »</em> (<span class=\"nom\">Ahmad</span> 19964, par <span class=\"nom\">al-Hasan</span>, qui n'a pas entendu <span class=\"nom\">'Imrân</span>, d'après <span class=\"nom\">Ibn al-Madînî</span> et <span class=\"nom\">Abû Hâtim</span>). <span class=\"nom\">An-Nawawî</span> et <span class=\"nom\">Ibn Hajar</span> : <em>« le lendemain, à son heure »</em> veut dire que la prière du lendemain garde son heure, pas qu'on refait l'ancienne ; <span class=\"nom\">Ibn Hajar</span> : les mots d'<span class=\"nom\">Abû Dâwûd</span> sont une erreur d'un rapporteur ; et <span class=\"nom\">al-Khattâbî</span> et <span class=\"nom\">Ibn Hajar</span> disent que les musulmans sont d'accord : on n'est pas obligé de la refaire (<span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span>).<br><br><strong>Et au lever ou au coucher du soleil ?</strong> <span class=\"nom\">At-Tirmidhî</span> : pour <span class=\"nom\">Ahmad</span>, <span class=\"nom\">Ishâq</span>, <span class=\"nom\">ash-Shâfi'î</span> et <span class=\"nom\">Mâlik</span>, on la prie dès qu'on se réveille ou qu'on s'en souvient, même à ce moment-là ; pour d'autres, on attend que le soleil soit levé ou couché (<span class=\"nom\">at-Tirmidhî</span> 177). Dans les récits, le Prophète ﷺ fait d'abord quitter l'endroit, ou attend que le soleil soit monté (<span class=\"nom\">al-Bukhârî</span> 595 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 680, 681).<br><br><strong>Et celui qui s'endort exprès ?</strong> <span class=\"nom\">Ash-Shawkânî</span> : dormir n'est pas une faute, même après l'entrée de l'heure, tant qu'elle n'est pas presque finie ; mais celui qui dort pour laisser passer la prière désobéit, et celui qui s'endort quand l'heure est presque finie est fautif, sans aucun doute (<span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span>).<br><br><strong>Jusqu'à quand dure l'heure d'une prière ?</strong> La version de<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> — <em>« la négligence, c'est pour celui qui ne prie pas une prière jusqu'à ce que vienne le temps de la suivante »</em> — montre que l'heure de chaque prière dure jusqu'à celle de la suivante, sauf la prière de l'aube, par accord (<span class=\"nom\">ash-Shawkânî</span>).<br><br><strong>Comment la rattraper ?</strong> Comme d'habitude : <span class=\"nom\">Bilâl</span> fait l'adhân, ils prient les deux rak'as de l'aube, puis la prière <em>« comme chaque jour »</em> (<span class=\"nom\">Muslim </span>681). D'où, pour <span class=\"nom\"><span class=\"nom\">Majd ad-Dîn</span></span><span class=\"nom\"> Ibn Taymiyya</span> : l'adhân, l'iqâma et la prière en commun pour la prière manquée, et les prières habituelles se rattrapent aussi ; pour les shâfi'ites, on y fait le qunût (cités par <span class=\"nom\">ash-Shawkânî</span>).<br><br><strong>Une seule nuit, ou plusieurs ?</strong> <span class=\"nom\">'Imrân ibn Husayn</span> dit avoir été du voyage raconté par <span class=\"nom\">Abû Qatâda</span> (<span class=\"nom\">Muslim </span>681) ; mais <span class=\"nom\">Abû Hurayra</span> place l'histoire au retour de Khaybar (<span class=\"nom\">Muslim </span>680), et <span class=\"nom\">Ibn Mas'ûd</span> à l'époque d'al-Hudaybiya (<span class=\"nom\">Abû Dâwûd</span> 447).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Le Prophète ﷺ lui-même a dormi jusqu'au lever du soleil, et il n'en a pas fait une honte : « Ne trouvez-vous pas en moi un modèle ? » Allah avait pris leurs âmes, puis Il les leur a rendues ; ce qui compte, c'est ce qu'on fait au réveil : prier, comme d'habitude. Le sommeil n'est pas une faute : la faute, c'est de laisser passer la prière quand on est éveillé.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. Tous disent : dans le sommeil, pas de négligence. Mais où est la négligence ? « Quand on est éveillé » (la plupart), ou « ne pas prier jusqu'au temps de la suivante » (<span class=\"nom\">Muslim</span>). Et certains ajoutent « le lendemain, à son heure » (<span class=\"nom\">Muslim</span>, <span class=\"nom\">Hammâd ibn Salama</span>, <span class=\"nom\">Ibn Mâja</span>), ou « qu'il en prie une autre semblable » (<span class=\"nom\">Abû Dâwûd</span> 438) : <span class=\"nom\">an-Nawawî</span> et <span class=\"nom\">Ibn Hajar</span> comprennent le premier autrement, et <span class=\"nom\">Ibn Hajar</span> juge le second une erreur.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:18.7\"><em>« Il n'y a pas de négligence dans le sommeil »</em> : la prière manquée en dormant</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:18.7\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:18.7\"><span class=\"nom\">at-Tirmidhî</span> 177</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Différentes.</strong> Le texte que je garde comme référence est un court récit. La version officielle se trouve dans un long récit de voyage, avec d'autres mots : <em>« la négligence, c'est pour celui qui ne prie pas une prière jusqu'à ce que vienne le temps de la suivante »</em>. <strong>Manipulation ?</strong> Non : le sens est le même ; la version officielle le dit autrement."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> ; <span class=\"nom\">at-Tirmidhî</span> : <em>« hasan sahîh »</em> ; l'histoire du sommeil, aussi chez<span class=\"nom\"> al-Bukhârî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Qatâda</span> (par <span class=\"nom\">'Abdallah ibn Rabâh</span> ; son fils <span class=\"nom\">'Abdallah</span>, pour l'histoire)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui pour le problème : au moins 5 compagnons racontent qu'ils ont dormi et manqué la prière de l'aube</strong> : <span class=\"nom\">Abû Qatâda</span> (ici) ; <span class=\"nom\">'Imrân ibn Husayn</span> (<span class=\"nom\">al-Bukhârî</span> 344) ; <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680) ; <span class=\"nom\">'Amr ibn Umayya ad-Damrî</span> (<span class=\"nom\">Abû Dâwûd</span> 444) ; <span class=\"nom\">Dhû Mikhbar</span> (<span class=\"nom\">Abû Dâwûd</span> 445) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Abû Dâwûd</span> 447) ; <span class=\"nom\">Jubayr ibn Mut'im</span> (<span class=\"nom\">an-Nasâ'î</span> 624). <strong>Oui pour le geste : ces mêmes compagnons racontent qu'ils l'ont priée après le réveil, le jour même</strong> ; et la règle <em>« qu'il la prie quand il s'en souvient »</em> : <span class=\"nom\">Abû Qatâda</span>, <span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span> 597 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 684), <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>680), et, d'après <span class=\"nom\">Ibn Mas'ûd</span> : <em>« faites ainsi pour celui qui dort ou qui oublie »</em>."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Qatâda</span> : ils parlèrent au Prophète ﷺ de leur sommeil, qui leur avait fait manquer la prière. Il dit : <em>« Il n'y a pas de négligence dans le sommeil ; la négligence, c'est quand on est éveillé. Alors, si l'un de vous oublie une prière, ou s'endort et la manque, qu'il la prie quand il s'en souvient. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, laisser passer l'heure d'une prière est une faute. Ici, le Prophète ﷺ dit qu'il n'y a pas de négligence dans le sommeil : celui qui dort ou oublie prie dès qu'il s'en souvient. L'obligation ne tombe pas : elle attend qu'on puisse la faire."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Faut-il la prier deux fois ? Et au lever ou au coucher du soleil ? Et celui qui s'endort exprès ? Jusqu'à quand dure l'heure d'une prière ? Comment la rattraper ? Une seule nuit, ou plusieurs ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> manquer la prière en dormant, est-ce une faute ?<br><br><strong>Compagnons :</strong> non : ils la prient au réveil, comme d'habitude.<br><br><strong>2e génération :</strong> <span class=\"nom\">Ibrâhîm an-Nakha'î</span> : on ne refait que la prière manquée.<br><br><strong>Écoles :</strong> d'accord : pas de faute, pas d'obligation de la refaire ; débat : prier au lever ou au coucher du soleil ?<br><br><strong>Verdict : c'était déjà leur règle.</strong> Dormir n'est pas une faute ; on prie au réveil."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Le Prophète ﷺ lui-même a dormi jusqu'au lever du soleil, et il n'en a pas fait une honte : « Ne trouvez-vous pas en moi un modèle ? » Allah avait pris leurs âmes, puis Il les leur a rendues ; ce qui compte, c'est ce qu'on fait au réveil : prier, comme d'habitude. Le sommeil n'est pas une faute : la faute, c'est de laisser passer la prière quand on est éveillé.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. Tous disent : dans le sommeil, pas de négligence. Mais où est la négligence ? « Quand on est éveillé » (la plupart), ou « ne pas prier jusqu'au temps de la suivante » (<span class=\"nom\">Muslim</span>). Et certains ajoutent « le lendemain, à son heure » (<span class=\"nom\">Muslim</span>, <span class=\"nom\">Hammâd ibn Salama</span>, <span class=\"nom\">Ibn Mâja</span>), ou « qu'il en prie une autre semblable » (<span class=\"nom\">Abû Dâwûd</span> 438) : <span class=\"nom\">an-Nawawî</span> et <span class=\"nom\">Ibn Hajar</span> comprennent le premier autrement, et <span class=\"nom\">Ibn Hajar</span> juge le second une erreur.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "a6108e29-aef5"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Qatâda",
+     "mort": "54 (le plus juste)"
+    },
+    {
+     "nom": "'Abdallah ibn Rabâh",
+     "mort": "?"
+    },
+    {
+     "nom": "Thâbit",
+     "mort": "années 120"
+    },
+    {
+     "nom": "Hammâd ibn Zayd",
+     "mort": "179"
+    },
+    {
+     "nom": "Sulaymân ibn al-Mughîra",
+     "mort": "165"
+    },
+    {
+     "nom": "Hammâd ibn Salama",
+     "mort": "167"
+    },
+    {
+     "nom": "Bakr al-Muzanî",
+     "mort": "106"
+    },
+    {
+     "nom": "Khâlid ibn Sumayr",
+     "mort": "?"
+    },
+    {
+     "nom": "'Abdallah, fils d'Abû Qatâda",
+     "mort": "95"
+    },
+    {
+     "nom": "Husayn",
+     "mort": "136"
+    },
+    {
+     "nom": "'Imrân ibn Husayn",
+     "mort": "52"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "Ibn Hajar",
+     "mort": "852"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 16 à 18"
+ }
+}

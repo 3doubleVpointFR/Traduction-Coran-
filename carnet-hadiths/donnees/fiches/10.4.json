@@ -1,0 +1,998 @@
+{
+ "num": "10.4",
+ "theme": 10,
+ "titre": "Abû Mûsâ et la femme qui le peigna après sa 'umra, au pèlerinage d'adieu",
+ "titre_html": "<span class=\"nom\">Abû Mûsâ</span> et la femme qui le peigna après sa 'umra, au pèlerinage d'adieu",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran pour la 'umra (⚠️ le toucher est discuté) · ✅ chaîne · ✅ idée connue (⚠️ avis différents)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ pour la 'umra · ⚠️ pour le toucher<br>Le Coran permet de faire la 'umra puis de sortir de l'état de pèlerin avant le pèlerinage. Il ne dit pas qui peut peigner un homme ; il demande de ne pas approcher de la fornication.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:196</strong><br>✅ pour la 'umra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Puis, quand vous êtes en sécurité, celui qui profite de la 'umra jusqu'au pèlerinage doit offrir ce qu'il peut comme bête… »</em><br><strong>Le contexte :</strong> c'est dans le passage de la sourate de la Vache sur le pèlerinage (2:196-203).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">Abû Mûsâ</span> fait la 'umra, sort de l'état de pèlerin, puis fait le pèlerinage : c'est ce que permet le verset."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 17:32</strong><br>⚠️ le toucher",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et n'approchez pas de la fornication… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> c'est dans une liste de commandements (17:31-33).<br><strong>Ce qu'il dit pour ce hadith :</strong> le récit dit seulement <em>« une femme de mon peuple »</em> ; il ne dit pas si elle était de sa famille proche. C'est pourquoi le toucher est discuté."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Muslim</span> 1221, 3e version), du compagnon jusqu'à l'auteur, <span class=\"nom\">Muslim</span> (m. 261 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Mûsâ al-Ash'arî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays</span>)<br>m. 50 H ou après · Basra, puis Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon ; c'est lui qui raconte ce qu'il a vécu.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Târiq ibn Shihâb</span></strong><br>m. 82 ou 83 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> il a vu le Prophète ﷺ sans l'entendre, dit <span class=\"nom\">Abû Dâwûd</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ (<span class=\"nom\">Ibn Hajar</span> ne le critique pas).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span></strong><br>m. 120 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Kûfa.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sufyân ath-Thawrî</span></strong><br>m. 161 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des plus grands imams, mort à 64 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, juriste, une preuve ; il cachait parfois sa source (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Mahdî</span></strong><br>m. 198 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand connaisseur des hommes et des hadiths ; <span class=\"nom\">Ibn al-Madînî</span> disait n'avoir vu personne de plus savant (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span></strong><br>m. 252 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître de <span class=\"nom\">Muslim</span>.<br><strong>Réputation :</strong> ✅ digne de confiance et solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> le récit vient de l'homme concerné lui-même, et les grands recueils le rapportent par plusieurs chemins (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 1559 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 2738).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ avis différents",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour la sortie de l'état de pèlerin après la 'umra : <span class=\"nom\">'Umar</span> dit lui-même que le Prophète ﷺ et ses compagnons l'ont fait, même s'il préférait qu'on ne le fasse pas (<span class=\"nom\">Muslim</span> 1222). ⚠️ Pour le toucher, au moins 5 compagnons en parlent : <span class=\"nom\">Abû Mûsâ</span>, dans ce récit ; <span class=\"nom\">Ma'qil ibn Yasâr</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> refusaient qu'une femme peigne un homme ; <span class=\"nom\">'Âisha</span> rapporte que le Prophète ﷺ ne touchait pas la main des femmes au serment (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 7214) ; <span class=\"nom\">Umm Harâm</span> lui cherchait les poux (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 2788)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ pour la 'umra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Umar</span> reconnaît que le Prophète ﷺ et ses compagnons sont sortis de l'état de pèlerin après la 'umra (<span class=\"nom\">Muslim</span> 1222)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Qu'on plante une aiguille de fer dans la tête de l'un de vous, c'est mieux pour lui que de toucher une femme qui ne lui est pas permise »</em> (<span class=\"nom\">Ma'qil ibn Yasâr</span>, <span class=\"nom\">at-Tabarânî</span> ; authentique pour <span class=\"nom\">al-Albânî</span>). Le récit d'<span class=\"nom\">Abû Mûsâ</span> dit seulement <em>« une femme de mon peuple »</em>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "Un seul témoin, <span class=\"nom\">Abû Mûsâ</span> lui-même ; puis <span class=\"nom\">Târiq ibn Shihâb</span>, <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span>, et quatre élèves de <span class=\"nom\">Qays</span> : <span class=\"nom\">Shu'ba</span>, <span class=\"nom\">Sufyân ath-Thawrî</span>, <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span> et <span class=\"nom\">Abû 'Umays</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 1559, 1565, 1724, 1795, 4346, 4397 ; <span class=\"nom\">Muslim</span> 1221, 1222 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 2738, 2742 ; <span class=\"nom\">Ibn Abî Shayba</span> 18213"
+       },
+       {
+        "html": "authentique (<span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span>)"
+       },
+       {
+        "html": "une seule chaîne au départ (<span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Târiq</span>, <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span>), qui se partage ensuite entre quatre élèves"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Muslim</span> 1221 (3e version)</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي مُوسَى رَضِيَ اللَّهُ عَنْهُ قَالَ: قَدِمْتُ عَلَى رَسُولِ اللَّهِ ﷺ وَهُوَ مُنِيخٌ بِالْبَطْحَاءِ، فَقَالَ: <em>«بِمَ أَهْلَلْتَ؟»</em> قَالَ: قُلْتُ: أَهْلَلْتُ بِإِهْلاَلِ النَّبِيِّ ﷺ. قَالَ: <em>«هَلْ سُقْتَ مِنْ هَدْيٍ؟»</em> قُلْتُ: لاَ. قَالَ: <em>«فَطُفْ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ، ثُمَّ حِلَّ»</em>. فَطُفْتُ بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ، ثُمَّ أَتَيْتُ امْرَأَةً مِنْ قَوْمِي فَمَشَطَتْنِي وَغَسَلَتْ رَأْسِي، فَكُنْتُ أُفْتِي النَّاسَ بِذَلِكَ فِي إِمَارَةِ أَبِي بَكْرٍ وَإِمَارَةِ عُمَرَ، فَإِنِّي لَقَائِمٌ بِالْمَوْسِمِ إِذْ جَاءَنِي رَجُلٌ فَقَالَ: إِنَّكَ لاَ تَدْرِي مَا أَحْدَثَ أَمِيرُ الْمُؤْمِنِينَ فِي شَأْنِ النُّسُكِ. فَقُلْتُ: أَيُّهَا النَّاسُ، مَنْ كُنَّا أَفْتَيْنَاهُ بِشَيْءٍ فَلْيَتَّئِدْ، فَهَذَا أَمِيرُ الْمُؤْمِنِينَ قَادِمٌ عَلَيْكُمْ، فَبِهِ فَائْتَمُّوا. فَلَمَّا قَدِمَ قُلْتُ: يَا أَمِيرَ الْمُؤْمِنِينَ، مَا هَذَا الَّذِي أَحْدَثْتَ فِي شَأْنِ النُّسُكِ؟ قَالَ: إِنْ نَأْخُذْ بِكِتَابِ اللَّهِ فَإِنَّ اللَّهَ عَزَّ وَجَلَّ قَالَ: ﴿وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ﴾، وَإِنْ نَأْخُذْ بِسُنَّةِ نَبِيِّنَا عَلَيْهِ الصَّلاَةُ وَالسَّلاَمُ فَإِنَّ النَّبِيَّ ﷺ لَمْ يَحِلَّ حَتَّى نَحَرَ الْهَدْيَ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Moûsâ</span> radiya-llâhou 'anhou qâl : qadimtou 'alâ Rasoûli-llâhi ﷺ wa houwa mounîkhoun bi-l-Bathâ', fa-qâl : <em>« bima ahlalt ? »</em> Qâl : qoultou : ahlaltou bi-ihlâli-n-Nabiyyi ﷺ. Qâl : <em>« hal souqta min hadyin ? »</em> Qoultou : lâ. Qâl : <em>« fa-touf bi-l-bayti wa bi-s-Safâ wa-l-Marwati, thoumma hill. »</em> Fa-touftou bi-l-bayti wa bi-s-Safâ wa-l-Marwah, thoumma ataytou-mra'atan min qawmî fa-machatatnî wa ghasalat ra'sî, fa-kountou oufti-n-nâsa bi-dhâlika fî imârati <span class=\"nom\">Abî Bakrin</span> wa imârati <span class=\"nom\">'Oumar</span>, fa-innî la-qâ'imoun bi-l-mawsimi idh jâ'anî rajouloun fa-qâl : innaka lâ tadrî mâ ahdatha amîrou-l-mou'minîna fî cha'ni-n-nousouk. Fa-qoultou : ayyouha-n-nâs, man kounnâ aftaynâhou bi-chay'in fa-l-yatta'id, fa-hâdhâ amîrou-l-mou'minîna qâdimoun 'alaykoum, fa-bihi fa'tammoû. Fa-lammâ qadima qoultou : yâ amîra-l-mou'minîn, mâ hâdha-lladhî ahdathta fî cha'ni-n-nousouk ? Qâl : in na'khoudh bi-kitâbi-llâhi fa-inna-llâha 'azza wa jalla qâl : <em>« wa atimmou-l-hajja wa-l-'oumrata li-llâh »</em>, wa in na'khoudh bi-sounnati nabiyyinâ 'alayhi-s-salâtou wa-s-salâm, fa-inna-n-Nabiyya ﷺ lam yahill hattâ nahara-l-hady."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Mûsâ</span> : <em>« J'arrivai auprès du Messager d'Allah ﷺ alors qu'il campait à al-Bathâ'. Il me demanda : « Avec quelle intention es-tu entré en état de pèlerinage ? » Je répondis : « Avec la même que le Prophète ﷺ. » Il demanda : « As-tu amené un animal à sacrifier ? » — « Non. » — « Alors fais le tour de la Kaaba, puis entre as-Safâ et al-Marwa, puis sors de l'état de pèlerinage. » Je fis le tour de la Kaaba, puis entre as-Safâ et al-Marwa ; puis j'allai voir une femme de ma tribu, qui me peigna et me lava la tête. Je donnais cet avis aux gens sous le gouvernement d'<span class=\"nom\">Abû Bakr</span>, puis sous celui de <span class=\"nom\">'Umar</span>. Un jour que j'étais au pèlerinage, un homme vint me dire : « Tu ne sais pas ce que le Commandeur des croyants a changé dans les rites. » Je dis : « Gens, ceux à qui nous avons donné un avis, qu'ils attendent : voici le Commandeur des croyants qui arrive, suivez-le. » Quand il arriva, je lui dis : « Commandeur des croyants, qu'as-tu changé dans les rites ? » Il répondit : « Si nous suivons le Livre d'Allah, Allah dit : Accomplissez le pèlerinage et la 'umra pour Allah ; et si nous suivons la sunna de notre Prophète ﷺ, le Prophète ﷺ n'est sorti de l'état de pèlerinage qu'après avoir sacrifié ses bêtes. » »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ al-Ash'arî</span> (<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays</span>) : un compagnon venu du Yémen, que le Prophète ﷺ avait envoyé dans son pays ; il le rejoint à La Mecque pendant le pèlerinage d'adieu. Sortir de l'état de pèlerinage : après la 'umra, on se coupe les cheveux, et ce qui était interdit (se parfumer, se peigner…) redevient permis jusqu'au pèlerinage ; c'est le <em>« tamattu' »</em>. <em>« Une femme de ma tribu »</em> : <span class=\"nom\">Shu'ba</span> dit <em>« une femme de <span class=\"nom\">Qays</span> »</em>, du nom du père d'<span class=\"nom\">Abû Mûsâ</span>. <em>« Elle me peigna »</em> (mashatatnî) ; dans la version de <span class=\"nom\">Shu'ba</span> : <em>« elle me chercha les poux dans la tête »</em> (fallat ra'sî). Le texte ne dit pas qu'elle lui coupa les cheveux. Al-Bathâ' : la vallée de La Mecque où le Prophète ﷺ campait."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> arrive du Yémen et trouve le Prophète ﷺ campé à al-Bathâ'.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Avec quelle intention es-tu entré en état de pèlerinage ? »</em> — <em>« Avec la même que le Prophète ﷺ. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« As-tu amené un animal à sacrifier ? »</em> — <em>« Non. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Fais le tour de la Kaaba, puis entre as-Safâ et al-Marwa, puis sors de l'état de pèlerinage. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il va voir une femme <em>« de sa tribu »</em> (<span class=\"nom\">Shu'ba</span> : <em>« de <span class=\"nom\">Qays</span> »</em>, <em>« des femmes des <span class=\"nom\">Banû Qays</span> »</em> ; <span class=\"nom\">Ayyûb</span> : <em>« des femmes des <span class=\"nom\">Banû Qays</span> »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Elle le peigne (<span class=\"nom\">Shu'ba</span> : <em>« elle me chercha les poux dans la tête »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« … et me lava la tête »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 1559 : <em>« ou me lava la tête »</em>, avec un doute ; <span class=\"nom\">Ibn Abî Shayba</span> : <em>« elle lava mes vêtements »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il donne cet avis aux gens sous <span class=\"nom\">Abû Bakr</span> et sous <span class=\"nom\">'Umar</span> (<span class=\"nom\">Shu'ba</span> : <em>« jusqu'au califat de <span class=\"nom\">'Umar</span> »</em> ; <span class=\"nom\">Ayyûb</span> : <em>« nous sommes restés ainsi jusqu'au califat de <span class=\"nom\">'Umar</span> »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Un homme le prévient : <em>« Tu ne sais pas ce que le Commandeur des croyants a changé dans les rites »</em> ; <span class=\"nom\">Abû Mûsâ</span> demande aux gens d'attendre <span class=\"nom\">'Umar</span>.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Umar</span> : <em>« Si nous suivons le Livre d'Allah, il ordonne d'aller jusqu'au bout ; si nous suivons la sunna du Prophète ﷺ, il n'est sorti de l'état de pèlerinage qu'après le sacrifice. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Shu'ba</span> ajoute : <em>« Puis j'entrai en état de pèlerinage pour le hajj. »</em>"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Shu'ba</span>"
+       }
+      ],
+      [
+       {
+        "html": "Dans un autre récit, <span class=\"nom\">'Umar</span> donne sa raison : <em>« Je sais que le Prophète ﷺ et ses compagnons l'ont fait ; mais je n'aimais pas qu'ils passent la nuit avec leurs femmes près d'al-Arâk, puis partent au pèlerinage la tête dégoulinante. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → son fils <span class=\"nom\">Ibrâhîm</span> → <span class=\"nom\">'Umâra ibn 'Umayr</span> → <span class=\"nom\">al-Hakam</span> : un autre récit, sans la femme"
+       }
+      ],
+      [
+       {
+        "html": "Qui était cette femme ? Pour <span class=\"nom\">an-Nawawî</span>, il faut comprendre qu'elle était pour lui une proche parente qu'il ne pouvait pas épouser (mahram). Pour <span class=\"nom\">Ibn Hajar</span>, <em>« <span class=\"nom\">Qays</span> »</em> est <span class=\"nom\">Qays ibn Sulaym</span>, le père d'<span class=\"nom\">Abû Mûsâ</span>, et la femme était l'épouse d'un de ses frères (<span class=\"nom\">Abû Ruhm</span>, <span class=\"nom\">Abû Burda</span>, ou peut-être <span class=\"nom\">Muhammad</span>) ; <span class=\"nom\">al-'Aynî</span> rapporte la même chose."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "explications d'<span class=\"nom\">an-Nawawî</span> (<span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span>), d'<span class=\"nom\">Ibn Hajar</span> (<span class=\"nom\">Fath al-Bârî</span>) et d'<span class=\"nom\">al-'Aynî</span> (<span class=\"nom\">'Umdat al-qârî</span>) : pas un témoignage"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Mûsâ</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Muslim</span> 1221 (3e version)",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ al-Ash'arî</span> → <span class=\"nom\">Târiq ibn Shihâb</span> → <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> → <span class=\"nom\">Sufyân ath-Thawrî</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Mahdî</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span> → <span class=\"nom\">Muslim</span><br>Chez <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (n° 2738) : la même chaîne, jusqu'à <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span>, puis <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "2b117542-ccc2",
+     "legende": "Arbre des chaînes · un seul témoin, Abû Mûsâ, puis quatre élèves de Qays ibn Muslim"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions passent par <span class=\"nom\">Târiq ibn Shihâb</span> et <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> ; elles se partagent ensuite entre <span class=\"nom\">Shu'ba</span> (<em>« elle me chercha les poux »</em>), <span class=\"nom\">Sufyân ath-Thawrî</span> (<em>« elle me peigna »</em>), <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span> (<em>« une femme des <span class=\"nom\">Banû Qays</span> me peigna »</em>) et <span class=\"nom\">Abû 'Umays</span> (<em>« comme <span class=\"nom\">Shu'ba</span> et <span class=\"nom\">Sufyân</span> »</em>). Un autre élève d'<span class=\"nom\">Abû Mûsâ</span>, son fils <span class=\"nom\">Ibrâhîm</span>, rapporte la discussion avec <span class=\"nom\">'Umar</span>, sans parler de la femme (<span class=\"nom\">Muslim</span> 1222)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 1221 (3e version)",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span>, par <span class=\"nom\">Târiq</span>, <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span>, <span class=\"nom\">Sufyân ath-Thawrî</span> et <span class=\"nom\">Ibn Mahdî</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 2738",
+        "fond": "violet"
+       },
+       {
+        "html": "même chaîne, même élève d'<span class=\"nom\">Ibn Mahdî</span> (<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Muthannâ</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "Même texte, à un mot près : <em>« il était à al-Bathâ' »</em> au lieu de <em>« il campait à al-Bathâ' »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 1559"
+       },
+       {
+        "html": "<span class=\"nom\">Sufyân</span>, par <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Yûsuf</span>"
+       },
+       {
+        "html": "<em>« Le Prophète ﷺ m'envoya chez des gens du Yémen »</em> ; la femme <em>« me peigna, ou me lava la tête »</em> (avec un doute) ; puis directement la réponse de <span class=\"nom\">'Umar</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî Shayba</span> 18213"
+       },
+       {
+        "html": "<span class=\"nom\">Sufyân</span>, par <span class=\"nom\">'Ubaydallah</span>"
+       },
+       {
+        "html": "Une seule phrase : <em>« J'allai voir une femme de ma tribu : elle lava mes vêtements et me peigna »</em> (un manuscrit : <em>« ou »</em>). <span class=\"nom\">Ach-Chithrî</span> juge la chaîne authentique."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 1724, 1795 ; <span class=\"nom\">Muslim</span> 1221 (1re et 2e versions)"
+       },
+       {
+        "html": "<span class=\"nom\">Shu'ba</span> (par <span class=\"nom\">'Abdân</span>, <span class=\"nom\">Ghundar</span>, <span class=\"nom\">Mu'âdh</span>)"
+       },
+       {
+        "html": "<em>« Une femme de <span class=\"nom\">Qays</span> »</em> (ou <em>« des femmes des <span class=\"nom\">Banû Qays</span> »</em>) <em>« me chercha les poux dans la tête »</em> ; <em>« puis j'entrai en état de pèlerinage pour le hajj »</em> ; il donna cet avis jusqu'au califat de <span class=\"nom\">'Umar</span> ; un homme lui dit : <em>« Doucement avec tes avis ! »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 4397 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 2742"
+       },
+       {
+        "html": "<span class=\"nom\">Shu'ba</span> (par <span class=\"nom\">an-Nadr</span>, <span class=\"nom\">Khâlid</span>)"
+       },
+       {
+        "html": "<em>« Une femme de <span class=\"nom\">Qays</span> me chercha les poux »</em> ; chez <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> : <em>« une femme »</em>, sans tribu."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 4346"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>"
+       },
+       {
+        "html": "Le Prophète ﷺ l'appelle <em>« <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays</span> »</em> ; <em>« jusqu'à ce qu'une femme des femmes des <span class=\"nom\">Banû Qays</span> me peigne ; et nous sommes restés ainsi jusqu'au califat de <span class=\"nom\">'Umar</span> »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 1221 (4e version) ; <span class=\"nom\">Bukhârî</span> 1565"
+       },
+       {
+        "html": "<span class=\"nom\">Abû 'Umays</span> ; <span class=\"nom\">Shu'ba</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim</span> : le début, puis <em>« comme <span class=\"nom\">Shu'ba</span> et <span class=\"nom\">Sufyân</span> »</em>. <span class=\"nom\">Bukhârî</span> 1565 : une seule phrase : <em>« il lui ordonna de sortir de l'état de pèlerinage »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 1222"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span>, par son fils <span class=\"nom\">Ibrâhîm</span>"
+       },
+       {
+        "html": "La discussion avec <span class=\"nom\">'Umar</span>, sans la femme : <span class=\"nom\">'Umar</span> sait que le Prophète ﷺ et ses compagnons ont fait ainsi, mais il ne veut pas que les pèlerins passent la nuit avec leurs femmes près d'al-Arâk, puis partent au pèlerinage <em>« la tête dégoulinante »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne au départ.</strong> <span class=\"nom\">Abû Mûsâ</span> raconte ce qui lui est arrivé ; puis tout passe par <span class=\"nom\">Târiq ibn Shihâb</span> et <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span>, avant de se partager entre quatre élèves. C'est un récit <em>« rare »</em> à la source (un seul homme par génération au début), mais très bien transmis ensuite."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour la sortie de l'état de pèlerin après la 'umra</strong> : <span class=\"nom\">'Umar</span> dit lui-même que le Prophète ﷺ et ses compagnons l'ont fait, même s'il préférait qu'on ne le fasse pas (<span class=\"nom\">Muslim</span> 1222). <strong>Oui pour la question du toucher : au moins 5 compagnons</strong> en parlent : <span class=\"nom\">Abû Mûsâ</span>, dans notre récit ; <span class=\"nom\">Ma'qil ibn Yasâr</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> refusaient qu'une femme peigne un homme (<span class=\"nom\">Ibn Abî Shayba</span> 18211, 18208) ; <span class=\"nom\">'Âisha</span> rapporte que le Prophète ﷺ ne touchait pas la main des femmes au serment (<span class=\"nom\">Bukhârî</span> 7214) ; <span class=\"nom\">Umm Harâm</span> lui cherchait les poux (<span class=\"nom\">Bukhârî</span> 2788)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Authentique : <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> et <span class=\"nom\">Muslim</span> le rapportent, par plusieurs élèves. Les savants ne discutent pas la chaîne, mais l'identité de la femme : pour <span class=\"nom\">an-Nawawî</span>, <em>« il faut comprendre qu'elle était pour lui une mahram »</em> ; pour <span class=\"nom\">Ibn Hajar</span>, <em>« <span class=\"nom\">Qays</span> »</em> est <span class=\"nom\">Qays ibn Sulaym</span>, le père d'<span class=\"nom\">Abû Mûsâ</span>, et la femme était l'épouse d'un de ses frères, ce qui n'est pas un lien de mahram."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Le récit vient de l'homme concerné lui-même, et les grands recueils le rapportent par plusieurs chemins."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un seul témoin : on compare donc les trois élèves de <span class=\"nom\">Qays ibn <span class=\"nom\">Muslim</span></span> (<span class=\"nom\">Shu'ba</span>, <span class=\"nom\">Sufyân</span> et <span class=\"nom\"><span class=\"nom\">Ayyûb</span></span><span class=\"nom\"> ibn 'Â'idh</span>), et on garde ce que racontent au moins deux d'entre eux : l'arrivée d'<span class=\"nom\">Abû Mûsâ</span>, son intention, l'animal à sacrifier, l'ordre du Prophète ﷺ, la femme de sa tribu qui le peigne (<span class=\"nom\">Shu'ba</span> dit qu'elle lui chercha les poux), l'avis donné sous <span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar</span>, l'homme qui le prévient et la réponse de <span class=\"nom\">'Umar</span>. La version de <span class=\"nom\">Sufyân</span> chez <span class=\"nom\">Muslim</span> est la seule qui a tout cela ; elle ajoute seulement <em>« et me lava la tête »</em>, que <span class=\"nom\">Sufyân</span> est seul à dire. Celle d'<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>, par un autre élève de <span class=\"nom\">Sufyân</span>, dit <em>« ou me lava la tête »</em>, avec un doute, et passe directement à la réponse de <span class=\"nom\">'Umar</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Peigner, laver, chercher les poux ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Trois gestes de soin des cheveux. Chercher les poux (falâ) était un geste courant : <span class=\"nom\">Umm Harâm</span> le fit pour le Prophète ﷺ, qui s'endormit (<span class=\"nom\">Bukhârî</span> 2788-2789). Aucun texte ne parle de couper les cheveux."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ma'qil ibn Yasâr</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 18211",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Qu'on me plante une aiguille dans la tête : je préfère cela à ce qu'une femme qui n'est pas de ma proche famille me lave la tête. »</em> <span class=\"nom\">Ach-Chithrî</span> juge la chaîne authentique."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn 'Umar</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 18208",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le même genre de phrase : il préférerait une aiguille dans la tête à ce qu'une femme qui n'est pas de sa proche famille lui embrasse la tête. La chaîne passe par un inconnu (<span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Mu'niq</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Umm Harâm</span></strong><br><span class=\"nom\">Bukhârî</span> 2788-2789 ; <span class=\"nom\">Muslim</span> 1912",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ allait chez elle ; elle lui donnait à manger, puis lui cherchait les poux dans la tête, et il s'endormait. Pour <span class=\"nom\">an-Nawawî</span>, les savants sont d'accord qu'elle était pour lui une mahram, mais pas sur le lien ; <span class=\"nom\">ad-Dimyâtî</span> répond qu'aucun lien de ce genre n'est établi ; pour <span class=\"nom\">Ibn Hajar</span>, c'était un privilège du Prophète ﷺ."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Âisha</span></strong><br><span class=\"nom\">Bukhârî</span> 7214",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le Prophète ﷺ recevait le serment des femmes par la parole… et la main du Messager d'Allah ﷺ n'a jamais touché la main d'une femme, sauf d'une femme qui était à lui. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 18210 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il n'est pas permis à une femme de laver la tête d'un homme qui n'est pas de sa proche famille. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibrâhîm an-Nakha'î</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 18209 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Que les poux percent le crâne d'un homme, c'est mieux pour lui qu'une femme qu'il pourrait épouser lui cherche les poux. »</em> Il racontait qu'une femme qui cherchait les poux d'un homme l'avait embrassé."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qatâda</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 18212 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« J'ai voyagé vers La Mecque avec une femme d'âge mûr, qui avait encore un reste de jeunesse : elle me lavait la tête, ou me cherchait les poux. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une femme peut-elle coiffer ou laver la tête d'un homme qui n'est pas de sa proche famille ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas clair, et pas d'accord. <span class=\"nom\">Ma'qil ibn Yasâr</span> refusait fermement (chaîne authentique), et on rapporte la même chose d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> (chaîne avec un inconnu). Pour <span class=\"nom\">Abû Mûsâ</span>, on ne sait pas qui était la femme : une proche parente pour <span class=\"nom\">an-Nawawî</span>, la femme d'un de ses frères pour <span class=\"nom\">Ibn Hajar</span>. Le Prophète ﷺ ne touchait pas la main des femmes au serment ; mais <span class=\"nom\">Umm Harâm</span> lui cherchait les poux, et les savants discutent du lien qui les unissait.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 18208, 18211 · <span class=\"nom\">Muslim</span> 1221 · <span class=\"nom\">Bukhârî</span> 1559, 2788-2789, 7214 · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Muslim</span></span> · <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Partagés. <span class=\"nom\">Al-Hasan al-Basrî</span> l'interdit, et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> aussi, avec des mots très durs ; <span class=\"nom\">Qatâda</span>, lui, se faisait laver la tête par une femme d'âge mûr pendant un voyage.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 18209, 18210, 18212"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour les écoles, un homme et une femme qui ne sont pas proches parents ne se touchent pas. Chez les chaféites : <em>« là où le regard est interdit, le toucher l'est aussi »</em> ; chez les hanafites, on ne touche pas le visage ni la main d'une jeune femme, même sans désir, mais on peut serrer la main d'une femme très âgée quand il n'y a aucun risque. On cite aussi un hadith : <em>« Qu'on plante une aiguille de fer dans la tête de l'un de vous, c'est mieux pour lui que de toucher une femme qui ne lui est pas permise »</em> (<span class=\"nom\">at-Tabarânî</span>, d'après <span class=\"nom\">Ma'qil ibn Yasâr</span> ; authentique pour <span class=\"nom\">al-Albânî</span>).<br><br>Sources : <span class=\"nom\">ash-Shirbînî</span>, <span class=\"nom\">Mughnî al-muhtâj</span> 4/215 · <span class=\"nom\">al-Fatâwâ al-hindiyya</span> 5/329 · <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Mu'jam al-kabîr</span> · <span class=\"nom\">al-Albânî</span>, <span class=\"nom\">as-Silsila as-sahîha</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Dans les écoles, presque : seules des exceptions étroites (la femme très âgée chez les hanafites). Mais aux premiers temps, <span class=\"nom\">Qatâda</span> faisait autrement, et l'identité de la femme d'<span class=\"nom\">Abû Mûsâ</span> reste discutée.<br><br>Sources : <span class=\"nom\">al-Fatâwâ al-hindiyya</span> 5/329 · <span class=\"nom\">Ibn Abî Shayba</span> 18212"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> <span class=\"nom\">Ma'qil ibn Yasâr</span> refusait, et l'on ignore qui était la femme d'<span class=\"nom\">Abû Mûsâ</span> ; à la génération suivante, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">Ibrâhîm</span> l'interdisaient, alors que <span class=\"nom\">Qatâda</span> laissait une femme d'âge mûr lui laver la tête. Les écoles ont ensuite fixé l'interdiction.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Des femmes qui coupaient les cheveux des hommes après le pèlerinage ?</strong> Le récit ne parle pas de coupe : une femme peigne <span class=\"nom\">Abû Mûsâ</span> et lui lave la tête (ou lui cherche les poux), une fois sorti de l'état de pèlerinage. Et c'est une seule femme, <em>« de sa tribu »</em>. Nous n'avons trouvé aucun texte sur des femmes qui coupaient les cheveux des pèlerins.<br><br><strong>Qui était cette femme ?</strong> Le texte ne le dit pas. <span class=\"nom\">An-Nawawî</span> : il faut comprendre qu'elle était pour lui une mahram. <span class=\"nom\">Ibn Hajar</span>, à partir des mots <em>« des femmes des <span class=\"nom\">Banû Qays</span> »</em> (<span class=\"nom\">Qays</span> était le père d'<span class=\"nom\">Abû Mûsâ</span>) : c'était la femme d'un de ses frères. Or une belle-sœur n'est pas une mahram : elle pourrait épouser <span class=\"nom\">Abû Mûsâ</span> si elle devenait veuve. <span class=\"nom\">Ibn Hajar</span> n'en tire pas de règle, mais son explication ne va pas dans le sens d'<span class=\"nom\">an-Nawawî</span>.<br><br><strong>Pourquoi <span class=\"nom\">Abû Mûsâ</span> raconte-t-il cela ?</strong> Pour montrer qu'il était vraiment sorti de l'état de pèlerinage entre la 'umra et le hajj, comme le Prophète ﷺ le lui avait ordonné, et qu'il l'enseigna ensuite. Plus tard, <span class=\"nom\">'Umar</span> préférait que les gens ne fassent pas ainsi, tout en reconnaissant que le Prophète ﷺ et ses compagnons l'avaient fait (<span class=\"nom\">Muslim</span> 1222).<br><br><strong>Une preuve de mixité ?</strong> Le récit montre une scène simple de soin entre une femme et un homme, racontée sans gêne par un grand compagnon, pendant des années. Mais les savants l'ont lu de façons opposées, selon qu'ils voient dans cette femme une proche parente ou non ; et d'autres compagnons, comme <span class=\"nom\">Ma'qil ibn Yasâr</span>, refusaient fermement ce genre de soin.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em><span class=\"nom\">Abû Mûsâ</span> raconte, sans gêne, qu'une femme de sa tribu l'a peigné après sa 'umra : un geste de soin, comme on en fait en famille. Le but du récit n'est pas la coiffure, mais la permission : sortir de l'état de pèlerinage, se peigner, revivre normalement, comme le Prophète ﷺ l'avait ordonné. Ce qui allait de soi pour lui faisait reculer d'autres compagnons : <span class=\"nom\">Ma'qil</span> préférait une aiguille dans la tête. Le texte ne dit pas qui était cette femme. Il ne faut pas faire dire à un texte plus qu'il ne dit, dans un sens ou dans l'autre.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. <span class=\"nom\">Sufyân</span> dit « elle me peigna (et me lava la tête) », <span class=\"nom\">Shu'ba</span> « elle me chercha les poux » ; <span class=\"nom\">Sufyân</span> dit « une femme de ma tribu », <span class=\"nom\">Shu'ba</span> et <span class=\"nom\">Ayyûb</span> « des <span class=\"nom\">Banû Qays</span> ». Ce dernier détail a permis à <span class=\"nom\">Ibn Hajar</span> de voir en elle la femme d'un frère d'<span class=\"nom\">Abû Mûsâ</span>.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:10.4\"><span class=\"nom\">Abû Mûsâ</span> et la femme qui le peigna après sa 'umra, au pèlerinage d'adieu</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran pour la 'umra (⚠️ toucher) · ✅ chaîne · ✅ idée connue (⚠️ avis différents) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:10.4\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:10.4\"><span class=\"nom\">Muslim</span> 1221 (3e version)</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence ; l'autre grand recueil donne d'autres versions. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (<span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span>)."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Mûsâ</span> lui-même (un seul témoin)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui pour la sortie de l'état de pèlerin après la 'umra</strong> : <span class=\"nom\">'Umar</span> dit lui-même que le Prophète ﷺ et ses compagnons l'ont fait, même s'il préférait qu'on ne le fasse pas (<span class=\"nom\">Muslim</span> 1222). <strong>Oui pour la question du toucher : au moins 5 compagnons</strong> en parlent : <span class=\"nom\">Abû Mûsâ</span>, dans notre récit ; <span class=\"nom\">Ma'qil ibn Yasâr</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> refusaient qu'une femme peigne un homme (<span class=\"nom\">Ibn Abî Shayba</span> 18211, 18208) ; <span class=\"nom\">'Âisha</span> rapporte que le Prophète ﷺ ne touchait pas la main des femmes au serment (<span class=\"nom\">Bukhârî</span> 7214) ; <span class=\"nom\">Umm Harâm</span> lui cherchait les poux (<span class=\"nom\">Bukhârî</span> 2788)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Mûsâ</span> : <em>« J'arrivai auprès du Messager d'Allah ﷺ alors qu'il campait à al-Bathâ'. Il me demanda : « Avec quelle intention es-tu entré en état de pèlerinage ? » Je répondis : « Avec la même que le Prophète ﷺ. » Il demanda : « As-tu amené un animal à sacrifier ? » — « Non. » — « Alors fais le tour de la Kaaba, puis entre as-Safâ et al-Marwa, puis sors de l'état de pèlerinage. » Je fis le tour de la Kaaba, puis entre as-Safâ et al-Marwa ; puis j'allai voir une femme de ma tribu, qui me peigna et me lava la tête. Je donnais cet avis aux gens sous le gouvernement d'<span class=\"nom\">Abû Bakr</span>, puis sous celui de <span class=\"nom\">'Umar</span>. Un jour que j'étais au pèlerinage, un homme vint me dire : « Tu ne sais pas ce que le Commandeur des croyants a changé dans les rites. » Je dis : « Gens, ceux à qui nous avons donné un avis, qu'ils attendent : voici le Commandeur des croyants qui arrive, suivez-le. » Quand il arriva, je lui dis : « Commandeur des croyants, qu'as-tu changé dans les rites ? » Il répondit : « Si nous suivons le Livre d'Allah, Allah dit : Accomplissez le pèlerinage et la 'umra pour Allah ; et si nous suivons la sunna de notre Prophète ﷺ, le Prophète ﷺ n'est sorti de l'état de pèlerinage qu'après avoir sacrifié ses bêtes. » »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait se demander comment une femme a pu peigner un compagnon. Ici, il raconte qu'une femme de sa tribu lui a peigné les cheveux, ou lavé la tête, après sa 'umra. Le récit ne dit pas si elle était de sa proche famille : il ne faut pas lui faire dire plus qu'il ne dit, ni dans un sens, ni dans l'autre."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Des femmes coupaient-elles les cheveux des pèlerins ? Qui était cette femme ? Pourquoi <span class=\"nom\">Abû Mûsâ</span> raconte-t-il cela ? Est-ce une preuve de mixité ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> une femme peut-elle coiffer ou laver la tête d'un homme qui n'est pas de sa proche famille ?<br><strong>Compagnons :</strong> <span class=\"nom\">Ma'qil ibn Yasâr</span> refusait fermement ; pour <span class=\"nom\">Abû Mûsâ</span>, on ignore qui était la femme ; pour <span class=\"nom\">Umm Harâm</span> et le Prophète ﷺ, le lien est discuté.<br><strong>2e génération :</strong> <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">Ibrâhîm</span> l'interdisent ; <span class=\"nom\">Qatâda</span> se fait laver la tête par une femme d'âge mûr.<br><strong>Écoles :</strong> pas de contact entre un homme et une femme qui ne sont pas proches parents, sauf rares exceptions.<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Dès les premières générations, les uns refusaient, les autres non."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em><span class=\"nom\">Abû Mûsâ</span> raconte, sans gêne, qu'une femme de sa tribu l'a peigné après sa 'umra : un geste de soin, comme on en fait en famille. Le but du récit n'est pas la coiffure, mais la permission : sortir de l'état de pèlerinage, se peigner, revivre normalement, comme le Prophète ﷺ l'avait ordonné. Ce qui allait de soi pour lui faisait reculer d'autres compagnons : <span class=\"nom\">Ma'qil</span> préférait une aiguille dans la tête. Le texte ne dit pas qui était cette femme. Il ne faut pas faire dire à un texte plus qu'il ne dit, dans un sens ou dans l'autre.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. <span class=\"nom\">Sufyân</span> dit « elle me peigna (et me lava la tête) », <span class=\"nom\">Shu'ba</span> « elle me chercha les poux » ; <span class=\"nom\">Sufyân</span> dit « une femme de ma tribu », <span class=\"nom\">Shu'ba</span> et <span class=\"nom\">Ayyûb</span> « des <span class=\"nom\">Banû Qays</span> ». Ce dernier détail a permis à <span class=\"nom\">Ibn Hajar</span> de voir en elle la femme d'un frère d'<span class=\"nom\">Abû Mûsâ</span>.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "2b117542-ccc2"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Mûsâ",
+     "mort": "50 ou après"
+    },
+    {
+     "nom": "Târiq ibn Shihâb",
+     "mort": "82 ou 83"
+    },
+    {
+     "nom": "Qays ibn Muslim",
+     "mort": "120"
+    },
+    {
+     "nom": "Ibrâhîm, fils d'Abû Mûsâ",
+     "mort": "vers 70"
+    },
+    {
+     "nom": "Sufyân ath-Thawrî",
+     "mort": "161"
+    },
+    {
+     "nom": "Ibn Mahdî",
+     "mort": "198"
+    },
+    {
+     "nom": "Shu'ba",
+     "mort": "160"
+    },
+    {
+     "nom": "Ayyûb ibn 'Â'idh",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû 'Umays",
+     "mort": "?"
+    },
+    {
+     "nom": "'Umar",
+     "mort": "23"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

@@ -1,0 +1,914 @@
+{
+ "num": "15.5",
+ "theme": 15,
+ "titre": "« Mets ton “et si” au Yémen » : la question sur la Pierre noire",
+ "titre_html": "<em>« Mets ton “et si” au Yémen »</em> : la question sur la Pierre noire",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran (⚠️ à bien comprendre) · ✅ chaîne · ✅ idée connue (⚠️ pas d'accord sur la bousculade)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui · ⚠️ à bien comprendre<br>Le Coran donne le Messager ﷺ comme modèle, et <span class=\"nom\">Ibn 'Umar</span> répond par ce qu'il l'a vu faire ; mais le Coran dit aussi qu'Allah veut la facilité.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 33:21</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Vous avez dans le Messager d'Allah un bel exemple, pour celui qui espère Allah et le Jour dernier, et qui invoque Allah beaucoup. »</em><br><strong>Le contexte :</strong> c'est dans le récit de l'attaque des coalisés (33:9-27).<br><strong>Pourquoi il va dans le sens du hadith :</strong> à chaque <em>« et si »</em>, <span class=\"nom\">Ibn 'Umar</span> répond : <em>« J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:185</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Allah veut pour vous la facilité ; Il ne veut pas pour vous la difficulté… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 3)<br><strong>Le contexte :</strong> c'est le verset du jeûne du Ramadan.<br><strong>Ce qu'il dit pour ce hadith :</strong> <span class=\"nom\">Ibn 'Umar</span> se bousculait pour la Pierre ; d'autres compagnons, comme<span class=\"nom\"> Ibn 'Abbâs</span>, disaient de ne pas se bousculer, et le Prophète ﷺ lui-même, sur son chameau, faisait signe au coin de loin (voir la fiche)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-Bukhârî</span> 1611), du compagnon jusqu'à l'auteur,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br>(<span class=\"nom\">'Abdallah ibn 'Umar</span>)<br>m. 73 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, fils du calife <span class=\"nom\">'Umar</span> ; connu pour suivre de très près ce qu'il avait vu faire le Prophète ﷺ.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 2 630 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span></strong><br>date de mort non donnée · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> c'est lui qui pose la question (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ <em>« il n'y a pas de mal en lui »</em> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span></strong><br>m. 179 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand savant de Basra, mort à 81 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Musaddad</span> <span class=\"nom\">ibn Musarhad</span></strong><br>m. 228 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">al-Bukhârî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, et une seule chaîne jusqu'à <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> ; ensuite, cinq élèves de <span class=\"nom\">Hammâd</span>. <span class=\"nom\">At-Tirmidhî</span> : <em>« bon, authentique »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ la bousculade",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 5 compagnons connaissaient cette idée : quand on entend ce que le Prophète ﷺ a fait ou dit, on ne lui oppose pas son avis. <span class=\"nom\">Ibn 'Umar</span> le montre ici, et aussi devant son fils <span class=\"nom\">Bilâl</span> (<span class=\"nom\">Muslim</span> 442) ; <span class=\"nom\">'Umar</span> embrassa la Pierre : <em>« Si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée »</em> (<span class=\"nom\">al-Bukhârî</span> 1597) ; <span class=\"nom\">'Alî</span>, pour les chaussettes de cuir (<span class=\"nom\">Abû Dâwûd </span>162) ; <span class=\"nom\">'Imrân ibn Husayn</span> (<span class=\"nom\">al-Bukhârî</span> 6117) ; et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Mughaffal</span> (<span class=\"nom\">Muslim</span> 1954). ⚠️ Mais<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disait de ne pas se bousculer pour la Pierre (voir la fiche)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">'Umar</span> : <em>« Je sais que tu es une pierre, qui ne fait ni mal ni bien ; si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée »</em> (<span class=\"nom\">al-Bukhârî</span> 1597)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ fit le tour sur un chameau, et faisait signe au coin de loin (<span class=\"nom\">al-Bukhârî</span> 1612) : toucher n'est pas le seul moyen. Le hadith répond surtout au <em>« et si »</em> qu'on oppose à ce qu'il a fait."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span>, raconte la question et sa réponse"
+       },
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>1611 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 861 ; <span class=\"nom\">an-Nasâ'î</span> 2946 ;<span class=\"nom\"> Ahmad </span>6396 ; <span class=\"nom\">al-Bayhaqî</span> 9222 ; le <span class=\"nom\">Musnad</span> d'<span class=\"nom\">at-Tayâlisî</span> (cité par<span class=\"nom\"> Ibn Hajar</span>)"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« bon, authentique »</em>"
+       },
+       {
+        "html": "un seul compagnon, <span class=\"nom\">Ibn 'Umar</span>, et une seule chaîne jusqu'à <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> ; puis cinq élèves de <span class=\"nom\">Hammâd</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî </span>1611</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنِ الزُّبَيْرِ بْنِ عَرَبِيٍّ، قَالَ: سَأَلَ رَجُلٌ ابْنَ عُمَرَ عَنِ اسْتِلاَمِ الْحَجَرِ، فَقَالَ: رَأَيْتُ رَسُولَ اللَّهِ ﷺ يَسْتَلِمُهُ وَيُقَبِّلُهُ. قَالَ: قُلْتُ: أَرَأَيْتَ إِنْ زُحِمْتُ؟ أَرَأَيْتَ إِنْ غُلِبْتُ؟ قَالَ: اجْعَلْ <em>«أَرَأَيْتَ»</em> بِالْيَمَنِ، رَأَيْتُ رَسُولَ اللَّهِ ﷺ يَسْتَلِمُهُ وَيُقَبِّلُهُ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'Ani-z-Zoubayri-bni <span class=\"nom\">'Arabiyy</span>, qâl : sa'ala rajoulouni-bna <span class=\"nom\">'Oumara</span> 'ani-stilâmi-l-hajar, fa-qâl : ra'aytou Rasoûla-llâhi ﷺ yastalimouhou wa youqabbilouh. Qâl : qoultou : a-ra'ayta in zouhimtou ? A-ra'ayta in ghoulibtou ? Qâl : ij'al <em>« a-ra'ayta »</em> bi-l-Yaman, ra'aytou Rasoûla-llâhi ﷺ yastalimouhou wa youqabbilouh."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> : un homme interrogea <span class=\"nom\">Ibn 'Umar</span> sur le fait de toucher la Pierre [noire]. Il dit : <em>« J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em> [<span class=\"nom\">Az-Zubayr</span>] dit : Je dis : <em>« Et si je suis bousculé ? Et si je n'y arrive pas ? »</em> Il dit : <em>« Mets ton “et si” au Yémen ! J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 861, après le hadith : <em>« C'est ce que suivent les savants : ils recommandent d'embrasser la Pierre ; si on ne le peut pas, et qu'on ne l'atteint pas, on la touche de la main, et on embrasse sa main ; et si on ne l'atteint pas, on se tourne vers elle quand on arrive à sa hauteur, et on dit Allâhu akbar. C'est l'avis d'<span class=\"nom\">ash-Shâfi'î</span>. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">at-Tayâlisî</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Cité par<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> (<span class=\"nom\">Fath al-Bârî</span> 3/475-476) : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> dit : <em>« J'ai interrogé <span class=\"nom\">Ibn 'Umar</span> »</em> ; et <span class=\"nom\">Ibn 'Umar</span> lui répond : <em>« Mets ton “et si” près de cet astre-là. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Az-Zubayr ibn 'Arabî</span> : de Basra, <em>« il n'y a pas de mal en lui »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ; à ne pas confondre avec <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn <span class=\"nom\">'Adî</span></span>, de Kûfa (<span class=\"nom\">al-Bukhârî</span>, cité par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 3/476). <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : <em>« digne de confiance, très sûr, juriste »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). Toucher la Pierre (al-istilâm) : la toucher avec la main ; l'embrasser, c'est avec la bouche (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 3/475). <em>« Et si… ? »</em> (a-ra'ayta) : mot à mot <em>« As-tu vu… ? »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> explique : <em>« Dis-moi ce que je fais si je suis bousculé »</em> (<span class=\"nom\">Fath al-Bârî</span> 3/475). Celui qui interroge dit <em>« a-ra'ayta »</em> (<em>« as-tu vu ? »</em>), et <span class=\"nom\">Ibn 'Umar</span> lui répond <em>« ra'aytu »</em> (<em>« j'ai vu »</em>). La Pierre noire est dans un coin de la Ka'ba ; ce coin et le coin yéménite sont <em>« les deux coins yéménites »</em>, les deux qu'on touche (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 9/14)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un homme interrogea <span class=\"nom\">Ibn 'Umar</span> sur le fait de toucher la Pierre [noire]. »</em> (<span class=\"nom\">Hasan ibn Mûsâ</span>, chez<span class=\"nom\"> Ahmad </span>: <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> dit : <em>« J'ai entendu un homme interroger <span class=\"nom\">Ibn 'Umar</span> sur la Pierre »</em> ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span><span class=\"nom\"> at-Tayâlisî</span>, cité par<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> dit : <em>« J'ai interrogé <span class=\"nom\">Ibn 'Umar</span> »</em> (<span class=\"nom\">Fath al-Bârî</span> 3/475))",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Ibn 'Umar</span> : 5 / 5",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Qutayba</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> →<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span><span class=\"nom\"> at-Tayâlisî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em> (<span class=\"nom\">al-Bayhaqî</span>, par <span class=\"nom\">Musaddad</span> : <em>« Le Messager d'Allah ﷺ la touchait et l'embrassait »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Ibn 'Umar</span> : 4 / 5",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Qutayba</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« [<span class=\"nom\">Az-Zubayr</span>] dit : Je dis : Et si je suis bousculé ? Et si je n'y arrive pas ? »</em> (<span class=\"nom\">al-Bayhaqî</span>, par le même <span class=\"nom\">Musaddad</span> : <em>« il dit »</em>, sans <em>« Je dis »</em> ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span> : <em>« l'homme dit »</em> ;<span class=\"nom\"> Ahmad </span>: <em>« un homme dit »</em> ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« Et si je n'y arrive pas ? Et si je suis bousculé ? »</em> ; <span class=\"nom\">an-Nasâ'î</span> : <em>« Et si je suis bousculé, ou si je n'y arrive pas ? »</em> ;<span class=\"nom\"> Ahmad </span>: seulement <em>« Et si je suis bousculé ? »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Ibn 'Umar</span> : 4 / 5",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Qutayba</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Mets ton “et si” au Yémen ! »</em> (<span class=\"nom\">Abû Dâwûd at-Tayâlisî</span>, cité par<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« Mets ton “et si” près de cet astre-là »</em> (<span class=\"nom\">Fath al-Bârî</span> 3/476))",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Ibn 'Umar</span> : 5 / 5",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Qutayba</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> →<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span><span class=\"nom\"> at-Tayâlisî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Ibn 'Umar</span> : 4 / 5",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Qutayba</span><br><span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, ailleurs : <em>« Je n'ai pas cessé de toucher ces deux coins, ni dans la difficulté ni dans la facilité, depuis que j'ai vu le Prophète ﷺ les toucher »</em> (<span class=\"nom\">al-Bukhârî</span> 1606) ; et <span class=\"nom\">Nâfi'</span> : <em>« J'ai vu <span class=\"nom\">Ibn 'Umar</span> toucher la Pierre de sa main, puis embrasser sa main ; il dit : Je ne l'ai pas laissé, depuis que j'ai vu le Messager d'Allah ﷺ le faire »</em> (<span class=\"nom\">Muslim</span> 1268, 2e version)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">'Ubaydallâh ibn 'Umar</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, ailleurs : <span class=\"nom\">'Ubayd ibn 'Umayr</span> lui dit : <em>« Tu te bouscules pour ces deux coins comme je n'ai vu aucun compagnon le faire »</em> ; il répondit : <em>« Si je le fais, c'est que j'ai entendu le Messager d'Allah ﷺ dire : Les toucher efface les péchés »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 959 ;<span class=\"nom\"> Ahmad </span>4462, 5701)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">'Ubayd ibn 'Umayr</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Ibn 'Umar</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 1611",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> → <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> → <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> → <span class=\"nom\">Musaddad</span> →<span class=\"nom\"> al-Bukhârî</span><br><span class=\"nom\">At-Tirmidhî</span> (n° 861) et <span class=\"nom\">an-Nasâ'î</span> (n° 2946) le tiennent de <span class=\"nom\">Qutayba</span>, d'après <span class=\"nom\">Hammâd</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "7caf8e75-b492",
+     "legende": "Arbre des chaînes · un compagnon, Ibn 'Umar, et une seule chaîne jusqu'à Hammâd ibn Zayd ; à part, ce qu'Ibn 'Umar dit ailleurs, par d'autres chaînes"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, <span class=\"nom\">Ibn 'Umar</span>, et une seule chaîne jusqu'à <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span>, puis <span class=\"nom\">Hammâd</span>. Ensuite seulement, cinq élèves de <span class=\"nom\">Hammâd</span> : <span class=\"nom\">Musaddad</span>, <span class=\"nom\">Qutayba</span>, <span class=\"nom\">Rawh</span>, <span class=\"nom\">Hasan ibn Mûsâ</span> et<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span><span class=\"nom\"> at-Tayâlisî</span>. <span class=\"nom\">Ibn 'Umar</span> parle aussi du même sujet par d'autres chaînes : <span class=\"nom\">Nâfi'</span> (<em>« ni dans la difficulté ni dans la facilité »</em>) et <span class=\"nom\">'Ubayd ibn 'Umayr</span> (<em>« Les toucher efface les péchés »</em>)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>1611 ; <span class=\"nom\">al-Bayhaqî</span> 9222",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> et <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> (élève : <span class=\"nom\">Musaddad</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence. Chez<span class=\"nom\"> al-Bukhârî</span>, c'est <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> qui pose les <em>« et si »</em> : <em>« Je dis »</em> ; chez <span class=\"nom\">al-Bayhaqî</span>, par le même <span class=\"nom\">Musaddad</span> : <em>« Le Messager d'Allah ﷺ la touchait et l'embrassait »</em>, puis <em>« il dit : Et si je suis bousculé ? Et si je n'y arrive pas ? »</em>. <span class=\"nom\">Al-Bukhârî</span> l'a mis au chapitre <em>« Embrasser la Pierre »</em>.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 861 ; <span class=\"nom\">an-Nasâ'î</span> 2946"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Hammâd</span> : <span class=\"nom\">Qutayba</span>)"
+       },
+       {
+        "html": "<em>« L'homme dit : Et si je n'y arrive pas ? Et si je suis bousculé ? »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>) ; <em>« Et si je suis bousculé, ou si je n'y arrive pas ? »</em> (<span class=\"nom\">an-Nasâ'î</span>). <span class=\"nom\">At-Tirmidhî</span> : <em>« bon, authentique ; il est rapporté de lui par d'autres chemins »</em>, puis la pratique des savants (voir <em>« Le texte »</em>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>6396"
+       },
+       {
+        "html": "même chemin (élèves de <span class=\"nom\">Hammâd</span> : <span class=\"nom\">Rawh</span> et <span class=\"nom\">Hasan ibn Mûsâ</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Hasan</span> : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> dit : <em>« J'ai entendu un homme interroger <span class=\"nom\">Ibn 'Umar</span> sur la Pierre »</em> ; un seul <em>« et si »</em> : <em>« Un homme dit : Et si je suis bousculé ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "le <span class=\"nom\">Musnad</span> d'<span class=\"nom\">at-Tayâlisî</span> (cité par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 3/475-476)"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Hammâd</span> :<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span><span class=\"nom\"> at-Tayâlisî</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Az-Zubayr</span> dit : <em>« J'ai interrogé <span class=\"nom\">Ibn 'Umar</span> »</em> ; et : <em>« Mets ton “et si” près de cet astre-là. »</em><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : ici, il est appelé <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn al-'Arabî</span>, avec <em>« al- »</em>, ce qui évite de le confondre avec <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn <span class=\"nom\">'Adî</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>1606 ;<span class=\"nom\"> Muslim </span>1268"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Nâfi'</span> (autre hadith, non compté)"
+       },
+       {
+        "html": "<em>« Je n'ai pas cessé de toucher ces deux coins, le [coin] yéménite et la Pierre, depuis que j'ai vu le Messager d'Allah ﷺ les toucher, ni dans la difficulté ni dans la facilité »</em> (<span class=\"nom\">Muslim</span>, 1re version) ; <span class=\"nom\">Nâfi'</span> : <em>« J'ai vu <span class=\"nom\">Ibn 'Umar</span> toucher la Pierre de sa main, puis embrasser sa main ; il dit : Je ne l'ai pas laissé, depuis que j'ai vu le Messager d'Allah ﷺ le faire »</em> (<span class=\"nom\">Muslim</span>, 2e version). Chez<span class=\"nom\"> al-Bukhârî</span>, <span class=\"nom\">Nâfi'</span> dit aussi qu'<span class=\"nom\">Ibn 'Umar</span> marchait entre les deux coins, pour les toucher plus facilement."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 959 ;<span class=\"nom\"> Ahmad </span>4462, 5701"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">'Ubayd ibn 'Umayr</span> (autre hadith, non compté)"
+       },
+       {
+        "html": "<span class=\"nom\">'Ubayd</span> : <em>« Tu te bouscules pour ces deux coins comme je n'ai vu aucun compagnon le faire. »</em> — <em>« Si je le fais, c'est que j'ai entendu le Messager d'Allah ﷺ dire : Les toucher efface les péchés. »</em> Chez<span class=\"nom\"> Ahmad </span>(4462) : <em>« Pourquoi ne te vois-je toucher que ces deux coins, la Pierre noire et le coin yéménite ? »</em> <span class=\"nom\">At-Tirmidhî</span> : <em>« bon »</em>. <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> : <em>« véridique ; [sa mémoire] s'est embrouillée »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne.</strong> Un seul compagnon, <span class=\"nom\">Ibn 'Umar</span>, et une seule chaîne jusqu'à <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span>, puis <span class=\"nom\">Hammâd</span>. Ensuite seulement, cinq élèves de <span class=\"nom\">Hammâd</span> le rapportent (<span class=\"nom\">al-Bukhârî</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, <span class=\"nom\">an-Nasâ'î</span>,<span class=\"nom\"> Ahmad</span>, <span class=\"nom\">at-Tayâlisî</span>). <span class=\"nom\">Ibn 'Umar</span> parle aussi du même sujet par d'autres chaînes : <em>« ni dans la difficulté ni dans la facilité »</em> (<span class=\"nom\">Nâfi'</span>), et sa réponse à <span class=\"nom\">'Ubayd ibn 'Umayr</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 5 compagnons connaissaient cette idée</strong> : quand on entend ce que le Prophète ﷺ a fait ou dit, on ne lui oppose pas son avis. <span class=\"nom\">Ibn 'Umar</span> le montre ici, et aussi quand son fils <span class=\"nom\">Bilâl</span> dit : <em>« Par Allah, nous les empêcherons [d'aller à la mosquée] ! »</em> ; il le gronda : <em>« Je te rapporte [une parole] du Messager d'Allah ﷺ, et tu dis : Par Allah, nous les empêcherons ! »</em> (<span class=\"nom\">Muslim</span> 442, 2e version) ; <span class=\"nom\">'Umar</span> embrassa la Pierre : <em>« Si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée »</em> (<span class=\"nom\">al-Bukhârî</span> 1597) ; <span class=\"nom\">'Alî</span> : <em>« Si la religion se faisait par l'avis, le dessous de la chaussette de cuir mériterait plus d'être essuyé que le dessus ; et j'ai vu le Messager d'Allah ﷺ essuyer le dessus de ses chaussettes »</em> (<span class=\"nom\">Abû Dâwûd </span>162) ; <span class=\"nom\">'Imrân ibn Husayn</span>, à un homme qui lui citait un écrit de sagesse : <em>« Je te rapporte [une parole] du Messager d'Allah ﷺ, et tu me cites ton livre ? »</em> (<span class=\"nom\">al-Bukhârî</span> 6117) ; et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Mughaffal</span>, à un proche qui recommençait ce que le Prophète ﷺ avait interdit : <em>« Je te rapporte que le Messager d'Allah ﷺ l'a interdit, et tu recommences ? Je ne te parlerai plus jamais ! »</em> (<span class=\"nom\">Muslim</span> 1954, 4e version)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : <em>« bon, authentique ; il est rapporté de lui par d'autres chemins »</em> (861).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : l'homme qui pose la question est <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> lui-même (<span class=\"nom\">Fath al-Bârî</span> 3/475). <span class=\"nom\">Al-Bukhârî</span>, d'après son copiste : <em>« Cet <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> est de Basra, et <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn <span class=\"nom\">'Adî</span></span> est de Kûfa »</em> (cité par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 3/476). <span class=\"nom\">Al-Bukhârî</span> a mis ce hadith au chapitre <em>« Embrasser la Pierre »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (n° 1611). <span class=\"nom\">Az-Zubayr ibn 'Arabî</span> : <em>« il n'y a pas de mal en lui »</em> ; <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> : <em>« digne de confiance, très sûr, juriste »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). <span class=\"nom\">At-Tirmidhî</span> : <em>« bon, authentique »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que <span class=\"nom\">Musaddad</span> (<span class=\"nom\">al-Bukhârî</span>, <span class=\"nom\">al-Bayhaqî</span>) et <span class=\"nom\">Qutayba</span> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, <span class=\"nom\">an-Nasâ'î</span>) disent la même chose, avec les deux <em>« et si »</em>, et que le texte d<span class=\"nom\">'al-Bukhârî</span> est aussi la version officielle. Les différences sont de petits mots : qui parle, et l'ordre des <em>« et si »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">al-Bukhârî </span>1606 · <span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 124, 130, 135",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il ne laissait jamais de toucher les deux coins ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> l'a vu se bousculer pour le coin jusqu'à saigner, et <span class=\"nom\">Nâfi'</span> l'a vu saigner du nez trois fois, à force de se bousculer pour le coin de la Pierre noire ; <span class=\"nom\">Mujâhid</span> : il se bousculait rarement, mais un jour il le fit, jusqu'à ce que son nez saigne."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">al-Bukhârî </span>1597 ·<span class=\"nom\"> Muslim </span>1270",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il embrassa la Pierre et dit : <em>« Je sais que tu es une pierre, qui ne fait ni mal ni bien ; si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 48, 133",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ne te bouscule pas pour la Pierre : ne fais pas de mal, et qu'on ne te fasse pas de mal. »</em> Et : <em>« Si tu trouves la foule au coin, ne fais pas de mal, qu'on ne te fasse pas de mal, et passe. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span></strong><br><br><span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 69",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand il trouvait la foule au coin, il se tournait vers lui, invoquait, puis faisait son tour ; quand il voyait de la place, il le touchait."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Fais, il n'y a pas de mal »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>83 · <span class=\"nom\">'Abdallah ibn 'Amr</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Au pèlerinage d'adieu, à Minâ, il se tint debout pour les gens, qui l'interrogeaient. Un homme dit : <em>« Je n'ai pas fait attention, je me suis rasé avant d'égorger. »</em> Il dit : <em>« Égorge, il n'y a pas de mal. »</em> Un autre : <em>« Je n'ai pas fait attention, j'ai égorgé avant de lancer [les cailloux]. »</em> Il dit : <em>« Lance, il n'y a pas de mal. »</em> On ne l'interrogea sur rien de ce qu'on avait fait avant ou après, sans qu'il dise : <em>« Fais, il n'y a pas de mal. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Sur son chameau, il faisait signe au coin</strong><br><br><span class=\"nom\">al-Bukhârî </span>1612, 1613 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ fit le tour de la Ka'ba sur un chameau ; chaque fois qu'il arrivait au coin, il lui faisait signe avec une chose qu'il avait [avec lui], et disait <em>« Allâhu akbar »</em> (<span class=\"nom\">Ibn Hajar </span>: cette chose, c'est son bâton recourbé, <span class=\"nom\">Fath al-Bârî</span> 3/476).<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> dit aussi qu'il touchait le coin avec ce bâton (<span class=\"nom\">al-Bukhârî</span> 1607), et <span class=\"nom\">Abû t-Tufayl</span> l'a vu embrasser le bâton (<span class=\"nom\">Muslim</span> 1275)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Tu es un homme fort »</em></strong><br><br><span class=\"nom\">Ahmad </span>190 · <span class=\"nom\">'Umar</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô <span class=\"nom\">'Umar</span>, tu es un homme fort : ne te bouscule pas pour la Pierre, tu ferais du mal au faible ; si tu trouves de la place, touche-la ; sinon, tourne-toi vers elle, et dis lâ ilâha illa Llâh et Allâhu akbar. »</em> La chaîne passe par un vieil homme de La Mecque qui n'est pas nommé (chez <span class=\"nom\">al-Fâkihî</span>, n° 70 : <em>« un homme de <span class=\"nom\">Khuzâ'a</span> »</em>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Je te rapporte le Prophète ﷺ, et tu dis… ? »</em></strong><br><br><span class=\"nom\">Muslim </span>442 (2e version) · <span class=\"nom\">Ibn 'Umar</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> rapporta : <em>« N'empêchez pas vos femmes [d'aller] aux mosquées, quand elles vous en demandent la permission. »</em> Son fils <span class=\"nom\">Bilâl</span> dit : <em>« Par Allah, nous les empêcherons ! »</em> <span class=\"nom\">Ibn 'Umar</span> se tourna vers lui et le gronda très durement (son fils <span class=\"nom\">Sâlim</span> ne l'avait jamais entendu gronder ainsi), et dit : <em>« Je te rapporte [une parole] du Messager d'Allah ﷺ, et tu dis : Par Allah, nous les empêcherons ! »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Faut-il se bousculer pour toucher et embrasser la Pierre noire ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span> se bousculait, jusqu'à saigner ; mais<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disait : <em>« Ne te bouscule pas pour la Pierre : ne fais pas de mal, et qu'on ne te fasse pas de mal »</em> ; et<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn 'Awf</span>, quand il y avait foule, se tournait vers le coin, invoquait, puis continuait son tour.<br><br>Sources : <span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 48, 69, 124, 130, 133, 135 · <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 959"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Atâ'</span> : <em>« Un Allâhu akbar, sans faire de mal à un musulman, m'est plus cher que de le toucher »</em> ; et il interdisait souvent de pousser les gens loin du coin. <span class=\"nom\">Sa'îd ibn Jubayr</span> et <span class=\"nom\">Jâbir ibn Zayd</span> : on ne se bouscule pas ; on le touche s'il y a de la place. <span class=\"nom\">Tâwûs</span>, quand il y avait foule au coin, disait Allâhu akbar, et passait sans le toucher ; <span class=\"nom\">'Urwa</span>, quand il ne pouvait pas l'atteindre, se tournait vers lui et disait Allâhu akbar. Mais <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> disait : <em>« Touche-le, fils de mon frère, et bouscule pour l'atteindre : j'ai vu <span class=\"nom\">Ibn 'Umar</span> se bousculer pour lui jusqu'à saigner. »</em><br><br>Sources : <span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 125, 130, 134, 138-141"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : les savants recommandent d'embrasser la Pierre ; si on ne le peut pas, on la touche de la main et on embrasse sa main ; si on ne l'atteint pas, on se tourne vers elle et on dit Allâhu akbar : c'est l'avis d'<span class=\"nom\">ash-Shâfi'î</span>. <span class=\"nom\">Ibn Qudâma</span> (école d<span class=\"nom\">'Ahmad</span>) : on la touche et on l'embrasse ; si on ne peut pas, on se met en face d'elle, et on dit Allâhu akbar et lâ ilâha illa Llâh ; si on peut la toucher avec un bâton, on le fait ; et tout cela est recommandé. <span class=\"nom\">An-Nawawî</span> : embrasser sa main après l'avoir touchée, pour celui qui ne peut pas embrasser la Pierre, c'est l'avis de la plupart ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span>, et <span class=\"nom\">Mâlik</span> dans un de ses deux avis, ne le recommandent pas.<br><br>Sources : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 861 · <span class=\"nom\">al-Mughnî</span> 3/338 · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 9/15"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : <span class=\"nom\">Ibn 'Umar</span> se bousculait, et <span class=\"nom\">al-Qâsim</span> le conseillait ;<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Atâ'</span>, <span class=\"nom\">Sa'îd ibn Jubayr</span> et d'autres disaient de ne pas se bousculer, et de ne faire de mal à personne.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : apparemment, <span class=\"nom\">Ibn 'Umar</span> ne voyait pas la foule comme une excuse.<br><br>Sources : <span class=\"nom\">Fath al-Bârî</span> 3/476 · <span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 48, 125, 130-141"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> <span class=\"nom\">Ibn 'Umar</span> se bousculait pour toucher la Pierre ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disait de ne faire de mal à personne ; et, d'après <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, c'est ce que suivent les savants : quand on ne peut pas l'atteindre, on se tourne vers elle, et on dit Allâhu akbar.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Pourquoi <span class=\"nom\">Ibn 'Umar</span> a-t-il répondu ainsi ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : il a compris que l'homme opposait son avis au hadith ; il l'a blâmé, et lui a demandé, quand il entend un hadith, de le prendre, et de se garder de son avis (<span class=\"nom\">Fath al-Bârî</span> 3/476).<br><br><strong>Pourquoi <em>« au Yémen »</em> ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : cela laisse penser que l'homme était du Yémen ; et, dans le récit d'<span class=\"nom\">Abû Dâwûd at-Tayâlisî</span>, <span class=\"nom\">Ibn 'Umar</span> dit : <em>« Mets ton “et si” près de cet astre-là »</em> (<span class=\"nom\">Fath al-Bârî</span> 3/476).<br><br><strong>Qui posait la question ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : l'homme, c'est <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> lui-même, le rapporteur ; c'est ainsi dans le récit d'<span class=\"nom\">at-Tayâlisî</span> : <em>« J'ai interrogé <span class=\"nom\">Ibn 'Umar</span> »</em> (<span class=\"nom\">Fath al-Bârî</span> 3/475). Dans le texte d<span class=\"nom\">'al-Bukhârî</span> aussi, <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> dit : <em>« Je dis : Et si… ? »</em> ; chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span>, c'est <em>« l'homme »</em>.<br><br><strong><span class=\"nom\">Ibn 'Umar</span> voulait-il qu'on se bouscule ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : apparemment, <span class=\"nom\">Ibn 'Umar</span> ne voyait pas la foule comme une excuse pour ne pas toucher la Pierre ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> l'a vu se bousculer pour le coin jusqu'à saigner ; et, par un autre chemin, quand on lui en parla, il dit : <em>« Les cœurs se sont penchés vers lui [le coin], et je veux que mon cœur soit avec eux »</em> ; mais<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> n'aimait pas qu'on se bouscule : <em>« Qu'il ne fasse pas de mal, et qu'on ne lui en fasse pas »</em> (<span class=\"nom\">Sa'îd ibn <span class=\"nom\">Mansûr</span></span> et <span class=\"nom\">al-Fâkihî</span>, cités par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 3/476). Et, par une chaîne faible (<span class=\"nom\">Jamîl ibn Zayd</span> : <em>« faible »</em>, <span class=\"nom\">Abû Hâtim</span>, <span class=\"nom\">al-Jarh</span> wa-t-<span class=\"nom\">Ta'dîl</span> 2/517), on rapporte qu'<span class=\"nom\">Ibn 'Umar</span>, voyant des gens renverser une femme près de la Pierre, dit : <em>« Pourquoi vous tuez-vous les uns les autres ? Vous êtes venus chercher le bien : que celui qui peut la toucher la touche, et que celui qui ne peut pas finisse son tour »</em> (<span class=\"nom\">al-Fâkihî</span>, <span class=\"nom\">Akhbâr</span> Makka 129).<br><br><strong>Que faire, alors, si on ne peut pas l'atteindre ?</strong> Le Prophète ﷺ, sur son chameau, touchait le coin avec un bâton (<span class=\"nom\">al-Bukhârî</span> 1607), ou lui faisait signe et disait Allâhu akbar (<span class=\"nom\">al-Bukhârî</span> 1613) ; <span class=\"nom\">Abû t-Tufayl</span> l'a vu embrasser le bâton (<span class=\"nom\">Muslim</span> 1275). <span class=\"nom\">An-Nawawî</span> en tire : celui qui ne peut pas la toucher de la main la touche avec un bâton, puis embrasse ce bâton (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 9/18, 9/20). Et <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, d'après les savants, comme <span class=\"nom\">Ibn Qudâma</span> : si on ne l'atteint pas, on se tourne vers elle, et on dit Allâhu akbar (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 861 ; <span class=\"nom\">al-Mughnî</span> 3/338).<br><br><strong>Toucher, puis embrasser sa main ?</strong> <span class=\"nom\">Nâfi'</span> : <em>« J'ai vu <span class=\"nom\">Ibn 'Umar</span> toucher la Pierre de sa main, puis embrasser sa main »</em> (<span class=\"nom\">Muslim</span> 1268, 2e version) ; <span class=\"nom\">an-Nawawî</span> : c'est pour celui qui ne peut pas embrasser la Pierre ; celui qui le peut embrasse la Pierre elle-même (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 9/15).<br><br><strong>Pourquoi <span class=\"nom\">'Umar</span> a-t-il dit à la Pierre : <em>« Tu ne fais ni mal ni bien »</em> ?</strong> <span class=\"nom\">An-Nawawî</span> : pour pousser les gens à suivre le Prophète ﷺ, et pour que ceux qui étaient musulmans depuis peu, et qui avaient adoré des pierres, ne croient pas qu'elle fait du bien ou du mal par elle-même ; même si obéir à ce qui est demandé à son sujet fait du bien, par la récompense (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 9/16-17).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>À l'homme qui répondait par des « et si… ? », <span class=\"nom\">Ibn 'Umar</span> redit seulement ce qu'il avait vu : le Prophète ﷺ touchait la Pierre et l'embrassait. Devant la sunna, on commence par la suivre, au lieu de chercher d'avance des raisons de ne pas la faire. Et, quand on ne peut vraiment pas l'atteindre, les savants disent de se tourner vers elle en disant Allâhu akbar, comme le Prophète ﷺ qui, sur son chameau, lui faisait signe.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non : partout, <span class=\"nom\">Ibn 'Umar</span> répond aux « et si » en répétant ce qu'il a vu. Elles diffèrent sur celui qui pose la question (un homme ; <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> lui-même, chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">at-Tayâlisî</span>), sur les « et si » (bousculé ; ne pas y arriver ; un seul chez<span class=\"nom\"> Ahmad</span>), et sur l'endroit où ranger le « et si » (au Yémen ; près d'un astre, chez <span class=\"nom\">at-Tayâlisî</span>).</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.5\"><em>« Mets ton “et si” au Yémen »</em> : la question sur la Pierre noire</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran (⚠️) · ✅ chaîne · ✅ idée connue (⚠️ la bousculade) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:15.5\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.5\"><span class=\"nom\">Bukhârî </span>1611</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« bon, authentique »</em> ; une seule chaîne jusqu'à <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Ibn 'Umar</span> (un seul élève, <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 5 compagnons connaissaient cette idée</strong> : quand on entend ce que le Prophète ﷺ a fait ou dit, on ne lui oppose pas son avis. <span class=\"nom\">Ibn 'Umar</span> le montre ici, et aussi quand son fils <span class=\"nom\">Bilâl</span> dit : <em>« Par Allah, nous les empêcherons [d'aller à la mosquée] ! »</em> ; il le gronda : <em>« Je te rapporte [une parole] du Messager d'Allah ﷺ, et tu dis : Par Allah, nous les empêcherons ! »</em> (<span class=\"nom\">Muslim</span> 442, 2e version) ; <span class=\"nom\">'Umar</span> embrassa la Pierre : <em>« Si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée »</em> (<span class=\"nom\">al-Bukhârî</span> 1597) ; <span class=\"nom\">'Alî</span> : <em>« Si la religion se faisait par l'avis, le dessous de la chaussette de cuir mériterait plus d'être essuyé que le dessus ; et j'ai vu le Messager d'Allah ﷺ essuyer le dessus de ses chaussettes »</em> (<span class=\"nom\">Abû Dâwûd </span>162) ; <span class=\"nom\">'Imrân ibn Husayn</span>, à un homme qui lui citait un écrit de sagesse : <em>« Je te rapporte [une parole] du Messager d'Allah ﷺ, et tu me cites ton livre ? »</em> (<span class=\"nom\">al-Bukhârî</span> 6117) ; et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Mughaffal</span>, à un proche qui recommençait ce que le Prophète ﷺ avait interdit : <em>« Je te rapporte que le Messager d'Allah ﷺ l'a interdit, et tu recommences ? Je ne te parlerai plus jamais ! »</em> (<span class=\"nom\">Muslim</span> 1954, 4e version)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">az-<span class=\"nom\">Zubayr</span> ibn 'Arabî</span> : un homme interrogea <span class=\"nom\">Ibn 'Umar</span> sur le fait de toucher la Pierre [noire]. Il dit : <em>« J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em> [<span class=\"nom\">Az-Zubayr</span>] dit : Je dis : <em>« Et si je suis bousculé ? Et si je n'y arrive pas ? »</em> Il dit : <em>« Mets ton “et si” au Yémen ! J'ai vu le Messager d'Allah ﷺ la toucher et l'embrasser. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait chercher d'avance tous les cas où l'on ne pourra pas faire un geste. Ici, l'homme demande : et si je suis bousculé ? Le compagnon répond : laisse tes « et si », j'ai vu le Prophète ﷺ toucher la Pierre et l'embrasser. Devant la sunna, on commence par la suivre."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Pourquoi <span class=\"nom\">Ibn 'Umar</span> a-t-il répondu ainsi ? Pourquoi <em>« au Yémen »</em> ? Qui posait la question ? <span class=\"nom\">Ibn 'Umar</span> voulait-il qu'on se bouscule ? Que faire, si on ne peut pas l'atteindre ? Toucher, puis embrasser sa main ? Pourquoi <span class=\"nom\">'Umar</span> a-t-il dit à la Pierre : <em>« Tu ne fais ni mal ni bien »</em> ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> faut-il se bousculer pour toucher et embrasser la Pierre noire ?<br><br><strong>Compagnons :</strong> <span class=\"nom\">Ibn 'Umar</span> se bousculait ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : ne fais pas de mal ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahmân ibn 'Awf</span> invoquait, et passait.<br><br><strong>2e génération :</strong> <span class=\"nom\">'Atâ'</span>, <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">Tâwûs</span> : on ne se bouscule pas ; <span class=\"nom\">al-Qâsim</span> : bouscule, comme <span class=\"nom\">Ibn 'Umar</span>.<br><br><strong>Écoles :</strong> <span class=\"nom\">ash-Shâfi'î</span>,<span class=\"nom\"> Ahmad </span>: on la touche si on peut ; sinon, on se tourne vers elle et on dit Allâhu akbar.<br><br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Les savants, d'après <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : si on ne l'atteint pas, on se tourne vers elle et on dit Allâhu akbar."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>À l'homme qui répondait par des « et si… ? », <span class=\"nom\">Ibn 'Umar</span> redit seulement ce qu'il avait vu : le Prophète ﷺ touchait la Pierre et l'embrassait. Devant la sunna, on commence par la suivre, au lieu de chercher d'avance des raisons de ne pas la faire. Et, quand on ne peut vraiment pas l'atteindre, les savants disent de se tourner vers elle en disant Allâhu akbar, comme le Prophète ﷺ qui, sur son chameau, lui faisait signe.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non : partout, <span class=\"nom\">Ibn 'Umar</span> répond aux « et si » en répétant ce qu'il a vu. Elles diffèrent sur celui qui pose la question (un homme ; <span class=\"nom\">az-<span class=\"nom\">Zubayr</span></span> lui-même, chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">at-Tayâlisî</span>), sur les « et si » (bousculé ; ne pas y arriver ; un seul chez<span class=\"nom\"> Ahmad</span>), et sur l'endroit où ranger le « et si » (au Yémen ; près d'un astre, chez <span class=\"nom\">at-Tayâlisî</span>).</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "7caf8e75-b492"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Ibn 'Umar",
+     "mort": "73 ou 74"
+    },
+    {
+     "nom": "az-Zubayr ibn 'Arabî",
+     "mort": "?"
+    },
+    {
+     "nom": "Hammâd ibn Zayd",
+     "mort": "179"
+    },
+    {
+     "nom": "Musaddad",
+     "mort": "228"
+    },
+    {
+     "nom": "Qutayba",
+     "mort": "240"
+    },
+    {
+     "nom": "Rawh",
+     "mort": "205 ou 207"
+    },
+    {
+     "nom": "Hasan ibn Mûsâ",
+     "mort": "209 ou 210"
+    },
+    {
+     "nom": "at-Tayâlisî",
+     "mort": "204"
+    },
+    {
+     "nom": "Nâfi'",
+     "mort": "117 ou après"
+    },
+    {
+     "nom": "'Ubaydallâh ibn 'Umar",
+     "mort": "un peu après 140"
+    },
+    {
+     "nom": "'Ubayd ibn 'Umayr",
+     "mort": "avant Ibn 'Umar (73 ou 74)"
+    },
+    {
+     "nom": "son fils 'Abdallah",
+     "mort": "113"
+    },
+    {
+     "nom": "'Atâ' (ibn as-Sâ'ib)",
+     "mort": "136"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "at-Tayâlisî",
+     "mort": "204"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Hajar",
+     "mort": "852"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

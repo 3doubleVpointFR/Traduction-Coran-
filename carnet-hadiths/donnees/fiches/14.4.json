@@ -1,0 +1,1038 @@
+{
+ "num": "14.4",
+ "theme": 14,
+ "titre": "« Son égorgement est l'égorgement de sa mère » : le petit dans le ventre de la bête égorgée",
+ "titre_html": "<em>« Son égorgement est l'égorgement de sa mère »</em> : le petit dans le ventre de la bête égorgée",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran (⚠️ à bien comprendre) · ✅ chaîne (⚠️ un maillon faible, mais soutenu) · ✅ idée connue<br><strong>Authentique d'après mes trois critères : <span class=\"nom\">Mujâlid</span> est faible, mais d'autres disent la même chose.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui · ⚠️ à bien comprendre<br>Le Coran permet les bêtes de troupeau ; il interdit la bête morte. Le hadith dit que le petit n'est pas une bête morte, car l'égorgement de sa mère compte pour lui.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:1</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Les bêtes de troupeau vous sont permises, sauf ce qui va vous être récité… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 4)<br><strong>Le contexte :</strong> juste après, la liste des bêtes interdites (5:3).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le petit fait partie de la bête de troupeau qu'on a égorgée ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> citait ce verset pour lui (<span class=\"nom\">al-Bayhaqî</span> 19498)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:3</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Vous sont interdites : la bête morte… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> c'est la liste des bêtes interdites.<br><strong>Ce qu'il dit pour ce hadith :</strong> le petit meurt sans être égorgé lui-même ; le hadith dit que l'égorgement de sa mère compte pour lui."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ un maillon faible, mais soutenu<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Abû Dâwûd </span>2827), du compagnon jusqu'à l'auteur,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> (m. 275 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Sa'îd al-Khudrî</span></strong><br>m. 63, 64 ou 65 H (on dit aussi 74 H) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr ; trop jeune pour Uhud, il prit part aux batailles suivantes (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu ; il rapporta beaucoup (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> 1 170 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû l-Waddâk</span></strong><br>(<span class=\"nom\">Jabr ibn Nawf</span>)<br>date de mort non donnée · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">Abû Sa'îd</span>.<br><strong>Réputation :</strong> ⚠️ sincère, mais il se trompe parfois (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Mujâlid ibn Sa'îd</span></strong><br>m. 144 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> presque tous les chemins d'<span class=\"nom\">Abû Sa'îd</span> passent par lui.<br><strong>Réputation :</strong> ⚠️ pas solide ; sa mémoire changea à la fin de sa vie (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim </span>et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Hushaym</span></span><span class=\"nom\"> ibn Bashîr</span></strong><br>m. 183 H · Wâsit",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand transmetteur de Wâsit, mort à près de 80 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide ; il cachait souvent sa source (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Musaddad</span> <span class=\"nom\">ibn Musarhad</span></strong><br>m. 228 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">Abû Dâwûd</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> <span class=\"nom\">Mujâlid</span> est faible, mais il n'est pas seul : <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span> rapporte aussi le récit d'<span class=\"nom\">Abû l-Waddâk</span>, par une chaîne bonne (<span class=\"nom\">al-Mundhirî</span>) ; et <span class=\"nom\">Jâbir</span> le rapporte aussi (<span class=\"nom\">Abû Dâwûd </span>2828 ; authentique pour <span class=\"nom\">al-Hâkim</span>). <span class=\"nom\">At-Tirmidhî</span> : <em>« bon et authentique »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 6 compagnons connaissaient cette pratique : manger le petit trouvé dans la bête égorgée. <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith (<span class=\"nom\">Abû Dâwûd </span>2827, 2828) ; <span class=\"nom\">Ibn 'Umar</span> le disait (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050) ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> y voyait les <em>« bêtes de troupeau »</em> permises par le Coran (<span class=\"nom\">al-Bayhaqî</span> 19498) ; on le rapporte aussi de <span class=\"nom\">'Umar</span> et de <span class=\"nom\">'Alî</span> (<span class=\"nom\">al-Mughnî</span> 9/400). Et <span class=\"nom\">'Abdallah ibn Ka'b</span> dit : <em>« Les compagnons du Messager d'Allah ﷺ disaient : s'il a des poils, son égorgement est celui de sa mère »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 8641)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Jâbir</span> rapporte la même parole : <em>« son égorgement est l'égorgement de sa mère »</em> (<span class=\"nom\">Abû Dâwûd </span>2828)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. ⚠️ <em>« Ce qu'on coupe d'une bête pendant qu'elle est vivante est une bête morte »</em> (<span class=\"nom\">Abû Wâqid</span>,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2858) parle d'autre chose : un morceau pris sur une bête vivante."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span> (par <span class=\"nom\">Abû l-Waddâk</span>, puis surtout <span class=\"nom\">Mujâlid</span>) et <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> (par <span class=\"nom\">Abû z-Zubayr</span>) ; d'autres compagnons, par des chaînes faibles"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2827, 2828 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1476 ; <span class=\"nom\">Ibn Mâja</span> 3199 ;<span class=\"nom\"> Ahmad </span>11260, 11343, 11414, 11495 ; <span class=\"nom\">ad-Dârimî</span> 2022 ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8649, 8650 ; <span class=\"nom\">Ibn Abî Shayba</span> 38903 ; <span class=\"nom\">Abû Ya'lâ</span> 1206, 1808 ; <span class=\"nom\">al-Bayhaqî</span> 19488-19494 ; <span class=\"nom\">al-Hâkim</span> 7108-7112"
+       },
+       {
+        "html": "authentique : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em> ; <span class=\"nom\">al-Hâkim</span> juge authentique le chemin de <span class=\"nom\">Jâbir</span>"
+       },
+       {
+        "html": "deux compagnons dans les grands recueils ; onze chemins pour <span class=\"nom\">Abû Sa'îd</span>, trois pour <span class=\"nom\">Jâbir</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Abû Dâwûd </span>2827</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي سَعِيدٍ، قَالَ: قُلْنَا: يَا رَسُولَ اللَّهِ، نَنْحَرُ النَّاقَةَ، وَنَذْبَحُ الْبَقَرَةَ وَالشَّاةَ، فَنَجِدُ فِي بَطْنِهَا الْجَنِينَ: أَنُلْقِيهِ أَمْ نَأْكُلُهُ؟ قَالَ: <em>«كُلُوهُ إِنْ شِئْتُمْ، فَإِنَّ ذَكَاتَهُ ذَكَاةُ أُمِّهِ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Sa'îd</span>, qâl : qoulnâ : yâ Rasoûla-llâh, nanharou-n-nâqata, wa nadhbahou-l-baqarata wa-ch-châh, fa-najidou fî batnihâ-l-janîn : a-noulqîhi am na'koulouh ? Qâl : <em>« Kouloûhou in chi'toum, fa-inna dhakâtahou dhakâtou oummih. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Sa'îd</span> : nous avons dit : <em>« Ô Messager d'Allah, nous piquons la chamelle, et nous égorgeons la vache et la brebis, et nous trouvons dans son ventre le petit : faut-il le jeter, ou le manger ? »</em> Il dit : <em>« Mangez-le, si vous voulez, car son égorgement est l'égorgement de sa mère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Après le hadith</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>donne aussi, de <span class=\"nom\">Jâbir</span> : <em>« L'égorgement du petit est l'égorgement de sa mère »</em> (n° 2828). <span class=\"nom\">At-Tirmidhî</span> (1476) : <em>« C'est ce que font les savants, parmi les compagnons du Prophète ﷺ et les autres. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span> et <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> : deux compagnons des Ansâr. <span class=\"nom\">Abû l-Waddâk</span> : <span class=\"nom\">Jabr ibn Nawf</span> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1476), qu'<span class=\"nom\">Ibn Ma'în</span> disait sûr ; <span class=\"nom\">Mujâlid ibn Sa'îd</span>, son élève : un homme de Koufa, mort en 144, faible dans le hadith (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span> ; voir <em>« Le débat »</em>). <em>« Le petit »</em> (janîn) : le petit encore dans le ventre de sa mère. <em>« Piquer »</em> (nahr) : la façon de tuer le chameau, au haut de la poitrine (voir 14.2). <em>« Son égorgement est l'égorgement de sa mère »</em> : en égorgeant la mère, on a égorgé aussi le petit ; il n'a pas besoin d'être égorgé à part (<span class=\"nom\">al-Khattâbî</span>, dans <span class=\"nom\">'Awn al-Ma'bûd</span> 8/18)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Nous avons dit : Ô Messager d'Allah, nous piquons la chamelle, et nous égorgeons la vache et la brebis, et nous trouvons dans son ventre le petit : faut-il le jeter, ou le manger ? »</em> (<span class=\"nom\">Ibn al-Mubârak</span>, <span class=\"nom\">Abû Khâlid</span> et <span class=\"nom\">'Abda</span> : <em>« nous l'avons interrogé — ou : je l'ai interrogé — sur le petit »</em> ; <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span> : <em>« … sur le petit qui est dans le ventre de la chamelle, de la vache ou de la brebis »</em> ; <span class=\"nom\">Yahyâ al-Qattân</span> : <em>« … sur le petit de la chamelle et de la vache »</em> ; <span class=\"nom\">Abû Yûsuf</span> : <em>« on l'interrogea sur le chameau et la vache, dans le ventre desquels on trouve le petit »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 7 / 11",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Hushaym</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Ibn al-Mubârak</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ al-Qattân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Khâlid al-Ahmar</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\"><span class=\"nom\">'Abda</span></span><span class=\"nom\"> ibn Sulaymân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Yûsuf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Mangez-le, si vous voulez »</em> (<span class=\"nom\">Yahyâ al-Qattân</span> : <em>« si vous voulez, mangez-le »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 6 / 11",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Hushaym</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Ibn al-Mubârak</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ al-Qattân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Khâlid al-Ahmar</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\"><span class=\"nom\">'Abda</span></span><span class=\"nom\"> ibn Sulaymân</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« car son égorgement est l'égorgement de sa mère »</em> (<span class=\"nom\">Jâbir</span> et les versions courtes : <em>« l'égorgement du petit est l'égorgement de sa mère »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 11 / 11 · <span class=\"nom\">Jâbir</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Hushaym</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Ibn al-Mubârak</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ al-Qattân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahîm ibn Sulaymân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Khâlid al-Ahmar</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\"><span class=\"nom\">'Abda</span></span><span class=\"nom\"> ibn Sulaymân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Yûsuf</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Atiyya</span> → <span class=\"nom\">Ibn Abî Laylâ</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">'Ubaydallâh al-Qaddâh</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">Zuhayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">Hammâd ibn Shu'ayb</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« … quand il a des poils »</em> (<span class=\"nom\">Hafs</span> et<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahîm</span>, chez <span class=\"nom\">Ibn Abî Shayba</span> ; <span class=\"nom\">Hammâd ibn Shu'ayb</span>, chez <span class=\"nom\">Abû Ya'lâ</span>)"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 2 / 11 · <span class=\"nom\">Jâbir</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Hafs ibn Ghiyâth</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahîm ibn Sulaymân</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">Hammâd ibn Shu'ayb</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Si vous avez dit le nom d'Allah sur la bête égorgée »</em> (<span class=\"nom\">al-Bayhaqî</span> 19491)"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 11"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">Abû l-Waddâk</span> → <span class=\"nom\">Mujâlid</span> → <span class=\"nom\">Abû Yûsuf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ad-Dârimî</span>, ses propres mots : on lui demanda : <em>« On le mange ? »</em> Il dit : <em>« Oui »</em> (<span class=\"nom\">ad-Dârimî</span> 2022)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">ad-Dârimî</span>, après le hadith de <span class=\"nom\">Jâbir</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Sa'îd</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2827",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span> → <span class=\"nom\">Abû l-Waddâk</span> (<span class=\"nom\">Jabr ibn Nawf</span>) → <span class=\"nom\">Mujâlid ibn Sa'îd</span> → <span class=\"nom\">Hushaym</span> → <span class=\"nom\">Musaddad</span> →<span class=\"nom\"> Abû Dâwûd</span><br><span class=\"nom\">Abû Dâwûd </span>donne aussi, avant, le chemin d'<span class=\"nom\">Ibn al-Mubârak</span>, d'après <span class=\"nom\">Mujâlid</span>, avec un texte plus court (voir <em>« Les versions »</em>).",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "ce4f7539-7341",
+     "legende": "Arbre des chaînes · deux compagnons, Abû Sa'îd (onze chemins, surtout par Mujâlid) et Jâbir (trois élèves d'Abû z-Zubayr), et d'autres par des chaînes faibles"
+    },
+    {
+     "type": "p",
+     "html": "Pour <span class=\"nom\">Abû Sa'îd</span>, presque tout passe par <span class=\"nom\">Abû l-Waddâk</span>, puis par <span class=\"nom\">Mujâlid</span>, un homme faible ; mais <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span> le rapporte aussi d'<span class=\"nom\">Abû l-Waddâk</span>, et <span class=\"nom\">'Atiyya</span> d'<span class=\"nom\">Abû Sa'îd</span>. Pour <span class=\"nom\">Jâbir</span>, tout passe par <span class=\"nom\">Abû z-Zubayr</span>, puis trois élèves. D'autres compagnons (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Abû Ayyûb</span>, <span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Abû Umâma</span> et <span class=\"nom\">Abû d-Dardâ'</span>, <span class=\"nom\">Ka'b ibn Mâlik</span>) ne sont que dans des livres plus tardifs, par des chaînes critiquées ; et pour <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">al-Bayhaqî</span> dit que ce sont ses propres mots, pas ceux du Prophète ﷺ."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2827 (<span class=\"nom\">Musaddad</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">Abû l-Waddâk</span> et <span class=\"nom\">Mujâlid</span> (élève : <span class=\"nom\">Hushaym</span>, par <span class=\"nom\">Musaddad</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence, au chapitre <em>« L'égorgement du petit [à naître] »</em>.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 19490",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (<span class=\"nom\">Hushaym</span>, par <span class=\"nom\">Musaddad</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "Le même texte, presque mot pour mot : <em>« l'un de nous pique la chamelle, et égorge la vache et la brebis… »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2827 (<span class=\"nom\">al-Qa'nabî</span>) ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8650 ; <span class=\"nom\">al-Bayhaqî</span> 19489"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élève : <span class=\"nom\">Ibn al-Mubârak</span>)"
+       },
+       {
+        "html": "Court : <em>« Je l'ai interrogé (ou : nous l'avons interrogé) sur le petit ; il dit : Mangez-le, si vous voulez »</em>, sans <em>« car son égorgement… »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3199"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élèves : <span class=\"nom\">Ibn al-Mubârak</span>, <span class=\"nom\">Abû Khâlid al-Ahmar</span> et <span class=\"nom\"><span class=\"nom\">'Abda</span></span><span class=\"nom\"> ibn Sulaymân</span>, en un seul texte)"
+       },
+       {
+        "html": "<em>« Nous avons interrogé le Messager d'Allah ﷺ sur le petit ; il dit : Mangez-le, si vous voulez, car l'égorgement du petit est l'égorgement de sa mère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>11495 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1476"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élève : <span class=\"nom\">Yahyâ al-Qattân</span> ; avec <span class=\"nom\">Hafs ibn Ghiyâth</span> chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad </span>: <em>« Nous avons interrogé le Messager d'Allah ﷺ sur le petit de la chamelle et de la vache ; il dit : Si vous voulez, mangez-le, car son égorgement est l'égorgement de sa mère. »</em> <span class=\"nom\">At-Tirmidhî</span> : seulement <em>« L'égorgement du petit est l'égorgement de sa mère »</em> ; puis : <em>« Hadith bon et authentique »</em>, et c'est ce que font les savants."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>11260"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élève : <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span>)"
+       },
+       {
+        "html": "<em>« … sur le petit qui est dans le ventre de la chamelle, de la vache ou de la brebis »</em> ; le reste comme le texte de référence."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî Shayba</span> 38903"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élèves : <span class=\"nom\">Hafs ibn Ghiyâth</span> et<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahîm ibn Sulaymân</span>)"
+       },
+       {
+        "html": "<em>« L'égorgement du petit est l'égorgement de sa mère, quand il a des poils. »</em> <span class=\"nom\">Ibn Abî Shayba</span> le cite dans la partie de son livre où il répond à <span class=\"nom\">Abû Hanîfa</span> : <em>« On rapporte qu'<span class=\"nom\">Abû Hanîfa</span> disait : son égorgement n'est pas celui de sa mère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 19491"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâlid</span> (élève : <span class=\"nom\">Abû Yûsuf</span>, le juge)"
+       },
+       {
+        "html": "<em>« On l'interrogea sur le chameau et la vache, dans le ventre desquels on trouve le petit ; il dit : Si vous avez dit le nom d'Allah sur la bête égorgée, son égorgement est l'égorgement de sa mère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>11343 ; <span class=\"nom\">al-Bayhaqî</span> 19492"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">Abû l-Waddâk</span> (élève : <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span>)"
+       },
+       {
+        "html": "Court : <em>« L'égorgement du petit est l'égorgement de sa mère. »</em> <span class=\"nom\">Al-Mundhirî</span> : <em>« chaîne bonne »</em> (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/20)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>11414 ; <span class=\"nom\">Abû Ya'lâ</span> 1206"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">'Atiyya</span> (élève : <span class=\"nom\">Ibn Abî Laylâ</span>)"
+       },
+       {
+        "html": "Chez<span class=\"nom\"> Ahmad</span>, il dit du petit : <em>« Son égorgement est l'égorgement de sa mère »</em> ; chez <span class=\"nom\">Abû Ya'lâ</span> : <em>« L'égorgement du petit est l'égorgement de sa mère. »</em> L'éditeur d'<span class=\"nom\">Abû Ya'lâ</span>, <span class=\"nom\">Husayn Asad</span> : <em>« chaîne faible »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2828 ; <span class=\"nom\">ad-Dârimî</span> 2022"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû z-Zubayr</span> (élève : <span class=\"nom\">'Ubaydallâh ibn Abî Ziyâd al-Qaddâh</span>)"
+       },
+       {
+        "html": "<em>« L'égorgement du petit est l'égorgement de sa mère. »</em> On demanda à <span class=\"nom\">ad-Dârimî</span> : <em>« On le mange ? »</em> Il dit : <em>« Oui. »</em> <span class=\"nom\">Al-Hâkim</span> (7109) : authentique, selon les conditions de<span class=\"nom\"> Muslim </span>; <span class=\"nom\">adh-Dhahabî</span> est d'accord."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 19488"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> (élève d'<span class=\"nom\">Abû z-Zubayr</span> : <span class=\"nom\">Zuhayr</span>)"
+       },
+       {
+        "html": "Le même texte ; <span class=\"nom\">al-Hâkim</span> le donne aussi (7108)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Ya'lâ</span> 1808"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> (élève d'<span class=\"nom\">Abû z-Zubayr</span> : <span class=\"nom\">Hammâd ibn Shu'ayb</span>)"
+       },
+       {
+        "html": "<em>« … quand il a des poils »</em>. L'éditeur, <span class=\"nom\">Husayn Asad</span> : <em>« chaîne faible »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 8649"
+       },
+       {
+        "html": "<span class=\"nom\">'Abd ar-Rahmân ibn Abî Laylâ</span>, sans compagnon (non compté)"
+       },
+       {
+        "html": "<em>« L'égorgement du petit est l'égorgement de sa mère, qu'il ait des poils ou non. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 19494 ; <span class=\"nom\">al-Hâkim</span> 7110-7112 ; <span class=\"nom\">ad-Dâraqutnî</span> 4738, 4739 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> 4010, 7498, (<span class=\"nom\">Ka'b</span>) 157 ; <span class=\"nom\">al-Bazzâr</span> 4117"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Abû Ayyûb</span>, <span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Abû Umâma</span> et <span class=\"nom\">Abû d-Dardâ'</span>, <span class=\"nom\">Ka'b ibn Mâlik</span> (non comptés)"
+       },
+       {
+        "html": "Le même mot, dans des livres plus tardifs, par des chaînes critiquées. <span class=\"nom\">Ibn 'Umar</span> : <em>« … qu'il ait des poils ou non »</em> (<span class=\"nom\">al-Bayhaqî</span> : l'attribuer au Prophète ﷺ est faible ; ce sont les mots d'<span class=\"nom\">Ibn 'Umar</span>) ; chez <span class=\"nom\">al-Hâkim</span> : <em>« … quand il a des poils ; mais on l'égorge, pour que son sang s'écoule »</em>. <span class=\"nom\">Al-Hâkim</span> lui-même dit que le hadith d'<span class=\"nom\">Abû Ayyûb</span> n'est pas authentique (7111). <span class=\"nom\">Ibn Mas'ûd</span> : le rapporteur dit seulement <em>« je pense qu'il l'attribuait au Prophète ﷺ »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 4738)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes.</strong> Deux compagnons dans les grands recueils : <span class=\"nom\">Abû Sa'îd</span>, avec onze chemins (presque tous par <span class=\"nom\">Abû l-Waddâk</span>, puis <span class=\"nom\">Mujâlid</span> : <span class=\"nom\">Hushaym</span>, <span class=\"nom\">Ibn al-Mubârak</span>, <span class=\"nom\">Yahyâ al-Qattân</span>, <span class=\"nom\">Hafs ibn Ghiyâth</span>,<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Rahîm ibn Sulaymân</span>, <span class=\"nom\">Yahyâ ibn Abî Zâ'ida</span>, <span class=\"nom\">Abû Khâlid al-Ahmar</span>, <span class=\"nom\"><span class=\"nom\">'Abda</span></span><span class=\"nom\"> ibn Sulaymân</span> et <span class=\"nom\">Abû Yûsuf</span> ; plus <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span>, et <span class=\"nom\">'Atiyya</span>) ; et <span class=\"nom\">Jâbir</span>, avec trois élèves d'<span class=\"nom\">Abû z-Zubayr</span> (<span class=\"nom\">'Ubaydallâh al-Qaddâh</span>, <span class=\"nom\">Zuhayr</span> et <span class=\"nom\">Hammâd ibn Shu'ayb</span>). D'autres compagnons ne sont que dans des livres plus tardifs, par des chaînes critiquées."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 6 compagnons connaissaient cette pratique</strong> : manger le petit trouvé dans la bête égorgée. <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith (<span class=\"nom\">Abû Dâwûd </span>2827, 2828) ; <span class=\"nom\">Ibn 'Umar</span> le disait (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050) ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> y voyait les <em>« bêtes de troupeau »</em> permises par le Coran (<span class=\"nom\">al-Bayhaqî</span> 19498) ; on le rapporte aussi de <span class=\"nom\">'Umar</span> et de <span class=\"nom\">'Alî</span> (<span class=\"nom\">al-Mughnî</span> 9/400). Et <span class=\"nom\">'Abdallah ibn Ka'b</span> dit : <em>« Les compagnons du Messager d'Allah ﷺ disaient : s'il a des poils, son égorgement est celui de sa mère »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 8641)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : <em>« Hadith bon et authentique »</em> ; <em>« c'est ce que font les savants, parmi les compagnons du Prophète ﷺ et les autres »</em> (1476). <span class=\"nom\">Al-Mundhirî</span> : dans la chaîne d'<span class=\"nom\">Abû Sa'îd</span>, il y a <span class=\"nom\">Mujâlid</span>, que plusieurs ont critiqué ; mais celle de <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span> est bonne (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/19-20). <span class=\"nom\">Al-Hâkim</span> : le chemin de <span class=\"nom\">Jâbir</span> est authentique, selon les conditions de<span class=\"nom\"> Muslim </span>(7109)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>, et <span class=\"nom\">al-Hâkim</span> juge authentique le chemin de <span class=\"nom\">Jâbir</span>. <span class=\"nom\">Mujâlid</span> est faible, mais il n'est pas seul : <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span> rapporte aussi le hadith d'<span class=\"nom\">Abû l-Waddâk</span>, par une chaîne bonne (<span class=\"nom\">al-Mundhirî</span>), et <span class=\"nom\">Jâbir</span> le rapporte aussi."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'il est le plus complet : la question des compagnons, puis la réponse et sa raison ; et parce qu'il vient de <span class=\"nom\">Hushaym</span>, un des élèves anciens de <span class=\"nom\">Mujâlid</span> : <span class=\"nom\">Ibn Mahdî</span> trouvait leur hadith meilleur que celui des plus jeunes (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). Le hadith n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans<span class=\"nom\"> Muslim </span>: le texte de référence est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8642 · <span class=\"nom\">al-Bayhaqî</span> 19493",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Quand on pique la chamelle, l'égorgement de ce qui est dans son ventre est dans son égorgement à elle, s'il est bien formé et que ses poils ont poussé ; et quand il sort du ventre de sa mère, on l'égorge, pour que le sang sorte de son corps »</em> (<span class=\"nom\">al-Bayhaqî</span> : <em>« s'il sort vivant »</em>). Chez<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> : <em>« s'il sort mort, et qu'il a des poils ou du duvet »</em>. <span class=\"nom\">Al-Bayhaqî</span> : ce sont bien ses propres mots, et c'est le plus juste."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">al-Bayhaqî</span> 19498",
+        "fond": "jaune"
+       },
+       {
+        "html": "On égorgea une vache dans le quartier, et l'on trouva un petit dans son ventre ; on le fit griller, et on l'offrit à <span class=\"nom\">Abû Zabyân</span>, qui en prit une bouchée et dit : <em>« C'est ce qu<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> nous a dit : il fait partie des bêtes de troupeau [qu'Allah a permises]. »</em> Selon <span class=\"nom\">'Ikrima</span>,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> disait des <em>« bêtes de troupeau »</em> (Coran 5:1) : <em>« c'est le petit [dans le ventre] : son égorgement est celui de sa mère »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons, selon <span class=\"nom\">'Abdallah ibn Ka'b</span></strong><br><br><span class=\"nom\">'Abd ar-Razzâq</span> 8641",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Les compagnons du Messager d'Allah ﷺ disaient : s'il a des poils, son égorgement est celui de sa mère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Ce qu'on coupe d'une bête vivante</strong><br><br><span class=\"nom\">Abû Dâwûd </span>2858 · <span class=\"nom\">Abû Wâqid al-Laythî</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ce qu'on coupe d'une bête pendant qu'elle est vivante est une bête morte. »</em> Le petit, lui, est pris après l'égorgement de sa mère : <span class=\"nom\">Ibn Qudâma</span> le compare aux membres de sa mère, permis quand on l'égorge (<span class=\"nom\">al-Mughnî</span> 9/401)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le chien de chasse</strong><br><br><span class=\"nom\">Muslim </span>1929 · <span class=\"nom\">'Adî ibn Hâtim</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Si tu lâches ton chien et que tu dis le nom d'Allah, mange »</em> : le gibier se mange sans être égorgé à la gorge (voir la fiche 13.3). <span class=\"nom\">Ibn Qudâma</span> : l'égorgement change selon ce qui est possible, et le petit, on ne peut l'atteindre qu'en égorgeant sa mère (<span class=\"nom\">al-Mughnî</span> 9/401)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le petit trouvé mort dans le ventre d'une bête qu'on a égorgée : peut-on le manger sans l'égorger lui-même ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">'Abdallah ibn Ka'b</span> : les compagnons disaient : <em>« s'il a des poils, son égorgement est celui de sa mère »</em> ; <span class=\"nom\">Ibn 'Umar</span> : s'il est bien formé et a des poils ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : il fait partie des <em>« bêtes de troupeau »</em> permises (Coran 5:1). On rapporte de <span class=\"nom\">'Umar</span> et de <span class=\"nom\">'Alî</span> : qu'il ait des poils ou non.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8641, 8642 · <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050 · <span class=\"nom\">al-Bayhaqî</span> 19498 · <span class=\"nom\">al-Mughnî</span> 9/400"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. S'il a des poils, pour <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>, <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Sa'îd ibn al-Musayyib</span> ; avec ou sans poils, pour <span class=\"nom\">Ibrâhîm an-Nakha'î</span> (<em>« c'est une partie d'elle »</em>), sauf s'il dégoûte ; mais, dans un autre récit, <span class=\"nom\">Ibn al-Musayyib</span> dit de manger un petit chameau sans poils. <span class=\"nom\">'Ikrima</span> et <span class=\"nom\">'Atâ'</span> : s'il sort vivant, puis meurt avant qu'on l'égorge, on ne le mange pas.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8640, 8642-8648 · <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1051"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tous, sauf <span class=\"nom\">Abû Hanîfa</span> : oui. <span class=\"nom\">Ash-Shâfi'î</span> et<span class=\"nom\"> Ahmad </span>: qu'il ait des poils ou non ; <span class=\"nom\">Mâlik</span> et <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> : s'il a des poils. <span class=\"nom\">Abû Hanîfa</span> : non, on ne le mange que s'il sort vivant et qu'on l'égorge ; mais ses deux élèves, <span class=\"nom\">Abû Yûsuf</span> et <span class=\"nom\">Muhammad</span> : oui, s'il est bien formé.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/400-401 · <span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/287 · <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1476"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Presque : <span class=\"nom\">Ibn al-Mundhir</span> dit que tous le permettaient, jusqu'à <span class=\"nom\">Abû Hanîfa</span>, et <span class=\"nom\">Ibn Qudâma</span> y voit l'accord des compagnons. Ils discutent aussi des poils.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/401 · <span class=\"nom\">'Awn al-Ma'bûd</span> 8/21"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique pour la plupart.</strong> Les compagnons mangeaient déjà le petit trouvé dans la bête égorgée, et presque tous les savants ont fait de même ; seul <span class=\"nom\">Abû Hanîfa</span> s'y opposait, et l'on discute des poils, comme les compagnons déjà.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Un homme faible dans la chaîne.</strong> Pour <span class=\"nom\">Abû Sa'îd</span>, presque tout passe par <span class=\"nom\">Mujâlid ibn Sa'îd</span>. <span class=\"nom\">Yahyâ al-Qattân</span> le disait faible ;<span class=\"nom\"> Ahmad </span>: <em>« ce n'est rien »</em> ; <span class=\"nom\">Ibn Ma'în</span> : <em>« on ne s'appuie pas sur son hadith »</em> ;<span class=\"nom\"> al-Bukhârî</span>, lui, le disait sincère ; et <span class=\"nom\">Ibn Mahdî</span> trouvait meilleur ce que ses anciens élèves, comme <span class=\"nom\">Shu'ba</span>, <span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Zayd</span> et <span class=\"nom\">Hushaym</span>, tenaient de lui, car sa mémoire changea à la fin (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). <span class=\"nom\">Al-Mundhirî</span> : plusieurs l'ont critiqué (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/19). Mais <span class=\"nom\">Yûnus ibn Abî <span class=\"nom\">Ishâq</span></span> rapporte aussi le hadith d'<span class=\"nom\">Abû l-Waddâk</span>, par une chaîne qu'<span class=\"nom\">al-Mundhirî</span> dit bonne ; et le chemin de <span class=\"nom\">Jâbir</span>, où <span class=\"nom\">al-Mundhirî</span> signale qu'on a critiqué <span class=\"nom\">'Ubaydallâh al-Qaddâh</span>, <span class=\"nom\">al-Hâkim</span> le dit authentique, selon les conditions de<span class=\"nom\"> Muslim </span>(<span class=\"nom\">'Awn al-Ma'bûd</span> 8/20 ; <span class=\"nom\">al-Hâkim</span> 7109). <span class=\"nom\">At-Tirmidhî</span> le dit <em>« bon et authentique »</em> (1476).<br><br><strong>Que veut dire <em>« son égorgement est l'égorgement de sa mère »</em> ?</strong> <span class=\"nom\">Al-Khattâbî</span> : on mange le petit quand on a égorgé sa mère, sans l'égorger à nouveau. Certains de ceux qui ne le mangent pas comprennent : <em>« on l'égorge comme on égorge sa mère »</em> ; mais l'histoire leur répond : <em>« car son égorgement est… »</em> explique pourquoi on peut le manger sans autre égorgement (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/18-19). Un savant, cité par <span class=\"nom\">al-Mundhirî</span> : certains lisaient le second mot autrement, pour obliger à égorger le petit quand il sort ; ce n'est rien ; et ce que les savants du hadith ont gardé, c'est la lecture habituelle (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/21).<br><br><strong>Avec ou sans poils ?</strong> <span class=\"nom\">Ibn 'Umar</span> : s'il est bien formé et que ses poils ont poussé (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050) ; <span class=\"nom\">'Abdallah ibn Ka'b</span> le rapporte des compagnons ; <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">Qatâda</span> disaient de même (<span class=\"nom\">'Abd ar-Razzâq</span> 8640-8643), et <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> et d'autres aussi (<span class=\"nom\">al-Mughnî</span> 9/400). Mais on rapporte de <span class=\"nom\">'Umar</span> et de <span class=\"nom\">'Alî</span> : qu'il ait des poils ou non ; c'est l'avis d'<span class=\"nom\">ash-Shâfi'î</span> et d<span class=\"nom\">'Ahmad</span> (<span class=\"nom\">al-Mughnî</span> 9/400) ; <span class=\"nom\">Ibrâhîm an-Nakha'î</span> : avec ou sans poils, sauf s'il dégoûte (<span class=\"nom\">'Abd ar-Razzâq</span> 8645). Les versions du hadith aussi diffèrent : <em>« quand il a des poils »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 38903 ; <span class=\"nom\">Abû Ya'lâ</span> 1808), ou <em>« qu'il ait des poils ou non »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 8649, sans compagnon ; <span class=\"nom\">al-Bayhaqî</span> 19494, chaîne faible) ; le texte de référence ne parle pas des poils.<br><br><strong>Et s'il sort vivant ?</strong> <span class=\"nom\">Ibn 'Umar</span> : on l'égorge, pour que le sang sorte de son corps (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050 ; <span class=\"nom\">al-Bayhaqî</span> 19493).<span class=\"nom\"> Ahmad </span>: s'il sort vivant, il faut l'égorger, car c'est une autre vie ; et s'il sort mort, il aimait qu'on l'égorge quand même, pour faire sortir son sang, comme <span class=\"nom\">Ibn 'Umar</span> (<span class=\"nom\">al-Mughnî</span> 9/401). <span class=\"nom\">'Ikrima</span> et <span class=\"nom\">'Atâ'</span> : s'il sort vivant, puis meurt avant qu'on l'égorge, on ne le mange pas (<span class=\"nom\">'Abd ar-Razzâq</span> 8648). <span class=\"nom\">Abû Yûsuf</span> et <span class=\"nom\">Muhammad</span> : s'il sort vivant, et qu'on n'a pas eu le temps de l'égorger, on le mange (<span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/287).<br><br><strong>L'avis d'<span class=\"nom\">Abû Hanîfa</span>.</strong> Pour lui, on ne mange le petit que s'il sort vivant et qu'on l'égorge, car il a sa propre vie (<span class=\"nom\">al-Mughnî</span> 9/401) ; le petit trouvé mort ne se mange pas, avec ou sans poils ; et il déconseillait d'égorger une bête sur le point de mettre bas, car le petit serait perdu (<span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/287). <span class=\"nom\">Ibn al-Mundhir</span> : tous le permettaient, et personne ne s'y opposait, jusqu'à ce qu'<span class=\"nom\">Abû Hanîfa</span> dise : <em>« l'égorgement d'une âme n'est pas l'égorgement de deux âmes »</em> (<span class=\"nom\">al-Mughnî</span> 9/401) ; <em>« et je ne pense pas que ses élèves l'aient suivi »</em> (<span class=\"nom\">'Awn al-Ma'bûd</span> 8/21). De fait, <span class=\"nom\">Abû Yûsuf</span> et <span class=\"nom\">Muhammad</span> disent : s'il est bien formé, on le mange (<span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/287). On rapporte aussi, par <span class=\"nom\">Hammâd</span>, cette même phrase d'<span class=\"nom\">Ibrâhîm an-Nakha'î</span> (<span class=\"nom\">al-Bayhaqî</span> 19502).<br><br><strong>Pourquoi le petit est-il permis ?</strong> <span class=\"nom\">Ibn Qudâma</span> : il est attaché à sa mère, et se nourrit de ce qu'elle mange, comme ses membres ; et l'égorgement change selon ce qui est possible, comme pour le gibier ou la bête tombée : or le petit, on ne peut l'atteindre qu'en égorgeant sa mère (<span class=\"nom\">al-Mughnî</span> 9/401).<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> y voyait les <em>« bêtes de troupeau »</em> que le Coran permet (<span class=\"nom\">al-Bayhaqî</span> 19498).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Quand on égorge une bête, le petit qu'elle porte encore est égorgé avec elle : on peut le manger, sans le jeter. Mais s'il sort vivant, c'est une autre vie : il faut l'égorger lui aussi.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Certaines sont courtes (seulement « l'égorgement du petit est l'égorgement de sa mère ») ; d'autres ajoutent « quand il a des poils », ou « si vous avez dit le nom d'Allah » ; mais toutes disent que le petit est permis par l'égorgement de sa mère.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:14.4\"><em>« Son égorgement est l'égorgement de sa mère »</em> : le petit dans le ventre de la bête égorgée</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran (⚠️) · ✅ chaîne (⚠️ soutenue) · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:14.4\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:14.4\"><span class=\"nom\">Abû Dâwûd </span>2827</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>, et <span class=\"nom\">al-Hâkim</span> juge authentique le chemin de <span class=\"nom\">Jâbir</span> ; <span class=\"nom\">Mujâlid</span> est faible, mais il n'est pas seul."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span> (onze chemins, surtout par <span class=\"nom\">Mujâlid</span>) et <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> (trois élèves d'<span class=\"nom\">Abû z-Zubayr</span>) ; d'autres compagnons, par des chaînes faibles"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 6 compagnons connaissaient cette pratique</strong> : manger le petit trouvé dans la bête égorgée. <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Jâbir</span> rapportent ce hadith (<span class=\"nom\">Abû Dâwûd </span>2827, 2828) ; <span class=\"nom\">Ibn 'Umar</span> le disait (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1050) ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> y voyait les <em>« bêtes de troupeau »</em> permises par le Coran (<span class=\"nom\">al-Bayhaqî</span> 19498) ; on le rapporte aussi de <span class=\"nom\">'Umar</span> et de <span class=\"nom\">'Alî</span> (<span class=\"nom\">al-Mughnî</span> 9/400). Et <span class=\"nom\">'Abdallah ibn Ka'b</span> dit : <em>« Les compagnons du Messager d'Allah ﷺ disaient : s'il a des poils, son égorgement est celui de sa mère »</em> (<span class=\"nom\">'Abd ar-Razzâq</span> 8641)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Sa'îd</span> : nous avons dit : <em>« Ô Messager d'Allah, nous piquons la chamelle, et nous égorgeons la vache et la brebis, et nous trouvons dans son ventre le petit : faut-il le jeter, ou le manger ? »</em> Il dit : <em>« Mangez-le, si vous voulez, car son égorgement est l'égorgement de sa mère. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, une bête qui meurt sans être égorgée n'est pas permise, et le petit dans le ventre meurt sans égorgement. Ici, le Prophète ﷺ dit qu'on peut le manger : son égorgement est celui de sa mère. Il est permis avec elle."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Un homme faible dans la chaîne. Que veut dire <em>« son égorgement est l'égorgement de sa mère »</em> ? Avec ou sans poils ? Et s'il sort vivant ? L'avis d'<span class=\"nom\">Abû Hanîfa</span>. Pourquoi le petit est-il permis ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> le petit trouvé mort dans la bête égorgée : peut-on le manger sans l'égorger ?<br><br><strong>Compagnons :</strong> oui ; <span class=\"nom\">Ibn 'Umar</span> et d'autres : s'il a des poils.<br><br><strong>2e génération :</strong> oui ; avec des poils (<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Mujâhid</span>…), ou même sans (<span class=\"nom\">Ibrâhîm an-Nakha'î</span>).<br><br><strong>Écoles :</strong> tous : oui, sauf <span class=\"nom\">Abû Hanîfa</span> ; ses deux élèves ont dit oui.<br><br><strong>Verdict : même pratique pour la plupart.</strong> Seul <span class=\"nom\">Abû Hanîfa</span> s'y opposait ; on discute des poils, comme les compagnons déjà."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Quand on égorge une bête, le petit qu'elle porte encore est égorgé avec elle : on peut le manger, sans le jeter. Mais s'il sort vivant, c'est une autre vie : il faut l'égorger lui aussi.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Certaines sont courtes (seulement « l'égorgement du petit est l'égorgement de sa mère ») ; d'autres ajoutent « quand il a des poils », ou « si vous avez dit le nom d'Allah » ; mais toutes disent que le petit est permis par l'égorgement de sa mère.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "ce4f7539-7341"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Sa'îd",
+     "mort": "63 à 65, ou 74"
+    },
+    {
+     "nom": "Abû l-Waddâk",
+     "mort": "?"
+    },
+    {
+     "nom": "Mujâlid",
+     "mort": "144"
+    },
+    {
+     "nom": "Hushaym",
+     "mort": "183"
+    },
+    {
+     "nom": "Musaddad",
+     "mort": "228"
+    },
+    {
+     "nom": "Ibn al-Mubârak",
+     "mort": "181"
+    },
+    {
+     "nom": "al-Qa'nabî",
+     "mort": "221"
+    },
+    {
+     "nom": "Abû Khâlid",
+     "mort": "190 ou avant"
+    },
+    {
+     "nom": "'Abda",
+     "mort": "187"
+    },
+    {
+     "nom": "Yahyâ al-Qattân",
+     "mort": "198"
+    },
+    {
+     "nom": "Hafs",
+     "mort": "194 ou 195"
+    },
+    {
+     "nom": "'Abd ar-Rahîm",
+     "mort": "187"
+    },
+    {
+     "nom": "Yahyâ ibn Abî Zâ'ida",
+     "mort": "183 ou 184"
+    },
+    {
+     "nom": "Abû Yûsuf",
+     "mort": "182"
+    },
+    {
+     "nom": "Yûnus ibn Abî Ishâq",
+     "mort": "152"
+    },
+    {
+     "nom": "'Atiyya",
+     "mort": "111"
+    },
+    {
+     "nom": "Ibn Abî Laylâ (Muhammad)",
+     "mort": "148"
+    },
+    {
+     "nom": "Jâbir",
+     "mort": "après 70"
+    },
+    {
+     "nom": "Abû z-Zubayr",
+     "mort": "126"
+    },
+    {
+     "nom": "'Ubaydallâh al-Qaddâh",
+     "mort": "150"
+    },
+    {
+     "nom": "Zuhayr",
+     "mort": "172 à 174"
+    },
+    {
+     "nom": "Hammâd ibn Shu'ayb",
+     "mort": "?"
+    },
+    {
+     "nom": "'Abd ar-Rahmân ibn Abî Laylâ",
+     "mort": "83"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "'Abd ar-Razzâq",
+     "mort": "211"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "Abû Ya'lâ",
+     "mort": "307"
+    },
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "al-Bazzâr",
+     "mort": "292"
+    },
+    {
+     "nom": "al-Mundhirî",
+     "mort": "656"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

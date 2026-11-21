@@ -1,0 +1,950 @@
+{
+ "num": "3.3",
+ "theme": 3,
+ "titre": "L'homme promis au Paradis",
+ "titre_html": "L'homme promis au Paradis",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ⚠️ chaîne coupée (un homme sans nom entre <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Anas</span>) · ✅ idée connue, et pas contredite<br><strong>Incertain pour l'histoire elle-même, à cause de la chaîne ; l'idée, un cœur sans envie ni rancune, est sûre d'après mes critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran loue les cœurs sans envie ni rancune, et il dit que les gens du Paradis n'en auront plus. Il ne parle pas de cet homme.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 59:9-10</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et ceux qui, avant eux, se sont installés dans la demeure et dans la foi aiment ceux qui sont venus chez eux en émigrés, et ne trouvent dans leur poitrine aucune envie de ce qui leur a été donné ; ils les font passer avant eux-mêmes, même s'ils sont dans le besoin. Et ceux qui sont protégés de leur propre avarice, ce sont eux qui réussissent. »</em> (59:9) <em>« Et ceux qui sont venus après eux disent : Notre Seigneur, pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi, et ne mets dans nos cœurs aucune rancune envers ceux qui ont cru. Notre Seigneur, Tu es Bon et Miséricordieux. »</em> (59:10)<br><strong>Le contexte :</strong> c'est dans la sourate de l'Exode, dans le passage sur le partage des biens : pour les émigrés pauvres (59:8), pour les Ansâr de Médine (59:9), et pour ceux qui viennent après (59:10).<br><strong>Pourquoi il va dans le sens du hadith :</strong> l'homme promis au Paradis dort sans rancune contre aucun musulman, et n'envie personne : c'est ce que le Coran loue chez les Ansâr, et ce que les croyants demandent dans leur prière."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 15:47</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et Nous aurons enlevé ce qu'il y a dans leurs poitrines de rancune : des frères, sur des lits, face à face. »</em><br><strong>Le contexte :</strong> c'est dans la sourate al-Hijr, juste après : <em>« Les pieux seront dans des jardins et des sources : Entrez-y en paix, en sécurité »</em> (15:45-46). La même idée est en 7:43.<br><strong>Pourquoi il va dans le sens du hadith :</strong> un cœur sans rancune est ce que les gens du Paradis recevront. L'homme du récit le vit déjà sur terre."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 4:32</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ne convoitez pas ce par quoi Allah a favorisé certains d'entre vous par rapport à d'autres. Aux hommes une part de ce qu'ils ont acquis, et aux femmes une part de ce qu'elles ont acquis. Demandez à Allah de Sa grâce : Allah sait toute chose. »</em><br><strong>Le contexte :</strong> c'est dans la sourate des Femmes, après l'interdiction de manger les biens des autres injustement et de s'entre-tuer (4:29-30), et la promesse de pardon à ceux qui évitent les grands péchés (4:31).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran demande de ne pas vouloir ce qu'Allah a donné à un autre, mais de demander à Allah. C'est ce que fait l'homme du récit."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ chaîne coupée (un homme sans nom)<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Ahmad</span> 12697), du compagnon jusqu'à l'auteur, <span class=\"nom\">Ahmad</span> (m. 241 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Anas ibn Mâlik</span></strong><br>m. 92 ou 93 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, serviteur du Prophète ﷺ pendant dix ans ; il mourut à plus de cent ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> 2 286 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">az-Zuhrî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Muslim ibn Shihâb</span>)<br>m. 125 H (on dit aussi un ou deux ans avant) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste et grand mémorisateur de Médine.<br><strong>Réputation :</strong> ✅ tous reconnaissent sa grandeur et sa précision (<span class=\"nom\">Ibn Hajar</span>) ; ⚠️ mais ici, deux de ses élèves disent qu'il tenait ce récit d'un homme qu'il ne nomme pas (voir <em>« À savoir »</em>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ma'mar ibn Râshid</span></strong><br>m. 154 H · Basra, puis le Yémen",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra installé au Yémen, grand élève d'<span class=\"nom\">az-Zuhrî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, solide, homme de bien ; moins sûr pour quelques maîtres (<span class=\"nom\">Thâbit</span>, <span class=\"nom\">al-A'mash</span>, <span class=\"nom\">Hishâm ibn <span class=\"nom\">'Urwa</span></span>) et pour ce qu'il raconta à Basra (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abd ar-Razzâq</span></strong><br>(<span class=\"nom\">'Abd ar-Razzâq ibn Hammâm</span>)<br>m. 211 H · San'â', au Yémen",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> auteur célèbre, maître d'<span class=\"nom\">Ahmad</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur ; devenu aveugle à la fin de sa vie, il changea (<span class=\"nom\">Ibn Hajar</span>). <span class=\"nom\">Ahmad</span> dit l'avoir entendu avant l'an 200, quand il voyait encore (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> dans cette version, <span class=\"nom\">az-Zuhrî</span> dit : <em>« <span class=\"nom\">Anas</span> m'a raconté. »</em> Mais deux autres grands élèves d'<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> ibn Abî Hamza</span> et <span class=\"nom\">'Uqayl</span>, rapportent qu'il disait : <em>« Quelqu'un que je ne soupçonne pas m'a raconté, d'après <span class=\"nom\">Anas</span>. »</em> <span class=\"nom\">Ad-Dâraqutnî</span> : <em>« <span class=\"nom\">Az-Zuhrî</span> n'a pas entendu ce hadith d'<span class=\"nom\">Anas</span>. »</em> Toute l'histoire repose donc sur un homme dont on ne connaît pas le nom. L'annonce seule (un homme du Paradis va entrer) a d'autres chaînes, faibles (<span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 6 compagnons parlent de cette idée, un cœur sans envie ni rancune : <span class=\"nom\">Anas</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> racontent l'histoire, et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> rapporte aussi <em>« le cœur balayé »</em> (<span class=\"nom\">Ibn Mâja</span> 4216) ; <span class=\"nom\">Abû Hurayra</span>, le pardon retardé pour deux hommes brouillés (<span class=\"nom\">Muslim</span> 2565) ; <span class=\"nom\">Ibn Mas'ûd</span>, <em>« pas d'envie, sauf pour deux »</em> (<span class=\"nom\">al-Bukhârî</span> 73) ; et <span class=\"nom\">'Umar </span>voulut dépasser <span class=\"nom\">Abû Bakr</span> en générosité, sans lui vouloir de mal (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 3675)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Le pardon est retardé pour deux hommes brouillés, <em>« jusqu'à ce qu'ils se réconcilient »</em> (<span class=\"nom\">Abû Hurayra</span>,<span class=\"nom\"> Muslim</span> 2565) ; et le meilleur des gens a <em>« le cœur balayé »</em>, sans péché, ni injustice, ni rancune, ni envie (<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, <span class=\"nom\">Ibn Mâja</span> 4216 ; <span class=\"nom\">al-Albânî</span> : authentique)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Pas d'envie, sauf pour deux »</em> (<span class=\"nom\">al-Bukhârî</span> 73) semble permettre l'envie. Mais ce hadith parle de vouloir le même bien que l'autre, sans vouloir qu'il le perde : ce n'est pas l'envie dont le cœur de l'homme du récit est libre."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Anas</span> (toute l'histoire) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> (l'annonce, avec le nom de <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> ; un récit rejeté d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> raconte aussi les nuits) ; un récit de <span class=\"nom\">Jâbir</span> est aussi signalé"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 12697 et 7069 ; <span class=\"nom\">'Abd ar-Razzâq</span> 20559 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-kubrâ</span> 10699 ; <span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab al-îmân</span> 6605 et 6607 ; <span class=\"nom\">al-Bazzâr</span> 5836 ; <span class=\"nom\">Abû Ya'lâ</span> ; <span class=\"nom\">Ibn Hibbân</span> 6991 ; <span class=\"nom\">Ibn 'Asâkir</span>"
+       },
+       {
+        "html": "discutée : la chaîne d'<span class=\"nom\">Ahmad</span> paraît authentique, mais <span class=\"nom\">az-Zuhrî</span> ne l'a pas entendu d'<span class=\"nom\">Anas</span> lui-même (<span class=\"nom\">ad-Dâraqutnî</span>) ; <span class=\"nom\">al-Albânî</span> le juge faible"
+       },
+       {
+        "html": "une seule chaîne pour toute l'histoire : <span class=\"nom\">az-Zuhrî</span>, par un homme sans nom, d'après <span class=\"nom\">Anas</span> ; l'annonce seule a d'autres chaînes, faibles"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ahmad</span> 12697</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللَّهُ عَنْهُ قَالَ: كُنَّا جُلُوسًا مَعَ رَسُولِ اللَّهِ ﷺ فَقَالَ: <em>«يَطْلُعُ عَلَيْكُمُ الْآنَ رَجُلٌ مِنْ أَهْلِ الْجَنَّةِ»</em>. فَطَلَعَ رَجُلٌ مِنَ الْأَنْصَارِ، تَنْطِفُ لِحْيَتُهُ مِنْ وُضُوئِهِ، قَدْ تَعَلَّقَ نَعْلَيْهِ فِي يَدِهِ الشِّمَالِ. فَلَمَّا كَانَ الْغَدُ قَالَ النَّبِيُّ ﷺ مِثْلَ ذَلِكَ، فَطَلَعَ ذَلِكَ الرَّجُلُ مِثْلَ الْمَرَّةِ الْأُولَى. فَلَمَّا كَانَ الْيَوْمُ الثَّالِثُ قَالَ النَّبِيُّ ﷺ مِثْلَ مَقَالَتِهِ أَيْضًا، فَطَلَعَ ذَلِكَ الرَّجُلُ عَلَى مِثْلِ حَالِهِ الْأُولَى. فَلَمَّا قَامَ النَّبِيُّ ﷺ تَبِعَهُ عَبْدُ اللَّهِ بْنُ عَمْرِو بْنِ الْعَاصِ فَقَالَ: إِنِّي لَاحَيْتُ أَبِي فَأَقْسَمْتُ أَنْ لَا أَدْخُلَ عَلَيْهِ ثَلَاثًا، فَإِنْ رَأَيْتَ أَنْ تُؤْوِيَنِي إِلَيْكَ حَتَّى تَمْضِيَ فَعَلْتَ. قَالَ: نَعَمْ. قَالَ أَنَسٌ: وَكَانَ عَبْدُ اللَّهِ يُحَدِّثُ أَنَّهُ بَاتَ مَعَهُ تِلْكَ اللَّيَالِيَ الثَّلَاثَ، فَلَمْ يَرَهُ يَقُومُ مِنَ اللَّيْلِ شَيْئًا، غَيْرَ أَنَّهُ إِذَا تَعَارَّ وَتَقَلَّبَ عَلَى فِرَاشِهِ ذَكَرَ اللَّهَ عَزَّ وَجَلَّ وَكَبَّرَ، حَتَّى يَقُومَ لِصَلَاةِ الْفَجْرِ. قَالَ عَبْدُ اللَّهِ: غَيْرَ أَنِّي لَمْ أَسْمَعْهُ يَقُولُ إِلَّا خَيْرًا. فَلَمَّا مَضَتِ الثَّلَاثُ لَيَالٍ وَكِدْتُ أَنْ أَحْقِرَ عَمَلَهُ، قُلْتُ: يَا عَبْدَ اللَّهِ، إِنِّي لَمْ يَكُنْ بَيْنِي وَبَيْنَ أَبِي غَضَبٌ وَلَا هَجْرٌ ثَمَّ، وَلَكِنْ سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ لَكَ ثَلَاثَ مِرَارٍ: <em>«يَطْلُعُ عَلَيْكُمُ الْآنَ رَجُلٌ مِنْ أَهْلِ الْجَنَّةِ»</em>، فَطَلَعْتَ أَنْتَ الثَّلَاثَ مِرَارٍ، فَأَرَدْتُ أَنْ آوِيَ إِلَيْكَ لِأَنْظُرَ مَا عَمَلُكَ فَأَقْتَدِيَ بِهِ، فَلَمْ أَرَكَ تَعْمَلُ كَثِيرَ عَمَلٍ، فَمَا الَّذِي بَلَغَ بِكَ مَا قَالَ رَسُولُ اللَّهِ ﷺ؟ فَقَالَ: مَا هُوَ إِلَّا مَا رَأَيْتَ. قَالَ: فَلَمَّا وَلَّيْتُ دَعَانِي فَقَالَ: مَا هُوَ إِلَّا مَا رَأَيْتَ، غَيْرَ أَنِّي لَا أَجِدُ فِي نَفْسِي لِأَحَدٍ مِنَ الْمُسْلِمِينَ غِشًّا، وَلَا أَحْسُدُ أَحَدًا عَلَى خَيْرٍ أَعْطَاهُ اللَّهُ إِيَّاهُ. فَقَالَ عَبْدُ اللَّهِ: هَذِهِ الَّتِي بَلَغَتْ بِكَ، وَهِيَ الَّتِي لَا نُطِيقُ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Anasi</span>-bni <span class=\"nom\">Mâlikin</span> radiya-llâhou 'anhou qâl : kounnâ joulousan ma'a rasouli-llâhi ﷺ fa-qâl : <em>« Yatlou'ou 'alaykoumou-l-âna rajouloun min ahli-l-jannah. »</em> Fa-tala'a rajouloun mina-l-ansâr, tantifou lihyatouhou min woudou'ih, qad ta'allaqa na'layhi fî yadihi-ch-chimâl. Fa-lammâ kâna-l-ghad, qâla-n-nabiyyou ﷺ mithla dhâlik, fa-tala'a dhâlika-r-rajoulou mithla-l-marrati-l-oûlâ. Fa-lammâ kâna-l-yawmou-th-thâlith, qâla-n-nabiyyou ﷺ mithla maqâlatihi aydan, fa-tala'a dhâlika-r-rajoulou 'alâ mithli hâlihi-l-oûlâ. Fa-lammâ qâma-n-nabiyyou ﷺ tabi'ahou <span class=\"nom\">'Abdou</span>-llâhi-bnou <span class=\"nom\">'Amri</span>-bni-l-<span class=\"nom\">'Âs</span> fa-qâl : innî lâhaytou abî fa-aqsamtou an lâ adkhoula 'alayhi thalâthâ, fa-in ra'ayta an tou'wiyanî ilayka hattâ tamdiya fa'alt. Qâl : na'am. Qâla <span class=\"nom\">Anas</span> : wa kâna <span class=\"nom\">'Abdou</span>-llâhi youhaddithou annahou bâta ma'ahou tilka-l-layâliya-th-thalâth, fa-lam yarahou yaqoumou mina-l-layli chay'â, ghayra annahou idhâ ta'ârra wa taqallaba 'alâ firâchihi dhakara-llâha 'azza wa jalla wa kabbar, hattâ yaqouma li-salâti-l-fajr. Qâla <span class=\"nom\">'Abdou</span>-llâh : ghayra annî lam asma'hou yaqoulou illâ khayrâ. Fa-lammâ madati-th-thalâthou layâlin wa kidtou an ahqira 'amalah, qoultou : yâ <span class=\"nom\">'Abda</span>-llâh, innî lam yakoun baynî wa bayna abî ghadaboun wa lâ hajroun thamm, wa lâkin sami'tou rasoula-llâhi ﷺ yaqoulou laka thalâtha mirâr : <em>« Yatlou'ou 'alaykoumou-l-âna rajouloun min ahli-l-jannah »</em>, fa-tala'ta anta-th-thalâtha mirâr, fa-aradtou an âwiya ilayka li-anzoura mâ 'amalouka fa-aqtadiya bih, fa-lam araka ta'malou kathîra 'amal, fa-mâ-lladhî balagha bika mâ qâla rasoulou-llâhi ﷺ ? Fa-qâl : mâ houwa illâ mâ ra'ayt. Qâl : fa-lammâ wallaytou da'ânî fa-qâl : mâ houwa illâ mâ ra'ayt, ghayra annî lâ ajidou fî nafsî li-ahadin mina-l-mouslimîna ghichchâ, wa lâ ahsoudou ahadan 'alâ khayrin a'tâhou-llâhou iyyâh. Fa-qâla <span class=\"nom\">'Abdou</span>-llâh : hâdhihi-llatî balaghat bik, wa hiya-llatî lâ noutîq."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Anas ibn Mâlik</span> : nous étions assis avec le Messager d'Allah ﷺ, et il dit : <em>« Un homme des gens du Paradis va arriver maintenant. »</em> Arriva un homme des Ansâr, la barbe encore mouillée par ses ablutions, ses sandales suspendues à sa main gauche. Le lendemain, le Prophète ﷺ dit la même chose, et le même homme arriva, comme la première fois. Le troisième jour, le Prophète ﷺ dit encore la même chose, et le même homme arriva, comme les autres fois. Quand le Prophète ﷺ se leva, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr ibn al-'Âs</span> suivit cet homme et lui dit : <em>« Je me suis disputé avec mon père, et j'ai juré de ne pas entrer chez lui pendant trois jours. Si tu veux bien m'accueillir chez toi jusqu'à ce qu'ils soient passés, fais-le. »</em> — <em>« Oui »</em>, dit l'homme. <span class=\"nom\">Anas</span> dit : <span class=\"nom\">'Abdallah</span> racontait qu'il passa ces trois nuits avec lui, et qu'il ne le vit pas se lever la nuit pour prier ; seulement, quand il se réveillait et se retournait dans son lit, il invoquait Allah, le Puissant et Majestueux, et disait <em>« Allâhou akbar »</em>, jusqu'à se lever pour la prière de l'aube. <span class=\"nom\">'Abdallah</span> dit : <em>« Sauf que je ne l'ai entendu dire que du bien. Quand les trois nuits furent passées, et que ses œuvres me paraissaient presque bien petites, je lui dis : Serviteur d'Allah, il n'y a eu entre mon père et moi ni colère ni rupture. Mais j'ai entendu le Messager d'Allah ﷺ dire de toi trois fois : Un homme des gens du Paradis va arriver maintenant, et c'est toi qui es arrivé les trois fois. J'ai voulu loger chez toi pour voir ce que tu fais, et faire comme toi ; mais je ne t'ai pas vu faire beaucoup d'œuvres. Qu'est-ce qui t'a fait atteindre ce que le Messager d'Allah ﷺ a dit ? Il répondit : Ce n'est rien d'autre que ce que tu as vu. Quand je m'en allai, il me rappela et dit : Ce n'est rien d'autre que ce que tu as vu ; seulement, je ne trouve dans mon cœur aucune tromperie contre aucun musulman, et je n'envie personne pour un bien qu'Allah lui a donné. »</em> <span class=\"nom\">'Abdallah</span> dit : <em>« Voilà ce qui t'a fait atteindre ce rang, et c'est ce que nous n'arrivons pas à faire. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ghichch : la tromperie, le mal qu'on veut à quelqu'un sans le montrer. <em>« Je ne trouve dans mon cœur… »</em> : l'homme parle de ce qu'il ressent, pas seulement de ce qu'il fait. Les Ansâr : les musulmans de Médine, qui ont accueilli le Prophète ﷺ et les émigrés venus de La Mecque. <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr ibn al-'Âs</span> était connu pour ses prières et ses jeûnes : il avait juré de jeûner chaque jour et de prier toute la nuit, et le Prophète ﷺ lui demanda d'en faire moins (<span class=\"nom\">Bukhârî</span> 1976)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Nous étions assis avec le Messager d'Allah ﷺ, et il dit : <em>« Un homme des gens du Paradis va arriver maintenant. »</em> (<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« … va entrer par cette porte »</em> ; <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> : <em>« Le premier qui entrera par cette porte est un homme des gens du Paradis »</em>.)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Anas</span> : 2 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 2 / 2 · <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Anas</span> → un homme sans nom → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">'Uqayl</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Ayyûb</span> (<em>« … va entrer par cette porte »</em>)<br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (de même)<br><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> → <span class=\"nom\">Abû Sâlih al-Ghifârî</span> (<em>« Le premier qui entrera par cette porte est un homme des gens du Paradis »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Un homme arriva : selon <span class=\"nom\">Anas</span>, par <span class=\"nom\">Ma'mar</span>, <em>« un homme des Ansâr, la barbe encore mouillée par ses ablutions, ses sandales suspendues à sa main gauche »</em> ; selon <span class=\"nom\">Anas</span>, par <span class=\"nom\">'Uqayl</span>, et selon <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, c'était <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>.",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Anas</span> : 2 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 2 / 2 · <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span> (<em>« un homme des Ansâr, la barbe encore mouillée… »</em>)<br><span class=\"nom\">Anas</span> → un homme sans nom → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">'Uqayl</span> (<em>« <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> »</em>)<br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Ayyûb</span> (<span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>)<br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (<em>« <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Mâlik</span></span> »</em>)<br><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> → <span class=\"nom\">Abû Sâlih al-Ghifârî</span> (<span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Le lendemain, le Prophète ﷺ dit la même chose, et le même homme arriva ; le troisième jour aussi.",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Anas</span> : 2 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Anas</span> → un homme sans nom → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">'Uqayl</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Nâfi'</span> → <span class=\"nom\">Ayyûb</span> (dans une seule version : <em>« il le dit trois jours, et chaque fois c'est <span class=\"nom\">Sa'd</span> qui entra »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Quand le Prophète ﷺ se leva, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> suivit l'homme : <em>« Je me suis disputé avec mon père, et j'ai juré de ne pas entrer chez lui pendant trois jours ; si tu veux bien m'accueillir jusqu'à ce qu'ils soient passés… »</em> — <em>« Oui. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Anas</span> : 2 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Anas</span> → un homme sans nom → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">'Uqayl</span> (<em>« Je me suis opposé à mon père »</em>)<br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (sans la dispute : <em>« Je ne m'arrêterai pas avant d'avoir passé les nuits chez cet homme »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Anas</span> dit : <span class=\"nom\">'Abdallah</span> racontait qu'il passa ces trois nuits avec lui, et qu'il ne le vit pas se lever la nuit pour prier ; seulement, quand il se réveillait et se retournait dans son lit, il invoquait Allah et disait <em>« Allâhou akbar »</em>, jusqu'à se lever pour la prière de l'aube.",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Anas</span> : 1 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (chaque fois qu'il se réveillait, il glorifiait Allah ; avant l'aube, il pria douze rak'as)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abdallah</span> dit : <em>« Sauf que je ne l'ai entendu dire que du bien. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Anas</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span>"
+       }
+      ],
+      [
+       {
+        "html": "Les trois nuits passées, ses œuvres lui parurent presque bien petites. Il avoua : <em>« Il n'y a eu entre mon père et moi ni colère ni rupture ; mais j'ai entendu le Messager d'Allah ﷺ dire de toi trois fois : Un homme des gens du Paradis va arriver maintenant. J'ai voulu voir ce que tu fais, pour faire comme toi ; mais je ne t'ai pas vu faire beaucoup d'œuvres. »</em> — <em>« Ce n'est rien d'autre que ce que tu as vu. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Anas</span> : 1 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (il trouve ses œuvres peu nombreuses)"
+       }
+      ],
+      [
+       {
+        "html": "Quand <span class=\"nom\">'Abdallah</span> s'en alla, l'homme le rappela : <em>« Ce n'est rien d'autre que ce que tu as vu ; seulement, je ne trouve dans mon cœur aucune tromperie contre aucun musulman, et je n'envie personne pour un bien qu'Allah lui a donné. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Anas</span> : 1 / 2 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Sâlim</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sâlih al-Murrî</span>, récit rejeté (<em>« Je prends ma couche, et il n'y a dans mon cœur de rancune contre personne »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abdallah</span> dit : <em>« Voilà ce qui t'a fait atteindre ce rang, et c'est ce que nous n'arrivons pas à faire. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Anas</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Ahmad</span> 12697",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Anas ibn Mâlik</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span> → <span class=\"nom\">'Abd ar-Razzâq</span> → <span class=\"nom\">Ahmad</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "755c6598-4787",
+     "legende": "Arbre des chaînes · 3 compagnons, 1 récit complet"
+    },
+    {
+     "type": "p",
+     "html": "Ici, <span class=\"nom\">az-Zuhrî</span> dit : <em>« <span class=\"nom\">Anas</span> m'a raconté. »</em> Mais deux autres grands élèves d'<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> ibn Abî Hamza</span> et <span class=\"nom\">'Uqayl</span>, rapportent qu'il disait : <em>« Quelqu'un que je ne soupçonne pas m'a raconté, d'après <span class=\"nom\">Anas</span> »</em> : il y aurait donc un homme sans nom entre <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Anas</span>. <span class=\"nom\">Ma'mar</span> le transmet aussi à <span class=\"nom\">Ibn al-Mubârak</span> (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>). <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> rapportent l'annonce par d'autres chaînes, faibles."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 12697",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">az-Zuhrî</span> (<em>« <span class=\"nom\">Anas</span> m'a raconté »</em>), puis <span class=\"nom\">Ma'mar</span> et <span class=\"nom\">'Abd ar-Razzâq</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 20559 ; <span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab</span> 6605"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par la même chaîne (<span class=\"nom\">'Abd ar-Razzâq</span>, d'après <span class=\"nom\">Ma'mar</span>)"
+       },
+       {
+        "html": "<em>« Un homme des gens du Paradis va arriver maintenant par ce chemin »</em> ; chez <span class=\"nom\">'Abd ar-Razzâq</span>, l'homme salue en arrivant. Le récit est aussi chez <span class=\"nom\">al-Bazzâr</span> (<span class=\"nom\">Kashf al-astâr</span> 1981) et <span class=\"nom\">al-Baghawî</span> (<span class=\"nom\">Sharh as-sunna</span> 3535), par <span class=\"nom\">'Abd ar-Razzâq</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-kubrâ</span> 10699 ('Amal <span class=\"nom\">al-yawm</span> wa-l-layla 863)"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Ma'mar</span>, puis <span class=\"nom\">Ibn al-Mubârak</span>"
+       },
+       {
+        "html": "Le même récit par un autre élève de <span class=\"nom\">Ma'mar</span> ; ici, <span class=\"nom\">az-Zuhrî</span> dit seulement <em>« d'après <span class=\"nom\">Anas</span> »</em>, sans <em>« m'a raconté »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab al-îmân</span> (après le n° 6605)"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <em>« quelqu'un que je ne soupçonne pas »</em>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> ibn Abî Hamza</span>"
+       },
+       {
+        "html": "Un homme sans nom entre <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Anas</span> ; pour le reste, <span class=\"nom\">al-Bayhaqî</span> dit que le récit est semblable."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn 'Asâkir</span>, <span class=\"nom\">Târîkh</span> Dimashq 20/326"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <em>« quelqu'un que je ne soupçonne pas »</em>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">'Uqayl</span>"
+       },
+       {
+        "html": "L'homme est <em>« <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> »</em>, trois jours de suite ; <span class=\"nom\">'Abdallah</span> dit : <em>« Je me suis opposé à mon père. »</em> Le texte cité s'arrête quand <span class=\"nom\">'Abdallah</span> demande à loger chez lui."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bazzâr</span> 5836 ; <span class=\"nom\">Abû Ya'lâ</span> ; <span class=\"nom\">Ibn Hibbân</span> 6991"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Nâfi'</span>, puis <span class=\"nom\">Ayyûb</span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays ar-Raqâshî</span>"
+       },
+       {
+        "html": "<em>« Un homme des gens du Paradis va entrer par cette porte »</em> : <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> entre ; chez <span class=\"nom\">al-Bazzâr</span>, trois jours de suite ; chez <span class=\"nom\">Abû Ya'lâ</span> : <em>« chacun de nous espérait que ce soit quelqu'un de sa famille »</em>. Chez <span class=\"nom\">al-Bazzâr</span> et <span class=\"nom\">Abû Ya'lâ</span>, pas de nuits chez lui. <span class=\"nom\">Al-Bazzâr</span> : seul <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays</span> le rapporte d'<span class=\"nom\">Ayyûb</span> ; <span class=\"nom\">al-'Uqaylî</span> : ses récits ne sont pas suivis par d'autres."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab al-îmân</span> ; <span class=\"nom\">Ibn 'Adî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Umar</span>, par <span class=\"nom\">Sâlim</span>, puis <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> et <span class=\"nom\">Sâlih al-Murrî</span>"
+       },
+       {
+        "html": "Toute l'histoire des trois nuits, avec <em>« <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn <span class=\"nom\">Mâlik</span></span> »</em> ; <span class=\"nom\">'Abdallah</span> dit : <em>« Je ne m'arrêterai pas avant d'avoir passé les nuits chez cet homme. »</em> <span class=\"nom\">Sâlih al-Murrî</span> était un prédicateur ; <span class=\"nom\">al-Bukhârî</span> dit que ses récits sont rejetés (munkar), et <span class=\"nom\">Ibn 'Adî</span> rejette celui-ci."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 7069"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, par <span class=\"nom\">Abû Sâlih al-Ghifârî</span>, puis <span class=\"nom\">Rishdîn ibn Sa'd</span>"
+       },
+       {
+        "html": "<em>« Le premier qui entrera par cette porte est un homme des gens du Paradis »</em> : <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span> entra. Pas de nuits chez lui. Chaîne faible (<span class=\"nom\">Rishdîn</span>), selon <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn al-Fâkhir</span>, <span class=\"nom\">al-Mûjibât</span> 398 ; <span class=\"nom\">al-Khatîb</span>, <span class=\"nom\">al-Muttafaq</span> wa-l-muftariq 587"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> ; dans la chaîne, <span class=\"nom\">Jâbir al-Ju'fî</span>, un transmetteur faible"
+       },
+       {
+        "html": "L'homme dit : <em>« Il n'y a pas d'œuvre sur laquelle je compte, sauf que je ne passe pas la nuit avec, dans le cœur, une tromperie contre un musulman. »</em> Relevé par une étude publiée sur <span class=\"nom\">al-Alûka</span> ; je n'ai pas pu lire ce récit en entier."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne pour toute l'histoire.</strong> Les trois nuits ne passent que par <span class=\"nom\">az-Zuhrî</span>, d'après <span class=\"nom\">Anas</span> — avec, selon deux de ses élèves, un homme sans nom entre eux. <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> rapportent l'annonce, par des chaînes faibles ; un récit d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> qui raconte aussi les nuits passe par <span class=\"nom\">Sâlih al-Murrî</span>, dont les récits sont rejetés."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : tous</strong>, car le Coran loue les Ansâr, qui n'avaient aucune envie dans le cœur (59:9). Au moins 6 compagnons en parlent : <span class=\"nom\">Anas</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> racontent l'histoire, et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> rapporte aussi <em>« le cœur balayé »</em> (<span class=\"nom\">Ibn Mâja</span> 4216) ; <span class=\"nom\">Abû Hurayra</span>, le pardon retardé pour deux hommes brouillés (<span class=\"nom\">Muslim</span> 2565) ; <span class=\"nom\">Ibn Mas'ûd</span>, <em>« pas d'envie, sauf pour deux »</em> (<span class=\"nom\">Bukhârî</span> 73) ; et <span class=\"nom\">'Umar </span>voulut dépasser <span class=\"nom\">Abû Bakr</span> en générosité, sans lui vouloir de mal (<span class=\"nom\">Tirmidhî</span> 3675)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour toute l'histoire, le récit est <strong>gharîb</strong>, <em>« rare »</em> : il ne repose que sur <span class=\"nom\">az-Zuhrî</span>, et sur l'homme qui le lui a raconté. <span class=\"nom\">Ad-Dâraqutnî</span> : <em>« <span class=\"nom\">Az-Zuhrî</span> n'a pas entendu ce hadith d'<span class=\"nom\">Anas</span> »</em> ; <span class=\"nom\">Hamza al-Kinânî</span> dit la même chose."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Discuté.</strong> <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span> juge la chaîne d'<span class=\"nom\">Ahmad</span> authentique selon les critères de<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> ; <span class=\"nom\">al-Mundhirî</span> et <span class=\"nom\">al-'Irâqî</span> l'avaient aussi acceptée. Mais la chaîne est coupée entre <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Anas</span>, et l'homme du milieu n'a pas de nom : <span class=\"nom\">al-Albânî</span>, qui l'avait d'abord accepté, le juge faible pour cette raison. Les récits d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> sont faibles."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "C'est le seul récit complet dont la chaîne a l'air solide, et l'annonce qu'il contient a trois témoins : <span class=\"nom\">Anas</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>. Les autres versions ne disent que l'annonce, ou passent par des transmetteurs rejetés."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les Ansâr et les émigrés</strong><br>Coran 59:9",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Coran dit des Ansâr qu'ils <em>« aiment ceux qui sont venus chez eux »</em>, qu'ils <em>« ne trouvent dans leur poitrine aucune envie de ce qui leur a été donné »</em>, et qu'ils les font passer avant eux-mêmes, même quand ils sont dans le besoin. <span class=\"nom\">Ibn Kathîr</span> cite le récit de l'homme du Paradis en expliquant ce passage de la sourate."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar </span>et <span class=\"nom\">Abû Bakr</span></strong><br><span class=\"nom\">Tirmidhî</span> 3675 ; <span class=\"nom\">Abû Dâwûd</span> 1678",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ demanda des dons. <span class=\"nom\">'Umar </span>se dit : <em>« Aujourd'hui, je vais dépasser <span class=\"nom\">Abû Bakr</span>, si je dois le dépasser un jour. »</em> Il apporta la moitié de ses biens ; <span class=\"nom\">Abû Bakr</span> apporta tout ce qu'il avait. <span class=\"nom\">'Umar </span>dit : <em>« Je ne le dépasserai jamais en rien. »</em> Il voulait faire mieux que lui, sans rien lui enlever."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le lundi et le jeudi</strong><br><span class=\"nom\">Muslim</span> 2565 (récit d'<span class=\"nom\">Abû Hurayra</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Les portes du Paradis s'ouvrent le lundi et le jeudi ; tout serviteur qui n'associe rien à Allah est pardonné, sauf un homme qui a de la rancune contre son frère. On dit : Attendez ces deux-là, jusqu'à ce qu'ils se réconcilient. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le cœur balayé</strong><br><span class=\"nom\">Ibn Mâja</span> 4216 (récit de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "On demanda au Prophète ﷺ : <em>« Quels sont les meilleurs des gens ? »</em> — <em>« Tout homme au cœur balayé (makhmûm al-qalb) et à la langue sincère. »</em> — <em>« La langue sincère, nous savons ce que c'est ; mais le cœur balayé ? »</em> — <em>« C'est le cœur pieux et propre, où il n'y a ni péché, ni injustice, ni rancune, ni envie. »</em> <span class=\"nom\">Al-Albânî</span> : authentique. C'est <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, celui des trois nuits, qui rapporte cette parole."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pas d'envie, sauf pour deux</strong><br><span class=\"nom\">Bukhârî</span> 73 ;<span class=\"nom\"> Muslim</span> 816 (récit d'<span class=\"nom\">Ibn Mas'ûd</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Pas d'envie, sauf pour deux : un homme à qui Allah a donné des biens, et qui les dépense pour le bien ; et un homme à qui Allah a donné la sagesse, qui juge avec elle et l'enseigne. »</em> Ici, <em>« envie »</em> veut dire : vouloir le même bien, sans vouloir que l'autre le perde."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Hasan al-Basrî</span></strong><br><span class=\"nom\">Nadrat an-na'îm</span>, <em>« al-hasad »</em> · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme lui demanda : <em>« Le croyant peut-il envier ? »</em> Il répondit : <em>« Tu as donc oublié les fils de <span class=\"nom\">Jacob</span> ! Oui ; mais garde-le enfoui dans ta poitrine : il ne te fera pas de mal tant que ni ta main ni ta langue ne s'en prennent à l'autre. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Envier quelqu'un, vouloir qu'il perde ce qu'Allah lui a donné, est-ce interdit ? Et vouloir avoir la même chose que lui ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils faisaient déjà la différence. Le Coran loue les Ansâr, qui ne trouvaient en eux aucune envie de ce que les émigrés avaient reçu. <span class=\"nom\">'Umar </span>voulut dépasser <span class=\"nom\">Abû Bakr</span> en générosité, sans rien lui souhaiter de mal, puis reconnut qu'il ne le dépasserait jamais. Et <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> rapportent : <em>« Pas d'envie, sauf pour deux »</em> : vouloir le même bien que quelqu'un, c'est permis.<br><br>Sources : Coran 59:9 · <span class=\"nom\">Tirmidhî</span> 3675 ·<span class=\"nom\"> Bukhârî</span> 73 ·<span class=\"nom\"> Muslim</span> 815 et 816"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Hasan al-Basrî</span> : l'envie traverse tout le monde, même les frères de <span class=\"nom\">Joseph</span> ; elle ne fait pas de mal tant qu'on la garde enfouie, sans la laisser passer dans sa main ou dans sa langue.<br><br>Sources : parole d'<span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span>, dans <span class=\"nom\">Nadrat an-na'îm</span>, <em>« al-hasad »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">An-Nawawî</span></strong> (shâfi'ite) rapporte l'avis des savants : la vraie envie, souhaiter qu'un autre perde son bien, est interdite par l'accord de toute la communauté ; souhaiter avoir la même chose sans qu'il la perde (ghibta) est permis pour les choses de ce monde, et recommandé pour les bonnes actions.<br><br>Sources : <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Sahîh</span> Muslim</span>, sur le hadith <em>« Pas d'envie, sauf pour deux »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Tous interdisent de souhaiter que l'autre perde son bien, et tous permettent de vouloir faire aussi bien que lui. Pour le sentiment qui vient sans qu'on le veuille, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> dit qu'il ne nuit pas tant qu'on ne le suit pas.<br><br>Sources : <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh <span class=\"nom\">Sahîh</span> Muslim</span> · <span class=\"nom\">Nadrat an-na'îm</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique.</strong> Les compagnons séparaient déjà l'envie, qui veut la perte de l'autre, et l'émulation, qui veut faire aussi bien que lui. La règle d'aujourd'hui est la même.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>La chaîne d'abord. Dans le <span class=\"nom\">Musnad</span> d'<span class=\"nom\">Ahmad</span>, <span class=\"nom\">az-Zuhrî</span> dit : <em>« <span class=\"nom\">Anas</span> m'a raconté. »</em> Mais <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> ibn Abî Hamza</span> et <span class=\"nom\">'Uqayl</span>, deux autres grands élèves d'<span class=\"nom\">az-Zuhrî</span>, rapportent qu'il disait : <em>« Quelqu'un que je ne soupçonne pas m'a raconté, d'après <span class=\"nom\">Anas</span>. »</em> <span class=\"nom\">Ad-Dâraqutnî</span> et <span class=\"nom\">Hamza al-Kinânî</span> jugent que c'est la bonne version : <span class=\"nom\">az-Zuhrî</span> n'a pas entendu ce récit d'<span class=\"nom\">Anas</span>, et l'homme du milieu n'a pas de nom. <span class=\"nom\">Ibn Kathîr</span> signale la même chose. <span class=\"nom\">Al-Albânî</span> l'avait d'abord accepté, comme <span class=\"nom\">al-Mundhirî</span> et <span class=\"nom\">al-'Irâqî</span>, puis l'a jugé faible pour cette raison ; <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span>, lui, juge la chaîne d'<span class=\"nom\">Ahmad</span> authentique.<br><br>Qui était cet homme ? Chez <span class=\"nom\">Ma'mar</span>, <em>« un homme des Ansâr »</em>, sans nom. Chez <span class=\"nom\">'Uqayl</span>, et dans les récits d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, c'est <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>, qui n'était pas des Ansâr, mais un émigré de La Mecque. Les deux ne vont pas ensemble.<br><br><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> dit d'abord qu'il s'est disputé avec son père, puis avoue qu'il n'y avait eu ni colère ni rupture. Des critiques du récit y voient un mensonge ; d'autres répondent que c'était une parole à double sens (ma'ârîd), dite pour une bonne raison.<br><br>Ce qui se perd parfois : l'homme ne faisait pas <em>« rien »</em>. Il faisait ses prières, il se souvenait d'Allah dès qu'il se réveillait la nuit, et il ne disait que du bien. Ce qui l'élevait, c'est ce qu'on ne voit pas : un cœur sans tromperie ni envie. Et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, qui jeûnait et priait beaucoup, reconnaît : <em>« C'est ce que nous n'arrivons pas à faire. »</em>",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Trois jours de suite, le Prophète ﷺ annonce : « Un homme des gens du Paradis va arriver », et c'est chaque fois le même homme qui entre. <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> passe trois nuits chez lui pour faire comme lui : il ne le voit pas se lever la nuit pour prier, il l'entend seulement invoquer Allah quand il se réveille. Le secret, l'homme le dit en partant : il ne garde contre aucun musulman ni tromperie ni envie. <span class=\"nom\">'Abdallah</span> le reconnaît : « C'est ce que nous n'arrivons pas à faire. » Le plus dur n'est pas de prier plus, c'est de garder un cœur sans tromperie ni envie.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>En partie. Chez <span class=\"nom\">Ma'mar</span>, l'homme est un <span class=\"nom\">Ansârî</span> sans nom ; chez <span class=\"nom\">'Uqayl</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, c'est <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>. Les récits courts d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> ne gardent que l'annonce : le Paradis promis, sans dire pourquoi. La raison, un cœur sans tromperie ni envie, vient du récit complet, celui d'<span class=\"nom\">Anas</span>.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:3.3\">L'homme promis au Paradis</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ⚠️ chaîne coupée (un homme sans nom) · ✅ idée connue, et pas contredite : <strong>histoire incertaine, idée sûre d'après mes critères</strong> (<a href=\"authenticite:3.3\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:3.3\"><span class=\"nom\">Ahmad</span> 12697</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Discuté : <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span> juge la chaîne d'<span class=\"nom\">Ahmad</span> authentique ; <span class=\"nom\">ad-Dâraqutnî</span> relève qu'<span class=\"nom\">az-Zuhrî</span> ne l'a pas entendu d'<span class=\"nom\">Anas</span> ; <span class=\"nom\">al-Albânî</span> : faible."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "3 compagnons : <span class=\"nom\">Anas</span> (le texte de référence), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, par des chaînes faibles"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : tous</strong>, car le Coran loue les Ansâr, qui n'avaient aucune envie dans le cœur (59:9). Au moins 6 compagnons en parlent : <span class=\"nom\">Anas</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> racontent l'histoire, et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> rapporte aussi <em>« le cœur balayé »</em> (<span class=\"nom\">Ibn Mâja</span> 4216) ; <span class=\"nom\">Abû Hurayra</span>, le pardon retardé pour deux hommes brouillés (<span class=\"nom\">Muslim</span> 2565) ; <span class=\"nom\">Ibn Mas'ûd</span>, <em>« pas d'envie, sauf pour deux »</em> (<span class=\"nom\">Bukhârî</span> 73) ; et <span class=\"nom\">'Umar </span>voulut dépasser <span class=\"nom\">Abû Bakr</span> en générosité, sans lui vouloir de mal (<span class=\"nom\">Tirmidhî</span> 3675)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Anas ibn Mâlik</span> : nous étions assis avec le Messager d'Allah ﷺ, et il dit : <em>« Un homme des gens du Paradis va arriver maintenant. »</em> Arriva un homme des Ansâr, la barbe encore mouillée par ses ablutions, ses sandales suspendues à sa main gauche. Le lendemain, le Prophète ﷺ dit la même chose, et le même homme arriva, comme la première fois. Le troisième jour, le Prophète ﷺ dit encore la même chose, et le même homme arriva, comme les autres fois. Quand le Prophète ﷺ se leva, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr ibn al-'Âs</span> suivit cet homme et lui dit : <em>« Je me suis disputé avec mon père, et j'ai juré de ne pas entrer chez lui pendant trois jours. Si tu veux bien m'accueillir chez toi jusqu'à ce qu'ils soient passés, fais-le. »</em> — <em>« Oui »</em>, dit l'homme. <span class=\"nom\">Anas</span> dit : <span class=\"nom\">'Abdallah</span> racontait qu'il passa ces trois nuits avec lui, et qu'il ne le vit pas se lever la nuit pour prier ; seulement, quand il se réveillait et se retournait dans son lit, il invoquait Allah, le Puissant et Majestueux, et disait <em>« Allâhou akbar »</em>, jusqu'à se lever pour la prière de l'aube. <span class=\"nom\">'Abdallah</span> dit : <em>« Sauf que je ne l'ai entendu dire que du bien. Quand les trois nuits furent passées, et que ses œuvres me paraissaient presque bien petites, je lui dis : Serviteur d'Allah, il n'y a eu entre mon père et moi ni colère ni rupture. Mais j'ai entendu le Messager d'Allah ﷺ dire de toi trois fois : Un homme des gens du Paradis va arriver maintenant, et c'est toi qui es arrivé les trois fois. J'ai voulu loger chez toi pour voir ce que tu fais, et faire comme toi ; mais je ne t'ai pas vu faire beaucoup d'œuvres. Qu'est-ce qui t'a fait atteindre ce que le Messager d'Allah ﷺ a dit ? Il répondit : Ce n'est rien d'autre que ce que tu as vu. Quand je m'en allai, il me rappela et dit : Ce n'est rien d'autre que ce que tu as vu ; seulement, je ne trouve dans mon cœur aucune tromperie contre aucun musulman, et je n'envie personne pour un bien qu'Allah lui a donné. »</em> <span class=\"nom\">'Abdallah</span> dit : <em>« Voilà ce qui t'a fait atteindre ce rang, et c'est ce que nous n'arrivons pas à faire. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pense que l'homme promis au Paradis prie plus que les autres. Ici, il ne fait rien de plus que les autres ; sa seule différence, c'est qu'il ne garde dans son cœur ni tromperie ni jalousie envers personne. Ce qui compte, c'est le cœur."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "La chaîne est coupée entre <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Anas</span> (<span class=\"nom\">ad-Dâraqutnî</span>). L'homme : un <span class=\"nom\">Ansârî</span> sans nom, ou <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>, qui venait de La Mecque ? Et le prétexte de <span class=\"nom\">'Abdallah</span> : un mensonge, ou une parole à double sens ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> envier quelqu'un, vouloir qu'il perde ce qu'Allah lui a donné, est-ce interdit ?<br><strong>Compagnons :</strong> ils séparaient l'envie de l'émulation : <span class=\"nom\">'Umar </span>veut dépasser <span class=\"nom\">Abû Bakr</span> en générosité, sans lui vouloir de mal.<br><strong>2e génération :</strong> <span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span> : l'envie qu'on ressent ne nuit pas tant qu'on ne la suit ni de la main ni de la langue.<br><strong>Écoles :</strong> <span class=\"nom\">an-Nawawî</span> : souhaiter la perte du bien d'un autre est interdit par l'accord de tous ; vouloir le même bien est permis.<br><strong>Verdict : même pratique.</strong> La différence entre l'envie et l'émulation était déjà faite par les compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Trois jours de suite, le Prophète ﷺ annonce : « Un homme des gens du Paradis va arriver », et c'est chaque fois le même homme qui entre. <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> passe trois nuits chez lui pour faire comme lui : il ne le voit pas se lever la nuit pour prier, il l'entend seulement invoquer Allah quand il se réveille. Le secret, l'homme le dit en partant : il ne garde contre aucun musulman ni tromperie ni envie. <span class=\"nom\">'Abdallah</span> le reconnaît : « C'est ce que nous n'arrivons pas à faire. » Le plus dur n'est pas de prier plus, c'est de garder un cœur sans tromperie ni envie.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? En partie. Chez <span class=\"nom\">Ma'mar</span>, l'homme est un <span class=\"nom\">Ansârî</span> sans nom ; chez <span class=\"nom\">'Uqayl</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span>, c'est <span class=\"nom\"><span class=\"nom\">Sa'd</span></span><span class=\"nom\"> ibn Abî Waqqâs</span>. Les récits courts d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn 'Amr</span> ne gardent que l'annonce : le Paradis promis, sans dire pourquoi. La raison, un cœur sans tromperie ni envie, vient du récit complet, celui d'<span class=\"nom\">Anas</span>.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "755c6598-4787"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Anas",
+     "mort": "92 ou 93"
+    },
+    {
+     "nom": "Ibn 'Umar",
+     "mort": "73 ou 74"
+    },
+    {
+     "nom": "'Abdallah ibn 'Amr",
+     "mort": "63"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Ma'mar",
+     "mort": "154"
+    },
+    {
+     "nom": "Shu'ayb",
+     "mort": "162 ou après"
+    },
+    {
+     "nom": "'Uqayl",
+     "mort": "144"
+    },
+    {
+     "nom": "Nâfi'",
+     "mort": "117 ou après"
+    },
+    {
+     "nom": "Sâlim",
+     "mort": "106"
+    },
+    {
+     "nom": "Ayyûb",
+     "mort": "131"
+    },
+    {
+     "nom": "Sâlih al-Murrî",
+     "mort": "172 ou après"
+    },
+    {
+     "nom": "Abû Sâlih al-Ghifârî",
+     "mort": "?"
+    },
+    {
+     "nom": "Rishdîn ibn Sa'd",
+     "mort": "188"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "'Abd ar-Razzâq",
+     "mort": "211"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bazzâr",
+     "mort": "292"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "Abû Ya'lâ",
+     "mort": "307"
+    },
+    {
+     "nom": "Ibn Hibbân",
+     "mort": "354"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "Ibn 'Asâkir",
+     "mort": "571"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Sommaire · Thèmes 1 à 6"
+ }
+}

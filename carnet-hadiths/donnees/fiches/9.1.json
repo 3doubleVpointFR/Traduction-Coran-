@@ -1,0 +1,917 @@
+{
+ "num": "9.1",
+ "theme": 9,
+ "titre": "Le vœu de la jeune femme au retour d'une expédition, et d'où vient « Tala'a al-badru »",
+ "titre_html": "Le vœu de la jeune femme au retour d'une expédition, et d'où vient <em>« Tala'a al-badru »</em>",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran pour le vœu (➖ il ne parle pas du tambourin) · ✅ chaîne (⚠️ un maillon se trompait parfois) · ✅ idée connue (⚠️ un hadith discuté sur les instruments)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ pour le vœu · ➖ pour le tambourin<br>Le Coran loue ceux qui accomplissent leurs vœux. Il ne parle pas du tambourin (➖).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 76:7</strong><br>✅ pour le vœu",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ils accomplissent leurs vœux, et ils craignent un jour dont le mal s'étendra partout. »</em><br><strong>Le contexte :</strong> c'est dans la sourate de l'Homme, dans le portrait des pieux (76:5-10) : ils donnent à manger au pauvre, à l'orphelin et au captif (76:8).<br><strong>Pourquoi il va dans le sens du hadith :</strong> la jeune femme avait fait un vœu ; le Prophète ﷺ lui dit de l'accomplir."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 62:11</strong><br>➖ l'amusement",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et quand ils voient un commerce ou un amusement, ils s'y précipitent et te laissent debout… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 4)<br><strong>Le contexte :</strong> c'est la fin de la sourate du Vendredi (62:9-11).<br><strong>Ce qu'il dit pour ce hadith :</strong> le Coran reproche l'amusement qui fait quitter la prière ; il ne dit rien d'un tambourin joué pour un vœu, un jour de retour."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ un maillon se trompait parfois<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 3690), du compagnon jusqu'à l'auteur, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> (m. 279 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Burayda ibn al-Husayb</span></strong><br>m. 63 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon ; il devint musulman avant la bataille de Badr (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Burayda</span></strong><br>m. 105 ou 115 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils de <span class=\"nom\">Burayda</span>, juge de Marw, mort à cent ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Husayn ibn Wâqid</span></strong><br>m. 157 ou 159 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juge de Marw.<br><strong>Réputation :</strong> ✅ digne de confiance, avec quelques erreurs (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn al-Husayn ibn Wâqid</span></strong><br>m. 211 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils d'<span class=\"nom\">al-Husayn ibn Wâqid</span>.<br><strong>Réputation :</strong> ⚠️ sincère, mais il se trompe (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Husayn ibn Hurayth</span></strong><br>m. 244 H · Marw",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>, <span class=\"nom\">Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le juge <em>« bon, authentique et rare »</em> (hasan sahîh gharîb) : un seul compagnon, puis un seul chemin. Mais <span class=\"nom\">'Abdallah ibn 'Amr</span> raconte aussi un vœu de tambourin, par une autre chaîne (<span class=\"nom\">Abû Dâwûd</span> 3312). La chanson <em>« Tala'a al-badru »</em> vient d'un autre récit (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> ; voir la fiche).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ un hadith discuté",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 4 compagnons parlent du tambourin dans des moments de joie : <span class=\"nom\">Burayda</span> et <span class=\"nom\">'Abdallah ibn 'Amr</span> racontent le vœu (<span class=\"nom\">Abû Dâwûd</span> 3312) ; <span class=\"nom\">ar-Rubayyi'</span> raconte des jeunes filles qui jouaient du tambourin à son mariage (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5147) ; et <span class=\"nom\">'Aïcha</span>, les jeunes filles qui chantaient le jour de la fête (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 952 ; fiche 9.2)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. À une autre femme qui avait fait le vœu de jouer du tambourin, le Prophète ﷺ dit : <em>« Accomplis ton vœu »</em> (<span class=\"nom\">'Abdallah ibn 'Amr</span>, <span class=\"nom\">Abû Dâwûd</span> 3312)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il y aura dans ma communauté des gens qui rendront permis… les instruments de musique »</em> (<span class=\"nom\">Abû Mâlik</span> ou <span class=\"nom\">Abû 'Âmir</span>, <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5590) : ce hadith est discuté, car <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> le cite sans dire qu'il l'a entendu de son maître ; et il ne parle pas du tambourin d'un vœu."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Burayda ibn al-Husayb</span> (le texte de référence) et <span class=\"nom\">'Abdallah ibn 'Amr</span> racontent le vœu ; <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, l'accueil du Prophète ﷺ à Thaniyyat al-Wadâ'"
+       },
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 3690 ; <span class=\"nom\">Ahmad</span> 22989 et 23011 ; <span class=\"nom\">Ibn Hibbân</span> 4386 et 6892 ; <span class=\"nom\">Ibn Abî Shayba</span> 32658 ; <span class=\"nom\">Abû Dâwûd</span> 3312 ; pour Thaniyyat al-Wadâ' : <span class=\"nom\">Bukhârî</span> 3083, 4426 et 4427, <span class=\"nom\">Abû Dâwûd</span> 2779, <span class=\"nom\">Tirmidhî</span> 1718 ; <em>« Tala'a al-badru »</em> : <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">Dalâ'il an-Nubuwwa</span>"
+       },
+       {
+        "html": "authentique : <span class=\"nom\">Tirmidhî</span> (hasan sahîh gharîb), <span class=\"nom\">al-Albânî</span> ; chaîne forte selon <span class=\"nom\">Shu'ayb al-Arna'ût</span> ; le chant <em>« Tala'a al-badru »</em> : faible, chaîne coupée"
+       },
+       {
+        "html": "deux compagnons pour le vœu, chacun par une seule chaîne : <span class=\"nom\">Burayda</span> par son fils <span class=\"nom\">'Abdallah</span>, puis <span class=\"nom\">al-Husayn ibn Wâqid</span> ; <span class=\"nom\">'Abdallah ibn 'Amr</span> par <span class=\"nom\">'Amr ibn Shu'ayb</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Tirmidhî</span> 3690</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ بُرَيْدَةَ قَالَ: خَرَجَ رَسُولُ اللَّهِ ﷺ فِي بَعْضِ مَغَازِيهِ، فَلَمَّا انْصَرَفَ جَاءَتْ جَارِيَةٌ سَوْدَاءُ فَقَالَتْ: يَا رَسُولَ اللَّهِ، إِنِّي كُنْتُ نَذَرْتُ إِنْ رَدَّكَ اللَّهُ سَالِمًا أَنْ أَضْرِبَ بَيْنَ يَدَيْكَ بِالدُّفِّ وَأَتَغَنَّى. فَقَالَ لَهَا رَسُولُ اللَّهِ ﷺ: <em>«إِنْ كُنْتِ نَذَرْتِ فَاضْرِبِي، وَإِلَّا فَلَا»</em>. فَجَعَلَتْ تَضْرِبُ، فَدَخَلَ أَبُو بَكْرٍ وَهِيَ تَضْرِبُ، ثُمَّ دَخَلَ عَلِيٌّ وَهِيَ تَضْرِبُ، ثُمَّ دَخَلَ عُثْمَانُ وَهِيَ تَضْرِبُ، ثُمَّ دَخَلَ عُمَرُ فَأَلْقَتِ الدُّفَّ تَحْتَ اسْتِهَا، ثُمَّ قَعَدَتْ عَلَيْهِ. فَقَالَ رَسُولُ اللَّهِ ﷺ: <em>«إِنَّ الشَّيْطَانَ لَيَخَافُ مِنْكَ يَا عُمَرُ، إِنِّي كُنْتُ جَالِسًا وَهِيَ تَضْرِبُ، فَدَخَلَ أَبُو بَكْرٍ وَهِيَ تَضْرِبُ، ثُمَّ دَخَلَ عَلِيٌّ وَهِيَ تَضْرِبُ، ثُمَّ دَخَلَ عُثْمَانُ وَهِيَ تَضْرِبُ، فَلَمَّا دَخَلْتَ أَنْتَ يَا عُمَرُ أَلْقَتِ الدُّفَّ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Bouraydata</span> qâl : kharaja rasoûlou-llâhi ﷺ fî ba'di maghâzîh, fa-lammâ-nsarafa jâ'at jâriyatoun sawdâ'ou fa-qâlat : yâ rasoûla-llâh, innî kountou nadhartou in raddaka-llâhou sâliman an adriba bayna yadayka bi-d-douffi wa ataghannâ. Fa-qâla lahâ rasoûlou-llâhi ﷺ : <em>« In kounti nadharti fa-dribî, wa illâ fa-lâ. »</em> Fa-ja'alat tadrib, fa-dakhala <span class=\"nom\">Aboû Bakrin</span> wa hiya tadrib, thoumma dakhala <span class=\"nom\">'Aliyyoun</span> wa hiya tadrib, thoumma dakhala <span class=\"nom\">'Outhmânou</span> wa hiya tadrib, thoumma dakhala <span class=\"nom\">'Oumarou</span> fa-alqati-d-douffa tahta-stihâ, thoumma qa'adat 'alayh. Fa-qâla rasoûlou-llâhi ﷺ : <em>« Inna-ch-chaytâna la-yakhâfou minka yâ <span class=\"nom\">'Oumar</span>, innî kountou jâlisan wa hiya tadrib, fa-dakhala <span class=\"nom\">Aboû Bakrin</span> wa hiya tadrib, thoumma dakhala <span class=\"nom\">'Aliyyoun</span> wa hiya tadrib, thoumma dakhala <span class=\"nom\">'Outhmânou</span> wa hiya tadrib, fa-lammâ dakhalta anta yâ <span class=\"nom\">'Oumarou</span> alqati-d-douff. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Burayda</span> : le Messager d'Allah ﷺ partit pour une de ses expéditions. Quand il revint, une jeune femme noire vint lui dire : <em>« Messager d'Allah, j'avais fait le vœu, si Allah te ramenait sain et sauf, de jouer du tambourin devant toi et de chanter. »</em> Le Messager d'Allah ﷺ lui dit : <em>« Si tu en as fait le vœu, joue ; sinon, non. »</em> Elle se mit à jouer. <span class=\"nom\">Abû Bakr</span> entra pendant qu'elle jouait, puis <span class=\"nom\">'Alî</span> entra pendant qu'elle jouait, puis <span class=\"nom\">'Uthmân</span> entra pendant qu'elle jouait. Puis <span class=\"nom\">'Umar</span> entra : elle jeta le tambourin sous elle, et s'assit dessus. Le Messager d'Allah ﷺ dit : <em>« Le diable a peur de toi, <span class=\"nom\">'Umar</span> ! J'étais assis et elle jouait ; <span class=\"nom\">Abû Bakr</span> est entré, elle jouait ; puis <span class=\"nom\">'Alî</span> est entré, elle jouait ; puis <span class=\"nom\">'Uthmân</span> est entré, elle jouait ; et quand toi, <span class=\"nom\">'Umar</span>, tu es entré, elle a jeté le tambourin. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda ibn al-Husayb</span> : un compagnon de la tribu d'<span class=\"nom\">Aslam</span>. Une jeune femme noire : jâriya sawdâ' ; chez <span class=\"nom\">Ahmad</span>, <em>« une esclave noire »</em>. Le tambourin (duff) : un cercle de bois couvert d'une peau d'un seul côté ; on le frappe avec la main. Un vœu (nadhr) : une promesse faite à Allah, de faire quelque chose si un souhait se réalise. Elle jette le tambourin sous elle : elle le cache en s'asseyant dessus, par crainte de <span class=\"nom\">'Umar</span>. Thaniyyat al-Wadâ' : <em>« le col des adieux »</em>, une petite montée près de Médine, jusqu'où l'on accompagnait les voyageurs ; celle qu'on connaît est au nord de la ville, sur la route de Syrie et de Tabûk. <em>« Tala'a al-badru 'alaynâ »</em> : <em>« La pleine lune s'est levée sur nous »</em>, un chant d'accueil très connu (voir le débat)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Le Messager d'Allah ﷺ revint d'une expédition ; une jeune femme noire vint lui dire : <em>« J'avais fait le vœu, si Allah te ramenait sain et sauf, de jouer du tambourin devant toi et de chanter. »</em> (<span class=\"nom\">Ahmad</span> 22989 : <em>« une esclave noire »</em>, <em>« près de toi »</em> ; <span class=\"nom\">Ahmad</span> 23011 : <em>« sur ta tête »</em> ; tous deux sans le chant ; <span class=\"nom\">Abû Dâwûd</span> : <em>« une femme »</em> : <em>« J'ai fait le vœu de jouer du tambourin sur ta tête »</em>, sans parler de retour).",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Burayda</span> : 3 / 3 · <span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → son fils <span class=\"nom\">'Alî</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Zayd ibn al-Hubâb</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Abû Tumayla</span><br><span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">Shu'ayb</span> → son fils <span class=\"nom\">'Amr ibn Shu'ayb</span> → <span class=\"nom\">'Ubaydallah ibn al-Akhnas</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Si tu en as fait le vœu, joue ; sinon, non. »</em> (<span class=\"nom\">Ahmad</span> 22989 : <em>« Si tu l'as fait, fais-le ; sinon, ne le fais pas »</em> ; <span class=\"nom\">Abû Dâwûd</span> : <em>« Tiens ton vœu »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 2 compagnons<br><span class=\"nom\">Burayda</span> : 3 / 3 · <span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → son fils <span class=\"nom\">'Alî</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Zayd ibn al-Hubâb</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Abû Tumayla</span><br><span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">Shu'ayb</span> → son fils <span class=\"nom\">'Amr ibn Shu'ayb</span> → <span class=\"nom\">'Ubaydallah ibn al-Akhnas</span>"
+       }
+      ],
+      [
+       {
+        "html": "Elle se mit à jouer. <span class=\"nom\">Abû Bakr</span> entra pendant qu'elle jouait, puis <span class=\"nom\">'Alî</span>, puis <span class=\"nom\">'Uthmân</span>… (<span class=\"nom\">Ahmad</span> 22989 : <em>« <span class=\"nom\">Abû Bakr</span> entra, puis d'autres »</em> ; <span class=\"nom\">Ahmad</span> 23011 : <em>« Le Messager d'Allah ﷺ s'assit, et elle joua du tambourin »</em>, sans les visiteurs).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Burayda</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → son fils <span class=\"nom\">'Alî</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Zayd ibn al-Hubâb</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Abû Tumayla</span> (elle joua, sans les visiteurs)"
+       }
+      ],
+      [
+       {
+        "html": "… puis <span class=\"nom\">'Umar</span> entra : elle jeta le tambourin sous elle, et s'assit dessus. (<span class=\"nom\">Ahmad</span> 22989 : <em>« elle mit son tambourin derrière elle ; elle était voilée »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Burayda</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → son fils <span class=\"nom\">'Alî</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Zayd ibn al-Hubâb</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le diable a peur de toi, <span class=\"nom\">'Umar</span> ! J'étais assis et elle jouait ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> sont entrés ; quand toi, tu es entré, elle a jeté le tambourin. »</em> (<span class=\"nom\">Ahmad</span> 22989 : <em>« le diable te craint »</em> ; <span class=\"nom\">Ibn Abî Shayba</span> : la parole seule, <em>« Je crois bien que le diable te craint, <span class=\"nom\">'Umar</span> »</em> ; <span class=\"nom\">Ibn Hibbân</span> 6892 : <em>« … te fuit »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">Burayda</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → son fils <span class=\"nom\">'Alî</span><br><span class=\"nom\">Burayda</span> → son fils <span class=\"nom\">'Abdallah</span> → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\">Zayd ibn al-Hubâb</span> (une version : la parole seule)"
+       }
+      ],
+      [
+       {
+        "html": "La même femme avait aussi fait le vœu d'égorger une bête là où on égorgeait avant l'islam : <em>« Pour une idole ? »</em> — <em>« Non. »</em> — <em>« Pour une pierre qu'on adore ? »</em> — <em>« Non. »</em> — <em>« Tiens ton vœu. »</em>"
+       },
+       {
+        "html": "1 / 2 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">Shu'ayb</span> → son fils <span class=\"nom\">'Amr ibn Shu'ayb</span> → <span class=\"nom\">'Ubaydallah ibn al-Akhnas</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Tirmidhî</span> 3690",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Burayda ibn al-Husayb</span> → <span class=\"nom\">'Abdallah ibn Burayda</span>, son fils → <span class=\"nom\">al-Husayn ibn Wâqid</span> → <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn al-Husayn ibn Wâqid</span>, son fils → <span class=\"nom\">al-Husayn ibn Hurayth</span> → <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "1341a44b-a9d0",
+     "legende": "Arbre des chaînes · 2 compagnons pour le vœu, as-Sâ'ib pour l'accueil"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions de <span class=\"nom\">Burayda</span> passent par son fils <span class=\"nom\">'Abdallah</span>, puis par <span class=\"nom\">al-Husayn ibn Wâqid</span> ; d'<span class=\"nom\">al-Husayn</span>, le récit passe à son fils <span class=\"nom\">'Alî</span> (<span class=\"nom\">Tirmidhî</span>), à <span class=\"nom\">Zayd ibn al-Hubâb</span> (<span class=\"nom\">Ahmad</span> 22989, <span class=\"nom\">Ibn Abî Shayba</span>) et à <span class=\"nom\">Abû Tumayla</span> (<span class=\"nom\">Ahmad</span> 23011). Le récit de <span class=\"nom\">'Abdallah ibn 'Amr</span> arrive par <span class=\"nom\">'Amr ibn Shu'ayb</span>, d'après son père, puis par <span class=\"nom\">'Ubaydallah ibn al-Akhnas</span> (<span class=\"nom\">Abû Dâwûd</span>). L'accueil à Thaniyyat al-Wadâ' vient d'<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par <span class=\"nom\">az-Zuhrî</span> puis <span class=\"nom\"><span class=\"nom\">Sufyân</span></span><span class=\"nom\"> ibn 'Uyayna</span> ; le chant <em>« Tala'a al-badru »</em>, d'<span class=\"nom\">Ibn 'Â'isha</span>, sans chaîne jusqu'aux témoins."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 3690",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span>, par son fils <span class=\"nom\">'Abdallah</span>, puis <span class=\"nom\">al-Husayn ibn Wâqid</span> et son fils <span class=\"nom\">'Alî</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 22989"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span>, par <span class=\"nom\">'Abdallah</span>, puis <span class=\"nom\">al-Husayn ibn Wâqid</span> et <span class=\"nom\">Zayd ibn al-Hubâb</span>"
+       },
+       {
+        "html": "<em>« Une esclave noire »</em> ; <em>« si Allah te ramenait bien portant »</em> ; <em>« près de toi »</em>, sans le chant ; <em>« Si tu l'as fait, fais-le ; sinon, ne le fais pas »</em> ; <em>« <span class=\"nom\">Abû Bakr</span> entra, puis d'autres »</em> ; <em>« elle mit son tambourin derrière elle ; elle était voilée »</em> ; <em>« le diable te craint »</em>. Chaîne forte selon <span class=\"nom\">Shu'ayb al-Arna'ût</span>, authentique selon <span class=\"nom\">al-Albânî</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 23011 ; <span class=\"nom\">Ibn Hibbân</span> 4386"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span>, par <span class=\"nom\">'Abdallah</span>, puis <span class=\"nom\">al-Husayn ibn Wâqid</span> ; chez <span class=\"nom\">Ahmad</span>, <span class=\"nom\">Abû Tumayla</span>"
+       },
+       {
+        "html": "<em>« Sur ta tête »</em>, sans le chant ; <em>« Si tu en as fait le vœu, fais-le ; sinon, non. »</em> — <em>« J'en ai fait le vœu. »</em> — <em>« Le Messager d'Allah ﷺ s'assit, et elle joua du tambourin. »</em> Le récit s'arrête là, sans <span class=\"nom\">'Umar</span>. Chaîne authentique selon <span class=\"nom\">Shu'ayb al-Arna'ût</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî Shayba</span> 32658 ; <span class=\"nom\">Ibn Hibbân</span> 6892"
+       },
+       {
+        "html": "<span class=\"nom\">Burayda</span>, par <span class=\"nom\">'Abdallah</span>, puis <span class=\"nom\">al-Husayn ibn Wâqid</span> ; chez <span class=\"nom\">Ibn Abî Shayba</span>, <span class=\"nom\">Zayd ibn al-Hubâb</span>"
+       },
+       {
+        "html": "Seulement la parole : <em>« Je crois bien que le diable te craint, <span class=\"nom\">'Umar</span> »</em> ; chez <span class=\"nom\">Ibn Hibbân</span> : <em>« … te fuit »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 3312"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span>, par <span class=\"nom\">'Amr ibn Shu'ayb</span>, puis <span class=\"nom\">'Ubaydallah ibn al-Akhnas</span> et <span class=\"nom\">al-Hârith ibn 'Ubayd</span>"
+       },
+       {
+        "html": "<em>« Une femme »</em> : <em>« J'ai fait le vœu de jouer du tambourin sur ta tête. »</em> — <em>« Tiens ton vœu. »</em> Elle avait aussi fait le vœu d'égorger une bête là où on égorgeait avant l'islam : <em>« Pour une idole ? »</em> — <em>« Non. »</em> — <em>« Pour une pierre qu'on adore ? »</em> — <em>« Non. »</em> — <em>« Tiens ton vœu. »</em> <span class=\"nom\">Hasan</span> sahîh selon <span class=\"nom\">al-Albânî</span> ; authentique grâce aux autres récits selon <span class=\"nom\">Shu'ayb al-Arna'ût</span>, car <span class=\"nom\">al-Hârith ibn 'Ubayd</span> est faible."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 3083, 4426 et 4427 ; <span class=\"nom\">Abû Dâwûd</span> 2779 ; <span class=\"nom\">Tirmidhî</span> 1718"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par <span class=\"nom\">az-Zuhrî</span>, puis <span class=\"nom\"><span class=\"nom\">Sufyân</span></span><span class=\"nom\"> ibn 'Uyayna</span>"
+       },
+       {
+        "html": "Un autre accueil : <em>« Je me souviens d'être sorti avec les enfants accueillir le Prophète ﷺ à Thaniyyat al-Wadâ', à son retour de l'expédition de Tabûk. »</em> <span class=\"nom\">Tirmidhî</span> : <em>« Les gens sortirent à sa rencontre ; je sortis avec eux, j'étais un enfant. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">Dalâ'il an-Nubuwwa</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Â'isha</span> (mort en 228), sans chaîne jusqu'aux témoins"
+       },
+       {
+        "html": "<em>« Quand le Messager d'Allah ﷺ arriva, les femmes, les enfants et les petites filles chantaient : La pleine lune s'est levée sur nous, depuis les cols des adieux ; nous devons remercier, tant qu'on priera Allah. »</em> Chaîne coupée : faible (<span class=\"nom\">al-'Irâqî</span>, <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">al-Albânî</span>)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne par compagnon.</strong> Le vœu est raconté par deux compagnons : <span class=\"nom\">Burayda</span>, par son fils <span class=\"nom\">'Abdallah</span> puis <span class=\"nom\">al-Husayn ibn Wâqid</span>, de qui viennent toutes ses versions ; et <span class=\"nom\">'Abdallah ibn 'Amr</span>, par <span class=\"nom\">'Amr ibn Shu'ayb</span>. L'accueil à Thaniyyat al-Wadâ' vient d'<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 10 compagnons connaissaient cette pratique</strong> : le tambourin pour une joie permise. <span class=\"nom\">Burayda</span> et <span class=\"nom\">'Abdallah ibn 'Amr</span> racontent le vœu ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> laissèrent jouer la jeune femme, qui cacha son tambourin quand <span class=\"nom\">'Umar</span> entra (<span class=\"nom\">Tirmidhî</span> 3690) ; <span class=\"nom\">ar-Rubayyi'</span> raconte les tambourins de son mariage (<span class=\"nom\">Bukhârî</span> 5147), et <span class=\"nom\">'Aïcha</span> l'amusement que les Ansâr aimaient aux noces (<span class=\"nom\">Bukhârî</span> 5162) ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> parlent d'une permission aux noces (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> le dit <strong>gharîb</strong>, <em>« isolé »</em>, comme hadith de <span class=\"nom\">Burayda</span> : tout passe par <span class=\"nom\">al-Husayn ibn Wâqid</span>, un transmetteur jugé véridique (sadûq). Mais l'histoire du vœu est appuyée par le récit de <span class=\"nom\">'Abdallah ibn 'Amr</span>, et la parole sur <span class=\"nom\">'Umar</span> ressemble à celles que rapportent <span class=\"nom\">Sa'd</span> et <span class=\"nom\">'Aïcha</span> (<span class=\"nom\">Bukhârî</span> 3683, <span class=\"nom\">Tirmidhî</span> 3691)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong> <span class=\"nom\">Tirmidhî</span> : hasan sahîh gharîb ; <span class=\"nom\">al-Albânî</span> : authentique ; <span class=\"nom\">Shu'ayb al-Arna'ût</span> : chaîne forte (<span class=\"nom\">Ahmad</span> 22989), authentique (<span class=\"nom\">Ibn Hibbân</span> 4386). Le récit de <span class=\"nom\">'Abdallah ibn 'Amr</span> : hasan sahîh selon <span class=\"nom\">al-Albânî</span>. En revanche, le chant <em>« Tala'a al-badru »</em> n'a pas de chaîne sûre."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Si tu en as fait le vœu, joue ; sinon, non »</em> : c'est ce que rapportent les deux compagnons (<em>« Tiens ton vœu »</em>, chez <span class=\"nom\">'Abdallah ibn 'Amr</span>). La version de <span class=\"nom\">Tirmidhî</span> est celle qui donne toute l'histoire, avec <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Uthmân</span> et <span class=\"nom\">'Umar</span>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span></strong><br><br><span class=\"nom\">Tirmidhî</span> 3690",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils entrent l'un après l'autre pendant que la jeune femme joue du tambourin devant le Prophète ﷺ, et ne disent rien."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">Tirmidhî</span> 3690 ; <span class=\"nom\">Ibn Abî Shayba</span> 17196",
+        "fond": "jaune"
+       },
+       {
+        "html": "Devant lui, la jeune femme cache son tambourin. <span class=\"nom\">Ibn Sîrîn</span> a entendu dire que <span class=\"nom\">'Umar</span>, quand il entendait un son (de tambourin), trouvait cela mal et demandait ce que c'était : si on lui répondait <em>« un mariage »</em> ou <em>« une circoncision »</em>, il laissait faire (chaîne coupée : <span class=\"nom\">Ibn Sîrîn</span> est né après sa mort)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd al-Ansârî</span></strong><br><br><span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 ; <span class=\"nom\">Ibn Abî Shayba</span> 17201",
+        "fond": "jaune"
+       },
+       {
+        "html": "À un mariage, des jeunes filles chantent ; <span class=\"nom\">'Âmir ibn Sa'd</span> s'étonne : <em>« Vous, compagnons du Messager d'Allah ﷺ et combattants de Badr, on fait cela chez vous ? »</em> — <em>« Assieds-toi et écoute avec nous, si tu veux, ou va-t'en : on nous a permis l'amusement au mariage. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span></strong><br><br><span class=\"nom\">Bukhârî</span> 4427 ; <span class=\"nom\">Abû Dâwûd</span> 2779 ; <span class=\"nom\">Tirmidhî</span> 1718",
+        "fond": "jaune"
+       },
+       {
+        "html": "Enfant, il sortit avec les autres enfants et avec les gens accueillir le Prophète ﷺ à Thaniyyat al-Wadâ', à son retour de Tabûk."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le diable change de chemin</strong><br><br><span class=\"nom\">Bukhârî</span> 3683 ; <span class=\"nom\">Muslim</span> 2396 (récit de <span class=\"nom\">Sa'd</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Des femmes de <span class=\"nom\">Quraysh</span> parlaient fort chez le Prophète ﷺ ; quand <span class=\"nom\">'Umar</span> demanda à entrer, elles se cachèrent. Le Prophète ﷺ riait : <em>« Jamais le diable ne te rencontre sur un chemin, sans en prendre un autre que le tien. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>La danseuse abyssine</strong><br><br><span class=\"nom\">Tirmidhî</span> 3691 (récit de <span class=\"nom\">'Aïcha</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une Abyssine dansait, entourée d'enfants ; <span class=\"nom\">'Aïcha</span> regardait par-dessus l'épaule du Prophète ﷺ. Quand <span class=\"nom\">'Umar</span> arriva, tout le monde se dispersa : <em>« Je vois les diables des hommes et des djinns fuir <span class=\"nom\">'Umar</span>. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les tambourins d'un mariage</strong><br><br><span class=\"nom\">Bukhârî</span> 5147 ; <span class=\"nom\">Bukhârî</span> 5162 (récits d'<span class=\"nom\">ar-Rubayyi'</span> et de <span class=\"nom\">'Aïcha</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Au mariage d'<span class=\"nom\">ar-Rubayyi'</span>, des fillettes jouaient du tambourin et chantaient ses pères tués à Badr. L'une dit : <em>« Il y a parmi nous un Prophète qui sait ce qui arrivera demain. »</em> — <em>« Laisse cela, et dis ce que tu disais. »</em> Et à <span class=\"nom\">'Aïcha</span>, qui avait conduit une mariée : <em>« N'aviez-vous pas d'amusement ? Les Ansâr aiment l'amusement. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le vœu d'<span class=\"nom\">Abû Isrâ'îl</span></strong><br><br><span class=\"nom\">Bukhârî</span> 6704 (récit d'<span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme avait fait le vœu de rester debout au soleil, sans s'asseoir, sans parler, en jeûnant. <em>« Qu'il parle, qu'il se mette à l'ombre, qu'il s'asseye, et qu'il finisse son jeûne. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Peut-on jouer du tambourin et chanter pour fêter un retour, en dehors d'un mariage ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ l'a permis à la jeune femme, pour son retour ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> ont laissé faire. La jeune femme cache pourtant son tambourin devant <span class=\"nom\">'Umar</span>, qui, selon un récit à la chaîne coupée, était contre ces sons, sauf pour un mariage ou une circoncision. <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> parlent d'une permission <em>« au mariage »</em>.<br><br>Sources : <span class=\"nom\">Tirmidhî</span> 3690 · <span class=\"nom\">Ibn Abî Shayba</span> 17196 · <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "À Kûfa, les élèves d'<span class=\"nom\">Ibn Mas'ûd</span> allaient au-devant des jeunes filles qui portaient des tambourins dans les ruelles, et les crevaient ; en Syrie, <span class=\"nom\">Khâlid ibn Ma'dân</span> laissait ses filles chanter le rappel d'Allah en jouant du tambourin.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 17208 (récit d'<span class=\"nom\">Ibrâhîm an-Nakha'î</span>) · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Nuzhat al-asmâ'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Les quatre écoles</strong> permettent aux femmes le tambourin au mariage. <strong>Les hanafites</strong> l'admettent aussi pour les autres occasions de joie (<span class=\"nom\">Ibn 'Âbidîn</span>) ; <strong>les hanbalites</strong>, pour une circoncision, une naissance ou le retour d'un absent ; <strong>les chaféites</strong>, pour la circoncision, et ils discutent du reste ; chez <strong>les malikites</strong>, <span class=\"nom\">Asbagh</span> le réserve au mariage. Pour les hommes, beaucoup le déconseillent ou l'interdisent. <strong><span class=\"nom\">Ibn Taymiyya</span></strong> : il est permis aux femmes dans les joies, comme le retour d'un absent ou les jours de fête ; son grand-père, <span class=\"nom\">Majd ad-Dîn</span>, avait déjà nommé un chapitre <em>« Le tambourin des femmes pour le retour d'un absent »</em>. <strong><span class=\"nom\">Al-Albânî</span></strong>, au contraire, y voit un privilège du Prophète ﷺ : hors du mariage et de la fête, le tambourin reste interdit.<br><br>Sources : <span class=\"nom\">Ibn 'Âbidîn</span>, <span class=\"nom\">Radd al-Muhtâr</span> 5/482 · <span class=\"nom\">Ibn Abî Zayd</span>, <span class=\"nom\">an-Nawâdir</span> 4/567 · <span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span> 1/275 · <span class=\"nom\">Majd ad-Dîn <span class=\"nom\">Ibn Taymiyya</span></span>, <span class=\"nom\">al-Muntaqâ</span> · <span class=\"nom\">al-Albânî</span>, <span class=\"nom\">as-Silsila as-Sahîha</span> 4/142 · <span class=\"nom\">al-Mawsû'a al-fiqhiyya</span> (Koweït) 38/169"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Tous l'admettent pour le mariage ; pour les autres joies, les savants se partagent : pour les uns, le hadith de la jeune femme permet le tambourin pour un retour joyeux ; pour <span class=\"nom\">al-Albânî</span>, c'était un cas unique, propre au Prophète ﷺ.<br><br>Sources : <span class=\"nom\">al-Mawsû'a al-fiqhiyya</span> · <span class=\"nom\">Ibn Taymiyya</span> · <span class=\"nom\">al-Albânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>La règle est venue plus tard.</strong> Du vivant du Prophète ﷺ, le tambourin accompagnait un mariage, une fête ou un retour, sans liste fixée ; les limites (le mariage seulement, ou toute joie) ont été tracées par les générations suivantes.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><em>« Tala'a al-badru »</em> a-t-il été chanté à l'Hégire ? On le chante partout pour l'arrivée du Prophète ﷺ à Médine, venant de La Mecque. Mais le seul récit qui en parle vient d'<span class=\"nom\">Ibn 'Â'isha</span>, mort en 228 de l'hégire, sans chaîne jusqu'aux témoins : faible pour <span class=\"nom\">al-'Irâqî</span>, <span class=\"nom\">Ibn Hajar</span> et <span class=\"nom\">al-Albânî</span> ; et ce récit dit seulement <em>« quand il arriva »</em>, sans préciser d'où. Le lieu pose aussi problème : le Thaniyyat al-Wadâ' qu'on connaît est au nord de Médine, sur la route de Syrie, alors que, venant de La Mecque, le Prophète ﷺ est arrivé par le sud, à Qubâ'. <span class=\"nom\">Ibn al-Qayyim</span> place donc ce chant au retour de Tabûk, quand on sortit l'accueillir à Thaniyyat al-Wadâ' (<span class=\"nom\">as-Sâ'ib</span>, <span class=\"nom\">Bukhârî</span> 4427) ; le placer à l'Hégire est, dit-il, <em>« une erreur évidente »</em>, car celui qui vient de La Mecque ne voit pas ce col. <span class=\"nom\">Ibn Hajar</span> pense lui aussi que c'était peut-être au retour de Tabûk ; il rapporte l'avis d'<span class=\"nom\">ad-Dâwûdî</span>, qui mettait ce col du côté de La Mecque. <span class=\"nom\">Al-'Irâqî</span> pense que chaque côté de la ville avait peut-être son <em>« col des adieux »</em>, jusqu'où l'on accompagnait les voyageurs ; d'autres ajoutent que le chant dit <em>« des cols »</em>, au pluriel, et qu'il a pu être chanté deux fois.<br><br>Pourquoi parler du diable, si le tambourin était permis ? Sur la parole semblable rapportée par <span class=\"nom\">Sa'd</span>, <span class=\"nom\">an-Nawawî</span> prend les mots au pied de la lettre : le diable s'enfuit quand il voit <span class=\"nom\">'Umar</span> ; <span class=\"nom\">Ibn Hajar</span> précise que <span class=\"nom\">'Umar</span> n'est pas pour autant à l'abri de toute faute : le diable peut encore lui souffler de mauvaises pensées. Pour <span class=\"nom\">at-Tûrbishtî</span>, le vœu montrait que le retour du Prophète ﷺ était pour elle un bienfait d'Allah, ce qui faisait de son jeu presque une bonne action : le Prophète ﷺ l'a laissée faire, puis il a loué qu'elle s'arrête quand <span class=\"nom\">'Umar</span> est entré.<br><br>Pourquoi tenir un vœu de tambourin, qui n'est pas un acte d'adoration ? Le Prophète ﷺ a dit : <em>« Celui qui fait le vœu d'obéir à Allah, qu'il obéisse »</em> (<span class=\"nom\">Bukhârî</span> 6696) ; et à <span class=\"nom\">Abû Isrâ'îl</span>, il a fait garder le jeûne, mais pas le soleil ni le silence. <span class=\"nom\">Al-Khattâbî</span> répond : le tambourin n'est pas en soi un acte d'adoration, tout au plus une chose permise ; mais ici, il montrait la joie du retour du Prophète ﷺ, ce qui peinait les mécréants et humiliait les hypocrites : il devenait comme une bonne action. Le commentaire de <span class=\"nom\">Tirmidhî</span> (<span class=\"nom\">Tuhfat al-Ahwadhî</span>) le dit aussi : se réjouir de son retour est une bonne action, et le vœu se tient. <span class=\"nom\">Al-Albânî</span> le voit autrement : pour lui, le tambourin hors du mariage et de la fête est un péché, qu'on ne peut pas promettre ; s'il a été permis ici, c'est par un privilège du Prophète ﷺ, et on ne peut pas en tirer une règle pour toutes les joies.<br><br>Ce qui se perd parfois : la personne. Le hadith ne donne pas son nom ; c'est une jeune femme noire, une esclave, précise <span class=\"nom\">Ahmad</span>, qui s'inquiétait pour le Prophète ﷺ parti au combat. Il l'écoute, il s'assoit, et il la laisse tenir sa promesse devant les plus grands compagnons.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Une jeune femme noire, une esclave, s'inquiétait pour le Prophète ﷺ parti au combat ; elle avait promis à Allah de fêter son retour. Elle ose venir le lui dire, et il s'assoit pour l'écouter : la joie d'un cœur simple compte à ses yeux. <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> entrent sans rien dire ; quand <span class=\"nom\">'Umar</span> arrive, le tambourin disparaît sous elle. Le diable a peur de <span class=\"nom\">'Umar</span> ; mais elle, elle n'a pas eu peur de venir au Prophète ﷺ. La joie d'accueillir ceux qu'on aime a sa place ; et une belle histoire mérite qu'on vérifie d'où elle vient. « Tala'a al-badru », chanté partout pour l'Hégire, n'a pas de chaîne sûre, et le col qu'il nomme est, selon <span class=\"nom\">Ibn al-Qayyim</span>, sur la route de Syrie. Jusqu'où va le tambourin, hors du mariage ? Les savants l'ont précisé plus tard, et ne sont pas d'accord.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Peu. Le vœu et la permission sont les mêmes partout : « Si tu en as fait le vœu, joue ; sinon, non » (« Tiens ton vœu », chez <span class=\"nom\">'Abdallah ibn 'Amr</span>). Le tambourin est joué « devant toi », « près de toi » ou « sur ta tête » ; le chant (« et de chanter ») n'est ni chez <span class=\"nom\">Ahmad</span> ni chez <span class=\"nom\">Abû Dâwûd</span>. Chez <span class=\"nom\">Ahmad</span> (23011) et <span class=\"nom\">Ibn Hibbân</span> (4386), le récit s'arrête quand le Prophète ﷺ s'assoit pour l'écouter, sans <span class=\"nom\">'Umar</span> ; ailleurs, <span class=\"nom\">'Umar</span> entre et la jeune femme cache son tambourin.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:9.1\">Le vœu de la jeune femme au retour d'une expédition, et d'où vient <em>« Tala'a al-badru »</em></a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran pour le vœu (➖ tambourin) · ✅ chaîne (⚠️ un maillon se trompait) · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:9.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:9.1\"><span class=\"nom\">Tirmidhî</span> 3690</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. L'accueil des enfants, dans un des grands recueils, est une autre histoire. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique : <span class=\"nom\">Tirmidhî</span> (hasan sahîh gharîb), <span class=\"nom\">al-Albânî</span> ; chaîne forte selon <span class=\"nom\">Shu'ayb al-Arna'ût</span>. <em>« Tala'a al-badru »</em> : faible, chaîne coupée."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "2 compagnons pour le vœu : <span class=\"nom\">Burayda</span> (le texte de référence) et <span class=\"nom\">'Abdallah ibn 'Amr</span> ; <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> pour l'accueil à Thaniyyat al-Wadâ'"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 10 compagnons connaissaient cette pratique</strong> : le tambourin pour une joie permise. <span class=\"nom\">Burayda</span> et <span class=\"nom\">'Abdallah ibn 'Amr</span> racontent le vœu ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> laissèrent jouer la jeune femme, qui cacha son tambourin quand <span class=\"nom\">'Umar</span> entra (<span class=\"nom\">Tirmidhî</span> 3690) ; <span class=\"nom\">ar-Rubayyi'</span> raconte les tambourins de son mariage (<span class=\"nom\">Bukhârî</span> 5147), et <span class=\"nom\">'Aïcha</span> l'amusement que les Ansâr aimaient aux noces (<span class=\"nom\">Bukhârî</span> 5162) ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> parlent d'une permission aux noces (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Burayda</span> : le Messager d'Allah ﷺ partit pour une de ses expéditions. Quand il revint, une jeune femme noire vint lui dire : <em>« Messager d'Allah, j'avais fait le vœu, si Allah te ramenait sain et sauf, de jouer du tambourin devant toi et de chanter. »</em> Le Messager d'Allah ﷺ lui dit : <em>« Si tu en as fait le vœu, joue ; sinon, non. »</em> Elle se mit à jouer. <span class=\"nom\">Abû Bakr</span> entra pendant qu'elle jouait, puis <span class=\"nom\">'Alî</span> entra pendant qu'elle jouait, puis <span class=\"nom\">'Uthmân</span> entra pendant qu'elle jouait. Puis <span class=\"nom\">'Umar</span> entra : elle jeta le tambourin sous elle, et s'assit dessus. Le Messager d'Allah ﷺ dit : <em>« Le diable a peur de toi, <span class=\"nom\">'Umar</span> ! J'étais assis et elle jouait ; <span class=\"nom\">Abû Bakr</span> est entré, elle jouait ; puis <span class=\"nom\">'Alî</span> est entré, elle jouait ; puis <span class=\"nom\">'Uthmân</span> est entré, elle jouait ; et quand toi, <span class=\"nom\">'Umar</span>, tu es entré, elle a jeté le tambourin. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait penser que jouer du tambourin et chanter devant le Prophète ﷺ est interdit. Ici, il permet à la jeune femme de tenir son vœu : <em>« Si tu en as fait le vœu, joue ; sinon, non »</em>. Il accepte ce chant de joie, mais parce qu'elle l'avait promis."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "<em>« Tala'a al-badru »</em> a-t-il été chanté à l'Hégire, ou au retour de Tabûk ? Et pourquoi le diable a-t-il peur de <span class=\"nom\">'Umar</span>, si le tambourin était permis ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> peut-on jouer du tambourin et chanter pour fêter un retour, en dehors d'un mariage ?<br><strong>Compagnons :</strong> devant le Prophète ﷺ, qui l'a permis, <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> laissent faire ; <span class=\"nom\">Qaraza</span> et <span class=\"nom\">Abû Mas'ûd</span> parlent d'une permission au mariage.<br><strong>2e génération :</strong> à Kûfa, les élèves d'<span class=\"nom\">Ibn Mas'ûd</span> crèvent les tambourins ; <span class=\"nom\">Khâlid ibn Ma'dân</span> les permet à ses filles, avec le rappel d'Allah.<br><strong>Savants :</strong> tous permettent le tambourin des femmes au mariage ; hanafites et hanbalites l'étendent aux autres joies ; pour <span class=\"nom\">al-Albânî</span>, c'était un privilège du Prophète ﷺ.<br><strong>Verdict : la règle est venue plus tard.</strong> Les limites (le mariage seulement, ou toute joie) ont été tracées après les compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Une jeune femme noire, une esclave, s'inquiétait pour le Prophète ﷺ parti au combat ; elle avait promis à Allah de fêter son retour. Elle ose venir le lui dire, et il s'assoit pour l'écouter : la joie d'un cœur simple compte à ses yeux. <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Alî</span> et <span class=\"nom\">'Uthmân</span> entrent sans rien dire ; quand <span class=\"nom\">'Umar</span> arrive, le tambourin disparaît sous elle. Le diable a peur de <span class=\"nom\">'Umar</span> ; mais elle, elle n'a pas eu peur de venir au Prophète ﷺ. La joie d'accueillir ceux qu'on aime a sa place ; et une belle histoire mérite qu'on vérifie d'où elle vient. « Tala'a al-badru », chanté partout pour l'Hégire, n'a pas de chaîne sûre, et le col qu'il nomme est, selon <span class=\"nom\">Ibn al-Qayyim</span>, sur la route de Syrie. Jusqu'où va le tambourin, hors du mariage ? Les savants l'ont précisé plus tard, et ne sont pas d'accord.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Peu. Le vœu et la permission sont les mêmes partout : « Si tu en as fait le vœu, joue ; sinon, non » (« Tiens ton vœu », chez <span class=\"nom\">'Abdallah ibn 'Amr</span>). Le tambourin est joué « devant toi », « près de toi » ou « sur ta tête » ; le chant (« et de chanter ») n'est ni chez <span class=\"nom\">Ahmad</span> ni chez <span class=\"nom\">Abû Dâwûd</span>. Chez <span class=\"nom\">Ahmad</span> (23011) et <span class=\"nom\">Ibn Hibbân</span> (4386), le récit s'arrête quand le Prophète ﷺ s'assoit pour l'écouter, sans <span class=\"nom\">'Umar</span> ; ailleurs, <span class=\"nom\">'Umar</span> entre et la jeune femme cache son tambourin.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "1341a44b-a9d0"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Burayda ibn al-Husayb",
+     "mort": "63"
+    },
+    {
+     "nom": "'Abdallah ibn 'Amr",
+     "mort": "63"
+    },
+    {
+     "nom": "as-Sâ'ib ibn Yazîd",
+     "mort": "91 (ou avant)"
+    },
+    {
+     "nom": "'Abdallah ibn Burayda",
+     "mort": "105 ou 115"
+    },
+    {
+     "nom": "Shu'ayb",
+     "mort": "?"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "al-Husayn ibn Wâqid",
+     "mort": "159 (ou 157)"
+    },
+    {
+     "nom": "'Alî ibn al-Husayn",
+     "mort": "211"
+    },
+    {
+     "nom": "Zayd ibn al-Hubâb",
+     "mort": "203"
+    },
+    {
+     "nom": "Abû Tumayla",
+     "mort": "?"
+    },
+    {
+     "nom": "'Amr ibn Shu'ayb",
+     "mort": "118"
+    },
+    {
+     "nom": "'Ubaydallah ibn al-Akhnas",
+     "mort": "?"
+    },
+    {
+     "nom": "Sufyân ibn 'Uyayna",
+     "mort": "198"
+    },
+    {
+     "nom": "Ibn 'Â'isha",
+     "mort": "228"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "Ibn Hibbân",
+     "mort": "354"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "al-'Irâqî",
+     "mort": "806"
+    },
+    {
+     "nom": "Ibn Hajar",
+     "mort": "852"
+    },
+    {
+     "nom": "al-Albânî",
+     "mort": "1420"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

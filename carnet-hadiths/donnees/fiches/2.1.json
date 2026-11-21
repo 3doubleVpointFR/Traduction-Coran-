@@ -1,0 +1,832 @@
+{
+ "num": "2.1",
+ "theme": 2,
+ "titre": "Abû Rifâ'a, l'étranger qui interrompt le sermon",
+ "titre_html": "<span class=\"nom\">Abû Rifâ'a</span>, l'étranger qui interrompt le sermon",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne (⚠️ un maillon se trompait parfois, mais d'autres chaînes le confirment) · ✅ idée connue, et pas contredite<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran demande de ne pas se détourner de celui qui vient apprendre, et il décrit le Prophète ﷺ comme celui qui enseigne. Il ne parle pas de ce sermon.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 80:1-10</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il a froncé les sourcils et s'est détourné, parce que l'aveugle était venu à lui… Mais celui qui est venu à toi en s'empressant, et qui craint, toi, tu te détournes de lui ! »</em> (texte entier dans <em>« Ce que dit le Coran »</em>, passage 5)<br><strong>Le contexte :</strong> le Prophète ﷺ parlait avec un homme important et s'est détourné d'un aveugle venu apprendre ; Allah le lui reproche, et dit que c'est un rappel pour qui veut (80:11-12).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">Abû Rifâ'a</span> arrive, étranger, et demande à connaître sa religion. Cette fois, le Prophète ﷺ fait ce que le verset demande : il laisse son sermon et va vers celui qui vient apprendre."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 62:2 et 62:11</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« C'est Lui qui a envoyé aux illettrés un Messager venu d'eux, qui leur récite Ses versets, les purifie et leur enseigne le Livre et la sagesse, alors qu'ils étaient auparavant dans un égarement évident. »</em> (62:2) <em>« Et quand ils voient un commerce ou un amusement, ils s'y précipitent et te laissent debout… »</em> (62:11)<br><strong>Le contexte :</strong> c'est la sourate du Vendredi. Elle commence par la mission du Prophète ﷺ : enseigner (62:2) ; elle finit par la prière du vendredi : laisser le commerce quand on appelle à la prière (62:9-10), et le reproche à ceux qui partaient pendant que le Prophète ﷺ était debout (62:11).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le sermon du vendredi sert à enseigner, et c'est la mission même du Prophète ﷺ. Il s'interrompt pour enseigner un homme, puis revient finir son sermon : le but reste le même."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ un maillon se trompait parfois<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Muslim</span> 876), du compagnon jusqu'à l'auteur,<span class=\"nom\"> Muslim</span> (m. 261 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Rifâ'a al-'Adawî</span></strong><br>(<span class=\"nom\">Tamîm ibn Asad</span>)<br>m. 44 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon installé à Basra ; on dit qu'il mourut en martyr (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon.<br><strong>Hadiths :</strong> 2 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Humayd ibn Hilâl</span></strong><br>date de mort non donnée · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> de la génération des élèves des compagnons.<br><strong>Réputation :</strong> ✅ digne de confiance, savant ; <span class=\"nom\">Ibn Sîrîn</span> le tenait à distance parce qu'il travaillait pour le pouvoir (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>) ; plus de 70 autres passages, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sulaymân ibn al-Mughîra</span></strong><br>m. 165 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra, élève de <span class=\"nom\">Humayd</span>.<br><strong>Réputation :</strong> ✅ <em>« digne de confiance, digne de confiance »</em> (<span class=\"nom\">Ibn Ma'în</span>, cité par <span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>) ; plus de 50 autres passages, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Shaybân ibn Farrûkh</span></strong><br>m. 235 ou 236 H · al-Ubulla",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître de<span class=\"nom\"> Muslim</span>, mort à plus de 90 ans.<br><strong>Réputation :</strong> ⚠️ sincère, mais il se trompe parfois (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span> et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (<span class=\"nom\">Ibn Hajar</span>) ; plus de 90 autres passages, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> le texte ne repose pas sur <span class=\"nom\">Shaybân</span> seul : <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (n° 5377) et <span class=\"nom\">Ahmad</span> le rapportent par d'autres élèves de <span class=\"nom\">Sulaymân ibn al-Mughîra</span>. Mais tout passe par un seul compagnon, <span class=\"nom\">Abû Rifâ'a</span>, puis par <span class=\"nom\">Humayd</span> et <span class=\"nom\">Sulaymân</span> (un récit <em>« rare »</em>).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 7 compagnons connaissaient cette pratique, s'arrêter pour s'occuper de quelqu'un, même pendant un sermon : <span class=\"nom\">Abû Rifâ'a</span> ; <span class=\"nom\">Burayda</span>, qui raconte le Prophète ﷺ descendant de la chaire pour prendre <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">al-Husayn</span> (<span class=\"nom\">Abû Dâwûd</span> 1109) ; <span class=\"nom\">Anas</span>, qui raconte le bédouin <span class=\"nom\">Dimâm</span>, qu'il prit le temps d'enseigner (<span class=\"nom\">al-Bukhârî</span> 63) ; et <span class=\"nom\">'Umar</span>, qui s'arrêta pendant son sermon pour parler à <span class=\"nom\">'Uthmân</span>, comme le racontent <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">al-Bukhârî</span> 878 ;<span class=\"nom\"> Muslim</span> 845)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Le Prophète ﷺ descend de la chaire pour prendre ses petits-fils (<span class=\"nom\">Abû Dâwûd</span> 1109), et il prend le temps d'enseigner <span class=\"nom\">Dimâm</span> (<span class=\"nom\">al-Bukhârî</span> 63)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Le hadith qui demande de se taire pendant le sermon (<span class=\"nom\">al-Bukhârî</span> 934) parle de ceux qui écoutent, pas de l'imam."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteur</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a al-'Adawî</span> (<span class=\"nom\">Tamîm ibn Usayd</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim</span> 876, <span class=\"nom\">Nasâ'î</span> 5377 (aussi chez <span class=\"nom\">Ahmad</span> et dans <span class=\"nom\">al-Adab al-Mufrad</span> de<span class=\"nom\"> Bukhârî</span>)"
+       },
+       {
+        "html": "authentique (sahîh), rapporté par<span class=\"nom\"> Muslim</span>"
+       },
+       {
+        "html": "une seule à la source (gharîb, <em>« rare »</em>)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Muslim</span> 876</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي رِفَاعَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ: انْتَهَيْتُ إِلَى النَّبِيِّ ﷺ وَهُوَ يَخْطُبُ، قَالَ: فَقُلْتُ: يَا رَسُولَ اللَّهِ، رَجُلٌ غَرِيبٌ جَاءَ يَسْأَلُ عَنْ دِينِهِ، لَا يَدْرِي مَا دِينُهُ. قَالَ: فَأَقْبَلَ عَلَيَّ رَسُولُ اللَّهِ ﷺ وَتَرَكَ خُطْبَتَهُ حَتَّى انْتَهَى إِلَيَّ، فَأُتِيَ بِكُرْسِيٍّ حَسِبْتُ قَوَائِمَهُ حَدِيدًا، قَالَ: فَقَعَدَ عَلَيْهِ رَسُولُ اللَّهِ ﷺ، وَجَعَلَ يُعَلِّمُنِي مِمَّا عَلَّمَهُ اللَّهُ، ثُمَّ أَتَى خُطْبَتَهُ فَأَتَمَّ آخِرَهَا."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Rifâ'ata</span> radiya-llâhou 'anhou qâl : intahaytou ila-n-nabiyyi ﷺ wa houwa yakhtoub. Qâl : fa-qoultou : yâ rasoûla-llâh, rajouloun gharîboun jâ'a yas'alou 'an dînihi, lâ yadrî mâ dînouh. Qâl : fa-aqbala 'alayya rasoûlou-llâhi ﷺ wa taraka khoutbatahou hattâ-ntahâ ilayy, fa-outiya bi-koursiyyin hasibtou qawâ'imahou hadîdâ. Qâl : fa-qa'ada 'alayhi rasoûlou-llâhi ﷺ, wa ja'ala you'allimounî mimmâ 'allamahou-llâh, thoumma atâ khoutbatahou fa-atamma âkhirahâ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Rifâ'a</span> : j'arrivai auprès du Prophète ﷺ pendant qu'il faisait un sermon. Je dis : <em>« Messager d'Allah, un étranger est venu poser des questions sur sa religion ; il ne sait pas ce qu'est sa religion. »</em> Le Messager d'Allah ﷺ se tourna vers moi, laissa son sermon et vint jusqu'à moi. On apporta une chaise ; je crois que ses pieds étaient en fer. Le Messager d'Allah ﷺ s'y assit et se mit à m'apprendre une partie de ce qu'Allah lui avait appris. Puis il revint à son sermon et en acheva la fin."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "L'<em>« étranger »</em>, c'est <span class=\"nom\">Abû Rifâ'a</span> lui-même : il parle de lui comme d'un autre. <span class=\"nom\">An-Nawawî</span> y voit une façon polie et douce de demander. Le sermon (khutba), c'est le discours fait debout devant les gens, par exemple avant la prière du vendredi."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> arrive auprès du Prophète ﷺ pendant qu'il fait un sermon.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span> (<em>« le Messager d'Allah »</em>)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span> (<em>« le Messager d'Allah »</em>)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il dit : <em>« Messager d'Allah, un étranger est venu poser des questions sur sa religion ; il ne sait pas ce qu'est sa religion. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ se tourne vers lui, laisse son sermon et vient jusqu'à lui.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span> (sans <em>« vers lui »</em>)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span> (seulement <em>« il vint vers moi »</em>)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span> (sans <em>« jusqu'à lui »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "On apporte une chaise ; <span class=\"nom\">Abû Rifâ'a</span> croit que ses pieds étaient en fer.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span> (<em>« je crois »</em> : hasibtu)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span> (<em>« je crois »</em> : khiltu)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span> (la chaise, sans les pieds de fer)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span> (<em>« je crois »</em> : khiltu)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Humayd ibn Hilâl</span>, qui a transmis le récit, ajoute : <em>« Je pense que c'était du bois noir, qu'il a pris pour du fer. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "remarque de <span class=\"nom\">Humayd ibn Hilâl</span>, pas un témoignage (… → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ s'y assoit et se met à lui apprendre une partie de ce qu'Allah lui a appris.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span>"
+       }
+      ],
+      [
+       {
+        "html": "Puis il revient à son sermon et en achève la fin.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû Rifâ'a</span> : 4 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span> (<em>« il l'acheva »</em>, sans <em>« la fin »</em>)<br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Bahz</span><br><span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span> (<em>« il acheva son sermon, la fin »</em>)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> Muslim</span> 876",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Abû Rifâ'a</span> → <span class=\"nom\">Humayd ibn Hilâl</span> → <span class=\"nom\">Sulaymân ibn al-Mughîra</span> → <span class=\"nom\">Shaybân ibn Farrûkh</span> →<span class=\"nom\"> Muslim</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "134546ac-3d16",
+     "legende": "Arbre des chaînes · un seul fil, puis quatre branches"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions passent par le même fil : <span class=\"nom\">Abû Rifâ'a</span>, puis <span class=\"nom\">Humayd ibn Hilâl</span>, puis <span class=\"nom\">Sulaymân ibn al-Mughîra</span>. Ensuite seulement, le fil se divise : <span class=\"nom\">Shaybân ibn Farrûkh</span> pour<span class=\"nom\"> Muslim</span>, <span class=\"nom\">'Abd ar-Rahmân</span> puis <span class=\"nom\">Ya'qûb ibn <span class=\"nom\">Ibrâhîm</span></span> pour <span class=\"nom\">Nasâ'î</span>, <span class=\"nom\">Bahz</span> pour <span class=\"nom\">Ahmad</span>, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Yazîd</span> pour <span class=\"nom\">al-Adab al-Mufrad</span> de<span class=\"nom\"> Bukhârî</span>."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 876",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span>, par <span class=\"nom\">Humayd ibn Hilâl</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 5377"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span>, par <span class=\"nom\">Humayd ibn Hilâl</span>"
+       },
+       {
+        "html": "Rien de plus. Quelques mots changent : <em>« le Messager d'Allah »</em> au lieu de <em>« le Prophète »</em> au début ; <em>« je crois »</em> avec un autre mot (khiltu au lieu de hasibtu) ; <em>« il vint »</em> sans <em>« vers moi »</em> ; <em>« il l'acheva »</em> au lieu de <em>« il en acheva la fin »</em>. <span class=\"nom\">Nasâ'î</span> le range au livre de la parure (<span class=\"nom\">Kitâb az-Zîna</span>), au chapitre <em>« S'asseoir sur des chaises »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Musnad</span> d'<span class=\"nom\">Ahmad</span> (n° 20753)"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span>, par <span class=\"nom\">Humayd ibn Hilâl</span>"
+       },
+       {
+        "html": "Rien de plus, et plus court : <em>« le Messager d'Allah »</em> au début, comme chez <span class=\"nom\">Nasâ'î</span> ; ni <em>« il laissa son sermon et vint jusqu'à moi »</em>, ni les pieds de fer. La chaîne passe par <span class=\"nom\">Bahz</span> ; <span class=\"nom\">Chou'ayb al-Arna'oût</span> la juge authentique selon les conditions de<span class=\"nom\"> Muslim</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Adab al-Mufrad</span> de<span class=\"nom\"> Bukhârî</span> (n° 1164)"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span>, par <span class=\"nom\">Humayd ibn Hilâl</span>"
+       },
+       {
+        "html": "Ajoute la remarque de <span class=\"nom\">Humayd</span> : <em>« Je pense que c'était du bois noir, qu'il a pris pour du fer. »</em> Quelques mots changent : <em>« je crois »</em> avec khiltu, comme chez <span class=\"nom\">Nasâ'î</span> ; pas de <em>« jusqu'à moi »</em> ; <em>« il acheva son sermon, la fin »</em>. <span class=\"nom\">Al-Albânî</span> la juge authentique."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Bayhaqî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Rifâ'a</span>, par <span class=\"nom\">Humayd</span>, puis <span class=\"nom\">Sulaymân ibn al-Mughîra</span>"
+       },
+       {
+        "html": "Le même récit, par le même chemin, d'après la vérification de <span class=\"nom\">Chou'ayb al-Arna'oût</span> ; textes non vérifiés mot à mot ici."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule à la source.</strong> Un seul compagnon, <span class=\"nom\">Abû Rifâ'a</span>, a raconté la scène. Tous les grands recueils passent par un seul de ses élèves, <span class=\"nom\">Humayd ibn Hilâl</span>, puis par un seul élève de <span class=\"nom\">Humayd</span>, <span class=\"nom\">Sulaymân ibn al-Mughîra</span>. Un recueil plus tardif, celui d'<span class=\"nom\">al-Qudâ'î</span>, donne un autre élève de <span class=\"nom\">Humayd</span> : <span class=\"nom\">Khâlid al-Hadhdhâ'</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 7 compagnons connaissaient cette pratique</strong> : s'arrêter pour s'occuper de quelqu'un, même pendant un sermon. <span class=\"nom\">Abû Rifâ'a</span> raconte notre scène ; <span class=\"nom\">Burayda</span> raconte le Prophète ﷺ qui descendit de la chaire pour prendre <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">al-Husayn</span> (<span class=\"nom\">Abû Dâwûd</span> 1109) ; <span class=\"nom\">Anas</span>, le bédouin <span class=\"nom\">Dimâm</span> qu'il prit le temps d'enseigner (<span class=\"nom\">Bukhârî</span> 63) ; et <span class=\"nom\">'Umar </span>s'arrêta pendant son sermon pour parler à <span class=\"nom\">'Uthmân</span>, arrivé en retard, comme le racontent <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Bukhârî</span> 878 ;<span class=\"nom\"> Muslim</span> 845)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "On dit que ce hadith est <strong>gharîb</strong>, <em>« rare »</em> : à la source, il ne passe que par un seul chemin. Il est dans le <span class=\"nom\">Sahîh</span> de<span class=\"nom\"> Muslim</span>, mais pas dans celui de<span class=\"nom\"> Bukhârî</span>, qui le donne seulement dans un autre de ses livres, <span class=\"nom\">al-Adab al-Mufrad</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui, authentique (sahîh).</strong><span class=\"nom\"> Muslim</span> l'a mis dans son recueil authentique. <span class=\"nom\">Al-Albânî</span> juge aussi authentiques la version de <span class=\"nom\">Nasâ'î</span> et celle d'<span class=\"nom\">al-Adab al-Mufrad</span> ; <span class=\"nom\">Chou'ayb al-Arna'oût</span> juge authentique la chaîne d'<span class=\"nom\">Ahmad</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il n'y a qu'un compagnon : compter les témoins ne départage pas les versions. On garde celle de<span class=\"nom\"> Muslim</span> parce que c'est la plus complète : elle seule a à la fois <em>« vers moi »</em>, <em>« il laissa son sermon »</em>, <em>« jusqu'à moi »</em>, les pieds de fer et <em>« la fin »</em> du sermon."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar ibn al-Khattâb</span></strong><br><br><span class=\"nom\">Bukhârî</span> 878 et 882 ·<span class=\"nom\"> Muslim</span> 845",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un vendredi, pendant son sermon, un homme entra en retard. <span class=\"nom\">'Umar </span>s'arrêta et lui demanda devant tout le monde : <em>« Quelle heure est-ce donc ? »</em> L'homme expliqua qu'il avait été occupé et qu'en entendant l'appel, il avait seulement fait ses ablutions. <span class=\"nom\">'Umar </span>répondit : <em>« Et en plus, juste les ablutions ? Tu sais bien que le Messager d'Allah ﷺ ordonnait le lavage complet (ghusl). »</em> C'est le récit d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> (<span class=\"nom\">Bukhârî</span> 878,<span class=\"nom\"> Muslim</span> 845, 1re version), où l'homme est <em>« un des premiers émigrés »</em>. Dans le récit d'<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Bukhârî</span> 882,<span class=\"nom\"> Muslim</span> 845, 2e version), <span class=\"nom\">'Umar </span>rappelle la parole du Prophète ﷺ sur le lavage du vendredi ; chez<span class=\"nom\"> Muslim</span>, l'homme est <span class=\"nom\">'Uthmân ibn 'Affân</span>, et <span class=\"nom\">'Umar </span>commence par une remarque sans le nommer : <em>« Qu'ont donc des hommes à arriver en retard après l'appel ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Dimâm ibn Tha'laba</span></strong><br><br><span class=\"nom\">Bukhârî</span> 63 (récit d'<span class=\"nom\">Anas</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un bédouin entra à dos de chameau dans la mosquée et demanda : <em>« Lequel d'entre vous est <span class=\"nom\">Muhammad</span> ? »</em> Puis il dit au Prophète ﷺ : <em>« Je vais te poser des questions, et je serai dur dans mes questions : ne m'en veux pas. »</em> — <em>« Demande ce que tu veux. »</em> Et le Prophète ﷺ répondit à chacune de ses questions."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Mu'âwiya ibn al-Hakam as-Sulamî</span></strong><br><br><span class=\"nom\">Muslim</span> 537 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tout juste venu à l'islam, il parla pendant la prière. Après la prière, le Prophète ﷺ lui expliqua seulement qu'on n'y dit rien des paroles des gens. <span class=\"nom\">Mu'âwiya</span> raconte : <em>« Je n'ai jamais vu, ni avant lui ni après lui, un maître qui enseigne mieux que lui : il ne m'a ni grondé, ni frappé, ni insulté. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Hasan</span> et <span class=\"nom\">al-Husayn</span></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 1109, <span class=\"nom\">Tirmidhî</span> 3774, <span class=\"nom\">Nasâ'î</span> 1413 (récit de <span class=\"nom\">Burayda</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pendant un sermon, le Prophète ﷺ vit arriver ses deux petits-fils dans des tuniques rouges : ils marchaient et trébuchaient. Il coupa son discours, descendit du minbar (l'estrade où il prêchait) et les porta. Puis il dit : <em>« Allah a dit vrai : “Vos biens et vos enfants ne sont qu'une épreuve.” J'ai vu ces deux-là et je n'ai pas pu patienter. »</em> Chez <span class=\"nom\">Abû Dâwûd</span>, il reprend ensuite son sermon."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong><br><br>2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Aucun récit vérifié n'a été trouvé."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Celui qui fait le sermon du vendredi peut-il s'arrêter pour s'occuper de quelqu'un ? Et son sermon compte-t-il encore ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ laisse son sermon pour enseigner <span class=\"nom\">Abû Rifâ'a</span>, puis il l'achève. Il s'arrête aussi pour porter ses petits-fils. <span class=\"nom\">'Umar </span>s'arrête au milieu de son sermon du vendredi pour faire une remarque à un homme arrivé en retard. Aucun récit ne dit qu'ils aient recommencé leur sermon.<br><br>Sources :<span class=\"nom\"> Muslim</span> 876 · <span class=\"nom\">Abû Dâwûd</span> 1109 ·<span class=\"nom\"> Bukhârî</span> 878,<span class=\"nom\"> Muslim</span> 845"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Rien de vérifié trouvé pour l'instant."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les quatre écoles veulent un sermon suivi, mais pas avec la même sévérité. <strong>Chaféites</strong> : une pause plus longue que deux unités de prière très courtes annule le sermon, sauf si ce qu'on ajoute est un rappel (une exhortation). <strong>Hanbalites</strong> : une pause que les gens jugent longue l'annule. <strong>Malikites</strong> : une petite pause est pardonnée. <strong>Hanafites</strong> : seule une chose étrangère au sermon, comme manger, pose problème ; ils parlent surtout de la coupure entre le sermon et la prière. Pour ce hadith, <span class=\"nom\">an-Nawawî</span>, qui est chaféite, propose quatre explications (voir le débat, plus bas).<br><br>Sources : <span class=\"nom\">al-Jazîrî</span>, <span class=\"nom\">al-Fiqh</span> 'alâ l-madhâhib al-arba'a · <span class=\"nom\">an-Nawawî</span>, commentaire de<span class=\"nom\"> Muslim</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas d'accord de tous sur l'arrêt du sermon. <span class=\"nom\">An-Nawawî</span> annonce un accord sur un autre point : celui qui demande comment entrer dans l'islam doit recevoir une réponse tout de suite.<br><br>Source : <span class=\"nom\">an-Nawawî</span>, commentaire de<span class=\"nom\"> Muslim</span>, cité par <span class=\"nom\">as-Sindî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>La règle est venue plus tard.</strong> Les récits montrent le Prophète ﷺ et <span class=\"nom\">'Umar </span>s'arrêter pour une raison sérieuse, puis finir leur sermon. La condition d'un sermon sans longue coupure vient des écoles : deux d'entre elles restent souples, et <span class=\"nom\">an-Nawawî</span>, chez les chaféites, a dû chercher des explications pour ce hadith.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Était-ce le sermon du vendredi ? Le texte ne le dit pas. Mais dans le <span class=\"nom\">Sahîh</span> de<span class=\"nom\"> Muslim</span>, le hadith est rangé au livre du vendredi, au chapitre <em>« L'enseignement pendant le sermon »</em>. Pour ceux qui veulent un sermon sans longue coupure, cette longue pause pose problème. <span class=\"nom\">An-Nawawî</span> propose quatre explications : ce n'était peut-être pas le sermon du vendredi ; ou bien c'était lui, et le Prophète ﷺ l'a recommencé ; ou bien la pause n'a pas été longue ; ou bien ce qu'il a dit à l'étranger faisait partie du sermon.<br><br>Le texte, lui, dit que le Prophète ﷺ revint à son sermon et <em>« en acheva la fin »</em> : il l'a terminé, il ne l'a pas recommencé. Et <span class=\"nom\">an-Nawawî</span> lui-même en tire une leçon simple : répondre vite à celui qui demande, et faire passer d'abord le plus important. C'est un débat sur un détail dont le texte ne parle pas (de quel sermon s'agit-il ?) : il a tourné l'attention vers une question de règle.<br><br><span class=\"nom\">Nasâ'î</span>, lui, a rangé le même hadith au livre de la parure, au chapitre <em>« S'asseoir sur des chaises »</em>, à cause de la chaise aux pieds de fer : le récit y sert à autre chose qu'à sa leçon.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un homme perdu, qui ne sait même pas ce qu'est sa religion, passe avant le discours prévu. Le Prophète ﷺ laisse son sermon, vient jusqu'à lui, s'assoit et lui apprend ce qu'Allah lui a appris ; puis il revient finir ce qu'il disait. Celui qui cherche sa route ne doit pas attendre la fin du programme.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non : il n'y a qu'une scène, rapportée par un seul compagnon, et les versions disent la même chose à quelques mots près ; la seule vraie addition est la remarque de <span class=\"nom\">Humayd</span> sur la chaise. C'est le classement qui a orienté la lecture : au livre du vendredi chez<span class=\"nom\"> Muslim</span>, le hadith est devenu une question de règle sur le sermon ; au livre de la parure chez <span class=\"nom\">Nasâ'î</span>, une question de chaise. Le cœur du récit reste l'attention donnée à un étranger.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:2.1\"><span class=\"nom\">Abû Rifâ'a</span>, l'étranger qui interrompt le sermon</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne (⚠️ un maillon se trompait parfois) · ✅ idée connue, et pas contredite : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:2.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:2.1\"><span class=\"nom\">Muslim</span> 876</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) : rapporté par<span class=\"nom\"> Muslim</span> ; <span class=\"nom\">al-Albânî</span> juge aussi authentique la version de <span class=\"nom\">Nasâ'î</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "1 compagnon : <span class=\"nom\">Abû Rifâ'a al-'Adawî</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 7 compagnons connaissaient cette pratique</strong> : s'arrêter pour s'occuper de quelqu'un, même pendant un sermon. <span class=\"nom\">Abû Rifâ'a</span> raconte notre scène ; <span class=\"nom\">Burayda</span> raconte le Prophète ﷺ qui descendit de la chaire pour prendre <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> et <span class=\"nom\">al-Husayn</span> (<span class=\"nom\">Abû Dâwûd</span> 1109) ; <span class=\"nom\">Anas</span>, le bédouin <span class=\"nom\">Dimâm</span> qu'il prit le temps d'enseigner (<span class=\"nom\">Bukhârî</span> 63) ; et <span class=\"nom\">'Umar </span>s'arrêta pendant son sermon pour parler à <span class=\"nom\">'Uthmân</span>, arrivé en retard, comme le racontent <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Bukhârî</span> 878 ;<span class=\"nom\"> Muslim</span> 845)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Rifâ'a</span> : j'arrivai auprès du Prophète ﷺ pendant qu'il faisait un sermon. Je dis : <em>« Messager d'Allah, un étranger est venu poser des questions sur sa religion ; il ne sait pas ce qu'est sa religion. »</em> Le Messager d'Allah ﷺ se tourna vers moi, laissa son sermon et vint jusqu'à moi. On apporta une chaise ; je crois que ses pieds étaient en fer. Le Messager d'Allah ﷺ s'y assit et se mit à m'apprendre une partie de ce qu'Allah lui avait appris. Puis il revint à son sermon et en acheva la fin."
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on n'interrompt pas un sermon, et celui qui le fait ne s'arrête pas pour un seul homme. Ici, le Prophète ﷺ laisse son sermon pour aller vers l'étranger, s'assoit et lui apprend sa religion, puis revient finir : la personne qui cherche passe avant le programme."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Était-ce le sermon du vendredi ? Le texte ne le dit pas, mais<span class=\"nom\"> Muslim</span> l'a rangé au livre du vendredi. Pour les écoles qui veulent un sermon sans longue coupure, cette pause pose problème, et <span class=\"nom\">an-Nawawî</span> propose quatre explications. Le texte, lui, dit simplement que le Prophète ﷺ revint achever son sermon."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> celui qui fait le sermon du vendredi peut-il s'arrêter pour s'occuper de quelqu'un ?<br><strong>Compagnons :</strong> le Prophète ﷺ s'arrête pour <span class=\"nom\">Abû Rifâ'a</span> et pour ses petits-fils ; <span class=\"nom\">'Umar </span>s'arrête pour faire une remarque à un homme arrivé en retard ; aucun ne recommence son sermon.<br><strong>2e génération :</strong> rien de vérifié trouvé.<br><strong>Écoles :</strong> toutes veulent un sermon suivi ; chaféites et hanbalites l'annulent après une longue pause, malikites et hanafites sont plus souples.<br><strong>Verdict : la règle est venue plus tard.</strong> Les récits montrent des arrêts pour une raison sérieuse ; la condition d'un sermon sans coupure vient des écoles."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Un homme perdu, qui ne sait même pas ce qu'est sa religion, passe avant le discours prévu. Le Prophète ﷺ laisse son sermon, vient jusqu'à lui, s'assoit et lui apprend ce qu'Allah lui a appris ; puis il revient finir ce qu'il disait. Celui qui cherche sa route ne doit pas attendre la fin du programme.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non : il n'y a qu'une scène, rapportée par un seul compagnon, et les versions disent la même chose à quelques mots près ; la seule vraie addition est la remarque de <span class=\"nom\">Humayd</span> sur la chaise. C'est le classement qui a orienté la lecture : au livre du vendredi chez<span class=\"nom\"> Muslim</span>, le hadith est devenu une question de règle sur le sermon ; au livre de la parure chez <span class=\"nom\">Nasâ'î</span>, une question de chaise. Le cœur du récit reste l'attention donnée à un étranger.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "134546ac-3d16"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Rifâ'a",
+     "mort": "44"
+    },
+    {
+     "nom": "Humayd ibn Hilâl",
+     "mort": "?"
+    },
+    {
+     "nom": "Sulaymân ibn al-Mughîra",
+     "mort": "165"
+    },
+    {
+     "nom": "Shaybân ibn Farrûkh",
+     "mort": "235 ou 236"
+    },
+    {
+     "nom": "'Abd ar-Rahmân (sans doute Ibn Mahdî)",
+     "mort": "198"
+    },
+    {
+     "nom": "Ya'qûb ibn Ibrâhîm",
+     "mort": "252"
+    },
+    {
+     "nom": "Bahz",
+     "mort": "vers 200"
+    },
+    {
+     "nom": "'Abdallah ibn Yazîd",
+     "mort": "213"
+    },
+    {
+     "nom": "Khâlid al-Hadhdhâ'",
+     "mort": "141 ou 142"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "al-Qudâ'î",
+     "mort": "454"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Sommaire · Thèmes 1 à 6"
+ }
+}

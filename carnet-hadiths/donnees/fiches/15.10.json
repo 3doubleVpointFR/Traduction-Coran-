@@ -1,0 +1,902 @@
+{
+ "num": "15.10",
+ "theme": 15,
+ "titre": "« Ce sur quoi Allah s'est tu est une grâce » : ton Seigneur n'oublie rien",
+ "titre_html": "<em>« Ce sur quoi Allah s'est tu est une grâce »</em> : ton Seigneur n'oublie rien",
+ "copie_de": "12.2",
+ "note_haut": [
+  {
+   "type": "p",
+   "html": "<em>Même fiche que la 12.2 (thème 12), reprise ici pour ce thème : ce sur quoi Allah s'est tu n'est pas un oubli, c'est une grâce.</em>"
+  }
+ ],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ⚠️ chaîne : un maillon manque au début · ✅ idée connue<br><strong>Incertain pour les mots, d'après mes critères : il manque quelqu'un entre <span class=\"nom\">Rajâ'</span> et <span class=\"nom\">Abû d-Dardâ'</span>. L'idée est sûre : </strong><span class=\"nom\"><strong><span class=\"nom\">Ibn 'Abbâs</span></strong></span><strong></strong><strong> </strong><strong>la dit avec une chaîne authentique (<span class=\"nom\">Abû Dâwûd</span></strong><strong> </strong><strong>3800), et le Coran aussi (5:101).</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran dit qu'Allah a pardonné ce qu'Il a laissé, et que ton Seigneur n'oublie rien : le hadith cite ce verset.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 19:64</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Nous ne descendons que sur l'ordre de ton Seigneur. À Lui ce qui est devant nous, ce qui est derrière nous, et ce qui est entre les deux. Et ton Seigneur n'oublie rien. »</em><br><strong>Le contexte :</strong> juste avant, le Paradis promis aux pieux (19:63) ; juste après : <em>« Seigneur des cieux et de la terre… adore-Le »</em> (19:65).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">Abû d-Dardâ'</span> récite ce verset : si Allah s'est tu sur une chose, ce n'est pas un oubli."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:101</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… Allah a pardonné cela… »</em> (verset entier dans le thème 12, <em>« Ce que dit le Coran »</em>, passage 4)<br><strong>Le contexte :</strong> juste après, les bêtes que les gens s'interdisaient sans qu'Allah l'ait voulu (5:103).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le hadith dit <em>« ce sur quoi Il s'est tu est une grâce »</em> ; le Coran dit qu'Allah a pardonné ce qu'Il a laissé."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ un maillon manque au début<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">ad-Dâraqutnî</span> 2066), du compagnon jusqu'à l'auteur, <span class=\"nom\">ad-Dâraqutnî</span> (m. 385 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû d-Dardâ'</span></strong><br>(<span class=\"nom\">'Uwaymir</span>)<br>m. vers la fin du califat de <span class=\"nom\">'Uthmân</span> · Damas",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand compagnon ; sa première bataille fut Uhud ; c'était un homme pieux (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un grand compagnon.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Rajâ' ibn Haywa</span></strong><br>m. 112 H · Palestine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Palestine. Il n'a pas entendu <span class=\"nom\">Abû d-Dardâ'</span> : il manque quelqu'un entre eux (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim </span>et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn Rajâ'</span></strong><br>date de mort non donnée · Palestine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils de <span class=\"nom\">Rajâ'</span>.<br><strong>Réputation :</strong> ⚠️ sincère, mais il se trompe parfois (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Nu'aym</span></strong><br>(<span class=\"nom\">al-Fadl ibn Dukayn</span>)<br>m. 218 ou 219 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des grands maîtres d'<span class=\"nom\">al-Bukhârî</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abbâs ad-Dûrî</span></strong><br>(<span class=\"nom\">'Abbâs ibn Muhammad</span>)<br>m. 271 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand transmetteur de Bagdad, mort à 88 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ismâ'îl ibn Muhammad as-Saffâr</span></strong><br>m. 341 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grammairien, élève d'<span class=\"nom\">al-Mubarrad</span> ; maître d'<span class=\"nom\">ad-Dâraqutnî</span>.<br><strong>Réputation :</strong> ✅ <em>« digne de confiance »</em> (<span class=\"nom\">ad-Dâraqutnî</span>, cité par <span class=\"nom\">al-Khatîb al-Baghdâdî</span>).<br><strong>Hadiths :</strong> hors des six grands recueils : il a vécu après leurs auteurs."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> tout passe par <span class=\"nom\">Rajâ'</span> et son fils <span class=\"nom\">'Âsim</span> ; une autre chaîne, par <span class=\"nom\">Tâwûs</span>, est très faible. <span class=\"nom\">Al-Bazzâr</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Haythamî</span> et <span class=\"nom\">al-Albânî</span> acceptent la chaîne ; mais pour<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Rajâ'</span> n'a pas entendu <span class=\"nom\">Abû d-Dardâ'</span>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 8 compagnons connaissaient cette idée : ce sur quoi Allah s'est tu est une grâce, on ne le cherche pas. <span class=\"nom\">Abû d-Dardâ'</span>,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> (<span class=\"nom\">Abû Dâwûd </span>3800), <span class=\"nom\">Salmân</span> (fiche 12.3) et <span class=\"nom\">Abû Tha'laba</span> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) la rapportent ; <span class=\"nom\">Sa'd</span> rapporte que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">al-Bukhârî</span> 7289) ; <span class=\"nom\">Abû Hurayra</span> : <em>« Laissez-moi tant que je vous laisse »</em> (<span class=\"nom\">Muslim</span> 1337) ; et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> arrêta <span class=\"nom\">'Umar</span>, qui voulait interdire des étoffes du Yémen (<span class=\"nom\">Ahmad</span> 21283, chaîne coupée). Le Coran le dit aussi (5:101)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Abû Tha'laba</span> : <em>« Il s'est tu sur des choses, sans oubli : ne les recherchez pas »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) ; et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« ce sur quoi Il s'est tu est pardonné »</em> (<span class=\"nom\">Abû Dâwûd </span>3800)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Je n'ai pas trouvé de hadith qui dise le contraire. ⚠️ Mais le Prophète ﷺ a aussi interdit des choses que le Coran ne cite pas, comme l'âne domestique (voir la fiche 12.4)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "Un seul compagnon, <span class=\"nom\">Abû d-Dardâ'</span> ; puis <span class=\"nom\">Rajâ' ibn Haywa</span>, son fils <span class=\"nom\">'Âsim</span>, et deux élèves de <span class=\"nom\">'Âsim</span> : <span class=\"nom\">Abû Nu'aym</span> et <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       },
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 2066 ; <span class=\"nom\">al-Hâkim</span> 3419 ; <span class=\"nom\">al-Bayhaqî</span> 19724 ; <span class=\"nom\">al-Bazzâr</span> 4087 ; et, par une autre chaîne, <span class=\"nom\">ad-Dâraqutnî</span> 4814 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 7461"
+       },
+       {
+        "html": "accepté par <span class=\"nom\">al-Bazzâr</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Haythamî</span> et <span class=\"nom\">al-Albânî</span> ; mais la chaîne est coupée entre <span class=\"nom\">Rajâ'</span> et <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">Ibn Hajar</span>)"
+       },
+       {
+        "html": "une seule chaîne sûre (<span class=\"nom\">Rajâ'</span>, puis <span class=\"nom\">'Âsim</span>), qui se partage entre deux élèves ; une autre chaîne, par <span class=\"nom\">Tâwûs</span>, très faible"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">ad-Dâraqutnî</span> 2066</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي الدَّرْدَاءِ رَضِيَ اللَّهُ عَنْهُ، يَرْفَعُ الْحَدِيثَ، قَالَ: <em>«مَا أَحَلَّ اللَّهُ فِي كِتَابِهِ فَهُوَ حَلاَلٌ، وَمَا حَرَّمَ فَهُوَ حَرَامٌ، وَمَا سَكَتَ عَنْهُ فَهُوَ عَافِيَةٌ، فَاقْبَلُوا مِنَ اللَّهِ عَافِيَتَهُ، فَإِنَّ اللَّهَ لَمْ يَكُنْ نَسِيًّا»</em>، ثُمَّ تَلاَ هَذِهِ الآيَةَ: ﴿وَمَا كَانَ رَبُّكَ نَسِيًّا﴾."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abi</span>-d-<span class=\"nom\">Dardâ'i</span> radiya-llâhou 'anhou, yarfa'ou-l-hadîtha, qâl : <em>« mâ ahalla-llâhou fî kitâbihi fa-houwa halâl, wa mâ harrama fa-houwa harâm, wa mâ sakata 'anhou fa-houwa 'âfiyah, fa-qbaloû mina-llâhi 'âfiyatah, fa-inna-llâha lam yakoun nasiyyâ »</em>, thoumma talâ hâdhihi-l-âyah : <em>« wa mâ kâna rabbouka nasiyyâ »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû d-Dardâ'</span>, qui faisait remonter ces paroles au Prophète ﷺ : <em>« Ce qu'Allah a rendu licite dans Son Livre est licite, ce qu'Il a interdit est interdit, et ce sur quoi Il s'est tu est une grâce : acceptez donc d'Allah Sa grâce, car Allah n'est pas oublieux. »</em> Puis il récita ce verset : <em>« Et ton Seigneur n'oublie rien »</em> (Coran 19:64)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">'Uwaymir</span>) : un compagnon des Ansâr, très attaché à l'adoration ; il s'installa en Syrie et mourut à la fin du califat de <span class=\"nom\">'Uthmân</span>. <em>« Il faisait remonter ces paroles »</em> : il les rapportait du Prophète ﷺ. <em>« Une grâce »</em> ('âfiya) : un soulagement, ce qu'Allah vous épargne ; dans la version d'<span class=\"nom\">al-Bazzâr</span> : <em>« un pardon »</em> ('afw), un mot de la même racine. Le verset récité est dans la sourate <span class=\"nom\">Maryam</span> (19:64)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Ce qu'Allah a rendu licite dans Son Livre est licite.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Ce qu'Il a interdit est interdit.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Ce sur quoi Il s'est tu est une grâce (<span class=\"nom\">Abû Nu'aym</span> : 'âfiya ; <span class=\"nom\">Ismâ'îl</span> : <em>« un pardon »</em>, 'afw).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Acceptez donc d'Allah Sa grâce »</em> (<span class=\"nom\">al-Hâkim</span> : <em>« la grâce »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Car Allah n'est pas oublieux »</em> (<span class=\"nom\">Ismâ'îl</span> : <em>« car Allah ne pouvait rien oublier »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Puis il récita : <em>« Et ton Seigneur n'oublie rien »</em> (Coran 19:64).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Abû d-Dardâ'</span> : 2 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Abû Nu'aym</span><br><span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\">'Âsim</span> → <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       }
+      ],
+      [
+       {
+        "html": "Une autre version, par <span class=\"nom\">Tâwûs</span> : <em>« Allah vous a imposé des obligations : ne les négligez pas ; Il vous a fixé des limites : ne les dépassez pas ; Il vous a défendu des choses : ne les violez pas ; et Il s'est tu sur des choses, sans les oublier : ne vous en chargez pas. C'est une miséricorde de votre Seigneur : acceptez-la. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Tâwûs</span> (chaînes très faibles)"
+       }
+      ],
+      [
+       {
+        "html": "Pourquoi ce silence ? <em>« Par miséricorde : Il ne les a pas interdites, pour ne pas punir ceux qui les font, ni rendues obligatoires, pour ne pas punir ceux qui les laissent ; Il en a fait un pardon : si on les fait, pas de faute, et si on les laisse, pas de faute non plus. »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "explication d'<span class=\"nom\">Ibn Rajab</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br><br>pareils · <span class=\"nom\">ad-Dâraqutnî</span> 2066",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Abû d-Dardâ'</span> → <span class=\"nom\">Rajâ' ibn Haywa</span> → <span class=\"nom\"><span class=\"nom\">'Âsim</span></span><span class=\"nom\"> ibn Rajâ'</span> (son fils) → <span class=\"nom\">Abû Nu'aym</span> (<span class=\"nom\">al-Fadl ibn Dukayn</span>) → <span class=\"nom\">al-<span class=\"nom\">'Abbâs ibn Muhammad</span> ad-Dûrî</span> → <span class=\"nom\">Ismâ'îl ibn Muhammad as-Saffâr</span> → <span class=\"nom\">ad-Dâraqutnî</span><br><br>Chez <span class=\"nom\">al-Hâkim</span> (n° 3419) : la même chaîne jusqu'à <span class=\"nom\">Abû Nu'aym</span>, puis<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Hâzim</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "ec862b45-4c8f",
+     "legende": "Arbre des chaînes · un seul compagnon, Abû d-Dardâ', par une chaîne coupée au début, puis deux élèves"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions sûres passent par <span class=\"nom\">Rajâ' ibn Haywa</span> et son fils <span class=\"nom\">'Âsim</span>, puis se partagent entre deux élèves : <span class=\"nom\">Abû Nu'aym</span> (<span class=\"nom\">ad-Dâraqutnî</span> ; <span class=\"nom\">al-Hâkim</span>, puis <span class=\"nom\">al-Bayhaqî</span> qui le cite) et <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span> (<span class=\"nom\">al-Bazzâr</span>). Mais <span class=\"nom\">Rajâ'</span> n'a pas entendu <span class=\"nom\">Abû d-Dardâ'</span> : pour<span class=\"nom\"> Ibn Hajar</span>, sa transmission d'<span class=\"nom\">Abû d-Dardâ'</span> est <em>« mursal »</em>, c'est-à-dire qu'il manque quelqu'un entre eux. Une autre chaîne, par <span class=\"nom\">Tâwûs</span>, donne un autre texte ; elle est très faible."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 2066",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span>, par <span class=\"nom\">Rajâ'</span>, <span class=\"nom\">'Âsim</span> et <span class=\"nom\">Abû Nu'aym</span> (élève : <span class=\"nom\">al-<span class=\"nom\">'Abbâs ad-Dûrî</span></span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 3419",
+        "fond": "violet"
+       },
+       {
+        "html": "même chaîne (élève d'<span class=\"nom\">Abû Nu'aym</span> :<span class=\"nom\"> <span class=\"nom\">Ahmad </span></span><span class=\"nom\">ibn Hâzim</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "<em>« Acceptez d'Allah la grâce »</em> (al-'âfiya), au lieu de <em>« Sa grâce »</em>. <span class=\"nom\">Al-Hâkim</span> : <em>« chaîne authentique »</em> ; <span class=\"nom\">adh-Dhahabî</span>, dans son résumé : <em>« authentique »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 19724",
+        "fond": "violet"
+       },
+       {
+        "html": "même chaîne qu'<span class=\"nom\">al-Hâkim</span>, qu'il cite",
+        "fond": "violet"
+       },
+       {
+        "html": "<em>« Sa grâce »</em>, comme <span class=\"nom\">ad-Dâraqutnî</span>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bazzâr</span> 4087"
+       },
+       {
+        "html": "même chaîne jusqu'à <span class=\"nom\">'Âsim</span>, puis <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>"
+       },
+       {
+        "html": "<em>« Ce sur quoi Il s'est tu est un pardon »</em> ('afw) ; <em>« car Allah ne pouvait rien oublier »</em>. <span class=\"nom\">Al-Bazzâr</span> : <em>« sa chaîne est bonne (sâlih) »</em> ; il ne connaît ces mots que par cette chaîne."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">Musnad ash-Shâmiyyîn</span> 2102 ; <span class=\"nom\">al-Kabîr</span>"
+       },
+       {
+        "html": "d'après dorar.net et <span class=\"nom\">al-Haythamî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Haythamî</span> cite <span class=\"nom\">al-Bazzâr</span> et <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> (<span class=\"nom\">al-Kabîr</span>) ensemble : <em>« chaîne bonne (hasan), hommes jugés dignes de confiance »</em>. Nous n'avons pas pu lire la chaîne d'<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 4814 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 7461"
+       },
+       {
+        "html": "<span class=\"nom\">Abû d-Dardâ'</span>, par <span class=\"nom\">Tâwûs</span> et <span class=\"nom\">ad-Dahhâk ibn Muzâhim</span>"
+       },
+       {
+        "html": "Un autre texte, proche de celui d'<span class=\"nom\">Abû Tha'laba</span> : des obligations à ne pas négliger, des limites à ne pas dépasser, des interdits à ne pas violer, <em>« et Il s'est tu sur des choses, sans oubli : ne vous en chargez pas ; c'est une miséricorde de votre Seigneur, acceptez-la »</em>. Chez <span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\">Tâwûs</span> le raconte pour calmer une dispute sur le destin, à la mosquée d'al-Khayf. Chaînes très faibles : <span class=\"nom\">Nahshal</span> (<span class=\"nom\">ad-Dâraqutnî</span>) est <em>« abandonné »</em>, traité de menteur ; <span class=\"nom\">Asram ibn Hawshab</span> (<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>) est <em>« abandonné »</em>, accusé d'inventer."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne sûre, mais coupée au début.</strong> C'est un hadith <em>« rare »</em> (gharîb) : tout passe par <span class=\"nom\">Rajâ' ibn Haywa</span> et son fils <span class=\"nom\">'Âsim</span>, puis par deux élèves (<span class=\"nom\">Abû Nu'aym</span>, <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>). Or <span class=\"nom\">Rajâ'</span> n'a pas entendu <span class=\"nom\">Abû d-Dardâ'</span>. Une autre chaîne, par <span class=\"nom\">Tâwûs</span>, est très faible."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 8 compagnons connaissaient cette idée</strong> : ce sur quoi Allah s'est tu est une grâce, on ne le cherche pas. <span class=\"nom\">Abû d-Dardâ'</span>,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> (<span class=\"nom\">Abû Dâwûd </span>3800), <span class=\"nom\">Salmân</span> (fiche 12.3) et <span class=\"nom\">Abû Tha'laba</span> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) la rapportent ; <span class=\"nom\">Sa'd</span> rapporte que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; <span class=\"nom\">Abû Hurayra</span> : <em>« Laissez-moi tant que je vous laisse »</em> (<span class=\"nom\">Muslim</span> 1337) ; et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> arrêta <span class=\"nom\">'Umar</span>, qui voulait interdire des étoffes du Yémen (<span class=\"nom\">Ahmad</span> 21283, chaîne coupée). Le Coran le dit aussi (5:101)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Bazzâr</span> : <em>« chaîne bonne (sâlih) »</em> ; <span class=\"nom\">al-Hâkim</span> : <em>« chaîne authentique »</em>, et <span class=\"nom\">adh-Dhahabî</span> est d'accord dans son résumé ; <span class=\"nom\">al-Haythamî</span> : <em>« chaîne bonne (hasan), hommes jugés dignes de confiance »</em> ; <span class=\"nom\">as-Suyûtî</span> : <em>« chaîne bonne »</em> ; <span class=\"nom\">al-Albânî</span> le juge authentique, ou bon (selon IslamQA 43532). Mais pour<span class=\"nom\"> Ibn Hajar</span>, la transmission de <span class=\"nom\">Rajâ'</span> d'<span class=\"nom\">Abû d-Dardâ'</span> est <em>« mursal »</em> (<span class=\"nom\">Tahdhîb at-Tahdhîb</span> 3/266) ; <span class=\"nom\">adh-Dhahabî</span> dit ailleurs <em>« chaîne coupée »</em> (<span class=\"nom\">al-Muhadhdhab</span> 8/3975, selon IslamQA), et <span class=\"nom\">al-Mu'allimî</span> aussi. Les transmetteurs : <span class=\"nom\">Rajâ'</span> est <em>« digne de confiance, juriste »</em> ; <span class=\"nom\">'Âsim</span>, <em>« véridique, mais il se trompe parfois »</em> ; <span class=\"nom\">Abû Nu'aym</span>, <em>« digne de confiance, très sûr »</em> ; <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>, <em>« véridique »</em> pour les gens de son pays, le Shâm, d'où vient aussi <span class=\"nom\">'Âsim</span> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span> 1920, 3058, 5401, 473)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les avis sont partagés. La chaîne est bonne, mais il y manque quelqu'un entre <span class=\"nom\">Rajâ'</span> et <span class=\"nom\">Abû d-Dardâ'</span>. Le sens, lui, est solide :<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le dit avec une chaîne authentique (<span class=\"nom\">Abû Dâwûd </span>3800), et d'autres textes vont dans le même sens."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un seul compagnon : on compare les deux élèves de <span class=\"nom\">'Âsim</span>. Il y a un élève de chaque côté ; <span class=\"nom\">Abû Nu'aym</span> est le plus sûr, et trois livres rapportent son texte. Deux de ces trois disent <em>« Sa grâce »</em> (<span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\">al-Bayhaqî</span>), <span class=\"nom\">al-Hâkim</span> seul <em>« la grâce »</em>. La version d'<span class=\"nom\">ad-Dâraqutnî</span> vient d'un autre élève d'<span class=\"nom\">Abû Nu'aym</span> qu'<span class=\"nom\">al-Hâkim</span>, et elle est complète."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pardon ou grâce ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Afw</span> (pardon) chez <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>, 'âfiya (grâce, soulagement) chez <span class=\"nom\">Abû Nu'aym</span> : deux mots de la même racine. Les deux disent que ce dont Allah ne parle pas est permis, sans faute."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">Abû Dâwûd </span>3800",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Les gens d'avant l'islam mangeaient certaines choses et en laissaient d'autres, par dégoût. Allah envoya Son Prophète ﷺ, fit descendre Son Livre, rendit licite ce qui est licite et interdit ce qui est interdit : ce qu'Il a rendu licite est licite, ce qu'Il a interdit est interdit, et ce sur quoi Il s'est tu est un pardon. »</em> Puis il récita : <em>« Dis : je ne trouve, dans ce qui m'a été révélé, rien d'interdit… »</em> (6:145). Chaîne authentique (<span class=\"nom\">al-Albânî</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Tha'laba al-Khushanî</span></strong><br><br><span class=\"nom\">ad-Dâraqutnî</span> 4396",
+        "fond": "jaune"
+       },
+       {
+        "html": "Du Prophète ﷺ : <em>« Allah a imposé des obligations : ne les négligez pas ; Il a interdit des choses : ne les violez pas ; Il a fixé des limites : ne les dépassez pas ; et Il s'est tu sur des choses, sans oubli : ne les recherchez pas. »</em> Bon pour <span class=\"nom\">an-Nawawî</span> ; mais <span class=\"nom\">Makhûl</span> n'a pas entendu <span class=\"nom\">Abû Tha'laba</span>, et certains le donnent comme parole d'<span class=\"nom\">Abû Tha'laba</span> lui-même (<span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/150)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span></strong><br><br><span class=\"nom\">Bukhârî </span>7289 ;<span class=\"nom\"> Muslim </span>2358",
+        "fond": "jaune"
+       },
+       {
+        "html": "Du Prophète ﷺ : <em>« Le plus grand coupable parmi les musulmans est celui qui a posé une question sur une chose qui n'était pas interdite, et elle a été interdite à cause de sa question. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Hurayra</span></strong><br><br><span class=\"nom\">Muslim </span>1337",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ annonce que le pèlerinage est obligatoire ; un homme demande : <em>« Chaque année ? »</em> Il se tait, puis dit : <em>« Si j'avais dit oui, cela serait devenu obligatoire, et vous n'auriez pas pu. Laissez-moi tant que je vous laisse. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> et <span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">Ahmad </span>21283",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Umar</span></span> voulut interdire des étoffes du Yémen, parce qu'on les teignait avec de l'urine ; <span class=\"nom\">Ubayy</span> lui dit : <em>« Ce n'est pas à toi : le Prophète ﷺ les a portées, et nous aussi de son temps. »</em> Rapporté par <span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span>, qui était tout petit à la mort de <span class=\"nom\">'Umar</span> : chaîne coupée."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Ubayd ibn 'Umayr</span></strong><br><br><span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/152 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Allah a rendu licite un licite et interdit un interdit : ce qu'Il a rendu licite est licite, ce qu'Il a interdit est interdit, et ce sur quoi Il s'est tu est un pardon. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Makhûl</span></strong><br><br><span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/150 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le texte d'<span class=\"nom\">Abû Tha'laba</span> (<em>« Il s'est tu sur des choses, sans oubli »</em>) est aussi rapporté comme une parole de <span class=\"nom\">Makhûl</span> lui-même."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ce sur quoi le Coran et la sunna se taisent est-il permis ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui, pour ceux qui en parlent.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« ce sur quoi Il s'est tu est un pardon »</em>, avec le verset des aliments (6:145) ; <span class=\"nom\">Salmân</span> dit la même chose (fiche 12.3). Le Prophète ﷺ ne voulait pas de questions qui créent des obligations : <em>« Laissez-moi tant que je vous laisse »</em> ; <em>« le plus grand coupable est celui qui a posé une question sur une chose qui n'était pas interdite, et elle a été interdite à cause de sa question »</em>. <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> aurait arrêté <span class=\"nom\">'Umar</span>, qui voulait interdire des étoffes du Yémen (chaîne coupée).<br><br>Sources :<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 3800 ·<span class=\"nom\"> Muslim </span>1337, 2358 ·<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 7289 ·<span class=\"nom\"> Ahmad </span>21283"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Ubayd ibn 'Umayr</span> dit les mêmes mots : <em>« ce qu'Il a rendu licite est licite, ce qu'Il a interdit est interdit, et ce sur quoi Il s'est tu est un pardon »</em>.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/152"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Chez les chaféites, la règle est : <em>« à la base, les choses sont permises, tant qu'une preuve ne montre pas qu'elles sont interdites »</em> ; <span class=\"nom\">as-Suyûtî</span> cite ce hadith d'<span class=\"nom\">Abû d-Dardâ'</span> pour la soutenir. Chez les malikites, <span class=\"nom\">al-Qarâfî</span> : à la base, ce qui est utile est permis, et ce qui nuit est défendu. Chez les hanbalites, <span class=\"nom\">Ibn Rajab</span> : après la révélation, la base est la permission ;<span class=\"nom\"> Ahmad </span>n'interdit, parmi les oiseaux, que ceux qui ont des serres et ceux qui mangent les cadavres. Chez les hanafites, les avis varient : la permission pour <span class=\"nom\">al-Karkhî</span> et dans <span class=\"nom\">al-Hidâya</span>, l'attente pour d'autres ; et des chaféites attribuent à <span class=\"nom\">Abû Hanîfa</span> l'avis inverse : <em>« à la base, tout est interdit »</em>.<br><br>Sources : <span class=\"nom\">as-Suyûtî</span>, <span class=\"nom\">al-Ashbâh</span> 1/60 · <span class=\"nom\">al-Qarâfî</span>, <span class=\"nom\">adh-Dhakhîra</span> 1/155 · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/166-167 · <span class=\"nom\">Ibn Nujaym</span>, <span class=\"nom\">al-Ashbâh</span> 1/56-57"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Presque : pour la plupart, ce sur quoi les textes se taisent est permis, et certains parlent même d'accord de tous ; quelques-uns préfèrent attendre, ou partent de l'interdiction. Le désaccord porte surtout sur les choses avant toute révélation (<span class=\"nom\">Ibn Rajab</span>).<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 2/166 · <span class=\"nom\">Ibn Nujaym</span>, <span class=\"nom\">al-Ashbâh</span> 1/56-57"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique.</strong> Les compagnons qui en parlent (<span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Salmân</span>, <span class=\"nom\">Abû d-Dardâ'</span>) et leurs élèves disent que le silence d'Allah est un pardon ; la plupart des écoles en ont fait une règle : à la base, les choses sont permises. Quelques savants, plus tard, ont préféré attendre ou partir de l'interdiction.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Le hadith est-il sûr ?</strong> <span class=\"nom\">Al-Bazzâr</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Haythamî</span> et <span class=\"nom\">al-Albânî</span> l'acceptent. Mais<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> note que <span class=\"nom\">Rajâ' ibn Haywa</span> n'a pas entendu <span class=\"nom\">Abû d-Dardâ'</span>, mort sous <span class=\"nom\">'Uthmân</span>, alors que <span class=\"nom\">Rajâ'</span> est mort en 112 ; <span class=\"nom\">adh-Dhahabî</span> dit ailleurs <em>« chaîne coupée »</em>. Le sens, lui, est confirmé par d'autres textes (<span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Salmân</span>, <span class=\"nom\">Abû Tha'laba</span>).<br><br><strong>Pardon ou grâce ?</strong> <span class=\"nom\">'Afw</span> (pardon) chez <span class=\"nom\">al-Bazzâr</span>, 'âfiya (grâce, soulagement) chez <span class=\"nom\">Abû Nu'aym</span> : deux mots de la même racine. Les deux disent la même chose : ce qui n'est ni ordonné ni défendu, on peut le faire sans faute, et le laisser sans faute (<span class=\"nom\">Ibn Rajab</span>).<br><br><strong>Un silence, pas un oubli.</strong> Le verset est là pour cela : si le Coran ne dit rien d'une chose, ce n'est pas qu'Allah l'a oubliée ; c'est qu'Il l'a laissée libre, par miséricorde. Dans la version de <span class=\"nom\">Tâwûs</span> : <em>« Il s'est tu sur des choses, sans oubli »</em>.<br><br><strong>Faut-il ne pas poser de questions ?</strong> Le Prophète ﷺ n'aimait pas les questions qui alourdissent : <em>« Si j'avais dit oui, cela serait devenu obligatoire »</em> (<span class=\"nom\">Muslim</span> 1337). Dans un texte proche (<span class=\"nom\">Abû Tha'laba</span>), on lit : <em>« ne les recherchez pas »</em>. Pour <span class=\"nom\">Ibn Rajab</span>, cette défense valait peut-être surtout du vivant du Prophète ﷺ, quand une question pouvait faire descendre une règle ; chercher à comprendre ce que disent les textes reste un devoir pour les savants.<br><br><strong>Une règle pour tout ?</strong> Le hadith parle de ce qu'Allah a rendu licite <em>« dans Son Livre »</em> ; mais la sunna aussi rend licite et interdit, et <span class=\"nom\">Ibn Rajab</span> cite des interdits de la sunna. Et pour dire qu'un texte se tait vraiment, il faut connaître tous les textes : pour <span class=\"nom\">Ibn Rajab</span>, ce raisonnement n'est valable que pour celui qui a étudié toutes les preuves (<span class=\"nom\">Jâmi' al-'ulûm</span> 2/165).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Allah a dit ce qui est licite et ce qui est interdit ; pour le reste, Il s'est tu. Ce silence n'est pas un oubli : c'est une grâce, un espace de liberté qu'Il nous laisse. Il ne faut donc pas inventer des interdits, ni alourdir la religion par des questions sans fin. Ce qu'Allah a laissé libre, acceptons-le comme un cadeau. Mais il faut bien connaître les textes pour savoir qu'ils se taisent vraiment ; et la chaîne de ce hadith est coupée, même si d'autres textes disent la même chose.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. « Une grâce » ('âfiya, <span class=\"nom\">Abû Nu'aym</span>) ou « un pardon » ('afw, <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>) : le sens reste le même, ce qui n'est pas mentionné est permis. La version de <span class=\"nom\">Tâwûs</span>, très faible, ajoute les obligations et les limites, et demande de ne pas se charger de ce qui est passé sous silence.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.10\"><em>« Ce sur quoi Allah s'est tu est une grâce »</em> : ton Seigneur n'oublie rien</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ⚠️ chaîne coupée · ✅ idée connue : <strong>mots incertains, idée sûre d'après mes critères</strong> (<a href=\"authenticite:15.10\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.10\"><span class=\"nom\">ad-Dâraqutnî</span> 2066</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est dans aucun des grands recueils ; la version officielle est le texte de référence lui-même, et un autre recueil a la même chaîne, à un mot près. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Accepté par <span class=\"nom\">al-Bazzâr</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Haythamî</span> et <span class=\"nom\">al-Albânî</span> ; mais la chaîne est coupée entre <span class=\"nom\">Rajâ'</span> et <span class=\"nom\">Abû d-Dardâ'</span> (<span class=\"nom\">Ibn Hajar</span>)."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû d-Dardâ'</span> (un seul compagnon)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 8 compagnons connaissaient cette idée</strong> : ce sur quoi Allah s'est tu est une grâce, on ne le cherche pas. <span class=\"nom\">Abû d-Dardâ'</span>,<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> (<span class=\"nom\">Abû Dâwûd </span>3800), <span class=\"nom\">Salmân</span> (fiche 12.3) et <span class=\"nom\">Abû Tha'laba</span> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) la rapportent ; <span class=\"nom\">Sa'd</span> rapporte que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; <span class=\"nom\">Abû Hurayra</span> : <em>« Laissez-moi tant que je vous laisse »</em> (<span class=\"nom\">Muslim</span> 1337) ; et <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span> arrêta <span class=\"nom\">'Umar</span>, qui voulait interdire des étoffes du Yémen (<span class=\"nom\">Ahmad</span> 21283, chaîne coupée). Le Coran le dit aussi (5:101)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû d-Dardâ'</span>, qui faisait remonter ces paroles au Prophète ﷺ : <em>« Ce qu'Allah a rendu licite dans Son Livre est licite, ce qu'Il a interdit est interdit, et ce sur quoi Il s'est tu est une grâce : acceptez donc d'Allah Sa grâce, car Allah n'est pas oublieux. »</em> Puis il récita ce verset : <em>« Et ton Seigneur n'oublie rien »</em> (Coran 19:64)."
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait vouloir demander une règle pour tout ce que le Coran ne dit pas. Ici, le hadith dit que ce sur quoi Allah s'est tu est une grâce, et pas un oubli : il n'y a pas à chercher, par des questions, un interdit là où Allah a laissé libre."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Le hadith est-il sûr ? Pardon ou grâce ? Un silence, pas un oubli. Faut-il ne pas poser de questions ? Une règle pour tout ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> ce sur quoi le Coran et la sunna se taisent est-il permis ?<br><strong>Compagnons :</strong> oui pour<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Salmân</span> ; le Prophète ﷺ ne voulait pas de questions qui créent des obligations.<br><strong>2e génération :</strong> <span class=\"nom\">'Ubayd ibn 'Umayr</span> dit les mêmes mots.<br><strong>Écoles :</strong> <em>« à la base, les choses sont permises »</em> pour la plupart ; d'autres avis chez des hanafites.<br><strong>Verdict : même pratique.</strong> Le silence d'Allah est un pardon ; la plupart des écoles en ont fait une règle."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Allah a dit ce qui est licite et ce qui est interdit ; pour le reste, Il s'est tu. Ce silence n'est pas un oubli : c'est une grâce, un espace de liberté qu'Il nous laisse. Il ne faut donc pas inventer des interdits, ni alourdir la religion par des questions sans fin. Ce qu'Allah a laissé libre, acceptons-le comme un cadeau. Mais il faut bien connaître les textes pour savoir qu'ils se taisent vraiment ; et la chaîne de ce hadith est coupée, même si d'autres textes disent la même chose.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. « Une grâce » ('âfiya, <span class=\"nom\">Abû Nu'aym</span>) ou « un pardon » ('afw, <span class=\"nom\">Ismâ'îl ibn 'Ayyâsh</span>) : le sens reste le même, ce qui n'est pas mentionné est permis. La version de <span class=\"nom\">Tâwûs</span>, très faible, ajoute les obligations et les limites, et demande de ne pas se charger de ce qui est passé sous silence.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "ec862b45-4c8f"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû d-Dardâ'",
+     "mort": "fin du califat de 'Uthmân"
+    },
+    {
+     "nom": "Rajâ' ibn Haywa",
+     "mort": "112"
+    },
+    {
+     "nom": "'Âsim ibn Rajâ'",
+     "mort": "?"
+    },
+    {
+     "nom": "Tâwûs",
+     "mort": "106"
+    },
+    {
+     "nom": "ad-Dahhâk",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Nu'aym",
+     "mort": "218 ou 219"
+    },
+    {
+     "nom": "Ismâ'îl ibn 'Ayyâsh",
+     "mort": "181 ou 182"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "al-Bazzâr",
+     "mort": "292"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

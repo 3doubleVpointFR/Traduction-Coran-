@@ -1,0 +1,952 @@
+{
+ "num": "18.3",
+ "theme": 18,
+ "titre": "« Ce verset, nous ne pouvons pas le porter » : les compagnons devant une exigence trop lourde",
+ "titre_html": "<em>« Ce verset, nous ne pouvons pas le porter »</em> : les compagnons devant une exigence trop lourde",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le hadith raconte la révélation de trois versets : 2:284, qui pesa aux compagnons, puis 2:285 et 2:286, qui les soulagèrent. Le Coran lui-même dit <em>« Nous avons entendu et nous avons obéi »</em> (2:285) et <em>« Allah ne charge une âme que selon sa capacité »</em> (2:286).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:284-286</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte… »</em> (2:284) ; <em>« … et ils ont dit : Nous avons entendu et nous avons obéi… »</em> (2:285) ; <em>« Allah ne charge une âme que selon sa capacité… »</em> (2:286 ; verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> ce sont les trois derniers versets de la sourate de la Vache.<br><strong>Pourquoi il va dans le sens du hadith :</strong> le hadith suit l'ordre même des versets : le poids de 2:284, la parole <em>« Nous avons entendu et nous avons obéi »</em> de 2:285, puis l'allègement de 2:286."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 24:51</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« La seule parole des croyants, quand on les appelle à Allah et à Son Messager pour qu'il juge entre eux, est de dire : Nous avons entendu et nous avons obéi. Ceux-là sont ceux qui réussissent. »</em><br><strong>Le contexte :</strong> juste avant, ceux qui se détournent quand on les appelle au jugement d'Allah et de Son Messager (24:48-50).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Prophète ﷺ apprend aux compagnons à dire <em>« Nous avons entendu et nous avons obéi »</em>, et non <em>« Nous avons entendu et nous avons désobéi »</em>, comme le Coran le rapporte des fils d'Israël (2:93)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Muslim </span>125), du compagnon jusqu'à l'auteur,<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (m. 261 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Hurayra</span></strong><br>m. 57 H (on dit aussi 58 ou 59) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon ; c'est lui qui raconte.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 5 374 : celui des compagnons qui en rapporte le plus (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span></strong><br>date de mort non donnée · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> affranchi des Huraqa ; père d'<span class=\"nom\">al-'Alâ'</span>.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-'Alâ' ibn <span class=\"nom\">'Abd ar-Rahmân</span></span></strong><br>m. dans les années 130 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils du précédent.<br><strong>Réputation :</strong> ✅ sincère ; il s'est peut-être trompé parfois (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Rawh ibn al-Qâsim</span></strong><br>m. 141 H (d'après <span class=\"nom\">Ibn Hibbân</span>) · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Yazîd ibn Zuray'</span></strong><br>m. 182 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> on l'appelait <em>« la fleur de Basra »</em> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Minhâl ad-Darîr</span></strong><br>m. 231 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître de<span class=\"nom\"> Muslim</span>, avec <span class=\"nom\">Umayya ibn Bistâm</span> ; <em>« <span class=\"nom\">ad-Darîr</span> »</em> : l'aveugle.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Umayya ibn Bistâm</span></strong><br>m. 231 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître de<span class=\"nom\"> Muslim</span>, avec <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Minhâl</span>.<br><strong>Réputation :</strong> ✅ sincère (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> al-Bukhârî</span>,<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et <span class=\"nom\">an-Nasâ'î</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> quatre compagnons : <span class=\"nom\">Abû Hurayra</span> (ici) ; <span class=\"nom\">Ibn 'Abbâs</span>, par trois élèves (<span class=\"nom\">Muslim </span>126) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, pour l'allègement (<span class=\"nom\">al-Bukhârî</span> 4545) ; et <span class=\"nom\">'Alî</span>, par une chaîne faible (<span class=\"nom\">at-Tirmidhî</span> 2990).<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> le rapporte par deux compagnons.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ désaccord entre compagnons",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quelques-uns pour le poids : 4 compagnons rapportent que ce verset leur pesa : <span class=\"nom\">Abû Hurayra</span> (ici) ; <span class=\"nom\">Ibn 'Abbâs</span> (<span class=\"nom\">Muslim </span>126) ; <span class=\"nom\">'Alî</span> (<span class=\"nom\">at-Tirmidhî</span> 2990, chaîne faible) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, qui pleurait en le récitant (<span class=\"nom\">Ahmad</span> 3070). Et le récit dit que cela pesa sur <em>« les compagnons du Messager d'Allah ﷺ »</em>. Pour la réponse, 4 compagnons rapportent que le verset d'après a allégé la charge : <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> (<span class=\"nom\">al-Bukhârî</span> 4545) et <span class=\"nom\">'Alî</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Ibn 'Abbâs</span> : <em>« Il leur fut pardonné ce que l'âme se dit, et ils furent tenus par les actes »</em> (<span class=\"nom\">Ahmad</span> 3070) ; et le Prophète ﷺ : <em>« Allah a pardonné à ma communauté ce que leurs âmes se disent, tant qu'ils n'agissent pas ou ne parlent pas »</em> (<span class=\"nom\">al-Bukhârî</span> 5269, d'après <span class=\"nom\">Abû Hurayra</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ un autre avis",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas sur le fond : personne n'est puni pour une pensée qui passe sans qu'il la veuille. Mais <span class=\"nom\">Ibn 'Abbâs</span> dit aussi, par <span class=\"nom\">'Alî ibn Abî Talha</span>, que le verset n'a pas été abrogé : Allah fera savoir à chacun ce qu'il a caché, puis pardonnera aux croyants (<span class=\"nom\">Ibn Abî Hâtim</span>) ; et <span class=\"nom\">'Â'isha</span> le comprenait des épreuves par lesquelles Allah reprend Son serviteur (<span class=\"nom\">at-Tirmidhî</span> 2991)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-'Alâ' ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>, d'après son père ; <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">Mujâhid</span> et <span class=\"nom\">Sa'îd ibn Marjâna</span> ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, par <span class=\"nom\">Marwân al-Asfar</span> ; <span class=\"nom\">'Alî</span>, par un homme non nommé"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim </span>125, 126 ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 4545, 4546 ; <span class=\"nom\">at-Tirmidhî</span> 2990, 2992 ; <span class=\"nom\">Ahmad</span> 2070, 3070, 9344 ; <span class=\"nom\">Ibn Hibbân</span> 139, 5069 ; <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Kabîr</span> 10769 ; <span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab al-îmân</span> 323"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>) ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (la parole d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>) ; <span class=\"nom\">at-Tirmidhî</span> : <em>« hasan »</em> ; seul le récit de <span class=\"nom\">'Alî</span> est faible"
+       },
+       {
+        "html": "4 compagnons : <span class=\"nom\">Abû Hurayra</span> (un chemin jusqu'à <span class=\"nom\">al-'Alâ'</span>, puis 2 élèves), <span class=\"nom\">Ibn 'Abbâs</span> (3 élèves), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">'Alî</span> (chaîne faible)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Muslim </span>125</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي هُرَيْرَةَ، قَالَ: لَمَّا نَزَلَتْ عَلَى رَسُولِ اللَّهِ ﷺ: ﴿لِلَّهِ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ فَيَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ وَاللَّهُ عَلَى كُلِّ شَىْءٍ قَدِيرٌ﴾، قَالَ: فَاشْتَدَّ ذَلِكَ عَلَى أَصْحَابِ رَسُولِ اللَّهِ ﷺ، فَأَتَوْا رَسُولَ اللَّهِ ﷺ، ثُمَّ بَرَكُوا عَلَى الرُّكَبِ، فَقَالُوا: أَىْ رَسُولَ اللَّهِ، كُلِّفْنَا مِنَ الأَعْمَالِ مَا نُطِيقُ: الصَّلاَةُ وَالصِّيَامُ وَالْجِهَادُ وَالصَّدَقَةُ، وَقَدْ أُنْزِلَتْ عَلَيْكَ هَذِهِ الآيَةُ وَلاَ نُطِيقُهَا. قَالَ رَسُولُ اللَّهِ ﷺ: أَتُرِيدُونَ أَنْ تَقُولُوا كَمَا قَالَ أَهْلُ الْكِتَابَيْنِ مِنْ قَبْلِكُمْ: سَمِعْنَا وَعَصَيْنَا؟ بَلْ قُولُوا: سَمِعْنَا وَأَطَعْنَا، غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ. قَالُوا: سَمِعْنَا وَأَطَعْنَا، غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ. فَلَمَّا اقْتَرَأَهَا الْقَوْمُ ذَلَّتْ بِهَا أَلْسِنَتُهُمْ، فَأَنْزَلَ اللَّهُ فِي إِثْرِهَا: ﴿آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ﴾، فَلَمَّا فَعَلُوا ذَلِكَ نَسَخَهَا اللَّهُ تَعَالَى، فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ: ﴿لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا﴾، قَالَ: نَعَمْ، ﴿رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا﴾، قَالَ: نَعَمْ، ﴿رَبَّنَا وَلاَ تُحَمِّلْنَا مَا لاَ طَاقَةَ لَنَا بِهِ﴾، قَالَ: نَعَمْ، ﴿وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ﴾، قَالَ: نَعَمْ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Hourayrata</span> qâl : lammâ nazalat 'alâ Rasoûli-llâhi ﷺ : Lillâhi mâ fi-s-samâwâti wa mâ fi-l-ard, wa in toubdoû mâ fî anfousikoum aw toukhfoûhou youhâsibkoum bihi-llâh, fa-yaghfirou li-man yachâ'ou wa you'adhdhibou man yachâ', wa-llâhou 'alâ koulli chay'in qadîr, qâl : fa-chtadda dhâlika 'alâ ashâbi Rasoûli-llâhi ﷺ, fa-ataw Rasoûla-llâhi ﷺ, thoumma barakoû 'ala-r-roukab, fa-qâloû : ay Rasoûla-llâh, koullifnâ mina-l-a'mâli mâ noutîq : as-salâtou wa-s-siyâmou wa-l-jihâdou wa-s-sadaqa, wa qad ounzilat 'alayka hâdhihi-l-âyatou wa lâ noutîqouhâ. Qâla Rasoûlou-llâhi ﷺ : a-tourîdoûna an taqoûloû kamâ qâla ahlou-l-kitâbayni min qablikoum : sami'nâ wa 'asaynâ ? Bal qoûloû : sami'nâ wa ata'nâ, ghoufrânaka rabbanâ wa ilayka-l-masîr. Qâloû : sami'nâ wa ata'nâ, ghoufrânaka rabbanâ wa ilayka-l-masîr. Fa-lamma-qtara'aha-l-qawmou dhallat bihâ alsinatouhoum, fa-anzala-llâhou fî ithrihâ : Âmana-r-rasoûlou bimâ ounzila ilayhi min rabbihi wa-l-mou'minoûn, koullun âmana billâhi wa malâ'ikatihi wa koutoubihi wa rousoulih, lâ noufarriqou bayna ahadin min rousoulih, wa qâloû sami'nâ wa ata'nâ ghoufrânaka rabbanâ wa ilayka-l-masîr, fa-lammâ fa'aloû dhâlika nasakhaha-llâhou ta'âlâ, fa-anzala-llâhou 'azza wa jall : Lâ youkallifou-llâhou nafsan illâ wous'ahâ, lahâ mâ kasabat wa 'alayhâ ma-ktasabat, rabbanâ lâ tou'âkhidhnâ in nasînâ aw akhta'nâ, qâl : na'am ; rabbanâ wa lâ tahmil 'alaynâ isran kamâ hamaltahou 'ala-lladhîna min qablinâ, qâl : na'am ; rabbanâ wa lâ touhammilnâ mâ lâ tâqata lanâ bih, qâl : na'am ; wa-'fou 'annâ wa-ghfir lanâ wa-rhamnâ, anta mawlânâ fa-nsournâ 'ala-l-qawmi-l-kâfirîn, qâl : na'am."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Hurayra</span> : quand fut révélé au Messager d'Allah ﷺ : “À Allah ce qui est dans les cieux et ce qui est sur la terre. Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte ; puis Il pardonne à qui Il veut, et Il punit qui Il veut ; et Allah peut toute chose” (2:284), cela pesa lourdement sur les compagnons du Messager d'Allah ﷺ. Ils vinrent au Messager d'Allah ﷺ, puis tombèrent à genoux, et dirent : <em>« Ô Messager d'Allah, on nous a chargés d'actes que nous pouvons porter : la prière, le jeûne, le combat [pour la cause d'Allah] et l'aumône. Et voici que t'a été révélé ce verset, et nous ne pouvons pas le porter. »</em> Le Messager d'Allah ﷺ dit : <em>« Voulez-vous dire comme ont dit les gens des deux Livres avant vous : “Nous avons entendu et nous avons désobéi” ? Dites plutôt : “Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour.” »</em> Ils dirent : <em>« Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour. »</em> Quand les gens l'eurent récité, et que leurs langues s'y furent pliées, Allah révéla juste après : “Le Messager a cru en ce qu'on a fait descendre vers lui de la part de son Seigneur, et les croyants aussi : tous ont cru en Allah, en Ses anges, en Ses Livres et en Ses messagers — nous ne faisons de différence entre aucun de Ses messagers —, et ils ont dit : Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour” (2:285). Quand ils eurent fait cela, Allah, le Très-Haut, l'abrogea, et Allah, Puissant et Majestueux, révéla : “Allah ne charge une âme que selon sa capacité : à elle ce qu'elle a gagné, et contre elle ce qu'elle a acquis.” “Notre Seigneur, ne nous punis pas si nous oublions ou si nous nous trompons” — Il dit : <em>« Oui. »</em> — “Notre Seigneur, ne nous charge pas d'un fardeau comme Tu en as chargé ceux qui étaient avant nous” — Il dit : <em>« Oui. »</em> — “Notre Seigneur, ne nous fais pas porter ce que nous n'avons pas la force de porter” — Il dit : <em>« Oui. »</em> — “Et efface nos fautes, et pardonne-nous, et fais-nous miséricorde. Tu es notre Maître : donne-nous donc la victoire sur les gens mécréants” — Il dit : <em>« Oui. »</em> (2:286)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (n° 126), d'après <span class=\"nom\">Ibn 'Abbâs</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand fut révélé ce verset : “Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte”, quelque chose entra dans leurs cœurs, comme jamais rien n'y était entré. Le Prophète ﷺ dit : <em>« Dites : Nous avons entendu, nous avons obéi, et nous nous sommes soumis. »</em> Alors Allah mit la foi dans leurs cœurs, et Allah révéla : “Allah ne charge une âme que selon sa capacité : à elle ce qu'elle a gagné, et contre elle ce qu'elle a acquis. Notre Seigneur, ne nous punis pas si nous oublions ou si nous nous trompons” — Il dit : <em>« J'ai fait. »</em> — “Notre Seigneur, ne nous charge pas d'un fardeau comme Tu en as chargé ceux qui étaient avant nous” — Il dit : <em>« J'ai fait. »</em> — “Et pardonne-nous, et fais-nous miséricorde. Tu es notre Maître” — Il dit : <em>« J'ai fait. »</em> (<span class=\"nom\">Muslim </span>126)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Ahmad</span> (n° 3070), d'après <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Mujâhid</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâhid</span> dit : <em>« J'entrai chez <span class=\"nom\">Ibn 'Abbâs</span>, et je dis : Ô <span class=\"nom\">Abû l-'Abbâs</span>, j'étais chez <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> ; il a récité ce verset, et il a pleuré. — Quel verset ? — “Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte.” <span class=\"nom\">Ibn 'Abbâs</span> dit : Quand ce verset fut révélé, il attrista très fort les compagnons du Messager d'Allah ﷺ, et les fâcha très fort. Ils dirent : Ô Messager d'Allah, nous sommes perdus ! Si nous devons répondre de ce que nous disons et de ce que nous faisons, [c'est bien] ; mais nos cœurs ne sont pas entre nos mains. Le Messager d'Allah ﷺ leur dit : Dites : Nous avons entendu et nous avons obéi. Ils dirent : Nous avons entendu et nous avons obéi. Alors ce verset fut abrogé par : “Le Messager a cru…”, jusqu'à : “Allah ne charge une âme que selon sa capacité : à elle ce qu'elle a gagné, et contre elle ce qu'elle a acquis.” Il leur fut pardonné ce que l'âme se dit, et ils furent tenus par les actes. »</em> (<span class=\"nom\">Ahmad</span> 3070)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">'Alî</span> : des compagnons du Prophète ﷺ. Les <em>« gens des deux Livres »</em> : les juifs et les chrétiens. <em>« Abroger »</em> : annuler une règle en la remplaçant par une autre ; ici, les savants discutent du sens de ce mot (voir <em>« Le débat »</em>). <em>« Il dit : Oui »</em> : c'est Allah qui répond à chaque prière."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« quand fut révélé au Messager d'Allah ﷺ : “À Allah ce qui est dans les cieux et ce qui est sur la terre. Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte ; puis Il pardonne à qui Il veut, et Il punit qui Il veut ; et Allah peut toute chose” (2:284), cela pesa lourdement sur les compagnons du Messager d'Allah ﷺ. »</em> (<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> : <em>« quelque chose entra dans leurs cœurs, comme jamais rien n'y était entré »</em> ; par <span class=\"nom\">Mujâhid</span> : le verset <em>« les attrista très fort, et les fâcha très fort »</em> ; par <span class=\"nom\">Sa'îd ibn Marjâna</span> : <em>« ce verset a inquiété les musulmans »</em> ; <span class=\"nom\">'Alî</span>, par une chaîne faible : <em>« ce verset nous attrista »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 3 / 3 · <span class=\"nom\">'Alî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Mujâhid</span> → <span class=\"nom\">Humayd al-A'raj</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Marjâna</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Alî</span> → un homme non nommé → <span class=\"nom\">as-Suddî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils vinrent au Messager d'Allah ﷺ, puis tombèrent à genoux, et dirent : Ô Messager d'Allah, on nous a chargés d'actes que nous pouvons porter : la prière, le jeûne, le combat [pour la cause d'Allah] et l'aumône. Et voici que t'a été révélé ce verset, et nous ne pouvons pas le porter. »</em> (<span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span> : <em>« ils se mirent à genoux »</em> ; <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Mujâhid</span> : <em>« Ô Messager d'Allah, nous sommes perdus ! Si nous devons répondre de ce que nous disons et de ce que nous faisons, [c'est bien] ; mais nos cœurs ne sont pas entre nos mains »</em> ; <span class=\"nom\">'Alî</span> : <em>« L'un de nous se parle à lui-même, et il en rendrait compte ! Nous ne savons pas ce qui en sera pardonné, et ce qui ne le sera pas »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 1 / 3 · <span class=\"nom\">'Alî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Mujâhid</span> → <span class=\"nom\">Humayd al-A'raj</span><br><span class=\"nom\">'Alî</span> → un homme non nommé → <span class=\"nom\">as-Suddî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ dit : Voulez-vous dire comme ont dit les gens des deux Livres avant vous : “Nous avons entendu et nous avons désobéi” ? Dites plutôt : “Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour.” »</em> (<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> : seulement <em>« Dites : Nous avons entendu, nous avons obéi, et nous nous sommes soumis »</em> ; par <span class=\"nom\">Mujâhid</span> : <em>« Dites : Nous avons entendu et nous avons obéi »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Mujâhid</span> → <span class=\"nom\">Humayd al-A'raj</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ils dirent : Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour. Quand les gens l'eurent récité, et que leurs langues s'y furent pliées, Allah révéla juste après : “Le Messager a cru en ce qu'on a fait descendre vers lui de la part de son Seigneur, et les croyants aussi : tous ont cru en Allah, en Ses anges, en Ses Livres et en Ses messagers — nous ne faisons de différence entre aucun de Ses messagers —, et ils ont dit : Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour” (2:285). »</em> (<span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span> : <em>« quand les gens l'acceptèrent »</em> ; <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> : <em>« Alors Allah mit la foi dans leurs cœurs »</em>, et le verset 2:285 chez <span class=\"nom\">at-Tirmidhî</span> 2992 et <span class=\"nom\">Ahmad</span> 2070, pas chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 126 ; par <span class=\"nom\">Mujâhid</span> : <em>« Ils dirent : Nous avons entendu et nous avons obéi »</em>, puis les versets 2:285-286)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Mujâhid</span> → <span class=\"nom\">Humayd al-A'raj</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Quand ils eurent fait cela, Allah, le Très-Haut, l'abrogea, et Allah, Puissant et Majestueux, révéla : “Allah ne charge une âme que selon sa capacité : à elle ce qu'elle a gagné, et contre elle ce qu'elle a acquis.” »</em> (le mot <em>« abrogea »</em> : <span class=\"nom\">Abû Hurayra</span> ; <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Mujâhid</span>, et par <span class=\"nom\">Sa'îd ibn Jubayr</span> chez <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> : <em>« le verset d'après l'a abrogé »</em> ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« le verset d'après l'a abrogé »</em> ; <span class=\"nom\">'Alî</span> : <em>« il fut révélé après, et l'abrogea »</em> ; chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 126 et par <span class=\"nom\">Sa'îd ibn Marjâna</span> : seulement <em>« Allah révéla… »</em> ; <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span> ajoute : <em>« Ainsi, chacun eut pour lui le bien qu'il a acquis, et contre lui le mal qu'il a commis »</em>, et c'est <span class=\"nom\">al-'Alâ'</span> qui l'explique ainsi)",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 3 / 3 · <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : 1 / 1 · <span class=\"nom\">'Alî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span> et <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Mujâhid</span> → <span class=\"nom\">Humayd al-A'raj</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Marjâna</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> → <span class=\"nom\">Marwân al-Asfar</span> → <span class=\"nom\">Khâlid al-Hadhdhâ'</span><br><span class=\"nom\">'Alî</span> → un homme non nommé → <span class=\"nom\">as-Suddî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« “Notre Seigneur, ne nous punis pas si nous oublions ou si nous nous trompons” — Il dit : Oui. — “Notre Seigneur, ne nous charge pas d'un fardeau comme Tu en as chargé ceux qui étaient avant nous” — Il dit : Oui. — “Notre Seigneur, ne nous fais pas porter ce que nous n'avons pas la force de porter” — Il dit : Oui. — “Et efface nos fautes, et pardonne-nous, et fais-nous miséricorde. Tu es notre Maître : donne-nous donc la victoire sur les gens mécréants” — Il dit : Oui. (2:286) »</em> (<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> : <em>« J'ai fait »</em> au lieu de <em>« Oui »</em>, et seulement trois prières)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 4 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Ibn 'Abbâs</span> : 1 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\">Rawh ibn al-Qâsim</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ'</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span><br><span class=\"nom\">Ibn 'Abbâs</span> → <span class=\"nom\">Sa'îd ibn Jubayr</span> → <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Hurayra</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 125",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ya'qûb</span> → <span class=\"nom\">al-'Alâ' ibn <span class=\"nom\">'Abd ar-Rahmân</span></span> → <span class=\"nom\">Rawh ibn al-Qâsim</span> → <span class=\"nom\">Yazîd ibn Zuray'</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Minhâl ad-Darîr</span> et <span class=\"nom\">Umayya ibn Bistâm</span> →<span class=\"nom\"> Muslim</span><br><span class=\"nom\">Ahmad</span> (n° 9344) et <span class=\"nom\">Ibn Abî Hâtim</span> (n° 3060) ont le même chemin jusqu'à <span class=\"nom\">al-'Alâ'</span>, puis <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span> (par <span class=\"nom\">'Affân</span>) ; <span class=\"nom\">Ibn Hibbân</span> (n° 139) a le même chemin que<span class=\"nom\"> Muslim</span>, par <span class=\"nom\">Rawh</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "686b6394-4173",
+     "legende": "Arbre des chaînes · quatre compagnons : Abû Hurayra (un chemin jusqu'à al-'Alâ', puis 2 élèves), Ibn 'Abbâs (3 élèves), Ibn 'Umar et 'Alî (chaîne faible) ; en bleu bordé de violet, le texte de référence, qui est aussi la version officielle (Muslim 125)"
+    },
+    {
+     "type": "p",
+     "html": "Quatre compagnons. Pour <span class=\"nom\">Abû Hurayra</span>, un seul chemin jusqu'à <span class=\"nom\">al-'Alâ'</span> (par son père), puis 2 élèves : <span class=\"nom\">Rawh ibn al-Qâsim</span> (<span class=\"nom\">Muslim </span>125 ; <span class=\"nom\">Ibn Hibbân</span> 139) et <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span> (<span class=\"nom\">Ahmad</span> 9344 ; <span class=\"nom\">Ibn Abî Hâtim</span> 3060). Pour <span class=\"nom\">Ibn 'Abbâs</span>, 3 élèves : <span class=\"nom\">Sa'îd ibn Jubayr</span>, par <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span> (<span class=\"nom\">Muslim </span>126 ; <span class=\"nom\">at-Tirmidhî</span> 2992 ; <span class=\"nom\">Ahmad</span> 2070 ; <span class=\"nom\">Ibn Hibbân</span> 5069) et par <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span> (<span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab</span> 323) ; <span class=\"nom\">Mujâhid</span>, par <span class=\"nom\">Humayd al-A'raj</span> (<span class=\"nom\">Ahmad</span> 3070) ; <span class=\"nom\">Sa'îd ibn Marjâna</span>, par <span class=\"nom\">az-Zuhrî</span> (<span class=\"nom\">at-Tabarânî</span> 10769). Pour <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">Marwân al-Asfar</span> (<span class=\"nom\">al-Bukhârî</span> 4545, 4546 : seulement l'abrogation). Pour <span class=\"nom\">'Alî</span>, un homme non nommé, puis <span class=\"nom\">as-Suddî</span> (<span class=\"nom\">at-Tirmidhî</span> 2990 : chaîne faible)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>125 ; <span class=\"nom\">Ibn Hibbân</span> 139",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-'Alâ'</span> (élève : <span class=\"nom\">Rawh ibn al-Qâsim</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence et la version officielle.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 9344 ; <span class=\"nom\">Ibn Abî Hâtim</span> 3060"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-'Alâ'</span> (élève : <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span>)"
+       },
+       {
+        "html": "<em>« Ils se mirent à genoux »</em> ; <em>« quand les gens l'acceptèrent »</em> ; après <em>« Allah ne charge une âme que selon sa capacité »</em> : <em>« Ainsi, chacun eut pour lui le bien qu'il a acquis, et contre lui le mal qu'il a commis »</em> (explication d'<span class=\"nom\">al-'Alâ'</span>) ; puis <em>« Oui »</em> après chaque prière."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>126 ; <span class=\"nom\">at-Tirmidhî</span> 2992 ; <span class=\"nom\">Ahmad</span> 2070 ; <span class=\"nom\">Ibn Hibbân</span> 5069"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> (élève : <span class=\"nom\">Âdam ibn <span class=\"nom\">Sulaymân</span></span>)"
+       },
+       {
+        "html": "<em>« Quelque chose entra dans leurs cœurs, comme jamais rien n'y était entré »</em> ; <em>« Dites : Nous avons entendu, nous avons obéi, et nous nous sommes soumis »</em> ; <em>« Allah mit la foi dans leurs cœurs »</em> ; après chaque prière : <em>« J'ai fait »</em> ; <span class=\"nom\">at-Tirmidhî</span> : <em>« hasan »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">Shu'ab al-îmân</span> 323"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Jubayr</span> (élève : <span class=\"nom\">'Atâ' ibn as-Sâ'ib</span>)"
+       },
+       {
+        "html": "Seulement : <em>« Le verset d'après l'a abrogé : “Allah ne charge une âme que selon sa capacité…” »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 3070"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Mujâhid</span> (élève : <span class=\"nom\">Humayd al-A'raj</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> pleure en récitant le verset ; <span class=\"nom\">Ibn 'Abbâs</span> explique : il <em>« attrista très fort »</em> les compagnons ; <em>« nos cœurs ne sont pas entre nos mains »</em> ; <em>« Il leur fut pardonné ce que l'âme se dit, et ils furent tenus par les actes »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Kabîr</span> 10769"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Sa'îd ibn Marjâna</span> (élève : <span class=\"nom\">az-Zuhrî</span>)"
+       },
+       {
+        "html": "Les yeux d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> coulent de larmes ; <span class=\"nom\">Ibn 'Abbâs</span> : <em>« Qu'Allah pardonne à <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span></span> ! Ce verset a inquiété les musulmans avant lui, jusqu'à ce qu'Allah révèle : “Allah ne charge une âme que selon sa capacité…” »</em> ; <em>« Les pensées qui viennent malgré soi, les gens ne les maîtrisent pas ; et Allah a décidé de rétribuer chaque âme selon ce qu'elle a acquis. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4545, 4546"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, par <span class=\"nom\">Marwân al-Asfar</span> (élève : <span class=\"nom\">Khâlid al-Hadhdhâ'</span>)"
+       },
+       {
+        "html": "Seulement : <em>« Le verset d'après l'a abrogé »</em> (<span class=\"nom\">Marwân</span> : <em>« un compagnon : c'est <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> »</em> ; dans l'autre chemin : <em>« je crois que c'est <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> »</em>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tirmidhî</span> 2990"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par un homme non nommé, puis <span class=\"nom\">as-Suddî</span> (chaîne faible)"
+       },
+       {
+        "html": "<em>« Ce verset nous attrista. Nous dîmes : L'un de nous se parle à lui-même, et il en rendrait compte ! Nous ne savons pas ce qui en sera pardonné, et ce qui ne le sera pas. »</em> Puis le verset d'après fut révélé, et l'abrogea."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Quatre compagnons : <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">'Alî</span> (chaîne faible).</strong> Pour <span class=\"nom\">Abû Hurayra</span>, un seul chemin jusqu'à <span class=\"nom\">al-'Alâ'</span>, puis 2 élèves (<span class=\"nom\">Rawh ibn al-Qâsim</span> ; <span class=\"nom\"><span class=\"nom\">'Abd ar-Rahmân</span></span><span class=\"nom\"> ibn Ibrâhîm</span>) ; pour <span class=\"nom\">Ibn 'Abbâs</span>, 3 élèves (<span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">Mujâhid</span>, <span class=\"nom\">Sa'îd ibn Marjâna</span>) ; pour <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">Marwân al-Asfar</span> (seulement l'abrogation) ; pour <span class=\"nom\">'Alî</span>, un homme non nommé."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Quelques-uns pour le poids : 4 compagnons rapportent que ce verset leur pesa</strong> (le récit dit : <em>« les compagnons du Messager d'Allah ﷺ »</em>) : <span class=\"nom\">Abû Hurayra</span> (ici) ; <span class=\"nom\">Ibn 'Abbâs</span> : <em>« quelque chose entra dans leurs cœurs »</em> (<span class=\"nom\">Muslim </span>126) ; <span class=\"nom\">'Alî</span> : <em>« ce verset nous attrista »</em> (<span class=\"nom\">at-Tirmidhî</span> 2990, chaîne faible) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, qui pleurait en le récitant (<span class=\"nom\">Ahmad</span> 3070 ; <span class=\"nom\">at-Tabarânî</span> 10769). <strong>Quelques-uns pour la réponse : 2 compagnons rapportent le conseil <em>« Dites : Nous avons entendu et nous avons obéi »</em></strong>, <span class=\"nom\">Abû Hurayra</span> (ici) et <span class=\"nom\">Ibn 'Abbâs</span> (<span class=\"nom\">Muslim </span>126 ; <span class=\"nom\">Ahmad</span> 3070) ; <strong>et 4 rapportent que le verset d'après a allégé la charge</strong> : <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> (<span class=\"nom\">al-Bukhârî</span> 4545) et <span class=\"nom\">'Alî</span> (<span class=\"nom\">at-Tirmidhî</span> 2990)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Muslim </span>met les deux récits, d'<span class=\"nom\">Abû Hurayra</span> (n° 125) et d'<span class=\"nom\">Ibn 'Abbâs</span> (n° 126), dans son <span class=\"nom\">Sahîh</span>. <span class=\"nom\">At-Tirmidhî</span> dit du récit d'<span class=\"nom\">Ibn 'Abbâs</span> : <em>« hasan »</em>, et ajoute : <em>« il y a aussi, sur ce sujet, un récit d'<span class=\"nom\">Abû Hurayra</span> »</em> (n° 2992). <span class=\"nom\">Al-Bukhârî</span> ne garde que la parole d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> : <em>« le verset d'après l'a abrogé »</em> (n° 4545, 4546). Le récit de <span class=\"nom\">'Alî</span> est faible : <span class=\"nom\">as-Suddî</span> le tient <em>« de quelqu'un qui a entendu <span class=\"nom\">'Alî</span> »</em>, sans le nommer (<span class=\"nom\">at-Tirmidhî</span> 2990)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> le rapporte par deux compagnons (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>), et<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> rapporte l'abrogation par <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>. Seul le récit de <span class=\"nom\">'Alî</span> est faible."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que le récit d'<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Muslim </span>125) a tout ce que rapportent les témoins : le poids du verset, la plainte, <em>« Dites : Nous avons entendu et nous avons obéi »</em>, et le verset qui allège ; ses 2 chemins le disent de la même façon. C'est aussi la version officielle : il est chez<span class=\"nom\"> Muslim</span>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span></strong><br><br><span class=\"nom\">Ahmad</span> 3070 · <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Kabîr</span> 10769",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il récita ce verset et pleura ; ses yeux coulèrent de larmes. En passant sur ce verset, il disait aussi : <em>« Ce n'est qu'un compte très serré. »</em> (<span class=\"nom\">Ibn Abî Hâtim</span> 3063)"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">Ahmad</span> 3070 · <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Kabîr</span> 10769",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il rassurait : <em>« Qu'Allah pardonne à <span class=\"nom\">Abû <span class=\"nom\">'Abd ar-Rahmân</span></span> ! Ce verset a inquiété les musulmans avant lui »</em> ; <em>« Il leur fut pardonné ce que l'âme se dit, et ils furent tenus par les actes. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Alî</span></strong><br><br><span class=\"nom\">at-Tirmidhî</span> 2990 (chaîne faible)",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ce verset nous attrista : l'un de nous se parle à lui-même, et il en rendrait compte ! »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Allah a pardonné à ma communauté ce que leurs âmes se disent »</em></strong><br><br><span class=\"nom\">al-Bukhârî </span>5269 ;<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 127 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ dit : <em>« Allah a pardonné à ma communauté ce que leurs âmes se disent, tant qu'ils n'agissent pas ou ne parlent pas. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« C'est là la foi pure »</em></strong><br><br><span class=\"nom\">Muslim </span>132 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Des compagnons vinrent demander au Prophète ﷺ : <em>« Nous trouvons en nous des pensées que chacun de nous trouve trop graves pour les dire. »</em> Il dit : <em>« Vous l'avez vraiment trouvé ? »</em> — <em>« Oui. »</em> — <em>« C'est là la foi pure. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« C'est Allah qui reprend Son serviteur »</em></strong><br><br><span class=\"nom\">at-Tirmidhî</span> 2991 · <span class=\"nom\">'Â'isha</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Interrogée sur ce verset, <span class=\"nom\">'Â'isha</span> dit l'avoir demandé au Prophète ﷺ ; il répondit : c'est la façon dont Allah reprend Son serviteur, par ce qui le touche : la fièvre, le malheur, jusqu'à l'objet perdu qui l'inquiète ; ainsi le serviteur sort de ses fautes. (<span class=\"nom\">at-Tirmidhî</span> : <em>« hasan gharîb »</em>)"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Est-on tenu responsable des pensées qui traversent le cœur sans qu'on le veuille ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span> (par <span class=\"nom\">Sa'îd ibn Jubayr</span> et <span class=\"nom\">Mujâhid</span>), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">'Alî</span> : le verset d'après a allégé la charge (<em>« abrogé »</em>) ; <span class=\"nom\">Ibn 'Abbâs</span> : <em>« Il leur fut pardonné ce que l'âme se dit, et ils furent tenus par les actes. »</em> Mais <span class=\"nom\">Ibn 'Abbâs</span> dit aussi, par <span class=\"nom\">'Alî ibn Abî Talha</span> : <em>« il n'a pas été abrogé »</em> : Allah fera savoir à chacun ce qu'il a caché, puis pardonnera aux croyants ; et par <span class=\"nom\">Mujâhid</span> : il s'agit de cacher un témoignage. <span class=\"nom\">'Â'isha</span> : ce sont les épreuves par lesquelles Allah reprend Son serviteur.<br><br>Sources :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 125, 126 ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 4545 · <span class=\"nom\">at-Tirmidhî</span> 2990, 2991 · <span class=\"nom\">Ahmad</span> 3070 · <span class=\"nom\">Ibn Abî Hâtim</span> 3056, 3057, 3066"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour l'abrogation : <span class=\"nom\">ash-Sha'bî</span>, <span class=\"nom\">an-Nakha'î</span>, <span class=\"nom\">'Ikrima</span>, <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">Ka'b</span></span>, <span class=\"nom\">Qatâda</span>. Pour <em>« non abrogé »</em> : <span class=\"nom\">al-Hasan</span>, <span class=\"nom\">ad-Dahhâk</span>, <span class=\"nom\">ar-Rabî' ibn <span class=\"nom\">Anas</span></span> (<em>« Il lui fera savoir : tu as caché ceci et cela, et Il ne le punira pas »</em>). D'autres le limitent : cacher un témoignage (<span class=\"nom\">ash-Sha'bî</span>, <span class=\"nom\">'Ikrima</span>, <span class=\"nom\">Miqsam</span>) ; le doute et la certitude (<span class=\"nom\">Mujâhid</span>).<br><br>Sources : <span class=\"nom\">Ibn Abî Hâtim</span>, <span class=\"nom\">Tafsîr</span> 3056, 3059, 3061, 3063, 3065"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour tous, la pensée qui passe, sans qu'on s'y arrête, n'est pas un péché. La décision ferme de faire le mal : fautive pour <span class=\"nom\">al-Bâqillânî</span>, et pour <em>« la plupart des anciens et des savants »</em> selon <span class=\"nom\">Qâdî <span class=\"nom\">'Iyâd</span></span>, mais elle n'est pas écrite comme le péché lui-même ; <span class=\"nom\">an-Nawawî</span> approuve. Sur le verset : abrogé pour la plupart des commentateurs (<span class=\"nom\">'Iyâd</span>) ; non abrogé pour <span class=\"nom\">at-Tabarî</span> (<em>« rendre compte »</em> n'est pas <em>« être puni »</em>) et, selon <span class=\"nom\">al-Wâhidî</span>, pour <em>« ceux qui examinent de près »</em>.<br><br>Sources : <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/149-151 · <span class=\"nom\">at-Tabarî</span>, <span class=\"nom\">Jâmi' al-Bayân</span>, sur 2:284"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sur le fond, oui : personne n'est puni pour une pensée qui passe sans qu'il la veuille. Mais ils n'étaient pas d'accord sur le verset : abrogé ou non, et ce qu'il vise (les pensées, le témoignage, le doute).<br><br>Sources : <span class=\"nom\">Ibn Abî Hâtim</span>, <span class=\"nom\">Tafsîr</span> 3056-3066 · <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/149-151"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>C'était déjà leur règle.</strong> Pour les compagnons comme aujourd'hui, on n'est pas puni pour une pensée qui passe sans qu'on la veuille ; ils discutaient seulement de la façon de lire le verset (abrogé ou non), et les savants, plus tard, de la décision ferme de faire le mal.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong><em>« Abrogé »</em> : annulé, ou précisé ?</strong> <span class=\"nom\">Al-Mâzarî</span> : appeler cela une abrogation se discute ; le second verset peut seulement préciser le premier (seules les pensées qu'on maîtrise seraient visées). <span class=\"nom\">Qâdî <span class=\"nom\">'Iyâd</span></span> : le narrateur dit <em>« abrogé »</em> en toutes lettres, et la plupart des commentateurs, compagnons et après eux, l'ont compris ainsi (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/149-150). <span class=\"nom\">Ibn Hajar</span> : <em>« abrogé »</em> veut dire qu'il a enlevé la dureté : on rendra compte, mais on ne sera pas puni ; ou bien <em>« précisé »</em>, car les anciens appelaient souvent cela <em>« abroger »</em> (<span class=\"nom\">Fath al-Bârî</span> 8/207).<br><br><strong>Une information peut-elle être abrogée ?</strong> Certains plus tardifs : non, une information ne s'abroge pas ; <span class=\"nom\">Qâdî <span class=\"nom\">'Iyâd</span></span> : c'est une information sur une charge, donc elle peut l'être (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/150). <span class=\"nom\">At-Tabarî</span> : le verset n'est pas abrogé : <em>« rendre compte »</em> n'est pas <em>« être puni »</em> ; Allah fait connaître aux croyants ce qu'ils ont caché pour leur montrer qu'Il le pardonne (<span class=\"nom\">Jâmi' al-Bayân</span>, sur 2:284).<br><br><strong>Pourquoi ce verset leur parut-il impossible à porter ?</strong> <span class=\"nom\">Al-Mâzarî</span> : ils crurent qu'ils devraient répondre des pensées qui viennent malgré eux, qu'on ne peut pas repousser (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/149). <span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Mujâhid</span> : <em>« nos cœurs ne sont pas entre nos mains »</em> (<span class=\"nom\">Ahmad</span> 3070).<br><br><strong>Et la décision ferme de faire le mal ?</strong> <span class=\"nom\">Al-Bâqillânî</span> : celui qui décide fermement, dans son cœur, de faire un péché, et s'y installe, est fautif ; <span class=\"nom\">Qâdî <span class=\"nom\">'Iyâd</span></span> : c'est l'avis de la plupart des anciens et des savants, mais cette décision n'est pas écrite comme le péché lui-même ; la pensée qui passe, sans décision, n'est pas écrite ; <span class=\"nom\">an-Nawawî</span> : <em>« c'est clair et juste »</em> (<span class=\"nom\">al-Minhâj</span> 2/151).<br><br><strong>Allah peut-Il charger quelqu'un de ce qu'il ne peut pas porter ?</strong> <span class=\"nom\">Al-Mâzarî</span> : c'est possible en raison, et les savants discutent si cela est arrivé dans la loi (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">al-Minhâj</span> 2/149). <span class=\"nom\">Qâdî <span class=\"nom\">'Iyâd</span></span> : certains tirent de la prière <em>« ne nous fais pas porter ce que nous n'avons pas la force de porter »</em> que ce serait possible ; d'autres répondent : il s'agit de ce qu'on ne porte qu'avec beaucoup de peine (<span class=\"nom\">al-Minhâj</span> 2/150-151).<br><br><strong><em>« Nous avons entendu et nous avons désobéi »</em> : qui l'a dit ?</strong> Le Coran le rapporte des fils d'Israël (2:93 ; 4:46) ; et il dit que la parole des croyants, quand on les appelle à Allah et à Son Messager, est <em>« Nous avons entendu et nous avons obéi »</em> (24:51).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Les compagnons ont cru qu'ils devraient répondre même des pensées qui traversent le cœur malgré eux, et ils ont dit au Prophète ﷺ : « nous ne pouvons pas le porter ». Il leur a appris à dire « Nous avons entendu et nous avons obéi », et Allah a répondu : « Allah ne charge une âme que selon sa capacité ». Ce que le cœur ne maîtrise pas n'est pas compté : Allah ne demande à personne plus que ce qu'il peut porter.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non : partout, le verset pèse aux compagnons, et le verset d'après allège leur charge. Les versions diffèrent sur des détails : la plainte (« nous ne pouvons pas le porter », chez <span class=\"nom\">Abû Hurayra</span> ; « nos cœurs ne sont pas entre nos mains », chez <span class=\"nom\">Mujâhid</span>) ; la réponse d'Allah après chaque prière (« Oui », chez <span class=\"nom\">Abû Hurayra</span> ; « J'ai fait », chez <span class=\"nom\">Ibn 'Abbâs</span>) ; et le mot « abrogé », qui manque chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 126.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:18.3\"><em>« Ce verset, nous ne pouvons pas le porter »</em> : les compagnons devant une exigence trop lourde</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:18.3\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:18.3\"><span class=\"nom\">Muslim </span>125</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>) ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (l'abrogation, par <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>) ; <span class=\"nom\">at-Tirmidhî</span> : <em>« hasan »</em> ; seul le récit de <span class=\"nom\">'Alî</span> est faible."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "4 compagnons : <span class=\"nom\">Abû Hurayra</span> (2 élèves d'<span class=\"nom\">al-'Alâ'</span>), <span class=\"nom\">Ibn 'Abbâs</span> (3 élèves), <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">'Alî</span> (chaîne faible)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Quelques-uns pour le poids : 4 compagnons rapportent que ce verset leur pesa</strong> (le récit dit : <em>« les compagnons du Messager d'Allah ﷺ »</em>) : <span class=\"nom\">Abû Hurayra</span> (ici) ; <span class=\"nom\">Ibn 'Abbâs</span> : <em>« quelque chose entra dans leurs cœurs »</em> (<span class=\"nom\">Muslim </span>126) ; <span class=\"nom\">'Alî</span> : <em>« ce verset nous attrista »</em> (<span class=\"nom\">at-Tirmidhî</span> 2990, chaîne faible) ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, qui pleurait en le récitant (<span class=\"nom\">Ahmad</span> 3070 ; <span class=\"nom\">at-Tabarânî</span> 10769). <strong>Quelques-uns pour la réponse : 2 compagnons rapportent le conseil <em>« Dites : Nous avons entendu et nous avons obéi »</em></strong>, <span class=\"nom\">Abû Hurayra</span> (ici) et <span class=\"nom\">Ibn 'Abbâs</span> (<span class=\"nom\">Muslim </span>126 ; <span class=\"nom\">Ahmad</span> 3070) ; <strong>et 4 rapportent que le verset d'après a allégé la charge</strong> : <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> (<span class=\"nom\">al-Bukhârî</span> 4545) et <span class=\"nom\">'Alî</span> (<span class=\"nom\">at-Tirmidhî</span> 2990)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Hurayra</span> : quand fut révélé au Messager d'Allah ﷺ : “À Allah ce qui est dans les cieux et ce qui est sur la terre. Que vous montriez ce qui est en vous ou que vous le cachiez, Allah vous en demandera compte ; puis Il pardonne à qui Il veut, et Il punit qui Il veut ; et Allah peut toute chose” (2:284), cela pesa lourdement sur les compagnons du Messager d'Allah ﷺ. Ils vinrent au Messager d'Allah ﷺ, puis tombèrent à genoux, et dirent : <em>« Ô Messager d'Allah, on nous a chargés d'actes que nous pouvons porter : la prière, le jeûne, le combat [pour la cause d'Allah] et l'aumône. Et voici que t'a été révélé ce verset, et nous ne pouvons pas le porter. »</em> Le Messager d'Allah ﷺ dit : <em>« Voulez-vous dire comme ont dit les gens des deux Livres avant vous : “Nous avons entendu et nous avons désobéi” ? Dites plutôt : “Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour.” »</em> Ils dirent : <em>« Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour. »</em> Quand les gens l'eurent récité, et que leurs langues s'y furent pliées, Allah révéla juste après : “Le Messager a cru en ce qu'on a fait descendre vers lui de la part de son Seigneur, et les croyants aussi : tous ont cru en Allah, en Ses anges, en Ses Livres et en Ses messagers — nous ne faisons de différence entre aucun de Ses messagers —, et ils ont dit : Nous avons entendu et nous avons obéi. Ton pardon, notre Seigneur ; et vers Toi est le retour” (2:285). Quand ils eurent fait cela, Allah, le Très-Haut, l'abrogea, et Allah, Puissant et Majestueux, révéla : “Allah ne charge une âme que selon sa capacité : à elle ce qu'elle a gagné, et contre elle ce qu'elle a acquis.” “Notre Seigneur, ne nous punis pas si nous oublions ou si nous nous trompons” — Il dit : <em>« Oui. »</em> — “Notre Seigneur, ne nous charge pas d'un fardeau comme Tu en as chargé ceux qui étaient avant nous” — Il dit : <em>« Oui. »</em> — “Notre Seigneur, ne nous fais pas porter ce que nous n'avons pas la force de porter” — Il dit : <em>« Oui. »</em> — “Et efface nos fautes, et pardonne-nous, et fais-nous miséricorde. Tu es notre Maître : donne-nous donc la victoire sur les gens mécréants” — Il dit : <em>« Oui. »</em> (2:286)"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pense qu'Allah demande compte de tout ce qui est dans le cœur, même ce qu'on ne maîtrise pas. Ici, les compagnons trouvent ce verset trop lourd, disent <em>« Nous avons entendu et nous avons obéi »</em>, et Allah fait descendre qu'Il ne charge une âme que selon sa capacité. Ce qu'on ne peut pas porter n'est pas demandé."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "<em>« Abrogé »</em> : annulé, ou précisé ? Une information peut-elle être abrogée ? Pourquoi ce verset leur parut-il impossible à porter ? Et la décision ferme de faire le mal ? Allah peut-Il charger quelqu'un de ce qu'il ne peut pas porter ? <em>« Nous avons entendu et nous avons désobéi »</em> : qui l'a dit ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> est-on tenu responsable des pensées qui traversent le cœur sans qu'on le veuille ?<br><br><strong>Compagnons :</strong> non : le verset d'après a allégé la charge (<span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span>, <span class=\"nom\">'Alî</span>) ; <span class=\"nom\">Ibn 'Abbâs</span>, ailleurs : Allah le fera savoir, puis pardonnera aux croyants.<br><br><strong>2e génération :</strong> abrogé (<span class=\"nom\">ash-Sha'bî</span>, <span class=\"nom\">an-Nakha'î</span>, <span class=\"nom\">Qatâda</span>…) ou non abrogé (<span class=\"nom\">al-Hasan</span>, <span class=\"nom\">ar-Rabî'</span>).<br><br><strong>Savants :</strong> la pensée qui passe n'est pas comptée ; la décision ferme de faire le mal, oui, pour la plupart.<br><br><strong>Verdict : c'était déjà leur règle.</strong> On discutait seulement de la façon de lire le verset."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Les compagnons ont cru qu'ils devraient répondre même des pensées qui traversent le cœur malgré eux, et ils ont dit au Prophète ﷺ : « nous ne pouvons pas le porter ». Il leur a appris à dire « Nous avons entendu et nous avons obéi », et Allah a répondu : « Allah ne charge une âme que selon sa capacité ». Ce que le cœur ne maîtrise pas n'est pas compté : Allah ne demande à personne plus que ce qu'il peut porter.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non : partout, le verset pèse aux compagnons, et le verset d'après allège leur charge. Les versions diffèrent sur des détails : la plainte (« nous ne pouvons pas le porter », chez <span class=\"nom\">Abû Hurayra</span> ; « nos cœurs ne sont pas entre nos mains », chez <span class=\"nom\">Mujâhid</span>) ; la réponse d'Allah après chaque prière (« Oui », chez <span class=\"nom\">Abû Hurayra</span> ; « J'ai fait », chez <span class=\"nom\">Ibn 'Abbâs</span>) ; et le mot « abrogé », qui manque chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> 126.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "686b6394-4173"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Hurayra",
+     "mort": "57 à 59"
+    },
+    {
+     "nom": "al-'Alâ'",
+     "mort": "années 130"
+    },
+    {
+     "nom": "son père 'Abd ar-Rahmân",
+     "mort": "?"
+    },
+    {
+     "nom": "'Abd ar-Rahmân ibn Ibrâhîm",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Sa'îd ibn Jubayr",
+     "mort": "95"
+    },
+    {
+     "nom": "Âdam",
+     "mort": "?"
+    },
+    {
+     "nom": "'Atâ' ibn as-Sâ'ib",
+     "mort": "136"
+    },
+    {
+     "nom": "Mujâhid",
+     "mort": "101 à 104"
+    },
+    {
+     "nom": "Humayd al-A'raj",
+     "mort": "130 ou après"
+    },
+    {
+     "nom": "Sa'îd ibn Marjâna",
+     "mort": "97"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Ibn 'Umar",
+     "mort": "73 ou 74"
+    },
+    {
+     "nom": "Marwân al-Asfar",
+     "mort": "?"
+    },
+    {
+     "nom": "Khâlid al-Hadhdhâ'",
+     "mort": "141 ou 142"
+    },
+    {
+     "nom": "'Alî",
+     "mort": "40"
+    },
+    {
+     "nom": "as-Suddî",
+     "mort": "127"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "Ibn Abî Hâtim",
+     "mort": "327"
+    },
+    {
+     "nom": "Ibn Hibbân",
+     "mort": "354"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 16 à 18"
+ }
+}

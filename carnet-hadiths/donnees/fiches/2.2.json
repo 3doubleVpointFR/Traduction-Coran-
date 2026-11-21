@@ -1,0 +1,1054 @@
+{
+ "num": "2.2",
+ "theme": 2,
+ "titre": "L'homme pauvrement vêtu qui entre pendant le sermon",
+ "titre_html": "L'homme pauvrement vêtu qui entre pendant le sermon",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran pour le don (➖ il ne parle pas des deux unités) · ✅ chaîne · ✅ idée connue (⚠️ pratique différente au temps de <span class=\"nom\">'Umar</span>)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ pour le don · ➖ pour les deux unités<br>Le Coran demande d'aller à la prière du vendredi, mais il ne dit rien des deux unités en arrivant (➖). Pour l'histoire des vêtements, il demande de remarquer le pauvre et de lui donner (✅).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 62:9-10</strong><br>➖",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, quand on appelle à la prière du jour du vendredi, accourez au rappel d'Allah, et laissez le commerce : c'est meilleur pour vous, si vous saviez. Puis, quand la prière est finie, dispersez-vous sur la terre, recherchez de la grâce d'Allah, et invoquez Allah beaucoup : peut-être réussirez-vous. »</em><br><strong>Le contexte :</strong> c'est la fin de la sourate du Vendredi. Juste avant, Allah répond à des juifs de Médine qui se disaient Ses amis préférés (62:6-8) ; juste après, Il reproche à ceux qui laissaient le Prophète ﷺ debout pour un commerce (62:11).<br><strong>Ce qu'il dit pour ce hadith :</strong> le Coran demande d'aller à la prière du vendredi et d'écouter le rappel ; il ne dit pas ce que fait celui qui arrive pendant le sermon (➖). La réponse <em>« Lève-toi, et prie deux unités »</em> vient du hadith seul."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:273</strong><br>✅ pour les vêtements",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Pour les pauvres qui sont retenus dans le chemin d'Allah, et qui ne peuvent pas parcourir la terre : l'ignorant les croit riches, à cause de leur retenue ; tu les reconnais à leur marque ; ils ne demandent pas aux gens avec insistance. Et tout bien que vous dépensez, Allah le sait. »</em><br><strong>Le contexte :</strong> ce verset est dans un long passage sur les dons (2:261-274) : donner sans rappeler son bienfait, donner ce qu'on a de bon, en secret ou en public.<br><strong>Pourquoi il va dans le sens du hadith :</strong> dans plusieurs versions, le Prophète ﷺ fait lever l'homme pauvrement vêtu pour que les gens le voient et lui donnent (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 1408) : c'est le pauvre <em>« reconnu à son aspect »</em> dont parle le verset."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-Bukhârî</span> 931), du compagnon jusqu'à l'auteur, <span class=\"nom\">al-Bukhârî</span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Jâbir ibn 'Abdillah</span></strong><br>m. après 70 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr, fils de compagnon.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 1 540 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span></strong><br>m. 126 H · La Mecque",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des grands savants de La Mecque.<br><strong>Réputation :</strong> ✅ digne de confiance et solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sufyân ibn 'Uyayna</span></strong><br>m. 198 H · La Mecque",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des grands imams du hadith ; c'est lui qui connaissait le mieux les hadiths de <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, juriste, un imam ; sa mémoire changea à la fin de sa vie (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Alî ibn al-Madînî</span></strong><br>m. 234 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le plus savant de son temps sur les hadiths et leurs défauts ; <span class=\"nom\">al-Bukhârî</span> disait ne s'être senti petit que devant lui (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide, un imam (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-Bukhârî</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> deux autres compagnons racontent la même scène, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Hurayra</span>, et <span class=\"nom\">Jâbir</span> l'a racontée à trois élèves au moins (voir Les versions). L'histoire des vêtements, elle, n'a qu'un compagnon (<span class=\"nom\">Abû Sa'îd</span>).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ pratique différente plus tard",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 6 compagnons connaissaient la question, prier deux unités en arrivant pendant le sermon : <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Hurayra</span> rapportent l'ordre, et <span class=\"nom\">Abû Sa'îd</span> le faisait lui-même (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 511) ; <span class=\"nom\">Abû Qatâda</span> rapporte la prière en entrant à la mosquée (<span class=\"nom\">al-Bukhârî</span> 444). ⚠️ Mais au temps de <span class=\"nom\">'Umar</span>, on arrêtait de prier quand il sortait pour le sermon (<span class=\"nom\">Muwatta'</span> 231)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <em>« Quand l'un de vous entre à la mosquée, qu'il prie deux unités avant de s'asseoir »</em> (<span class=\"nom\">Abû Qatâda</span>, <span class=\"nom\">al-Bukhârî</span> 444)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ un récit différent",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Busr</span> raconte un homme qui enjambait les gens pendant le sermon, et à qui le Prophète ﷺ dit seulement : <em>« Assieds-toi »</em> (<span class=\"nom\">Abû Dâwûd</span> 1118). Il ne parle pas de prière : les savants n'étaient déjà pas d'accord (voir la fiche)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span>, <span class=\"nom\">Abû Sa'îd al-Khudrî</span>, <span class=\"nom\">Abû Hurayra</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 930-931,<span class=\"nom\"> Muslim</span> 875, <span class=\"nom\">Abû Dâwûd</span> 1115-1117, <span class=\"nom\">Tirmidhî</span> 510-511, <span class=\"nom\">Nasâ'î</span> 1408-1409, <span class=\"nom\">Ibn Mâja</span> 1112-1114"
+       },
+       {
+        "html": "authentique (sahîh) ; l'histoire des vêtements : bonne (hasan)"
+       },
+       {
+        "html": "plusieurs (mashhûr) ; l'histoire des vêtements : une seule (gharîb)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî</span> 931</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: دَخَلَ رَجُلٌ يَوْمَ الْجُمُعَةِ وَالنَّبِيُّ ﷺ يَخْطُبُ، فَقَالَ: <em>«أَصَلَّيْتَ؟»</em>. قَالَ: لاَ. قَالَ: <em>«فَصَلِّ رَكْعَتَيْنِ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Jâbiri</span> bni <span class=\"nom\">'Abdi</span>-llâhi radiya-llâhou 'anhoumâ qâl : dakhala rajouloun yawma-l-joumou'ati wa-n-nabiyyou ﷺ yakhtoub, fa-qâl : <em>« A-sallayt ? »</em> Qâl : <em>« Lâ. »</em> Qâl : <em>« Fa-salli rak'atayn. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> : un vendredi, un homme entra pendant que le Prophète ﷺ faisait son sermon. Le Prophète ﷺ lui dit : <em>« As-tu prié ? »</em> — <em>« Non »</em>, répondit-il. — <em>« Alors prie deux unités de prière. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une unité de prière (rak'a) : debout, incliné, puis prosterné. Ces deux unités sont celles que l'on prie en entrant dans la mosquée, la <em>« salutation de la mosquée »</em>. D'autres versions de <span class=\"nom\">Jâbir</span> donnent le nom de l'homme : <span class=\"nom\">Sulayk al-Ghatafânî</span>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Un vendredi…",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 3 / 3 · <span class=\"nom\">Abû Sa'îd</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "… un homme entre pendant que le Prophète ﷺ fait son sermon.",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 3 / 3 · <span class=\"nom\">Abû Sa'îd</span> : 1 / 1 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> (avec <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>)"
+       }
+      ],
+      [
+       {
+        "html": "C'est <span class=\"nom\">Sulayk al-Ghatafânî</span>."
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 2 / 3 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> (avec <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Il est pauvrement vêtu."
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Il s'assoit sans avoir prié."
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 2 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ lui dit : <em>« As-tu prié ? »</em> — <em>« Non. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 3 / 3 · <span class=\"nom\">Abû Sa'îd</span> : 1 / 1 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> (parfois <em>« As-tu prié, Untel ? »</em> ou <em>« As-tu prié deux unités ? »</em>)<br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> (<em>« As-tu prié deux unités ? »</em>)<br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span> (<em>« As-tu prié quelque chose ? »</em>)<br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> (avec <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>)"
+       }
+      ],
+      [
+       {
+        "html": "— <em>« Alors prie deux unités de prière. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 3 / 3 · <span class=\"nom\">Abû Sa'îd</span> : 1 / 1 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> (souvent <em>« Lève-toi et prie »</em>)<br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> (avec <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<em>« … et fais-les courtes. »</em>"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 1 / 3 · <span class=\"nom\">Abû Hurayra</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> (avec <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Puis il dit à tous : <em>« Quand l'un de vous arrive le vendredi pendant que l'imam fait son sermon, qu'il prie deux unités, et qu'il les fasse courtes. »</em>"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Jâbir</span> : 2 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû Sufyân</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> (la règle seule, sans <em>« courtes »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ encourage les gens à faire l'aumône ; ils jettent des vêtements, et il en fait donner deux à l'homme."
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Le vendredi suivant, l'homme revient pendant le sermon ; le Prophète ﷺ encourage encore l'aumône, et l'homme jette l'un de ses deux vêtements."
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span> (une version : trois vendredis de suite)"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ explique : <em>« Cet homme est venu vendredi mal vêtu ; j'ai demandé l'aumône, on a jeté des vêtements, et je lui en ai fait donner deux. Maintenant, j'ai demandé l'aumône, et il en a jeté un ! »</em>"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Dans l'autre version, il dit : <em>« Il est entré dans la mosquée mal vêtu ; j'espérais que vous le remarqueriez et que vous lui feriez l'aumône, mais vous ne l'avez pas fait. »</em>"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "Il le gronde et lui dit : <em>« Reprends ton vêtement. »</em>"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Sa'îd</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> → <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">al-Bukhârî</span> 931",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> → <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span> → <span class=\"nom\">'Alî ibn <span class=\"nom\">'Abdallah</span></span> (<span class=\"nom\">Ibn al-Madînî</span>) →<span class=\"nom\"> Bukhârî</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "f2c25197-fef5",
+     "legende": "Arbre des chaînes · 3 compagnons, 5 élèves"
+    },
+    {
+     "type": "p",
+     "html": "Trois compagnons et cinq élèves : <span class=\"nom\">Jâbir</span> l'a raconté à <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, à <span class=\"nom\">Abû z-Zubayr</span> et à <span class=\"nom\">Abû Sufyân</span> ; <span class=\"nom\">Abû Sa'îd</span> à <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span> ; <span class=\"nom\">Abû Hurayra</span> à <span class=\"nom\">Abû Sâlih</span>. Les récits des trois compagnons ne viennent pas l'un de l'autre."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 931",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Sufyân</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 930,<span class=\"nom\"> Muslim</span> 875 (1re version), <span class=\"nom\">Abû Dâwûd</span> 1115, <span class=\"nom\">Tirmidhî</span> 510, <span class=\"nom\">Nasâ'î</span> 1409"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Hammâd ibn Zayd</span>"
+       },
+       {
+        "html": "Rien de plus sur le fond : <em>« Lève-toi et prie »</em> au lieu de <em>« Prie deux unités »</em> ; chez<span class=\"nom\"> Bukhârî</span>,<span class=\"nom\"> Muslim</span> et <span class=\"nom\">Abû Dâwûd</span>, le Prophète ﷺ appelle l'homme <em>« Untel »</em> (yâ fulân)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 875 (2e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Ayyûb</span>"
+       },
+       {
+        "html": "Comme la version de <span class=\"nom\">Hammâd</span>, sans parler des deux unités."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 875 (3e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Sufyân</span>"
+       },
+       {
+        "html": "<em>« Dans la mosquée »</em> ; <em>« Lève-toi et prie les deux unités »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 875 (4e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Ibn Jurayj</span>"
+       },
+       {
+        "html": "Le Prophète ﷺ est <em>« sur le minbar »</em> ; <em>« As-tu prié deux unités ? »</em> — <em>« Non. »</em> — <em>« Prie. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 1170,<span class=\"nom\"> Muslim</span> 875 (5e version), <span class=\"nom\">Nasâ'î</span> 1395"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, puis <span class=\"nom\">Shu'ba</span>"
+       },
+       {
+        "html": "Pas l'histoire de l'homme : seulement la règle, dite par le Prophète ﷺ pendant un sermon : <em>« Quand l'un de vous arrive alors que l'imam fait son sermon, ou qu'il est déjà sorti, qu'il prie deux unités »</em> (chez<span class=\"nom\"> Muslim</span> et <span class=\"nom\">Nasâ'î</span> : <em>« alors que l'imam est sorti »</em>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 875 (6e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû z-Zubayr</span>, puis <span class=\"nom\">al-Layth</span>"
+       },
+       {
+        "html": "Nomme <span class=\"nom\">Sulayk al-Ghatafânî</span> ; il s'assoit avant de prier ; <em>« As-tu prié deux unités ? »</em> — <em>« Non. »</em> — <em>« Lève-toi et prie-les. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1112"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span> et par <span class=\"nom\">Abû z-Zubayr</span>, puis <span class=\"nom\">Sufyân</span>"
+       },
+       {
+        "html": "Nomme <span class=\"nom\">Sulayk</span> (d'après <span class=\"nom\">Abû z-Zubayr</span> ; <span class=\"nom\">'Amr</span> ne le nomme pas) ; <em>« dans la mosquée »</em> ; pas de <em>« vendredi »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 875 (7e version)"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû Sufyân</span>, puis <span class=\"nom\">al-A'mash</span>"
+       },
+       {
+        "html": "Nomme <span class=\"nom\">Sulayk</span> ; il s'assoit ; <em>« Ô <span class=\"nom\">Sulayk</span>, lève-toi, prie deux unités et fais-les courtes »</em>, puis la règle pour tous : <em>« Quand l'un de vous arrive le vendredi pendant que l'imam fait son sermon, qu'il prie deux unités et qu'il les fasse courtes. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 1117"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû Sufyân</span> (<span class=\"nom\">Talha</span>), puis <span class=\"nom\">al-Walîd Abû Bishr</span>"
+       },
+       {
+        "html": "Nomme <span class=\"nom\">Sulayk</span>, puis renvoie au récit précédent d'<span class=\"nom\">Abû Dâwûd</span> ; il ajoute : <em>« Puis il se tourna vers les gens »</em> et la règle pour tous : <em>« Quand l'un de vous arrive pendant que l'imam fait son sermon, qu'il prie deux unités en les faisant courtes. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 1116"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> (par <span class=\"nom\">Abû Sufyân</span>) et <span class=\"nom\">Abû Hurayra</span> (par <span class=\"nom\">Abû Sâlih</span>), ensemble, par <span class=\"nom\">al-A'mash</span>"
+       },
+       {
+        "html": "Nomme <span class=\"nom\">Sulayk</span> ; <em>« As-tu prié quelque chose ? »</em> — <em>« Non. »</em> — <em>« Prie deux unités, et fais-les courtes. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1114"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Jâbir</span>, par <span class=\"nom\">al-A'mash</span>"
+       },
+       {
+        "html": "<em>« As-tu prié deux unités avant de venir ? »</em> ; ces mots <em>« avant de venir »</em> sont jugés anormaux (shâdh) par <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">Chou'ayb al-Arna'oût</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 1408"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>, puis <span class=\"nom\">Ibn 'Ajlân</span>"
+       },
+       {
+        "html": "L'homme est pauvrement vêtu ; <em>« As-tu prié ? »</em> — <em>« Non. »</em> — <em>« Prie deux unités »</em> ; puis l'aumône, les deux vêtements, le vendredi suivant, le vêtement jeté, l'explication du Prophète ﷺ et <em>« Reprends ton vêtement »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 2536"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>, puis <span class=\"nom\">Ibn 'Ajlân</span>"
+       },
+       {
+        "html": "Trois vendredis de suite, <em>« Prie deux unités »</em> ; puis l'aumône, les deux vêtements, le vêtement jeté ; <em>« J'espérais que vous le remarqueriez et que vous lui feriez l'aumône, mais vous ne l'avez pas fait »</em> ; <em>« Reprends ton vêtement »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 511"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>, puis <span class=\"nom\">Ibn 'Ajlân</span>"
+       },
+       {
+        "html": "L'homme est pauvrement vêtu ; le Prophète ﷺ lui fait prier deux unités pendant le sermon. Avant, <span class=\"nom\">Abû Sa'îd</span> raconte qu'il a prié lui-même pendant le sermon de <span class=\"nom\">Marwân</span>, malgré les gardes. <span class=\"nom\">Tirmidhî</span> le juge hasan sahîh."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 1113"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, par <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>, puis <span class=\"nom\">Ibn 'Ajlân</span>"
+       },
+       {
+        "html": "Presque mot pour mot le texte de référence, sans <em>« le vendredi »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs.</strong> Trois compagnons racontent la scène : <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span>, <span class=\"nom\">Abû Sa'îd al-Khudrî</span> et <span class=\"nom\">Abû Hurayra</span>. <span class=\"nom\">Jâbir</span> l'a transmise à trois élèves au moins (<span class=\"nom\"><span class=\"nom\">'Amr</span></span><span class=\"nom\"> ibn Dînâr</span>, <span class=\"nom\">Abû z-Zubayr</span>, <span class=\"nom\">Abû Sufyân</span>). <span class=\"nom\">Abû Sa'îd</span> n'a ici qu'un élève, <span class=\"nom\">'Iyâd ibn <span class=\"nom\">'Abdallah</span></span>, et <span class=\"nom\">Abû Hurayra</span> un seul aussi, <span class=\"nom\">Abû Sâlih</span>, dans une chaîne qui joint son récit à celui de <span class=\"nom\">Jâbir</span>. <span class=\"nom\">Tirmidhî</span> signale aussi un récit de <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span>, que je n'ai pas trouvé dans les huit recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 6 compagnons connaissaient la question</strong> : prier deux unités en arrivant pendant le sermon. <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Hurayra</span> rapportent l'ordre donné à l'homme pauvrement vêtu, et <span class=\"nom\">Abû Sa'îd</span> le faisait lui-même (<span class=\"nom\">Tirmidhî</span> 511) ; <span class=\"nom\">Abû Qatâda</span> rapporte la prière en entrant à la mosquée (<span class=\"nom\">Bukhârî</span> 444). Mais au temps de <span class=\"nom\">'Umar</span>, on arrêtait de prier quand il sortait pour le sermon (<span class=\"nom\">Muwatta'</span> 231), et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Busr</span> raconte un homme à qui le Prophète ﷺ dit seulement de s'asseoir (<span class=\"nom\">Abû Dâwûd</span> 1118)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "La scène elle-même est <strong>mashhûr</strong>, <em>« connue »</em> : au moins trois personnes à chaque étape. Mais l'histoire des vêtements ne passe que par <span class=\"nom\">Abû Sa'îd</span>, puis <span class=\"nom\">'Iyâd</span>, puis <span class=\"nom\">Ibn 'Ajlân</span> : pour elle, c'est <strong>gharîb</strong>, <em>« rare »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui pour la scène (sahîh)</strong> :<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> la rapportent. L'histoire des vêtements est jugée <strong>bonne (hasan)</strong> par <span class=\"nom\">al-Albânî</span> (<span class=\"nom\">Nasâ'î</span> 1408), et hasan sahîh par <span class=\"nom\">Tirmidhî</span> (n° 511). Dans <span class=\"nom\">Ibn Mâja</span> 1114, les mots <em>« avant de venir »</em> sont jugés anormaux (shâdh)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tout ce qu'il contient est confirmé par au moins deux compagnons : l'homme qui entre pendant le sermon, la question <em>« As-tu prié ? »</em>, la réponse et l'ordre de prier deux unités, par les trois ; <em>« le vendredi »</em>, par <span class=\"nom\">Jâbir</span> et <span class=\"nom\">Abû Sa'îd</span>. Le texte d'<span class=\"nom\">Ibn Mâja</span> 1113 (<span class=\"nom\">Abû Sa'îd</span>) dit presque mot pour mot la même chose. Le nom de <span class=\"nom\">Sulayk</span> (deux compagnons), ses habits pauvres et l'histoire des vêtements (un seul compagnon) sont dans le récit."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Sa'îd al-Khudrî</span></strong><br><span class=\"nom\">Tirmidhî</span> 511",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un vendredi, il entra pendant que <span class=\"nom\">Marwân</span> faisait le sermon et se mit à prier. Les gardes vinrent pour le faire asseoir ; il refusa et finit sa prière. Ensuite, on lui dit : <em>« Ils ont failli s'en prendre à toi ! »</em> Il répondit : <em>« Je ne les laisserai jamais, après ce que j'ai vu du Messager d'Allah ﷺ. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Au temps de <span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Muwatta'</span> de <span class=\"nom\">Mâlik</span> 231 (récit de <span class=\"nom\">Tha'laba ibn Abî <span class=\"nom\">Mâlik</span></span>)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les gens priaient le vendredi jusqu'à ce que <span class=\"nom\">'Umar </span>sorte. Quand il s'asseyait sur le minbar et que l'appel commençait, ils s'asseyaient et parlaient entre eux ; quand l'appel se taisait et que <span class=\"nom\">'Umar </span>se levait pour le sermon, ils se taisaient tous."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Rifâ'a</span></strong><br><span class=\"nom\">Muslim</span> 876 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un autre jour, c'est le Prophète ﷺ qui laissa son sermon pour enseigner un étranger, puis revint l'achever (voir la fiche 2.1)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>L'homme qui enjambait les gens</strong><br><span class=\"nom\">Abû Dâwûd</span> 1118, <span class=\"nom\">Nasâ'î</span> 1399 (récit de <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Busr</span>) ; <span class=\"nom\">Ibn Mâja</span> 1115 (récit de <span class=\"nom\">Jâbir</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme arriva pendant le sermon du vendredi en passant par-dessus les gens. Le Prophète ﷺ lui dit : <em>« Assieds-toi : tu as gêné les gens »</em> ; chez <span class=\"nom\">Ibn Mâja</span> : <em>« … et tu es arrivé en retard »</em>. Ici, il ne lui demande pas de prier."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Hasan al-Basrî</span></strong><br><span class=\"nom\">Tirmidhî</span> 511 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-'Alâ' ibn Khâlid</span> l'a vu entrer pendant le sermon du vendredi, prier deux unités, puis s'asseoir. <span class=\"nom\">Tirmidhî</span> explique qu'il suivait ce hadith, qu'il rapportait lui-même de <span class=\"nom\">Jâbir</span>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Celui qui entre pendant le sermon du vendredi doit-il prier deux unités avant de s'asseoir, ou s'asseoir tout de suite pour écouter ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils n'étaient pas d'accord. <span class=\"nom\">Abû Sa'îd</span> priait pendant le sermon, même quand les gardes de <span class=\"nom\">Marwân</span> voulaient l'en empêcher ; <span class=\"nom\">Ibn Hajar</span> remarque qu'aucun compagnon ne l'a clairement désapprouvé. Au temps de <span class=\"nom\">'Umar</span>, les gens arrêtaient de prier dès que <span class=\"nom\">'Umar </span>sortait pour le sermon. On attribuait aussi l'interdiction à <span class=\"nom\">'Umar </span>et à <span class=\"nom\">'Uthmân</span>, mais <span class=\"nom\">Ibn Hajar</span> trouve ces récits peu clairs.<br><br>Sources : <span class=\"nom\">Tirmidhî</span> 511 · <span class=\"nom\">Muwatta'</span> de <span class=\"nom\">Mâlik</span> 231 · <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas d'accord non plus. <span class=\"nom\">Al-Hasan al-Basrî</span> priait deux unités en entrant pendant le sermon. <span class=\"nom\">Ibn Shihâb az-Zuhrî</span> disait : <em>« La sortie de l'imam arrête la prière, et sa parole arrête les conversations. »</em><br><br>Sources : <span class=\"nom\">Tirmidhî</span> 511 · <span class=\"nom\">Muwatta'</span> de <span class=\"nom\">Mâlik</span> 231"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaféites et hanbalites</strong> : on prie deux unités courtes, même pendant le sermon. <span class=\"nom\">Ach-Châfi'î</span> disait : <em>« Je pense que l'imam doit ordonner à celui qui arrive de prier les deux unités. »</em> <strong>Hanafites et malikites</strong> : on s'assoit sans prier ; pour les malikites, une prière volontaire pendant le sermon est interdite. <span class=\"nom\">Tirmidhî</span> note déjà les deux avis : <span class=\"nom\">ach-Châfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> d'un côté, <span class=\"nom\">Sufyân ath-Thawrî</span> et les gens de Kûfa de l'autre.<br><br>Sources : <span class=\"nom\">Tirmidhî</span> 511 · <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : dès <span class=\"nom\">Tirmidhî</span>, au 9e siècle, les deux avis sont notés côte à côte.<br><br>Source : <span class=\"nom\">Tirmidhî</span> 511"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> Chez les compagnons comme chez leurs élèves, les uns priaient pendant le sermon et les autres s'arrêtaient dès que l'imam sortait. Les écoles ont gardé ces deux pratiques.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Pour les hanafites et les malikites, l'ordre donné à <span class=\"nom\">Sulayk</span> était propre à lui. Une explication souvent donnée : le Prophète ﷺ l'a fait se lever pour que les gens voient sa pauvreté et lui fassent l'aumône. Elle s'appuie sur le récit d'<span class=\"nom\">Abû Sa'îd</span>, où le Prophète ﷺ dit lui-même : <em>« J'espérais que vous le remarqueriez. »</em> D'autres ont dit que le Prophète ﷺ avait arrêté son sermon pendant que l'homme priait (un récit d'<span class=\"nom\">Anas</span>, jugé faible par <span class=\"nom\">ad-Dâraqutnî</span>), ou que cette règle avait été annulée plus tard ; <span class=\"nom\">Ibn Hajar</span> répond qu'une règle plus ancienne ne peut pas annuler un événement plus récent.<br><br>En face, <span class=\"nom\">an-Nawawî</span> et <span class=\"nom\">Ibn Hajar</span> s'appuient sur la version de<span class=\"nom\"> Muslim</span> : après avoir parlé à <span class=\"nom\">Sulayk</span>, le Prophète ﷺ donne une règle pour tous (<em>« Quand l'un de vous arrive… »</em>). Pour <span class=\"nom\">an-Nawawî</span>, c'est un texte qui ne laisse pas de place à une autre lecture. <span class=\"nom\">Ibn Hajar</span> fait aussi remarquer, après <span class=\"nom\">Ibn al-Munîr</span>, que dans la version des trois vendredis l'ordre de prier revient chaque fois : l'aumône n'explique pas tout.<br><br>C'est un débat qui naît du texte lui-même : les deux camps lisent les mêmes récits. Ce qui se perd parfois, c'est l'autre leçon de l'histoire : la façon dont le Prophète ﷺ a aidé un pauvre sans l'humilier, puis l'a protégé de sa propre générosité.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un homme entre pendant le sermon et s'assoit. Le Prophète ﷺ ne le gronde pas : il lui pose une question, « As-tu prié ? », lui montre quoi faire, puis en fait une règle pour tous. <span class=\"nom\">Abû Sa'îd</span> raconte en plus que l'homme était pauvre : le Prophète ﷺ espérait que les gens le remarqueraient, il a demandé l'aumône pour lui, puis l'a empêché de donner l'un de ses deux seuls vêtements. Enseigner par une question, aider sans humilier.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>En partie. Le cœur est le même partout : un homme entre pendant le sermon, et le Prophète ﷺ lui dit de prier deux unités. Mais la version d'<span class=\"nom\">Abû Sufyân</span> ajoute une règle pour tous, et celle d'<span class=\"nom\">Abû Sa'îd</span> ajoute la pauvreté de l'homme et l'aumône. Les uns y lisent donc une règle générale, les autres un cas particulier lié à sa pauvreté : selon la version qu'on lit en premier, on ne retient pas la même leçon.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:2.2\">L'homme pauvrement vêtu qui entre pendant le sermon</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran pour le don (➖ deux unités) · ✅ chaîne · ✅ idée connue (⚠️ pratique différente plus tard) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:2.2\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:2.2\"><span class=\"nom\">Bukhârî</span> 931</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) :<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> ; l'histoire des vêtements (<span class=\"nom\">Abû Sa'îd</span>) est jugée bonne (hasan) par <span class=\"nom\">al-Albânî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "3 compagnons : <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span>, <span class=\"nom\">Abû Sa'îd al-Khudrî</span>, <span class=\"nom\">Abû Hurayra</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 6 compagnons connaissaient la question</strong> : prier deux unités en arrivant pendant le sermon. <span class=\"nom\">Jâbir</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Hurayra</span> rapportent l'ordre donné à l'homme pauvrement vêtu, et <span class=\"nom\">Abû Sa'îd</span> le faisait lui-même (<span class=\"nom\">Tirmidhî</span> 511) ; <span class=\"nom\">Abû Qatâda</span> rapporte la prière en entrant à la mosquée (<span class=\"nom\">Bukhârî</span> 444). Mais au temps de <span class=\"nom\">'Umar</span>, on arrêtait de prier quand il sortait pour le sermon (<span class=\"nom\">Muwatta'</span> 231), et <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Busr</span> raconte un homme à qui le Prophète ﷺ dit seulement de s'asseoir (<span class=\"nom\">Abû Dâwûd</span> 1118)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> : un vendredi, un homme entra pendant que le Prophète ﷺ faisait son sermon. Le Prophète ﷺ lui dit : <em>« As-tu prié ? »</em> — <em>« Non »</em>, répondit-il. — <em>« Alors prie deux unités de prière. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait gronder celui qui entre pendant le sermon, ou le laisser s'asseoir sans rien dire. Ici, le Prophète ﷺ lui pose une simple question, <em>« As-tu prié ? »</em>, et lui dit quoi faire : il enseigne sans humilier."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Pour les hanafites et les malikites, l'ordre de prier était propre à <span class=\"nom\">Sulayk</span>, peut-être pour que les gens voient sa pauvreté. <span class=\"nom\">An-Nawawî</span> et <span class=\"nom\">Ibn Hajar</span> répondent que le Prophète ﷺ en a fait une règle pour tous : <em>« Quand l'un de vous arrive… »</em>. Le débat naît du texte lui-même."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> celui qui entre pendant le sermon du vendredi doit-il prier deux unités avant de s'asseoir ?<br><strong>Compagnons :</strong> <span class=\"nom\">Abû Sa'îd</span> priait malgré les gardes de <span class=\"nom\">Marwân</span> ; au temps de <span class=\"nom\">'Umar</span>, on arrêtait de prier quand il sortait.<br><strong>2e génération :</strong> <span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span> priait ; <span class=\"nom\">az-Zuhrî</span> disait que la sortie de l'imam arrête la prière.<br><strong>Écoles :</strong> chaféites et hanbalites prient deux unités courtes ; hanafites et malikites s'assoient.<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Les deux pratiques existaient chez les compagnons, puis chez leurs élèves."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Un homme entre pendant le sermon et s'assoit. Le Prophète ﷺ ne le gronde pas : il lui pose une question, « As-tu prié ? », lui montre quoi faire, puis en fait une règle pour tous. <span class=\"nom\">Abû Sa'îd</span> raconte en plus que l'homme était pauvre : le Prophète ﷺ espérait que les gens le remarqueraient, il a demandé l'aumône pour lui, puis l'a empêché de donner l'un de ses deux seuls vêtements. Enseigner par une question, aider sans humilier.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? En partie. Le cœur est le même partout : un homme entre pendant le sermon, et le Prophète ﷺ lui dit de prier deux unités. Mais la version d'<span class=\"nom\">Abû Sufyân</span> ajoute une règle pour tous, et celle d'<span class=\"nom\">Abû Sa'îd</span> ajoute la pauvreté de l'homme et l'aumône. Les uns y lisent donc une règle générale, les autres un cas particulier lié à sa pauvreté : selon la version qu'on lit en premier, on ne retient pas la même leçon.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "f2c25197-fef5"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Jâbir ibn 'Abdallah",
+     "mort": "après 70"
+    },
+    {
+     "nom": "Abû Sa'îd al-Khudrî",
+     "mort": "63 à 65, ou 74"
+    },
+    {
+     "nom": "Abû Hurayra",
+     "mort": "57 à 59"
+    },
+    {
+     "nom": "'Amr ibn Dînâr",
+     "mort": "126"
+    },
+    {
+     "nom": "Sufyân (ibn 'Uyayna)",
+     "mort": "198"
+    },
+    {
+     "nom": "Hammâd ibn Zayd",
+     "mort": "179"
+    },
+    {
+     "nom": "Shu'ba",
+     "mort": "160"
+    },
+    {
+     "nom": "Ibn Jurayj",
+     "mort": "150 ou après"
+    },
+    {
+     "nom": "Ayyûb",
+     "mort": "131"
+    },
+    {
+     "nom": "Abû z-Zubayr",
+     "mort": "126"
+    },
+    {
+     "nom": "Abû Sufyân Talha ibn Nâfi'",
+     "mort": "?"
+    },
+    {
+     "nom": "'Iyâd ibn 'Abdallah",
+     "mort": "vers 100"
+    },
+    {
+     "nom": "Ibn 'Ajlân",
+     "mort": "148"
+    },
+    {
+     "nom": "Abû Sâlih",
+     "mort": "101"
+    },
+    {
+     "nom": "al-A'mash",
+     "mort": "147 ou 148"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Sommaire · Thèmes 1 à 6"
+ }
+}

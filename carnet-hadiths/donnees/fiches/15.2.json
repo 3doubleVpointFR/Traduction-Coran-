@@ -1,0 +1,1291 @@
+{
+ "num": "15.2",
+ "theme": 15,
+ "titre": "« Comme on insistait, il se fâcha » : les questions qu'il n'aimait pas",
+ "titre_html": "<em>« Comme on insistait, il se fâcha »</em> : les questions qu'il n'aimait pas",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran demande de ne pas poser de questions qui déplairaient, et montre, avec la vache, des questions qui alourdissent un ordre simple : le Prophète ﷺ se fâche quand on le presse de questions inutiles.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:101-102</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, des gens avant vous ont posé ces questions, puis sont devenus mécréants (5:102).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <em>« Qui est mon père ? »</em> : une question dont la réponse peut faire mal ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> range aussi ce hadith sous ce verset (n° 4621)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:67-71</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Ils dirent : Demande pour nous à ton Seigneur qu'Il nous précise ce qu'elle est… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> <span class=\"nom\">Moïse</span> demande à son peuple d'égorger une vache.<br><strong>Pourquoi il va dans le sens du hadith :</strong> des questions répétées ont rendu l'ordre plus lourd ; le Prophète ﷺ se fâche quand on insiste."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-Bukhârî</span> 92), du compagnon jusqu'à l'auteur,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Mûsâ al-Ash'arî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Qays</span>)<br>m. 50 H ou après · Basra, puis Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Burda</span></strong><br>(<span class=\"nom\">'Âmir</span>, ou <span class=\"nom\">al-Hârith</span>)<br>m. 104 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils d'<span class=\"nom\">Abû Mûsâ</span>, mort à plus de 80 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Burayd ibn <span class=\"nom\">'Abdallah</span></span></strong><br>date de mort non donnée · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> petit-fils d'<span class=\"nom\">Abû Burda</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, avec quelques petites erreurs (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Usâma</span></strong><br>(<span class=\"nom\">Hammâd ibn Usâma</span>)<br>m. 201 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Kûfa, mort à 80 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide ; il cachait parfois sa source (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Kurayb</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-'Alâ'</span>)<br>m. 247 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">al-Bukhârî</span> et de <span class=\"nom\">Muslim</span>, mort à 87 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> quatre compagnons racontent la scène : <span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span> (par six élèves), <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Abû Firâs</span> ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>la donnent par <span class=\"nom\">Abû Mûsâ</span> et par <span class=\"nom\">Anas</span>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 11 compagnons connaissaient cette idée : il n'aimait pas qu'on le presse de questions inutiles. <span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Abû Firâs</span> racontent cette scène ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> parle des questions posées pour se moquer (<span class=\"nom\">al-Bukhârî</span> 4622) ; <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span> : <em>« il détesta ces questions et les blâma »</em> (<span class=\"nom\">al-Bukhârî</span> 5259) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span> : il se fâcha pour la question du chameau perdu (<span class=\"nom\">al-Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> : il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">al-Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span> : le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">al-Bukhârî</span> 7289) ; <span class=\"nom\">Abû Tha'laba</span> : Allah <em>« s'est tu sur des choses, sans les oublier : ne les fouillez pas »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) ; et <span class=\"nom\">'Umar</span> : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">al-Bukhârî</span> 7293)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Al-Mughîra</span> : il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">al-Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd</span> : <em>« Le plus grand coupable parmi les musulmans est celui qui a posé une question sur une chose qui n'était pas interdite, et elle a été interdite à cause de sa question »</em> (<span class=\"nom\">al-Bukhârî</span> 7289)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. ⚠️ Le Coran et les hadiths demandent aussi de poser des questions quand on ne sait pas (16:43 ; fiche 15.7) : ce qui est blâmé, c'est de presser de questions inutiles."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Abû Firâs</span> racontent la scène ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> parle de ces questions en général"
+       },
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>92, 93, 540, 4621, 4622, 6362, 7089, 7090, 7291, 7294, 7295 ;<span class=\"nom\"> Muslim </span>2359, 2360 ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 3056 ;<span class=\"nom\"> Ahmad </span>10531, 12044, 12659, 12786, 12820, 13666 ; <span class=\"nom\">Abû Ya'lâ</span> 3134, 3601, 3689, 3690, 7303 ; <span class=\"nom\">al-Bazzâr</span> 3165, 7028, 7029, 7300, 7301, 7504, 7505 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 4580, <span class=\"nom\">al-Awsat</span> 2698, 9155 ; <span class=\"nom\">al-Hâkim</span> 6651 ; <span class=\"nom\">Ibn Sa'd</span>, <span class=\"nom\">Tabaqât</span> 4/144 ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 6877-6879, 6882 ; <span class=\"nom\">at-Tabarî</span>, <span class=\"nom\">Tafsîr</span> (sur 5:101)"
+       },
+       {
+        "html": "authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Abû Mûsâ</span> et par <span class=\"nom\">Anas</span> ; <span class=\"nom\">Abû Hurayra</span> : chaîne bonne selon <span class=\"nom\">Ibn Kathîr</span> ; <span class=\"nom\">Abû Firâs</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> selon <span class=\"nom\">al-Haythamî</span>"
+       },
+       {
+        "html": "cinq compagnons ; <span class=\"nom\">Abû Mûsâ</span> : une seule chaîne ; <span class=\"nom\">Anas</span> : six élèves, et plusieurs élèves après <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Qatâda</span> ; <span class=\"nom\">Abû Hurayra</span> : deux élèves ; <span class=\"nom\">Abû Firâs</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : un chemin chacun"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî </span>92</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي مُوسَى، قَالَ: سُئِلَ النَّبِيُّ ﷺ عَنْ أَشْيَاءَ كَرِهَهَا، فَلَمَّا أُكْثِرَ عَلَيْهِ غَضِبَ، ثُمَّ قَالَ لِلنَّاسِ: <em>«سَلُونِي عَمَّا شِئْتُمْ»</em>. قَالَ رَجُلٌ: مَنْ أَبِي؟ قَالَ: <em>«أَبُوكَ حُذَافَةُ»</em>. فَقَامَ آخَرُ فَقَالَ: مَنْ أَبِي يَا رَسُولَ اللَّهِ؟ فَقَالَ: <em>«أَبُوكَ سَالِمٌ مَوْلَى شَيْبَةَ»</em>. فَلَمَّا رَأَى عُمَرُ مَا فِي وَجْهِهِ قَالَ: يَا رَسُولَ اللَّهِ، إِنَّا نَتُوبُ إِلَى اللَّهِ عَزَّ وَجَلَّ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Moûsâ</span>, qâl : sou'ila-n-Nabiyyou ﷺ 'an achyâ'a karihahâ, fa-lammâ oukthira 'alayhi ghadib, thoumma qâla li-n-nâs : <em>« Saloûnî 'ammâ chi'toum. »</em> Qâla rajoul : man abî ? Qâl : <em>« Aboûka <span class=\"nom\">Houdhâfah</span>. »</em> Fa-qâma âkharou fa-qâl : man abî yâ Rasoûla-llâh ? Fa-qâl : <em>« Aboûka <span class=\"nom\">Sâlimoun</span> mawlâ Chaybah. »</em> Fa-lammâ ra'â <span class=\"nom\">'Oumarou</span> mâ fî wajhihi qâl : yâ Rasoûla-llâh, innâ natoûbou ilâ-llâhi 'azza wa jall."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Mûsâ</span> : on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas. Comme on insistait, il se fâcha, puis il dit aux gens : <em>« Demandez-moi ce que vous voulez. »</em> Un homme dit : <em>« Qui est mon père ? »</em> Il dit : <em>« Ton père est <span class=\"nom\">Hudhâfa</span>. »</em> Un autre se leva et dit : <em>« Qui est mon père, ô Messager d'Allah ? »</em> Il dit : <em>« Ton père est <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba</span>. »</em> Quand <span class=\"nom\">'Umar</span> vit ce qu'il y avait sur son visage, il dit : <em>« Ô Messager d'Allah, nous nous repentons devant Allah, le Puissant et le Majestueux. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Anas</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>6362 : ils interrogèrent le Messager d'Allah ﷺ jusqu'à le fatiguer de questions. Il se fâcha, monta sur le minbar et dit : <em>« Aujourd'hui, vous ne me demanderez rien sans que je vous l'explique. »</em> <span class=\"nom\">Anas</span> dit : <em>« Je regardais à droite et à gauche : chaque homme avait la tête enveloppée dans son vêtement, et pleurait. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ al-Ash'arî</span> : un compagnon venu du Yémen. <span class=\"nom\">Abû Burda</span>, son fils : <em>« digne de confiance »</em> ; <span class=\"nom\">Burayd</span>, petit-fils d'<span class=\"nom\">Abû Burda</span> : <em>« digne de confiance, il se trompe un peu »</em> ; <span class=\"nom\">Abû Usâma</span> : <em>« digne de confiance, solide »</em>, même s'il lui arrivait de cacher un intermédiaire (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). <span class=\"nom\">'Abdallah ibn Hudhâfa as-Sahmî</span> : un compagnon de <span class=\"nom\">Quraysh</span> ; c'est lui que le Prophète ﷺ envoya porter sa lettre à <span class=\"nom\">Kisrâ</span>, le roi de Perse (<span class=\"nom\">Bukhârî</span> 4424) ; dans les disputes, on disait de lui qu'il était le fils d'un autre que son père (<span class=\"nom\">Bukhârî</span> 6362). L'autre homme : <span class=\"nom\">Sa'd</span>, fils de <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba ibn <span class=\"nom\">Rabî'a</span></span> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 1/187). <em>« Comme on insistait »</em> (fa-lammâ oukthira 'alayhi) : on lui posa trop de questions ; chez <span class=\"nom\">Anas</span>, <em>« ahfawhou »</em> : ils insistèrent jusqu'à le fatiguer (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/115 ;<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 13/269)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« On interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas »</em> (<span class=\"nom\">Qatâda</span>, d'après <span class=\"nom\">Anas</span> : <em>« ils l'interrogèrent jusqu'à le fatiguer de questions »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« des gens l'interrogeaient pour se moquer »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 1 / 6 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Abû l-Juwayriya</span> → <span class=\"nom\">Abû Khaythama</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le début, chez<span class=\"nom\"> Muslim </span>: <em>« quelque chose de ses compagnons parvint au Messager d'Allah ﷺ ; il fit un sermon »</em> (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Anas</span> : 1 / 6"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Comme on insistait, il se fâcha »</em> (<span class=\"nom\">Qatâda</span> : <em>« il se fâcha »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« il sortit fâché »</em> ; <span class=\"nom\">Humayd</span>, avec un doute : <em>« le Messager d'Allah ﷺ se fâcha »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> : <em>« il sortit fâché, le visage tout rouge »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 3 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Humayd</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il monta sur le minbar pour parler aux gens (<span class=\"nom\">az-Zuhrî</span> : <em>« il sortit quand le soleil eut passé le milieu du ciel, pria le dhuhr, puis monta sur le minbar ; il parla de l'Heure, et de grandes choses qui viendront avant elle »</em> ; <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> : <em>« il fit un sermon comme je n'en ai jamais entendu »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« nous pensions que <span class=\"nom\">Jibrîl</span> était avec lui »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> : <em>« il s'assit sur le minbar »</em>)"
+       },
+       {
+        "html": "2 / 5 compagnons<br><span class=\"nom\">Anas</span> : 4 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ceux d'avant vous ont péri à cause de leurs nombreuses questions, et de leurs désaccords avec leurs prophètes »</em> (<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> ; voir la fiche 15.1)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Puis il dit aux gens : « Demandez-moi ce que vous voulez » »</em> (<span class=\"nom\">az-Zuhrî</span> : <em>« Que celui qui veut demander quelque chose demande ; par Allah, vous ne me demanderez rien sans que je vous le dise, tant que je suis à cette place »</em>, et il répétait : <em>« Demandez-moi »</em> ; <span class=\"nom\">Qatâda</span> : <em>« Aujourd'hui, vous ne me demanderez rien sans que je vous l'explique »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« … sans que je vous l'annonce »</em> ; <span class=\"nom\">Humayd</span> : <em>« … jusqu'au Jour de la Résurrection, sans que je vous le raconte »</em> ; <span class=\"nom\">Thâbit</span> : <em>« Demandez-moi »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> : <em>« Vous ne me demanderez rien sans que je vous le dise »</em> ; <span class=\"nom\">Abû Firâs</span> : <em>« Demandez-moi ce que vous voulez »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 5 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2 · <span class=\"nom\">Abû Firâs</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Humayd</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span><br><span class=\"nom\">Abû Firâs</span> → <span class=\"nom\">Abû 'Imrân al-Jawnî</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Les gens pleurèrent beaucoup (<span class=\"nom\">Qatâda</span> : <em>« chaque homme avait la tête enveloppée dans son vêtement, et pleurait »</em> ; <span class=\"nom\">Sa'îd</span>, d'après <span class=\"nom\">Qatâda</span> : <em>« ils se turent, craignant que ce soit l'annonce d'une chose qui arrivait »</em> ; <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> : <em>« ils se couvrirent le visage en sanglotant »</em>, et, chez<span class=\"nom\"> Muslim </span>: <em>« aucun jour ne fut plus dur pour les compagnons »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« je n'ai jamais vu un jour où plus de gens pleuraient, la tête couverte »</em>)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Anas</span> : 4 / 6"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Où est ma place [dans l'au-delà] ? »</em> — <em>« En Enfer. »</em> (<span class=\"nom\">az-Zuhrî</span>, chez <span class=\"nom\">Ma'mar</span> ; <span class=\"nom\">Abû Ya'lâ</span> : <em>« Où est la place de mon père ? »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« Suis-je au Paradis ou en Enfer ? »</em> ; <span class=\"nom\">Qatâda</span>, chez<span class=\"nom\"> Ahmad</span>, avec un doute : <em>« Au Paradis ou en Enfer ? »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> : <em>« Où est mon père ? »</em> ; <span class=\"nom\">Abû Firâs</span> : un autre demanda : <em>« Suis-je au Paradis ? »</em>)"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">Anas</span> : 3 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2 · <span class=\"nom\">Abû Firâs</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Ma'mar</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span> → <span class=\"nom\">Abû 'Ubayda</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span><br><span class=\"nom\">Abû Firâs</span> → <span class=\"nom\">Abû 'Imrân al-Jawnî</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Un homme demanda : <em>« Suis-je au Paradis ? »</em> — <em>« Au Paradis. »</em> (<span class=\"nom\">Abû Firâs</span>)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Abû Firâs</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Firâs</span> → <span class=\"nom\">Abû 'Imrân al-Jawnî</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un homme dit : <em>« Qui est mon père ? »</em> Il dit : « Ton père est <span class=\"nom\">Hudhâfa</span>. » »</em> (<span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Humayd</span> : c'est <span class=\"nom\">'Abdallah ibn Hudhâfa</span> ; <span class=\"nom\">Qatâda</span> : <em>« un homme qu'on appelait, dans les disputes, fils d'un autre que son père »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« Nous étions tout juste sortis de l'ignorance : qui est mon père ? »</em> — <em>« … celui à qui on le rattachait »</em> ; <span class=\"nom\">Thâbit</span> : <em>« … celui à qui on le rattachait »</em> ; <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> : <em>« Ton père est un tel »</em> ; <span class=\"nom\">al-Bazzâr</span> 7028 : <em>« l'homme s'appelait <span class=\"nom\">Khârija</span> »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> : <em>« Ton père est <span class=\"nom\">Hudhâfa ibn Qays</span> »</em> ; <span class=\"nom\">Abû Firâs</span> : <em>« Ton père est un tel, celui à qui on te rattache »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« l'un disait, pour se moquer : Qui est mon père ? »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "5 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 6 / 6 · <span class=\"nom\">Abû Hurayra</span> : 2 / 2 · <span class=\"nom\">Abû Firâs</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Humayd</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span><br><span class=\"nom\">Abû Firâs</span> → <span class=\"nom\">Abû 'Imrân al-Jawnî</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Abû l-Juwayriya</span> → <span class=\"nom\">Abû Khaythama</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un autre se leva et dit : <em>« Qui est mon père, ô Messager d'Allah ? »</em> Il dit : « Ton père est <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba</span>. » »</em> (<span class=\"nom\">al-Bazzâr</span> : cette question vient en premier)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span>"
+       }
+      ],
+      [
+       {
+        "html": "La mère de <span class=\"nom\">'Abdallah ibn Hudhâfa</span> lui fit des reproches (<span class=\"nom\">Humayd</span> : <em>« Qu'as-tu voulu par là ? »</em> — <em>« Je voulais être tranquille »</em> ; <span class=\"nom\">Thâbit</span> : <em>« Mon fils, tu as mis ta mère dans une situation terrible »</em> — <em>« Je voulais libérer ma poitrine de ce qu'on disait »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> : <em>« Malheur à toi ! Qu'est-ce qui t'a poussé à faire cela ? »</em> — <em>« J'aimais savoir qui était mon père »</em>)"
+       },
+       {
+        "html": "2 / 5 compagnons<br><span class=\"nom\">Anas</span> : 2 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">Humayd</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Thâbit</span> → <span class=\"nom\">Hammâd ibn Salama</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Quand <span class=\"nom\">'Umar</span> vit ce qu'il y avait sur son visage, il dit : « Ô Messager d'Allah, nous nous repentons devant Allah » »</em> (<span class=\"nom\">Muslim</span> et<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 7291 : <em>« … la colère sur le visage du Messager d'Allah ﷺ »</em> ; <span class=\"nom\">al-Bazzâr</span> : <em>« … nous sommes satisfaits d'Allah comme Seigneur, et de toi comme Messager »</em> ; <span class=\"nom\">Anas</span> : <em>« Nous sommes satisfaits d'Allah comme Seigneur, de l'islam comme religion, et de <span class=\"nom\">Muhammad</span> comme Prophète »</em>, et, chez <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">'Umar</span> se mit à genoux ; <span class=\"nom\">Qatâda</span> : <em>« … nous cherchons refuge auprès d'Allah contre les épreuves »</em> ; <span class=\"nom\">Humayd</span> : <em>« … contre la colère d'Allah et de Son Messager »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« Nous étions tout juste sortis de l'ignorance : ne dévoile pas nos fautes… pardonne-nous, qu'Allah te pardonne »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> : <em>« … et du Coran comme guide ; Allah sait qui sont nos pères »</em> ; <span class=\"nom\">Abû Firâs</span> : <em>« Nous sommes satisfaits d'Allah comme Seigneur »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 5 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2 · <span class=\"nom\">Abû Firâs</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Humayd</span> → <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span><br><span class=\"nom\">Abû Firâs</span> → <span class=\"nom\">Abû 'Imrân al-Jawnî</span> →<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il s'apaisa (<span class=\"nom\">az-Zuhrî</span> : <em>« le Prophète ﷺ se tut quand <span class=\"nom\">'Umar</span> dit cela »</em> ; <span class=\"nom\">Abû Sufyân</span> : <em>« alors il s'apaisa »</em> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> : <em>« sa colère s'apaisa »</em> ; <span class=\"nom\">al-Bazzâr</span>, chez <span class=\"nom\">Abû Mûsâ</span> : <em>« alors il s'apaisa »</em>)"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">Abû Mûsâ</span> : 1 / 1 · <span class=\"nom\">Anas</span> : 2 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Le Paradis et l'Enfer m'ont été montrés tout à l'heure, sur le côté de ce mur : je n'ai jamais vu, comme aujourd'hui, le bien et le mal »</em> (<span class=\"nom\">az-Zuhrî</span> : <em>« … pendant que je priais »</em>, et, chez <span class=\"nom\">Muslim</span>, d'abord : <em>« Awlâ ! »</em> ; <span class=\"nom\">Qatâda</span> : <em>« … jusqu'à ce que je les voie derrière le mur »</em> ; <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, chez<span class=\"nom\"> Muslim </span>: au début du sermon ; <span class=\"nom\">Abû Sufyân</span>, chez <span class=\"nom\">al-Bazzâr</span> : <em>« … ont été rapprochés de ce mur »</em>)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Anas</span> : 4 / 6"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Qatâda</span> → <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Si vous saviez ce que je sais, vous ririez peu et vous pleureriez beaucoup »</em> (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Anas</span> : 1 / 6"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span>"
+       }
+      ],
+      [
+       {
+        "html": "Alors fut révélé : <em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… »</em> (5:101) (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> ; <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« … à leur sujet »</em> ; <span class=\"nom\">Qatâda</span>, lui, récitait ce verset avec ce hadith)"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">Anas</span> : 1 / 6 · <span class=\"nom\">Abû Hurayra</span> : 1 / 2 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Sâlih</span> → <span class=\"nom\">Abû Husayn</span> → <span class=\"nom\">Qays ibn ar-Rabî'</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Abû l-Juwayriya</span> → <span class=\"nom\">Abû Khaythama</span>"
+       }
+      ],
+      [
+       {
+        "html": "Chez <span class=\"nom\">Abû Sufyân</span> (par <span class=\"nom\">Abû 'Ubayda</span>), après ces questions, un autre demande : <em>« Le pèlerinage nous est-il obligatoire chaque année ? »</em> (voir la fiche 15.1)"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Anas</span> : 1 / 6"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">Abû Sufyân</span> → <span class=\"nom\">al-A'mash</span> → <span class=\"nom\">Abû 'Ubayda</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Mûsâ</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 92",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">Burayd</span> → <span class=\"nom\">Abû Usâma</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-'Alâ'</span> →<span class=\"nom\"> al-Bukhârî</span><br><span class=\"nom\">Muslim </span>(n° 2360) le tient aussi de <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-'Alâ'</span>, et de <span class=\"nom\">'Abdallah ibn Barrâd</span> ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (n° 7291), de <span class=\"nom\">Yûsuf ibn <span class=\"nom\">Mûsâ</span></span>, d'après <span class=\"nom\">Abû Usâma</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "8ac73c3d-082c",
+     "legende": "Arbre des chaînes · cinq compagnons : Abû Mûsâ (une seule chaîne), Anas (six élèves), Abû Hurayra (deux élèves), Abû Firâs (chez at-Tabarânî) et Ibn 'Abbâs (en général)"
+    },
+    {
+     "type": "p",
+     "html": "Pour <span class=\"nom\">Abû Mûsâ</span>, une seule chaîne : <span class=\"nom\">Abû Burda</span>, son fils, puis <span class=\"nom\">Burayd</span>, puis <span class=\"nom\">Abû Usâma</span> ; <span class=\"nom\">al-Bazzâr</span> dit qu'on ne la connaît que par ce chemin (3165). Pour <span class=\"nom\">Anas</span>, six élèves : <span class=\"nom\">az-Zuhrî</span> (et, après lui, <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span>, <span class=\"nom\">Yûnus</span> et son neveu), <span class=\"nom\">Qatâda</span> (et, après lui, <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Sa'îd</span>, <span class=\"nom\">Sulaymân at-Taymî</span> et d'autres), <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, <span class=\"nom\">Abû Sufyân</span>, <span class=\"nom\">Humayd</span> et <span class=\"nom\">Thâbit</span>. <span class=\"nom\">Abû Hurayra</span> : deux élèves, <span class=\"nom\">Abû Sâlih</span> (chez <span class=\"nom\">at-Tabarî</span>) et <span class=\"nom\">Abû Salama</span> (chez<span class=\"nom\"> Ahmad</span>) ; <span class=\"nom\">Abû Firâs</span> : un chemin, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : un chemin, pour ces questions en général."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>92 ;<span class=\"nom\"> Muslim </span>2360 ; <span class=\"nom\">Abû Ya'lâ</span> 7303",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Mûsâ</span>, par <span class=\"nom\">Abû Burda</span>, <span class=\"nom\">Burayd</span> et <span class=\"nom\">Abû Usâma</span> (élève : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-'Alâ'</span> ; chez <span class=\"nom\">Muslim</span>, aussi <span class=\"nom\">'Abdallah ibn Barrâd</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence ;<span class=\"nom\"> Muslim </span>: <em>« Quand <span class=\"nom\">'Umar</span> vit la colère sur le visage du Messager d'Allah ﷺ… »</em> ; <span class=\"nom\">Husayn Asad</span> : <em>« chaîne authentique »</em> (<span class=\"nom\">Abû Ya'lâ</span> 7303).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>7291",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">Abû Usâma</span> : <span class=\"nom\">Yûsuf ibn <span class=\"nom\">Mûsâ</span></span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "<em>« Comme ils lui posaient trop de questions, il se fâcha et dit : Demandez-moi »</em> ; <em>« Quand <span class=\"nom\">'Umar</span> vit la colère sur le visage du Messager d'Allah ﷺ… »</em>. <span class=\"nom\">Al-Bukhârî</span> l'a mis au chapitre <em>« Ce qui est détesté : les nombreuses questions, et se compliquer ce qui ne nous regarde pas »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bazzâr</span> 3165",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">Abû Usâma</span> : <span class=\"nom\">Ibrâhîm ibn Sa'îd</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "<em>« Ton père est <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba</span> »</em> vient d'abord, puis <em>« Ton père est <span class=\"nom\">Hudhâfa</span> »</em> ; <span class=\"nom\">'Umar</span> ajoute : <em>« Nous sommes satisfaits d'Allah comme Seigneur, et de toi comme Messager »</em> ; <em>« alors il s'apaisa »</em>. <span class=\"nom\">Al-Bazzâr</span> : <em>« On ne connaît ce hadith d'<span class=\"nom\">Abû Mûsâ</span> que par cette chaîne »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>540, 7294 ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 93 (en bref) ;<span class=\"nom\"> Ahmad </span>12659 ; <span class=\"nom\">Abû Ya'lâ</span> 3601 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 9155"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">az-Zuhrî</span> (élèves : <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Ma'mar</span> ; chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, le neveu d'<span class=\"nom\">az-Zuhrî</span>)"
+       },
+       {
+        "html": "<em>« Il sortit quand le soleil eut passé le milieu du ciel, pria le dhuhr, puis monta sur le minbar ; il parla de l'Heure, et de grandes choses qui viendront avant elle (<span class=\"nom\">al-Bukhârî</span> 540 : « en elle »). Puis il dit : Que celui qui veut demander quelque chose demande ; par Allah, vous ne me demanderez rien sans que je vous le dise, tant que je suis à cette place. »</em> Les gens pleurèrent beaucoup, et il répétait : <em>« Demandez-moi. »</em> Chez <span class=\"nom\">Ma'mar</span> : un homme dit : <em>« Où est ma place, ô Messager d'Allah ? »</em> — <em>« L'Enfer »</em> (<span class=\"nom\">Abû Ya'lâ</span> : <em>« Où est la place de mon père ? »</em>). <span class=\"nom\">'Abdallah ibn Hudhâfa</span> : <em>« Qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span>. »</em> <span class=\"nom\">'Umar</span> se mit à genoux : <em>« Nous sommes satisfaits d'Allah comme Seigneur, de l'islam comme religion, et de <span class=\"nom\">Muhammad</span> comme Messager. »</em> Il se tut, puis dit : <em>« Par Celui qui tient mon âme dans Sa main, le Paradis et l'Enfer m'ont été montrés tout à l'heure sur le côté de ce mur, pendant que je priais : je n'ai jamais vu, comme aujourd'hui, le bien et le mal. »</em> <span class=\"nom\">Husayn Asad</span> : <em>« chaîne authentique »</em> (<span class=\"nom\">Abû Ya'lâ</span> 3601)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>2359 (3e et 4e versions)"
+       },
+       {
+        "html": "même chemin (élèves d'<span class=\"nom\">az-Zuhrî</span> : <span class=\"nom\">Yûnus</span> ; <span class=\"nom\">Ma'mar</span> et <span class=\"nom\">Shu'ayb</span>)"
+       },
+       {
+        "html": "<em>« Awlâ ! »</em> avant le Paradis et l'Enfer : une menace, <em>« ce que vous détestez s'est approché de vous »</em> (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/113). Puis <span class=\"nom\">az-Zuhrî</span>, d'après <span class=\"nom\">'Ubaydallâh ibn <span class=\"nom\">'Abdallah</span></span> (de la 2e génération ; chez <span class=\"nom\">Shu'ayb</span> : <em>« d'après un homme de science »</em>) : la mère de <span class=\"nom\">'Abdallah ibn Hudhâfa</span> lui dit : <em>« Je n'ai jamais entendu parler d'un fils plus ingrat que toi : étais-tu sûr que ta mère n'avait rien fait de ce que faisaient les femmes d'avant l'islam ? Tu l'aurais couverte de honte devant tout le monde ! »</em> Il répondit : <em>« Par Allah, s'il m'avait rattaché à un esclave noir, je l'aurais suivi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>6362, 7089 ;<span class=\"nom\"> Muslim </span>2359 (6e version) ;<span class=\"nom\"> Ahmad </span>12820 ; <span class=\"nom\">Abû Ya'lâ</span> 3134 ; <span class=\"nom\">al-Bazzâr</span> 7029 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Awsat</span> 2698"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Qatâda</span> (élève : <span class=\"nom\">Hishâm ad-Dastuwâ'î</span> ; chez <span class=\"nom\">Muslim</span>, aussi <span class=\"nom\">Sulaymân at-Taymî</span>)"
+       },
+       {
+        "html": "<em>« Ils interrogèrent le Messager d'Allah ﷺ jusqu'à le fatiguer de questions ; il se fâcha (<span class=\"nom\">al-Bukhârî</span> 6362), monta sur le minbar et dit : Aujourd'hui, vous ne me demanderez rien sans que je vous l'explique. »</em> <span class=\"nom\">Anas</span> : <em>« Je regardais à droite et à gauche : chaque homme avait la tête enveloppée dans son vêtement, et pleurait. »</em> Un homme qu'on appelait, dans les disputes, fils d'un autre que son père : <em>« Qui est mon père ? »</em> — <em>« <span class=\"nom\">Hudhâfa</span>. »</em> <span class=\"nom\">'Umar</span> : <em>« … nous cherchons refuge auprès d'Allah contre les épreuves. »</em> Il dit : <em>« Je n'ai jamais vu, comme aujourd'hui, le bien et le mal : le Paradis et l'Enfer m'ont été montrés, jusqu'à ce que je les voie derrière le mur. »</em> <span class=\"nom\">Qatâda</span> récitait, avec ce hadith, le verset 5:101.<span class=\"nom\"> Ahmad </span>12820, avec un doute d'<span class=\"nom\">Abû <span class=\"nom\">'Âmir</span></span> : <em>« Au Paradis ou en Enfer ? »</em> — <em>« En Enfer. »</em> <span class=\"nom\">At-Tabarânî</span> : <em>« … contre la colère d'Allah et de Son Messager »</em>. <span class=\"nom\">Husayn Asad</span> : <em>« chaîne authentique »</em> (<span class=\"nom\">Abû Ya'lâ</span> 3134). <span class=\"nom\">Al-Bazzâr</span> : <em>« Ce hadith est rapporté d'<span class=\"nom\">Anas</span> par plusieurs chemins, et celui de <span class=\"nom\">Qatâda</span> est le plus complet »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim </span>2359 (5e version) ;<span class=\"nom\"> Ahmad </span>13666 ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 7090 (cité sans chaîne complète) ; <span class=\"nom\">at-Tabarî</span>"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Qatâda</span> : <span class=\"nom\">Sa'îd ibn Abî 'Arûba</span>)"
+       },
+       {
+        "html": "<em>« Demandez-moi : vous ne me demanderez rien sans que je vous l'explique. »</em> <em>« Quand les gens entendirent cela, ils se turent, craignant que ce soit l'annonce d'une chose qui arrivait. »</em> <span class=\"nom\">'Umar</span> : <em>« … cherchant refuge auprès d'Allah contre le mal des épreuves »</em>.<span class=\"nom\"> Ahmad </span>: <em>« jusqu'à l'épuiser de questions »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bazzâr</span> 7028"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Qatâda</span> : <span class=\"nom\">Sulaymân at-Taymî</span>, puis son fils <span class=\"nom\">al-<span class=\"nom\">Mu'tamir</span></span>)"
+       },
+       {
+        "html": "<em>« Demandez-moi : vous ne me demanderez rien sans que je vous l'explique »</em> ; les gens se turent, craignant qu'une grande chose soit descendue ; un homme, du côté de la mosquée : <em>« Qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span> »</em> ; <em>« l'homme s'appelait <span class=\"nom\">Khârija</span> »</em>.<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <span class=\"nom\">al-Ismâ'îlî</span> le rapporte aussi par <span class=\"nom\">al-<span class=\"nom\">Mu'tamir</span></span>, avec <em>« <span class=\"nom\">Khârija</span> »</em> ; mais celui qui demanda, d'après ce qui est connu, est <span class=\"nom\">'Abdallah</span>, le frère de <span class=\"nom\">Khârija</span> (<span class=\"nom\">Fath al-Bârî</span> 13/44)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 6878"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Qatâda</span> : <span class=\"nom\">Sa'îd ibn Bashîr</span>, selon<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> ; le livre imprimé écrit <em>« <span class=\"nom\">Shu'ba ibn Bashîr</span> »</em>)"
+       },
+       {
+        "html": "<em>« Il sortit un jour et monta sur le minbar »</em> ; <em>« ils craignirent que ce soit l'annonce d'une chose qui arrivait »</em> ; <span class=\"nom\">'Umar</span> : <em>« … nous cherchons refuge auprès d'Allah contre le mal des épreuves »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4621, 7295 ;<span class=\"nom\"> Muslim </span>2359 (1re et 2e versions) ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 3056 ; <span class=\"nom\">al-Bazzâr</span> 7300, 7301 ; <span class=\"nom\">at-Tabarî</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> (puis <span class=\"nom\">Shu'ba</span> ; élèves : <span class=\"nom\">al-Walîd al-Jârûdî</span>, <span class=\"nom\">an-Nadr ibn Shumayl</span>, <span class=\"nom\">Rawh ibn 'Ubâda</span>)"
+       },
+       {
+        "html": "<em>« Il fit un sermon comme je n'en ai jamais entendu : Si vous saviez ce que je sais, vous ririez peu et vous pleureriez beaucoup. »</em> Les compagnons se couvrirent le visage en sanglotant ; un homme dit : <em>« Qui est mon père ? »</em> — <em>« Un tel. »</em> Alors fut révélé : <em>« Ô vous qui croyez, ne posez pas de questions sur des choses qui, si elles vous étaient dévoilées, vous déplairaient… »</em> (5:101).<span class=\"nom\"> Muslim </span>(<span class=\"nom\">an-Nadr</span>) : <em>« Quelque chose de ses compagnons parvint au Messager d'Allah ﷺ ; il fit un sermon : Le Paradis et l'Enfer m'ont été montrés ; je n'ai jamais vu, comme aujourd'hui, le bien et le mal… »</em> ; <em>« aucun jour ne fut plus dur pour les compagnons »</em> ; <span class=\"nom\">'Umar</span> dit <em>« Nous sommes satisfaits d'Allah… »</em> avant la question de l'homme. <span class=\"nom\">At-Tirmidhî</span> : <em>« bon, rare, authentique »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Ya'lâ</span> 3689 ; <span class=\"nom\">al-Bazzâr</span> 7504"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Abû Sufyân</span> (puis <span class=\"nom\">al-A'mash</span> ; élève : <span class=\"nom\">Jarîr</span>)"
+       },
+       {
+        "html": "<em>« Il sortit fâché, fit un sermon et dit : Vous ne me demanderez rien aujourd'hui sans que je vous le dise »</em> ; <em>« nous pensions que <span class=\"nom\">Jibrîl</span> était avec lui »</em> ; l'homme : <em>« Nous étions tout juste sortis de l'ignorance : qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span> »</em> (celui à qui on le rattachait) ; <em>« il lui demanda d'autres choses »</em> ; <span class=\"nom\">'Umar</span> : <em>« … ne dévoile pas nos fautes ; nous couvriras-tu de honte pour nos secrets ? Pardonne-nous, qu'Allah te pardonne ; nous sommes satisfaits d'Allah… »</em> ; <em>« alors il s'apaisa »</em> ; <em>« je n'ai jamais vu autant de gens la tête couverte que ce jour-là »</em>. <span class=\"nom\">Husayn Asad</span> : <em>« authentique selon les conditions de<span class=\"nom\"> Muslim </span>»</em> ; <span class=\"nom\">al-Bazzâr</span> : <em>« il y a dans ce hadith des paroles qui ne sont pas dans les autres »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Ya'lâ</span> 3690 ; <span class=\"nom\">al-Bazzâr</span> 7505"
+       },
+       {
+        "html": "même chemin (élève d'<span class=\"nom\">al-A'mash</span> : <span class=\"nom\">Abû 'Ubayda</span>, puis son fils <span class=\"nom\">Muhammad</span>)"
+       },
+       {
+        "html": "<em>« … Suis-je au Paradis ou en Enfer ? — En Enfer »</em> ; puis la question du pèlerinage chaque année (voir la fiche 15.1) ; <em>« Je n'ai jamais vu, comme aujourd'hui, le bien et le mal : le Paradis et l'Enfer ont été rapprochés de ce mur »</em> (<span class=\"nom\">al-Bazzâr</span>). <span class=\"nom\">Husayn Asad</span> : <em>« authentique selon les conditions de<span class=\"nom\"> Muslim </span>»</em> (3690) ; <span class=\"nom\">al-Bazzâr</span> : <em>« Avec ces mots, seul <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Abî 'Ubayda</span> le rapporte »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>12044"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Humayd</span> (élève : <span class=\"nom\">Ibn Abî <span class=\"nom\">'Adî</span></span>)"
+       },
+       {
+        "html": "<em>« Ne me demandez rien, jusqu'au Jour de la Résurrection, sans que je vous le raconte »</em> ; <span class=\"nom\">'Abdallah ibn Hudhâfa</span> : <em>« Qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span> »</em> ; sa mère : <em>« Qu'as-tu voulu par là ? »</em> — <em>« Je voulais être tranquille »</em>, car on parlait de lui. <span class=\"nom\">Humayd</span> : <em>« et je pense que ceci est d'<span class=\"nom\">Anas</span> »</em> : le Messager d'Allah ﷺ se fâcha, et <span class=\"nom\">'Umar</span> dit : <em>« … nous cherchons refuge auprès d'Allah contre la colère d'Allah et de Son Messager »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>12786"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">Thâbit</span> (puis <span class=\"nom\">Hammâd ibn Salama</span> ; élève : <span class=\"nom\">Mu'ammal</span>)"
+       },
+       {
+        "html": "<em>« Demandez-moi »</em> ; un homme : <em>« Qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span> »</em> (celui à qui on le rattachait) ; sa mère : <em>« Mon fils, tu as mis ta mère dans une situation terrible »</em> — <em>« Je voulais libérer ma poitrine de ce qu'on disait »</em>, car on parlait de lui. <span class=\"nom\">Mu'ammal</span> : <em>« véridique, mauvaise mémoire »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tabarî</span>, <span class=\"nom\">Tafsîr</span> (sur 5:101)"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Sâlih</span> (puis <span class=\"nom\">Abû Husayn</span> et <span class=\"nom\">Qays ibn ar-Rabî'</span>)"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ sortit fâché, le visage tout rouge, et s'assit sur le minbar. Un homme se leva : Où est mon père ? — En Enfer. Un autre : Qui est mon père ? — Ton père est <span class=\"nom\">Hudhâfa</span>. <span class=\"nom\">'Umar</span> se leva : Nous sommes satisfaits d'Allah comme Seigneur, de l'islam comme religion, de <span class=\"nom\">Muhammad</span> comme Prophète, et du Coran comme guide ; ô Messager d'Allah, nous sommes tout juste sortis de l'ignorance et de l'association, et Allah sait qui sont nos pères. Sa colère s'apaisa, et ce verset fut révélé (5:101). »</em> <span class=\"nom\">Ibn Kathîr</span> : <em>« chaîne bonne »</em> ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : <em>« un bon témoin »</em> du récit de <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> (<span class=\"nom\">Fath al-Bârî</span> 8/281)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>10531"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> (puis <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span> ; élève : <span class=\"nom\">Yazîd</span>)"
+       },
+       {
+        "html": "<em>« Ceux d'avant vous ont péri à cause de leurs nombreuses questions et de leurs désaccords avec leurs prophètes. Vous ne me demanderez rien sans que je vous le dise. »</em> <span class=\"nom\">'Abdallah ibn Hudhâfa</span> : <em>« Qui est mon père, ô Messager d'Allah ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa ibn Qays</span>. »</em> Il retourna chez sa mère, qui lui dit : <em>« Malheur à toi ! Qu'est-ce qui t'a poussé à faire cela ? Nous étions des gens d'avant l'islam, aux actions laides. »</em> Il répondit : <em>« J'aimais savoir qui était mon père, qui il était parmi les gens. »</em> <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span> : <em>« véridique, il a des erreurs »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>) ;<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> cite ce récit (<span class=\"nom\">Fath al-Bârî</span> 13/44)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 4580"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Firâs</span>, un homme d'<span class=\"nom\">Aslam</span>, par <span class=\"nom\">Abû 'Imrân al-Jawnî</span> (puis<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz al-'Ammî</span>)"
+       },
+       {
+        "html": "<em>« Demandez-moi ce que vous voulez. »</em> Un homme : <em>« Ô Messager d'Allah, qui est mon père ? »</em> — <em>« Ton père est un tel, celui à qui on te rattache. »</em> Un homme lui demanda : <em>« Suis-je au Paradis ? »</em> — <em>« Au Paradis. »</em> Un autre : <em>« Suis-je au Paradis ? »</em> — <em>« En Enfer. »</em> <span class=\"nom\">'Umar</span> se leva : <em>« Nous sommes satisfaits d'Allah comme Seigneur. »</em> <span class=\"nom\">At-Tabarânî</span> le range chez <span class=\"nom\">Rabî'a ibn <span class=\"nom\">Ka'b</span> al-Aslamî</span>, dont le surnom est <span class=\"nom\">Abû Firâs</span> ; d'autres en font deux hommes (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). <span class=\"nom\">Al-Haythamî</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> (<span class=\"nom\"><span class=\"nom\">Majma'</span></span><span class=\"nom\"> az-Zawâ'id</span> 733) ; <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hasan</span> al-Asadî</span> y est <em>« véridique, avec de la faiblesse »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>).<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> cite ce récit (<span class=\"nom\">Fath al-Bârî</span> 13/269)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>4622 ; <span class=\"nom\">at-Tabarî</span> ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 6877"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Abû l-Juwayriya</span> (élève : <span class=\"nom\">Abû Khaythama</span>)"
+       },
+       {
+        "html": "En général, sans la scène : <em>« Des gens interrogeaient le Messager d'Allah ﷺ pour se moquer : l'un disait : Qui est mon père ? ; un autre, dont la chamelle s'était perdue : Où est ma chamelle ? Alors Allah révéla à leur sujet : Ô vous qui croyez, ne posez pas de questions… (5:101). »</em> <span class=\"nom\">At-Tabarî</span> et <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span> :<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le dit à un bédouin des <span class=\"nom\">Banû Sulaym</span>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 6651 ; <span class=\"nom\">Ibn Sa'd</span>, <span class=\"nom\">Tabaqât</span> 4/144"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Wâ'il</span>, de la 2e génération (non compté)"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn Hudhâfa</span> : <em>« Qui est mon père ? »</em> — <em>« Ton père est <span class=\"nom\">Hudhâfa</span>. L'enfant appartient au lit, et au fornicateur, la pierre. »</em> Il dit : <em>« Si tu m'avais rattaché à un Abyssin, je l'aurais suivi. »</em> Sa mère : <em>« Tu m'as exposée ! »</em> — <em>« J'ai voulu être tranquille. »</em> <span class=\"nom\">Adh-Dhahabî</span> ne dit rien. <span class=\"nom\">Ibn Sa'd</span> (par <span class=\"nom\">Mughîra</span>) : sa mère : <em>« Mon fils, tu as mis ta mère aujourd'hui dans une situation terrible : et s'il avait dit l'autre chose ? »</em> — <em>« J'ai voulu montrer ce que j'avais au fond de moi. »</em> <span class=\"nom\">Al-Haythamî</span>, pour la version d'<span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span> : <em>« il manque le compagnon, et ses hommes sont dignes de confiance »</em> (<span class=\"nom\"><span class=\"nom\">Majma'</span></span><span class=\"nom\"> az-Zawâ'id</span> 7861)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tabarî</span> ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 6882"
+       },
+       {
+        "html": "<span class=\"nom\">as-Suddî</span>, de la 2e génération (non compté)"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ se fâcha un jour, se leva pour un sermon et dit : Demandez-moi… »</em> ; <em>« un homme de <span class=\"nom\">Quraysh</span>, des <span class=\"nom\">Banû Sahm</span>, appelé <span class=\"nom\">'Abdallah ibn Hudhâfa</span>, dont on attaquait l'origine »</em> ; <span class=\"nom\">'Umar</span> <em>« lui embrassa le pied »</em> : <em>« … et du Coran comme guide ; pardonne-nous, qu'Allah te pardonne »</em>, et il insista jusqu'à ce qu'il soit content ; <em>« ce jour-là, il dit : L'enfant appartient au lit, et au fornicateur, la pierre »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tabarî</span> ; <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span>, <span class=\"nom\">Tafsîr</span> 6879"
+       },
+       {
+        "html": "<span class=\"nom\">Qatâda</span>, sans <span class=\"nom\">Anas</span> ; <span class=\"nom\">'Ikrima</span> ; <span class=\"nom\">Tâwûs</span> (2e génération, non comptés)"
+       },
+       {
+        "html": "<span class=\"nom\">Qatâda</span> : <em>« Ils l'interrogèrent jusqu'à trop insister ; il se leva fâché pour un sermon : Demandez-moi… »</em>, et sa colère grandit, et les gens pleurèrent ; <span class=\"nom\">'Ikrima</span>, chez <span class=\"nom\">at-Tabarî</span> : ce jour-là, <em>« un homme se leva, et les musulmans n'aimèrent pas qu'il se lève »</em>, et, chez <span class=\"nom\">Ibn Abî <span class=\"nom\">Hâtim</span></span> (6879) : le verset parle de celui qui demanda <em>« Qui est mon père ? »</em> ; <span class=\"nom\">Tâwûs</span> : le verset 5:101 fut révélé pour un homme qui demanda <em>« Qui est mon père ? »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes.</strong> Quatre compagnons racontent la scène : <span class=\"nom\">Abû Mûsâ</span> (une seule chaîne), <span class=\"nom\">Anas</span> (six élèves : <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Qatâda</span>, <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, <span class=\"nom\">Abû Sufyân</span>, <span class=\"nom\">Humayd</span> et <span class=\"nom\">Thâbit</span>), <span class=\"nom\">Abû Hurayra</span> (deux élèves : <span class=\"nom\">Abû Sâlih</span>, chez <span class=\"nom\">at-Tabarî</span>, et <span class=\"nom\">Abû Salama</span>, chez<span class=\"nom\"> Ahmad</span>) et <span class=\"nom\">Abû Firâs</span> (un chemin, chez <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>) ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> parle de ces questions en général. Par <span class=\"nom\">Anas</span>, c'est un hadith <strong>mashhûr</strong>, <em>« connu »</em> : plusieurs élèves, puis plusieurs élèves après <span class=\"nom\">az-Zuhrî</span> et après <span class=\"nom\">Qatâda</span>. Par <span class=\"nom\">Abû Mûsâ</span>, une seule chaîne jusqu'à <span class=\"nom\">Abû Usâma</span> (<span class=\"nom\">al-Bazzâr</span> 3165)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 11 compagnons connaissaient cette idée</strong> : il n'aimait pas qu'on le presse de questions inutiles. <span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Abû Firâs</span> racontent cette scène ;<span class=\"nom\"> Ibn 'Abbâs</span>, des questions posées pour se moquer (<span class=\"nom\">Bukhârî</span> 4622) ; <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span>, qu'<em>« il détesta ces questions et les blâma »</em> (<span class=\"nom\">Bukhârî</span> 5259) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span>, qu'il se fâcha pour la question du chameau perdu (<span class=\"nom\">Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, qu'il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span>, que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; <span class=\"nom\">Abû Tha'laba</span>, qu'Allah <em>« s'est tu sur des choses, sans les oublier : ne les fouillez pas »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) ; et <span class=\"nom\">'Umar</span> disait : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">Bukhârî</span> 7293)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Bukhârî</span> l'a mis au chapitre <em>« Se fâcher en exhortant et en enseignant, quand on voit ce qu'on n'aime pas »</em> (n° 92), et au chapitre <em>« Ce qui est détesté : les nombreuses questions, et se compliquer ce qui ne nous regarde pas »</em> (n° 7291). Dans <span class=\"nom\">Muslim</span>, <span class=\"nom\">an-Nawawî</span> l'a mis au chapitre <em>« Respecter le Prophète ﷺ, et ne pas lui poser beaucoup de questions sur ce dont on n'a pas besoin, sur ce qui ne touche aucune obligation, ou sur ce qui n'arrive pas »</em> (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/110). <span class=\"nom\">Al-Bazzâr</span> : <em>« Ce hadith est rapporté d'<span class=\"nom\">Anas</span> par plusieurs chemins, et celui de <span class=\"nom\">Qatâda</span> est le plus complet »</em> (7029)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Abû Mûsâ</span> et par <span class=\"nom\">Anas</span> (par <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Qatâda</span> et <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>). <span class=\"nom\">Husayn Asad</span> dit authentiques les chemins d'<span class=\"nom\">Abû Ya'lâ</span> (3134, 3601, 3689, 3690, 7303) ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« bon, rare, authentique »</em> (3056). Pour <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn Kathîr</span> dit bonne la chaîne d'<span class=\"nom\">Abû Sâlih</span> (<span class=\"nom\">Tafsîr</span>, sur 5:101), et<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> y voit <em>« un bon témoin »</em> du récit de <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> (<span class=\"nom\">Fath al-Bârî</span> 8/281) ; <span class=\"nom\">Qays ibn ar-Rabî'</span> y est <em>« véridique ; sa mémoire changea quand il vieillit »</em> ; dans celle d'<span class=\"nom\">Abû Salama</span>, <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Amr</span></span> est <em>« véridique, il a des erreurs »</em> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Taqrîb</span>). Pour <span class=\"nom\">Abû Firâs</span>, <span class=\"nom\">al-Haythamî</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> (<span class=\"nom\">Majma'</span> 733)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'il réunit ce que le plus de compagnons racontent : les questions qu'il n'aimait pas (3 compagnons sur 5), sa colère (3 sur 5), <em>« Demandez-moi »</em> (4 sur 5), <em>« Qui est mon père ? »</em> (5 sur 5) et la réaction de <span class=\"nom\">'Umar</span> (4 sur 5) ; et il dit clairement pourquoi il s'est fâché. La version d'<span class=\"nom\">Anas</span> ajoute la prière, les pleurs, <em>« Où est ma place ? »</em>, et le Paradis et l'Enfer montrés sur le mur ; <span class=\"nom\">Abû Mûsâ</span> seul a le second homme, l'affranchi de <span class=\"nom\">Shayba</span>. Le texte de référence est dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>: c'est aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Anas</span> et les compagnons</strong><br><br><span class=\"nom\">Muslim </span>12 · <span class=\"nom\">Anas</span>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« On nous avait interdit d'interroger le Messager d'Allah ﷺ sur quoi que ce soit ; nous aimions donc qu'un homme du désert, intelligent, vienne l'interroger pendant que nous écoutions. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">Bukhârî </span>7293",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> : <em>« Nous étions chez <span class=\"nom\">'Umar</span> ; il dit : On nous a interdit de nous compliquer les choses (at-takalluf). »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, <span class=\"nom\">Ubayy ibn <span class=\"nom\">Ka'b</span></span>, <span class=\"nom\">'Ammâr</span>, <span class=\"nom\">Mu'âdh</span></strong><br><br><span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/245-246",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils ne voulaient pas répondre aux questions sur ce qui n'était pas encore arrivé ; <span class=\"nom\">Zayd</span> demandait : <em>« Est-ce arrivé ? »</em>, et, si l'on disait non : <em>« Laissez cela jusqu'à ce que cela arrive »</em> ; <span class=\"nom\">Ubayy</span> et <span class=\"nom\">'Ammâr</span> promettaient de chercher la réponse quand la chose arriverait (voir aussi la fiche 15.11)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Il détesta ces questions et les blâma »</em></strong><br><br><span class=\"nom\">Bukhârî </span>5259 · <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Âsim</span> demanda, pour <span class=\"nom\">'Uwaymir</span>, ce que doit faire un homme qui trouve un autre homme avec sa femme ; le Messager d'Allah ﷺ détesta ces questions et les blâma (voir la fiche 15.3)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le chameau perdu</strong><br><br><span class=\"nom\">Bukhârî </span>91 · <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un homme demanda : <em>« Et le chameau perdu ? »</em> ; il se fâcha jusqu'à en avoir les joues rouges (voir la fiche 15.4)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les nombreuses questions</strong><br><br><span class=\"nom\">Bukhârî </span>7292 · <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn <span class=\"nom\">Shu'ba</span></span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il interdisait : « on dit », « il a dit », les nombreuses questions, et le gaspillage de l'argent. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Qui est mon père ? »</em>, le jour de l'éclipse</strong><br><br><span class=\"nom\">Ahmad </span>26992 · <span class=\"nom\"><span class=\"nom\">Asmâ'</span></span><span class=\"nom\"> bint Abî Bakr</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Après la prière de l'éclipse du soleil, il monta sur le minbar et dit : <em>« Ô gens, vous ne me demanderez rien, jusqu'à ce que je descende, sans que je vous le dise. »</em> Un homme se leva : <em>« Qui est mon père ? »</em> — <em>« Ton père est un tel »</em>, celui à qui on le rattachait. <span class=\"nom\">Al-Haythamî</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span>, sauf <span class=\"nom\">Muhammad ibn <span class=\"nom\">'Abbâd</span> ibn <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn az-Zubayr</span></span>, qui est digne de confiance »</em> (<span class=\"nom\">Majma'</span> 18690). Pour<span class=\"nom\"> Ibn Hajar</span>, le sermon du dhuhr raconté par <span class=\"nom\">Anas</span> est une autre histoire que celle de l'éclipse (<span class=\"nom\">Fath al-Bârî</span> 2/541)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Faut-il éviter de poser beaucoup de questions, ou des questions sur ce qui n'est pas encore arrivé ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils les évitaient : <span class=\"nom\">Anas</span> dit qu'on leur avait interdit d'interroger le Prophète ﷺ (<span class=\"nom\">Muslim</span> 12) ; <span class=\"nom\">'Umar</span>, <span class=\"nom\">Ibn 'Umar</span>, <span class=\"nom\">Zayd</span>, <span class=\"nom\">Ubayy</span>, <span class=\"nom\">'Ammâr</span> et <span class=\"nom\">Mu'âdh</span> refusaient de répondre sur ce qui n'était pas arrivé. Mais <span class=\"nom\">Ubayy</span> et <span class=\"nom\">'Ammâr</span> promettaient de chercher la réponse quand la chose arriverait.<br><br>Sources :<span class=\"nom\"> Muslim </span>12 ·<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 7293 · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/245-246"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pareil : <span class=\"nom\">Tâwûs</span> rapporte la parole de <span class=\"nom\">Mu'âdh</span>, <em>« Ne vous pressez pas pour le malheur avant qu'il n'arrive »</em> ; <span class=\"nom\">Masrûq</span> raconte qu'<span class=\"nom\">Ubayy</span> lui demanda : <em>« Est-ce déjà arrivé ? »</em> ; et <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> disait : <em>« Les pires serviteurs d'Allah suivent les pires questions »</em>.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/246-247"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mâlik</span> : <em>« J'ai connu cette ville [Médine] : on y détestait cette abondance [de questions] où sont les gens aujourd'hui »</em> ;<span class=\"nom\"> Ahmad </span>demandait : <em>« Cette question est-elle arrivée ? »</em> Mais, dit <span class=\"nom\">Ibn Rajab</span>, des savants de l'opinion (ra'y) ont multiplié les questions sur des cas qui n'arrivent pas. Et, selon <span class=\"nom\">Ibn 'Abd al-Barr</span>, la plupart des savants comprennent l'interdit ainsi : multiplier les questions sur les cas, les questions pièges et les cas inventés.<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/247-248 · <span class=\"nom\">Fath al-Bârî</span> 13/270"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non sur les cas inventés à l'avance : <span class=\"nom\">Ibn Rajab</span> montre que les uns les refusaient, et que d'autres les ont multipliés ; les questions pièges, elles, sont blâmées (<span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">Ibn Rajab</span>).<br><br>Sources : <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Jâmi' al-'ulûm</span> 1/248 · <span class=\"nom\">Fath al-Bârî</span> 13/270"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ça a changé, en partie.</strong> Les compagnons ne répondaient pas à ce qui n'était pas arrivé, et <span class=\"nom\">Mâlik</span> et<span class=\"nom\"> Ahmad </span>faisaient de même ; mais, plus tard, des savants ont écrit des réponses pour beaucoup de cas imaginés.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Pourquoi s'est-il fâché ?</strong> <span class=\"nom\">Abû Mûsâ</span> le dit : on l'interrogeait sur des choses qu'il n'aimait pas, et l'on insistait. Chez <span class=\"nom\">Anas</span>, ils l'avaient <em>« fatigué de questions »</em>. <span class=\"nom\">An-Nawawî</span> donne trois raisons pour lesquelles il n'aimait pas les nombreuses questions : une question peut faire interdire une chose aux musulmans (<span class=\"nom\">Bukhârî</span> 7289) ; la réponse peut faire mal à celui qui demande, comme ici ; et le presser de questions lui cause de la peine, ce qui peut perdre ceux qui le font (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/110).<br><br><strong>Quelles questions ?</strong><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> : entre autres, la question de l'Heure [de la fin du monde], et des choses semblables (<span class=\"nom\">Fath al-Bârî</span> 1/187). Ici : <em>« Qui est mon père ? »</em>, <em>« Où est ma place ? »</em>, <em>« Suis-je au Paradis ? »</em> ; et, selon<span class=\"nom\"> Ibn 'Abbâs</span>, des gens demandaient pour se moquer : <em>« Qui est mon père ? »</em>, <em>« Où est ma chamelle ? »</em>. Pour<span class=\"nom\"> Ibn Hajar</span>, ces questions venaient pour se moquer, pour l'éprouver, ou pour compliquer une chose qui, sans la question, serait restée permise (<span class=\"nom\">Fath al-Bârî</span> 8/282).<br><br><strong>Pourquoi <em>« Demandez-moi ! »</em>, alors ?</strong> Pour <span class=\"nom\">al-Qâdî <span class=\"nom\">'Iyâd</span></span>, il l'a dit en colère : il aurait préféré laisser ces questions, mais il a répondu, parce qu'on ne peut pas repousser une question, et parce qu'il voyait leur envie de savoir. Et les savants disent qu'il ne pouvait répondre sur les choses cachées que parce qu'Allah le lui faisait savoir (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/113).<br><br><strong>Pourquoi <span class=\"nom\">'Abdallah ibn Hudhâfa</span> a-t-il demandé ?</strong> Dans les disputes, on disait de lui qu'il était le fils d'un autre que son père (<span class=\"nom\">Qatâda</span>, d'après <span class=\"nom\">Anas</span>) ; <span class=\"nom\">an-Nawawî</span> : c'était une habitude d'avant l'islam, de s'attaquer aux origines des gens (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/114). Il voulait <em>« être tranquille »</em>, <em>« libérer sa poitrine de ce qu'on disait »</em> (<span class=\"nom\">Humayd</span> et <span class=\"nom\">Thâbit</span>, d'après <span class=\"nom\">Anas</span>), <em>« savoir qui était son père »</em> (<span class=\"nom\">Abû Salama</span>, d'après <span class=\"nom\">Abû Hurayra</span>). Sa mère lui reprocha d'avoir risqué de la couvrir de honte devant tout le monde ; il répondit : <em>« Par Allah, s'il m'avait rattaché à un esclave noir, je l'aurais suivi »</em> (<span class=\"nom\">az-Zuhrî</span>, chez <span class=\"nom\">Muslim</span>). Pour <span class=\"nom\">an-Nawawî</span>, il ne savait peut-être pas que l'adultère ne donne pas de père à l'enfant, comme <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span> dans l'histoire du fils de la servante de <span class=\"nom\">Zam'a</span> (voir la fiche 13.2) ; il donne aussi une autre explication (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/114).<br><br><strong>Que veut dire la réaction de <span class=\"nom\">'Umar</span> ?</strong> Chez <span class=\"nom\">Abû Mûsâ</span> : <em>« nous nous repentons devant Allah »</em> ; chez <span class=\"nom\">Anas</span> : <em>« Nous sommes satisfaits d'Allah comme Seigneur… »</em>. Pour<span class=\"nom\"> Ibn Hajar</span>, il a dit tout cela, et chaque compagnon a gardé ce qu'il avait retenu ; c'est bien la même séance, puisque les deux racontent la question de <span class=\"nom\">'Abdallah ibn Hudhâfa</span> (<span class=\"nom\">Fath al-Bârî</span> 1/187). Pour <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">'Umar</span> s'est mis à genoux par respect, et pour protéger les musulmans, de peur qu'ils ne fassent du tort au Prophète ﷺ ; ses mots veulent dire : <em>« Ce que nous avons du Livre d'Allah et de la sunna de notre Prophète nous suffit, sans questions »</em> (<span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/113).<br><br><strong>Les compagnons ont-ils eu peur ?</strong> Oui : chacun pleurait, la tête enveloppée (<span class=\"nom\">Qatâda</span>) ; ils craignaient que ce soit l'annonce d'une chose qui arrivait (<span class=\"nom\">Sa'îd</span>, d'après <span class=\"nom\">Qatâda</span>, chez <span class=\"nom\">Muslim</span>) ; et <em>« aucun jour ne fut plus dur pour eux »</em> (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, chez <span class=\"nom\">Muslim</span>). Pour<span class=\"nom\"> Ibn Hajar</span>, ils surveillaient l'état du Prophète ﷺ, et craignaient, quand il se fâchait, que ce soit pour une chose qui les toucherait tous (<span class=\"nom\">Fath al-Bârî</span> 13/270).<br><br><strong>Qui étaient ces hommes ?</strong> Le premier : <span class=\"nom\">'Abdallah ibn Hudhâfa as-Sahmî</span> (<span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Humayd</span>, d'après <span class=\"nom\">Anas</span> ; <span class=\"nom\">Abû Salama</span>, d'après <span class=\"nom\">Abû Hurayra</span>) ; d'autres récits disent <span class=\"nom\">Qays</span>, ou <span class=\"nom\">Khârija</span>, fils de <span class=\"nom\">Hudhâfa</span>, mais le premier est le plus connu (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 8/281) ; <em>« <span class=\"nom\">Khârija</span> »</em> vient de <span class=\"nom\">Sulaymân at-Taymî</span>, d'après <span class=\"nom\">Qatâda</span>, et<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> dit que celui qui demanda est <span class=\"nom\">'Abdallah</span>, le frère de <span class=\"nom\">Khârija</span> (<span class=\"nom\">Fath al-Bârî</span> 13/44). Le second : <span class=\"nom\">Sa'd</span>, fils de <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba</span> (<span class=\"nom\">Ibn 'Abd al-Barr</span>, cité par<span class=\"nom\"> Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 1/187). Celui qui demanda <em>« Où est ma place ? »</em> :<span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> n'a trouvé son nom dans aucun chemin, et pense qu'on l'a tu exprès, pour le couvrir ; celui à qui il répondit <em>« Au Paradis »</em> (chez <span class=\"nom\">Abû Firâs</span>), il ne connaît pas son nom non plus (<span class=\"nom\">Fath al-Bârî</span> 13/269).<br><br><strong>Le verset 5:101 est-il descendu ce jour-là ?</strong> <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> et <span class=\"nom\">Abû Hurayra</span> le disent ; <span class=\"nom\">Qatâda</span> récitait ce verset avec ce hadith ; <span class=\"nom\">az-Zuhrî</span>, lui, n'en parle pas.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le relie aux questions posées pour se moquer ; et <span class=\"nom\">'Alî</span>, à la question du pèlerinage (voir la fiche 15.1). Pour<span class=\"nom\"> Ibn Hajar</span>, rien n'empêche que plusieurs causes se soient réunies (<span class=\"nom\">Fath al-Bârî</span> 8/282).<br><br><strong>Faut-il donc ne plus poser de questions ?</strong> Non. Pour <span class=\"nom\">al-Khattâbî</span> et d'autres, à propos du hadith du <em>« plus grand coupable »</em>, le blâme vise celui qui demande pour compliquer, ou pour mettre dans l'embarras, sur une chose dont il n'a pas besoin ; celui qui demande parce qu'une chose lui est arrivée n'a ni péché ni reproche, car le Coran dit : <em>« Demandez aux gens du Rappel, si vous ne savez pas »</em> (16:43) (<span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Sharh<span class=\"nom\"> Muslim</span></span> 15/111). Et les compagnons aimaient entendre les questions d'un homme du désert intelligent (<span class=\"nom\">Muslim</span> 12).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Le Prophète ﷺ se fâchait quand on le pressait de questions inutiles : chercher ce qui est caché, ou ce qui ne sert à rien, peut faire mal à celui qui demande et aux autres. On demande ce dont on a besoin, avec respect, et l'on sait s'arrêter. Comme <span class=\"nom\">'Umar</span>, on revient vers Allah, et l'on se contente de ce qu'Il a donné.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non pour l'essentiel : partout, quelqu'un demande « Qui est mon père ? » ; dans la plupart des récits, <span class=\"nom\">'Umar</span> calme les choses, et, dans beaucoup, le Prophète ﷺ est fâché. Elles diffèrent sur le début (des questions qu'il n'aimait pas, chez <span class=\"nom\">Abû Mûsâ</span> et <span class=\"nom\">Qatâda</span> ; une chose qui lui était parvenue, chez <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> ; un sermon après la prière, chez <span class=\"nom\">az-Zuhrî</span> ; « Ceux d'avant vous ont péri à cause de leurs nombreuses questions », chez <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span>), sur les autres questions (« Qui est mon père ? » une seconde fois, chez <span class=\"nom\">Abû Mûsâ</span> seul ; « Où est ma place ? » — « En Enfer », chez <span class=\"nom\">Anas</span>, « Où est mon père ? », chez <span class=\"nom\">Abû Hurayra</span>, ou « Suis-je au Paradis ? », chez <span class=\"nom\">Abû Firâs</span> ; « Au Paradis », pour un autre homme, chez <span class=\"nom\">Abû Firâs</span> seul ; le pèlerinage chaque année, dans un chemin d'<span class=\"nom\">Anas</span>), sur les mots de <span class=\"nom\">'Umar</span>, et sur le verset 5:101 (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, <span class=\"nom\">Abû Hurayra</span>,<span class=\"nom\"> Ibn 'Abbâs</span>).</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.2\"><em>« Comme on insistait, il se fâcha »</em> : les questions qu'il n'aimait pas</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:15.2\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.2\"><span class=\"nom\">Bukhârî </span>92</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Muslim</span>, par <span class=\"nom\">Abû Mûsâ</span> et par <span class=\"nom\">Anas</span> ; <span class=\"nom\">Abû Hurayra</span> : chaîne bonne selon <span class=\"nom\">Ibn Kathîr</span> ; <span class=\"nom\">Abû Firâs</span> : <em>« ses hommes sont ceux du <span class=\"nom\">Sahîh</span> »</em> selon <span class=\"nom\">al-Haythamî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span> (six élèves), <span class=\"nom\">Abû Hurayra</span> (deux élèves) et <span class=\"nom\">Abû Firâs</span> racontent la scène ;<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> parle de ces questions en général"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 11 compagnons connaissaient cette idée</strong> : il n'aimait pas qu'on le presse de questions inutiles. <span class=\"nom\">Abû Mûsâ</span>, <span class=\"nom\">Anas</span>, <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Abû Firâs</span> racontent cette scène ;<span class=\"nom\"> Ibn 'Abbâs</span>, des questions posées pour se moquer (<span class=\"nom\">Bukhârî</span> 4622) ; <span class=\"nom\">Sahl ibn <span class=\"nom\">Sa'd</span></span>, qu'<em>« il détesta ces questions et les blâma »</em> (<span class=\"nom\">Bukhârî</span> 5259) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Khâlid</span></span>, qu'il se fâcha pour la question du chameau perdu (<span class=\"nom\">Bukhârî</span> 91) ; <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, qu'il interdisait <em>« les nombreuses questions »</em> (<span class=\"nom\">Bukhârî</span> 7292) ; <span class=\"nom\">Sa'd ibn <span class=\"nom\">Abî Waqqâs</span></span>, que le plus grand coupable est celui dont la question a fait interdire une chose (<span class=\"nom\">Bukhârî</span> 7289) ; <span class=\"nom\">Abû Tha'laba</span>, qu'Allah <em>« s'est tu sur des choses, sans les oublier : ne les fouillez pas »</em> (<span class=\"nom\">ad-Dâraqutnî</span> 4396) ; et <span class=\"nom\">'Umar</span> disait : <em>« On nous a interdit de nous compliquer les choses »</em> (<span class=\"nom\">Bukhârî</span> 7293)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Mûsâ</span> : on interrogea le Prophète ﷺ sur des choses qu'il n'aimait pas. Comme on insistait, il se fâcha, puis il dit aux gens : <em>« Demandez-moi ce que vous voulez. »</em> Un homme dit : <em>« Qui est mon père ? »</em> Il dit : <em>« Ton père est <span class=\"nom\">Hudhâfa</span>. »</em> Un autre se leva et dit : <em>« Qui est mon père, ô Messager d'Allah ? »</em> Il dit : <em>« Ton père est <span class=\"nom\">Sâlim</span>, l'affranchi de <span class=\"nom\">Shayba</span>. »</em> Quand <span class=\"nom\">'Umar</span> vit ce qu'il y avait sur son visage, il dit : <em>« Ô Messager d'Allah, nous nous repentons devant Allah, le Puissant et le Majestueux. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire qu'on peut tout demander au Prophète ﷺ. Ici, des gens insistent avec des questions qu'il n'aimait pas, et il se fâche. On demande ce dont on a besoin, avec respect, et on sait s'arrêter."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Pourquoi s'est-il fâché ? Quelles questions ? Pourquoi <em>« Demandez-moi ! »</em>, alors ? Pourquoi <span class=\"nom\">'Abdallah ibn Hudhâfa</span> a-t-il demandé ? Que veut dire la réaction de <span class=\"nom\">'Umar</span> ? Les compagnons ont-ils eu peur ? Qui étaient ces hommes ? Le verset 5:101 est-il descendu ce jour-là ? Faut-il donc ne plus poser de questions ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> éviter les nombreuses questions, et celles sur ce qui n'est pas arrivé ?<br><br><strong>Compagnons :</strong> ils les évitaient, et ne répondaient pas à ce qui n'était pas arrivé.<br><br><strong>2e génération :</strong> pareil (<span class=\"nom\">Tâwûs</span>, <span class=\"nom\">Masrûq</span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>).<br><br><strong>Écoles :</strong> <span class=\"nom\">Mâlik</span> et<span class=\"nom\"> Ahmad</span>, pareil ; d'autres, selon <span class=\"nom\">Ibn Rajab</span>, ont multiplié les cas imaginés.<br><br><strong>Verdict : ça a changé, en partie.</strong> Les compagnons attendaient que la chose arrive ; plus tard, on a écrit pour des cas imaginés."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Le Prophète ﷺ se fâchait quand on le pressait de questions inutiles : chercher ce qui est caché, ou ce qui ne sert à rien, peut faire mal à celui qui demande et aux autres. On demande ce dont on a besoin, avec respect, et l'on sait s'arrêter. Comme <span class=\"nom\">'Umar</span>, on revient vers Allah, et l'on se contente de ce qu'Il a donné.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non pour l'essentiel : partout, quelqu'un demande « Qui est mon père ? » ; dans la plupart des récits, <span class=\"nom\">'Umar</span> calme les choses, et, dans beaucoup, le Prophète ﷺ est fâché. Elles diffèrent sur le début (des questions qu'il n'aimait pas, chez <span class=\"nom\">Abû Mûsâ</span> et <span class=\"nom\">Qatâda</span> ; une chose qui lui était parvenue, chez <span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span> ; un sermon après la prière, chez <span class=\"nom\">az-Zuhrî</span> ; « Ceux d'avant vous ont péri à cause de leurs nombreuses questions », chez <span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span>), sur les autres questions (« Qui est mon père ? » une seconde fois, chez <span class=\"nom\">Abû Mûsâ</span> seul ; « Où est ma place ? » — « En Enfer », chez <span class=\"nom\">Anas</span>, « Où est mon père ? », chez <span class=\"nom\">Abû Hurayra</span>, ou « Suis-je au Paradis ? », chez <span class=\"nom\">Abû Firâs</span> ; « Au Paradis », pour un autre homme, chez <span class=\"nom\">Abû Firâs</span> seul ; le pèlerinage chaque année, dans un chemin d'<span class=\"nom\">Anas</span>), sur les mots de <span class=\"nom\">'Umar</span>, et sur le verset 5:101 (<span class=\"nom\">Mûsâ ibn <span class=\"nom\">Anas</span></span>, <span class=\"nom\">Abû Hurayra</span>,<span class=\"nom\"> Ibn 'Abbâs</span>).</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "8ac73c3d-082c"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Mûsâ",
+     "mort": "50 ou après"
+    },
+    {
+     "nom": "Abû Burda",
+     "mort": "104"
+    },
+    {
+     "nom": "Burayd",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Usâma",
+     "mort": "201"
+    },
+    {
+     "nom": "Anas",
+     "mort": "92 ou 93"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Shu'ayb",
+     "mort": "162 ou après"
+    },
+    {
+     "nom": "Ma'mar",
+     "mort": "154"
+    },
+    {
+     "nom": "Yûnus",
+     "mort": "159"
+    },
+    {
+     "nom": "Qatâda",
+     "mort": "après 110"
+    },
+    {
+     "nom": "Hishâm",
+     "mort": "154"
+    },
+    {
+     "nom": "Sa'îd",
+     "mort": "156 ou 157"
+    },
+    {
+     "nom": "Mûsâ ibn Anas",
+     "mort": "?"
+    },
+    {
+     "nom": "Shu'ba",
+     "mort": "160"
+    },
+    {
+     "nom": "Abû Sufyân",
+     "mort": "?"
+    },
+    {
+     "nom": "al-A'mash",
+     "mort": "147 ou 148"
+    },
+    {
+     "nom": "Humayd",
+     "mort": "142 ou 143"
+    },
+    {
+     "nom": "Thâbit",
+     "mort": "après 120"
+    },
+    {
+     "nom": "Abû Hurayra",
+     "mort": "57 à 59"
+    },
+    {
+     "nom": "Abû Sâlih",
+     "mort": "101"
+    },
+    {
+     "nom": "Qays ibn ar-Rabî'",
+     "mort": "un peu après 160"
+    },
+    {
+     "nom": "Abû Salama",
+     "mort": "94 ou 104"
+    },
+    {
+     "nom": "Muhammad ibn 'Amr",
+     "mort": "145"
+    },
+    {
+     "nom": "Abû Firâs",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû 'Imrân al-Jawnî",
+     "mort": "128 ou après"
+    },
+    {
+     "nom": "al-'Ammî",
+     "mort": "187 ou après"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Abû l-Juwayriya",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Khaythama",
+     "mort": "172 à 174"
+    },
+    {
+     "nom": "Abû Wâ'il",
+     "mort": "entre 99 et 101"
+    },
+    {
+     "nom": "as-Suddî",
+     "mort": "127"
+    },
+    {
+     "nom": "'Ikrima",
+     "mort": "104"
+    },
+    {
+     "nom": "Tâwûs",
+     "mort": "106"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "al-Bazzâr",
+     "mort": "292"
+    },
+    {
+     "nom": "Abû Ya'lâ",
+     "mort": "307"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "at-Tabarî",
+     "mort": "310"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "Ibn Sa'd",
+     "mort": "230"
+    },
+    {
+     "nom": "Ibn Kathîr",
+     "mort": "774"
+    },
+    {
+     "nom": "al-Haythamî",
+     "mort": "807"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

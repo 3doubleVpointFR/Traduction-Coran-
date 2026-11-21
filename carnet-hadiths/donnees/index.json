@@ -1,0 +1,614 @@
+[
+ {
+  "num": "1.1",
+  "theme": 1,
+  "titre": "Le bédouin qui urine dans la mosquée",
+  "copie_de": null
+ },
+ {
+  "num": "1.2",
+  "theme": 1,
+  "titre": "« Il n'y a pas de mal » : les rites du pèlerinage dans le désordre",
+  "copie_de": null
+ },
+ {
+  "num": "1.3",
+  "theme": 1,
+  "titre": "Abû Barza et sa monture : « J'ai été témoin de sa facilité »",
+  "copie_de": null
+ },
+ {
+  "num": "1.4",
+  "theme": 1,
+  "titre": "Les compagnons s'endorment en attendant la prière, puis le Prophète ﷺ prie avec eux",
+  "copie_de": null
+ },
+ {
+  "num": "1.5",
+  "theme": 1,
+  "titre": "Passer les mains mouillées sur le turban et les chaussons",
+  "copie_de": null
+ },
+ {
+  "num": "1.6",
+  "theme": 1,
+  "titre": "L'épouse de Safwân ibn al-Mu'attal : « Quand tu te réveilles, prie »",
+  "copie_de": null
+ },
+ {
+  "num": "1.7",
+  "theme": 1,
+  "titre": "« À Médine, résidant, pas en voyage » : le Prophète ﷺ réunit deux prières chez lui",
+  "copie_de": null
+ },
+ {
+  "num": "2.1",
+  "theme": 2,
+  "titre": "Abû Rifâ'a, l'étranger qui interrompt le sermon",
+  "copie_de": null
+ },
+ {
+  "num": "2.2",
+  "theme": 2,
+  "titre": "L'homme pauvrement vêtu qui entre pendant le sermon",
+  "copie_de": null
+ },
+ {
+  "num": "2.3",
+  "theme": 2,
+  "titre": "« Ne le maudissez pas, il aime Allah et Son Messager » — 'Abdallah surnommé Himâr",
+  "copie_de": null
+ },
+ {
+  "num": "2.4",
+  "theme": 2,
+  "titre": "Le bédouin qui urine dans la mosquée",
+  "copie_de": "1.1"
+ },
+ {
+  "num": "3.1",
+  "theme": 3,
+  "titre": "La qibla et la vraie piété",
+  "copie_de": null
+ },
+ {
+  "num": "3.2",
+  "theme": 3,
+  "titre": "L'homme d'Irak et le sang du moustique",
+  "copie_de": null
+ },
+ {
+  "num": "3.3",
+  "theme": 3,
+  "titre": "L'homme promis au Paradis",
+  "copie_de": null
+ },
+ {
+  "num": "3.4",
+  "theme": 3,
+  "titre": "« Le meilleur des gens est le plus utile aux autres »",
+  "copie_de": null
+ },
+ {
+  "num": "4.1",
+  "theme": 4,
+  "titre": "« N'empêchez pas les servantes d'Allah d'aller aux mosquées d'Allah »",
+  "copie_de": null
+ },
+ {
+  "num": "4.2",
+  "theme": 4,
+  "titre": "Les femmes à la prière de l'aube",
+  "copie_de": null
+ },
+ {
+  "num": "4.3",
+  "theme": 4,
+  "titre": "« La prière de la femme chez elle est meilleure »",
+  "copie_de": null
+ },
+ {
+  "num": "5.1",
+  "theme": 5,
+  "titre": "Umm Waraqa dirige la prière de sa maison",
+  "copie_de": null
+ },
+ {
+  "num": "5.2",
+  "theme": 5,
+  "titre": "« Que vous dirige celui d'entre vous qui lit le plus le Coran » : 'Amr ibn Salima, imam de sa tribu",
+  "copie_de": null
+ },
+ {
+  "num": "6.1",
+  "theme": 6,
+  "titre": "Le mort tourmenté par les pleurs des siens, et la réponse de 'Aïcha",
+  "copie_de": null
+ },
+ {
+  "num": "6.2",
+  "theme": 6,
+  "titre": "Muhammad ﷺ a-t-il vu son Seigneur ? 'Aïcha répond à Masrûq",
+  "copie_de": null
+ },
+ {
+  "num": "6.3",
+  "theme": 6,
+  "titre": "La femme, l'âne et le chien, et la réponse de 'Aïcha",
+  "copie_de": null
+ },
+ {
+  "num": "6.4",
+  "theme": 6,
+  "titre": "« Sachez alors que j'ai menti sur lui » : Ibn 'Abbâs, le Coran et ce qui est bon",
+  "copie_de": null
+ },
+ {
+  "num": "7.1",
+  "theme": 7,
+  "titre": "« Pourquoi ne dirais-je pas ce qu'a dit le Messager d'Allah ﷺ ? » : Ibn Mas'ûd, l'épilation et le tatouage",
+  "copie_de": null
+ },
+ {
+  "num": "7.2",
+  "theme": 7,
+  "titre": "Les faux cheveux de la jeune mariée, et ce que le Prophète ﷺ appelait « le mensonge »",
+  "copie_de": null
+ },
+ {
+  "num": "7.3",
+  "theme": 7,
+  "titre": "« Les gens du Paradis y entreront sans poils, sans barbe… » : la barbe, au Paradis et ici-bas",
+  "copie_de": null
+ },
+ {
+  "num": "8.1",
+  "theme": 8,
+  "titre": "La feuille mangée par l'animal domestique",
+  "copie_de": null
+ },
+ {
+  "num": "9.1",
+  "theme": 9,
+  "titre": "Le vœu de la jeune femme au retour d'une expédition, et d'où vient « Tala'a al-badru »",
+  "copie_de": null
+ },
+ {
+  "num": "9.2",
+  "theme": 9,
+  "titre": "Les deux jeunes filles qui chantent chez 'Aïcha le jour de l'Aïd",
+  "copie_de": null
+ },
+ {
+  "num": "9.3",
+  "theme": 9,
+  "titre": "La chanteuse et le plateau",
+  "copie_de": null
+ },
+ {
+  "num": "9.4",
+  "theme": 9,
+  "titre": "La « balance romaine » : Ibn 'Umar, Ibn Ja'far et le luth",
+  "copie_de": null
+ },
+ {
+  "num": "9.5",
+  "theme": 9,
+  "titre": "Le banquet et les deux chanteuses : Hassân ibn Thâbit pleure en écoutant ses vers",
+  "copie_de": null
+ },
+ {
+  "num": "10.1",
+  "theme": 10,
+  "titre": "« Va la voir » : regarder avant de se marier",
+  "copie_de": null
+ },
+ {
+  "num": "10.2",
+  "theme": 10,
+  "titre": "« Tu connais ma parenté » : une demande à demi-mot",
+  "copie_de": null
+ },
+ {
+  "num": "10.3",
+  "theme": 10,
+  "titre": "Al-Fadl et la jeune femme de Khath'am : le Prophète ﷺ tourne le visage d'al-Fadl",
+  "copie_de": null
+ },
+ {
+  "num": "10.4",
+  "theme": 10,
+  "titre": "Abû Mûsâ et la femme qui le peigna après sa 'umra, au pèlerinage d'adieu",
+  "copie_de": null
+ },
+ {
+  "num": "10.5",
+  "theme": 10,
+  "titre": "Le lit partagé : Dubâ'a, al-Miqdâd et Sa'd sous une seule couverture",
+  "copie_de": null
+ },
+ {
+  "num": "11.1",
+  "theme": 11,
+  "titre": "Qui a vu le Prophète ﷺ prier le Duhâ ? Personne, sauf Umm Hâni'",
+  "copie_de": null
+ },
+ {
+  "num": "11.2",
+  "theme": 11,
+  "titre": "« Et le Prophète ﷺ ? — Je ne crois pas » : Ibn 'Umar et la prière du Duhâ",
+  "copie_de": null
+ },
+ {
+  "num": "11.3",
+  "theme": 11,
+  "titre": "L'appel du vendredi ajouté par 'Uthmân",
+  "copie_de": null
+ },
+ {
+  "num": "12.1",
+  "theme": 12,
+  "titre": "« Le halal est clair et le haram est clair » : la version choisie, et qui décide du halal et du haram",
+  "copie_de": null
+ },
+ {
+  "num": "12.2",
+  "theme": 12,
+  "titre": "« Ce sur quoi Allah s'est tu est une grâce » : ton Seigneur n'oublie rien",
+  "copie_de": null
+ },
+ {
+  "num": "12.3",
+  "theme": 12,
+  "titre": "Le beurre, le fromage et les fourrures : ce sur quoi Allah s'est tu, Il l'a pardonné",
+  "copie_de": null
+ },
+ {
+  "num": "12.4",
+  "theme": 12,
+  "titre": "« Je ne rends licite que ce qu'Allah a rendu licite » : une parole de la dernière maladie",
+  "copie_de": null
+ },
+ {
+  "num": "12.5",
+  "theme": 12,
+  "titre": "« Dis : je ne trouve, dans ce qui m'a été révélé, rien d'interdit… » : le verset 6:145, récité par Ibn 'Abbâs et 'Aïcha",
+  "copie_de": null
+ },
+ {
+  "num": "13.1",
+  "theme": 13,
+  "titre": "« Et comment, alors qu'elle a prétendu vous avoir allaités tous les deux ? » : 'Uqba et la parole d'une seule femme",
+  "copie_de": null
+ },
+ {
+  "num": "13.2",
+  "theme": 13,
+  "titre": "« L'enfant appartient au lit » : le fils de la servante de Zam'a, et le voile de Sawda",
+  "copie_de": null
+ },
+ {
+  "num": "13.3",
+  "theme": 13,
+  "titre": "« Et si des chiens qui ne sont pas des leurs se mêlent à eux, ne mange pas » : 'Adî ibn Hâtim et la chasse",
+  "copie_de": null
+ },
+ {
+  "num": "13.4",
+  "theme": 13,
+  "titre": "« Qu'il ne parte pas avant d'entendre un bruit ou de sentir une odeur » : le doute pendant la prière",
+  "copie_de": null
+ },
+ {
+  "num": "13.5",
+  "theme": 13,
+  "titre": "« Vous, dites le nom d'Allah dessus, et mangez » : la viande dont on ne sait pas si le nom d'Allah a été dit",
+  "copie_de": null
+ },
+ {
+  "num": "14.1",
+  "theme": 14,
+  "titre": "« Ce qui fait couler le sang, et sur quoi on a dit le nom d'Allah » : sans couteau, et le chameau qui s'enfuit",
+  "copie_de": null
+ },
+ {
+  "num": "14.2",
+  "theme": 14,
+  "titre": "« Si tu la piquais à la cuisse, cela te suffirait » : l'égorgement ailleurs qu'à la gorge",
+  "copie_de": null
+ },
+ {
+  "num": "14.3",
+  "theme": 14,
+  "titre": "« Elle cassa une pierre, et l'égorgea » : la bête qui allait mourir",
+  "copie_de": null
+ },
+ {
+  "num": "14.4",
+  "theme": 14,
+  "titre": "« Son égorgement est l'égorgement de sa mère » : le petit dans le ventre de la bête égorgée",
+  "copie_de": null
+ },
+ {
+  "num": "14.5",
+  "theme": 14,
+  "titre": "« Son eau purifie, et ses bêtes mortes sont permises » : la mer",
+  "copie_de": null
+ },
+ {
+  "num": "14.6",
+  "theme": 14,
+  "titre": "« Et si des chiens qui ne sont pas des leurs se mêlent à eux, ne mange pas » : 'Adî ibn Hâtim et la chasse",
+  "copie_de": "13.3"
+ },
+ {
+  "num": "14.7",
+  "theme": 14,
+  "titre": "« Vous, dites le nom d'Allah dessus, et mangez » : la viande dont on ne sait pas si le nom d'Allah a été dit",
+  "copie_de": "13.5"
+ },
+ {
+  "num": "15.1",
+  "theme": 15,
+  "titre": "« Si j'avais dit oui, cela serait devenu obligatoire » : le pèlerinage, chaque année ?",
+  "copie_de": null
+ },
+ {
+  "num": "15.2",
+  "theme": 15,
+  "titre": "« Comme on insistait, il se fâcha » : les questions qu'il n'aimait pas",
+  "copie_de": null
+ },
+ {
+  "num": "15.3",
+  "theme": 15,
+  "titre": "« Il détesta ces questions et les blâma » : la question de 'Uwaymir",
+  "copie_de": null
+ },
+ {
+  "num": "15.4",
+  "theme": 15,
+  "titre": "« Qu'as-tu à faire de lui ? » : le chameau perdu",
+  "copie_de": null
+ },
+ {
+  "num": "15.5",
+  "theme": 15,
+  "titre": "« Mets ton “et si” au Yémen » : la question sur la Pierre noire",
+  "copie_de": null
+ },
+ {
+  "num": "15.6",
+  "theme": 15,
+  "titre": "« Il te suffisait de faire ainsi » : 'Ammâr, qui s'était roulé dans la terre",
+  "copie_de": null
+ },
+ {
+  "num": "15.7",
+  "theme": 15,
+  "titre": "« Le remède de celui qui ne sait pas, c'est de demander » : le blessé à qui l'on ordonna de se laver",
+  "copie_de": null
+ },
+ {
+  "num": "15.8",
+  "theme": 15,
+  "titre": "« Il n'y a pas de mal » : les rites du pèlerinage dans le désordre",
+  "copie_de": "1.2"
+ },
+ {
+  "num": "15.9",
+  "theme": 15,
+  "titre": "L'homme d'Irak et le sang du moustique",
+  "copie_de": "3.2"
+ },
+ {
+  "num": "15.10",
+  "theme": 15,
+  "titre": "« Ce sur quoi Allah s'est tu est une grâce » : ton Seigneur n'oublie rien",
+  "copie_de": "12.2"
+ },
+ {
+  "num": "15.11",
+  "theme": 15,
+  "titre": "« Ils ne posaient que des questions utiles » : les treize questions des compagnons",
+  "copie_de": null
+ },
+ {
+  "num": "16.1",
+  "theme": 16,
+  "titre": "« Certains furent presque pris d'idées obsédantes » : la tristesse des compagnons à la mort du Prophète ﷺ",
+  "copie_de": null
+ },
+ {
+  "num": "16.2",
+  "theme": 16,
+  "titre": "« Il n'a plus d'élan pour rien, et il ne cesse de pleurer » : Ka'b ibn Mâlik et ses deux compagnons pendant les cinquante nuits",
+  "copie_de": null
+ },
+ {
+  "num": "16.3",
+  "theme": 16,
+  "titre": "« Hanzala est devenu hypocrite ! » : le cœur qui change, « une heure et une heure »",
+  "copie_de": null
+ },
+ {
+  "num": "16.4",
+  "theme": 16,
+  "titre": "« Des soucis qui ne me quittent pas, et des dettes » : Abû Umâma, assis à la mosquée en dehors des prières",
+  "copie_de": null
+ },
+ {
+  "num": "16.5",
+  "theme": 16,
+  "titre": "« Le diable s'est mis entre moi et ma prière » : 'Uthmân ibn Abî l-'Âs et Khinzib",
+  "copie_de": null
+ },
+ {
+  "num": "16.6",
+  "theme": 16,
+  "titre": "« Quand une chose l'accablait, il priait » : la prière comme refuge, et Ibn 'Abbâs à la mort de son frère",
+  "copie_de": null
+ },
+ {
+  "num": "16.7",
+  "theme": 16,
+  "titre": "« Allah ne punit pas pour les larmes de l'œil, ni pour la tristesse du cœur » : le Prophète ﷺ pleure chez Sa'd ibn 'Ubâda",
+  "copie_de": null
+ },
+ {
+  "num": "17.1",
+  "theme": 17,
+  "titre": "« Prenez des actes ce que vous pouvez supporter » : al-Hawlâ', qui ne dormait pas la nuit pour prier",
+  "copie_de": null
+ },
+ {
+  "num": "17.2",
+  "theme": 17,
+  "titre": "« Donne à chacun son droit » : Salmân chez Abû d-Dardâ', qui priait la nuit et jeûnait le jour",
+  "copie_de": null
+ },
+ {
+  "num": "17.3",
+  "theme": 17,
+  "titre": "« Jeûne un jour et romps le jeûne un jour » : 'Abdallah ibn 'Amr, qui voulait jeûner tous les jours et prier toutes les nuits",
+  "copie_de": null
+ },
+ {
+  "num": "18.1",
+  "theme": 18,
+  "titre": "« Il m'a empêchée de prier et de jeûner » : Hamna bint Jahsh et le saignement qui dure",
+  "copie_de": null
+ },
+ {
+  "num": "18.2",
+  "theme": 18,
+  "titre": "« La femme qui venait d'accoucher restait quarante jours » : Umm Salama et la prière après l'accouchement",
+  "copie_de": null
+ },
+ {
+  "num": "18.3",
+  "theme": 18,
+  "titre": "« Ce verset, nous ne pouvons pas le porter » : les compagnons devant une exigence trop lourde",
+  "copie_de": null
+ },
+ {
+  "num": "18.4",
+  "theme": 18,
+  "titre": "« Le calame est levé pour trois » : celui qui dort, l'enfant et celui qui a perdu la raison",
+  "copie_de": null
+ },
+ {
+  "num": "18.5",
+  "theme": 18,
+  "titre": "L'épouse de Safwân ibn al-Mu'attal : « Quand tu te réveilles, prie »",
+  "copie_de": null
+ },
+ {
+  "num": "18.6",
+  "theme": 18,
+  "titre": "« Par Allah, je ne l'ai pas priée » : le 'asr retardé, le jour du Fossé",
+  "copie_de": null
+ },
+ {
+  "num": "18.7",
+  "theme": 18,
+  "titre": "« Il n'y a pas de négligence dans le sommeil » : la prière manquée en dormant",
+  "copie_de": null
+ },
+ {
+  "num": "18.8",
+  "theme": 18,
+  "titre": "« Prie debout ; si tu ne peux pas, alors assis… » : la prière du malade",
+  "copie_de": null
+ },
+ {
+  "num": "18.9",
+  "theme": 18,
+  "titre": "« Il n'y a pas de part dans l'islam pour celui qui laisse la prière » : 'Umar poignardé",
+  "copie_de": null
+ },
+ {
+  "num": "19.1",
+  "theme": 19,
+  "titre": "Les palmiers de Médine",
+  "copie_de": null
+ },
+ {
+  "num": "19.2",
+  "theme": 19,
+  "titre": "Le vêtement qui traîne par orgueil, et Abû Bakr : « Tu n'es pas de ceux-là »",
+  "copie_de": null
+ },
+ {
+  "num": "19.3",
+  "theme": 19,
+  "titre": "Louer son champ : « le Prophète ﷺ a interdit de louer les champs », et la dispute dont parle Zayd ibn Thâbit",
+  "copie_de": null
+ },
+ {
+  "num": "19.4",
+  "theme": 19,
+  "titre": "Deux dattes d'un coup : « jusqu'à ce qu'il demande la permission à ses compagnons »",
+  "copie_de": null
+ },
+ {
+  "num": "19.5",
+  "theme": 19,
+  "titre": "« Les gens du Paradis y entreront sans poils, sans barbe… » : la barbe, au Paradis et ici-bas",
+  "copie_de": "7.3"
+ },
+ {
+  "num": "20.1",
+  "theme": 20,
+  "titre": "« Quelle heure est-ce donc ? » : 'Uthmân en retard au sermon de 'Umar",
+  "copie_de": null
+ },
+ {
+  "num": "20.2",
+  "theme": 20,
+  "titre": "« Il a réussi, s'il dit vrai » : l'homme du Najd et les obligations",
+  "copie_de": null
+ },
+ {
+  "num": "20.3",
+  "theme": 20,
+  "titre": "« Regardez si vous lui trouvez des [prières] volontaires » : le premier compte, le Jour de la Résurrection",
+  "copie_de": null
+ },
+ {
+  "num": "21.1",
+  "theme": 21,
+  "titre": "Les Abyssins qui dansent dans la mosquée",
+  "copie_de": null
+ },
+ {
+  "num": "21.2",
+  "theme": 21,
+  "titre": "Le kurraj, le petit cheval de bois : « Si je n'avais pas vu le Messager d'Allah ﷺ te laisser… »",
+  "copie_de": null
+ },
+ {
+  "num": "22.1",
+  "theme": 22,
+  "titre": "Le cadeau du Nayrûz offert à 'Alî",
+  "copie_de": null
+ },
+ {
+  "num": "22.2",
+  "theme": 22,
+  "titre": "La 'atîra de Rajab et le fara' : « Égorgez pour Allah, quel que soit le mois »",
+  "copie_de": null
+ },
+ {
+  "num": "23.1",
+  "theme": 23,
+  "titre": "« Serviteurs d'Allah, soignez-vous » : chaque maladie a sa guérison, sauf la vieillesse",
+  "copie_de": null
+ },
+ {
+  "num": "24.1",
+  "theme": 24,
+  "titre": "« Celui qui arrête une bête sur un chemin des musulmans… est responsable » : la bête laissée sur le chemin",
+  "copie_de": null
+ }
+]

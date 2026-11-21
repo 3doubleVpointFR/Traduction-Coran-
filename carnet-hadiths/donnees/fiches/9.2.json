@@ -1,0 +1,964 @@
+{
+ "num": "9.2",
+ "theme": 9,
+ "titre": "Les deux jeunes filles qui chantent chez 'Aïcha le jour de l'Aïd",
+ "titre_html": "Les deux jeunes filles qui chantent chez <span class=\"nom\">'Aïcha</span> le jour de l'Aïd",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "➖ Coran (il ne parle pas du chant ; ✅ il parle de la joie) · ✅ chaîne · ✅ idée connue (⚠️ des compagnons n'aimaient pas le chant)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ➖ pour le chant · ✅ pour la joie<br>Le Coran ne parle pas du chant (➖). Il invite à se réjouir de la grâce d'Allah ; et des compagnons citaient contre le chant le verset des <em>« paroles d'amusement »</em>.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 10:58</strong><br>✅ la joie",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Dis : Par la grâce d'Allah, et par Sa miséricorde ; qu'ils s'en réjouissent donc… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 6)<br><strong>Le contexte :</strong> juste avant, le Coran se dit une exhortation et une guérison pour les cœurs (10:57).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Prophète ﷺ dit : <em>« Chaque peuple a sa fête, et voici notre fête »</em> ; la joie de ce jour est permise."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 31:6</strong><br>⚠️ l'avis contraire",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et parmi les gens, il en est qui achètent des paroles d'amusement pour égarer du chemin d'Allah… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, le Coran décrit celui qui se détourne des versets avec orgueil (31:7).<br><strong>Ce qu'il dit pour ce hadith :</strong> <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> citaient ce verset contre le chant ; mais il blâme ceux qui veulent égarer du chemin d'Allah et s'en moquer, ce que ne font pas ces jeunes filles."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 952), de la compagne jusqu'à l'auteur, <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Aïcha</span></strong><br>m. 57 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> mère des croyants, femme du Prophète ﷺ ; <em>« la plus savante des femmes »</em> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ une compagne très connue.<br><strong>Hadiths :</strong> 2 210 : une des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Urwa ibn az-Zubayr</span></strong><br>m. 94 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> neveu de <span class=\"nom\">'Aïcha</span>, un des grands savants de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste, célèbre (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hishâm ibn <span class=\"nom\">'Urwa</span></span></strong><br>m. 145 ou 146 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils de <span class=\"nom\">'Urwa</span>, mort à 87 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, juriste ; il cachait parfois sa source (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Usâma</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Hammâd</span></span><span class=\"nom\"> ibn Usâma</span>)<br>m. 201 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Kûfa, mort à 80 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance et solide ; il cachait parfois sa source, et à la fin, il racontait d'après les livres d'autres (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Ubayd ibn Ismâ'îl</span></strong><br>m. 250 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> parmi les six grands recueils, chez <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> seulement (<span class=\"nom\">Ibn Hajar</span>) ; 50 autres passages chez al-Bukhârî, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> <span class=\"nom\">'Aïcha</span> est seule à raconter la scène, et <span class=\"nom\">'Urwa</span> seul à la transmettre d'elle ; ensuite, trois élèves la rapportent : <span class=\"nom\">Hishâm</span>, <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Abû l-Aswad</span>. <span class=\"nom\">Al-Bukhârî</span> et <span class=\"nom\">Muslim</span> la donnent par plusieurs chaînes.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ avis différents",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 6 compagnons connaissaient la question du chant aux jours de joie : <span class=\"nom\">'Aïcha</span> et <span class=\"nom\">Abû Bakr</span>, dans le récit ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383). ⚠️ Mais <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> rangeaient le chant parmi les <em>« paroles d'amusement »</em> (31:6)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span>, deux compagnons présents à Badr, écoutaient des jeunes filles chanter à une noce, et disaient que c'était permis aux noces (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "Dans le récit même, <span class=\"nom\">Abû Bakr</span> appelle ce chant <em>« la flûte du diable »</em> ; le Prophète ﷺ lui répond : <em>« Laisse-les… »</em>. Et <em>« Il y aura dans ma communauté des gens qui rendront permis… les instruments de musique »</em> (<span class=\"nom\">Abû Mâlik</span> ou <span class=\"nom\">Abû 'Âmir</span>, <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5590) : ce hadith est discuté, car <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> le cite sans dire qu'il l'a entendu de son maître."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, seule à raconter la scène ; d'après elle, son neveu <span class=\"nom\">'Urwa</span>, puis trois élèves : son fils <span class=\"nom\">Hishâm</span>, <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Abû l-Aswad</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 949-950, 952, 987-988, 2906-2907, 3529-3530 et 3931 ; <span class=\"nom\">Muslim</span> 892 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 1593 et 1597 ; <span class=\"nom\">Ibn Mâja</span> 1898"
+       },
+       {
+        "html": "authentique : <span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span>, par plusieurs chaînes"
+       },
+       {
+        "html": "une seule compagne, <span class=\"nom\">'Aïcha</span>, et un seul élève, <span class=\"nom\">'Urwa</span> ; puis trois chaînes : <span class=\"nom\">Hishâm</span>, <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî</span> 952</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ عَائِشَةَ قَالَتْ: دَخَلَ أَبُو بَكْرٍ وَعِنْدِي جَارِيَتَانِ مِنْ جَوَارِي الأَنْصَارِ تُغَنِّيَانِ بِمَا تَقَاوَلَتِ الأَنْصَارُ يَوْمَ بُعَاثَ، قَالَتْ: وَلَيْسَتَا بِمُغَنِّيَتَيْنِ، فَقَالَ أَبُو بَكْرٍ: أَمَزَامِيرُ الشَّيْطَانِ فِي بَيْتِ رَسُولِ اللَّهِ ﷺ؟ وَذَلِكَ فِي يَوْمِ عِيدٍ، فَقَالَ رَسُولُ اللَّهِ ﷺ: <em>«يَا أَبَا بَكْرٍ، إِنَّ لِكُلِّ قَوْمٍ عِيدًا، وَهَذَا عِيدُنَا»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">'Â'ichata</span> qâlat : dakhala <span class=\"nom\">Aboû Bakrin</span> wa 'indî jâriyatâni min jawârî-l-<span class=\"nom\">Ansâri</span> toughanniyâni bi-mâ taqâwalati-l-<span class=\"nom\">Ansârou</span> yawma Bou'âth, qâlat : wa laysatâ bi-moughanniyatayn, fa-qâla <span class=\"nom\">Aboû Bakr</span> : a-mazâmîrou-ch-chaytâni fî bayti rasoûli-llâhi ﷺ ? wa dhâlika fî yawmi 'îd, fa-qâla rasoûlou-llâhi ﷺ : <em>« Yâ <span class=\"nom\">Abâ Bakr</span>, inna li-koulli qawmin 'îdâ, wa hâdhâ 'îdounâ. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">'Aïcha</span> : <span class=\"nom\">Abû Bakr</span> entra chez moi. Il y avait chez moi deux jeunes filles des Ansâr, qui chantaient les poèmes que les Ansâr s'étaient lancés le jour de Bu'âth. — Elles n'étaient pas des chanteuses, précise <span class=\"nom\">'Aïcha</span>. — <span class=\"nom\">Abû Bakr</span> dit : <em>« Des flûtes du diable, dans la maison du Messager d'Allah ﷺ ? »</em> C'était un jour de fête. Le Messager d'Allah ﷺ dit : <em>« <span class=\"nom\">Abû Bakr</span>, chaque peuple a sa fête, et voici notre fête. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les Ansâr : les musulmans de Médine. Bu'âth : une bataille entre les deux tribus de Médine, les <span class=\"nom\">Aws</span> et les <span class=\"nom\">Khazraj</span>, quelques années avant l'Hégire ; chaque camp avait ses poèmes de fierté et de défi. <em>« Elles n'étaient pas des chanteuses »</em> : chanter n'était pas leur métier ; elles disaient simplement des vers. La flûte (mizmâr) : un instrument à vent ; <span class=\"nom\">Abû Bakr</span> appelle ainsi leur chant, qui détourne, dit <span class=\"nom\">Ibn Hajar</span>, du rappel d'Allah. Le jour de fête : l'Aïd ; les versions hésitent entre la fête de la rupture du jeûne et les jours de Minâ, les trois jours qui suivent la fête du sacrifice."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Bakr</span> entra chez moi ; il y avait deux jeunes filles qui chantaient. (<span class=\"nom\">Abû l-Aswad</span> : c'est d'abord le Messager d'Allah ﷺ qui entre ; <span class=\"nom\">az-Zuhrî</span> : <em>« elles jouaient du tambourin et frappaient »</em> ; <span class=\"nom\">Hishâm</span>, chez <span class=\"nom\">Shu'ba</span> : <em>« deux chanteuses »</em> ; chez <span class=\"nom\">Abû Mu'âwiya</span> : <em>« deux jeunes filles qui jouaient du tambourin »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "… des Ansâr, qui chantaient les poèmes que les Ansâr s'étaient lancés le jour de Bu'âth. (<span class=\"nom\">Abû l-Aswad</span> : <em>« le chant de Bu'âth »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "— Elles n'étaient pas des chanteuses, précise <span class=\"nom\">'Aïcha</span>.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 1 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span> (une version seulement)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Bakr</span> dit : <em>« Des flûtes du diable, dans la maison du Messager d'Allah ﷺ ? »</em> (<span class=\"nom\">Abû l-Aswad</span> : <em>« il me gronda : La flûte du diable, chez le Prophète ﷺ ! »</em> ; <span class=\"nom\">Shu'ba</span> : <em>« Flûte du diable ! »</em>, deux fois ; <span class=\"nom\">az-Zuhrî</span> : <em>« <span class=\"nom\">Abû Bakr</span> les gronda »</em>, sans les mots).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "C'était un jour de fête. (<span class=\"nom\">Ibn Mâja</span> : <em>« le jour de la fête de la rupture du jeûne »</em> ; <span class=\"nom\">Shu'ba</span> : <em>« un jour de rupture du jeûne ou de sacrifice »</em> ; <span class=\"nom\">az-Zuhrî</span> : <em>« aux jours de Minâ »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Messager d'Allah ﷺ dit : <em>« <span class=\"nom\">Abû Bakr</span>, chaque peuple a sa fête, et voici notre fête. »</em> (<span class=\"nom\">Shu'ba</span> : <em>« Laisse-les, <span class=\"nom\">Abû Bakr</span>… et notre fête, c'est ce jour »</em> ; <span class=\"nom\">az-Zuhrî</span> : <em>« Laisse-les, <span class=\"nom\">Abû Bakr</span>, ce sont des jours de fête »</em> ; <span class=\"nom\">Ma'mar</span> : <em>« … car chaque peuple a une fête »</em> ; <span class=\"nom\">Abû l-Aswad</span> : <em>« Laisse-les »</em>, seulement).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → son fils <span class=\"nom\">Hishâm</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ était allongé, le visage tourné (<span class=\"nom\">az-Zuhrî</span> : <em>« couvert de son vêtement »</em>) ; après le reproche, il se tourna vers <span class=\"nom\">Abû Bakr</span> (<span class=\"nom\">az-Zuhrî</span> : <em>« il découvrit son visage »</em>)."
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 2 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Quand il ne fit plus attention, je leur fis signe, et elles sortirent. »</em>"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">Abû l-Aswad</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« C'étaient les jours de Minâ, et le Messager d'Allah ﷺ était alors à Médine. »</em>"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span> (une version seulement)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, de <span class=\"nom\">'Aïcha</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 952",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa ibn az-Zubayr</span>, son neveu → <span class=\"nom\">Hishâm ibn <span class=\"nom\">'Urwa</span></span>, son fils → <span class=\"nom\">Abû Usâma</span> → <span class=\"nom\">'Ubayd ibn Ismâ'îl</span> → <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "b7597a10-45eb",
+     "legende": "Arbre des chaînes · 1 témoin, 1 élève, 3 chaînes"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions viennent de <span class=\"nom\">'Aïcha</span> par <span class=\"nom\">'Urwa</span>. D'après <span class=\"nom\">'Urwa</span>, le récit passe à son fils <span class=\"nom\">Hishâm</span> (par <span class=\"nom\">Abû Usâma</span> : <span class=\"nom\">Bukhârî</span> 952, <span class=\"nom\">Muslim</span>, <span class=\"nom\">Ibn Mâja</span> ; par <span class=\"nom\">Shu'ba</span> : <span class=\"nom\">Bukhârî</span> 3931 ; par <span class=\"nom\">Abû Mu'âwiya</span> : <span class=\"nom\">Muslim</span>), à <span class=\"nom\">az-Zuhrî</span> (par <span class=\"nom\">'Uqayl</span> : <span class=\"nom\">Bukhârî</span> 987 ; par <span class=\"nom\">'Amr ibn al-Hârith</span> : <span class=\"nom\">Muslim</span> ; par <span class=\"nom\">Ma'mar</span> et par <span class=\"nom\">Mâlik</span> : <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>) et à <span class=\"nom\">Abû l-Aswad Muhammad ibn <span class=\"nom\">'Abd ar-Rahmân</span></span> (par <span class=\"nom\">'Amr ibn al-Hârith</span> : <span class=\"nom\">Bukhârî</span> 949, <span class=\"nom\">Muslim</span>)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 952",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Hishâm</span> et <span class=\"nom\">Abû Usâma</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 892 (1re version) ; <span class=\"nom\">Ibn Mâja</span> 1898"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Hishâm</span> et <span class=\"nom\">Abû Usâma</span>"
+       },
+       {
+        "html": "Le même texte, avec <em>« une flûte du diable »</em> ; <span class=\"nom\">Ibn Mâja</span> précise : <em>« le jour de la fête de la rupture du jeûne »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 3931"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Hishâm</span> et <span class=\"nom\">Shu'ba</span>"
+       },
+       {
+        "html": "Le Prophète ﷺ était là, <em>« un jour de rupture du jeûne ou de sacrifice »</em> ; <em>« deux chanteuses »</em> chantaient ce que les Ansâr s'étaient lancé le jour de Bu'âth ; <span class=\"nom\">Abû Bakr</span> : <em>« Flûte du diable ! »</em>, deux fois. — <em>« Laisse-les, <span class=\"nom\">Abû Bakr</span> : chaque peuple a sa fête, et notre fête, c'est ce jour. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 892 (2e version)"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Hishâm</span> et <span class=\"nom\">Abû Mu'âwiya</span>"
+       },
+       {
+        "html": "<em>« Deux jeunes filles qui jouaient du tambourin »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 949-950 et 2906-2907 ; <span class=\"nom\">Muslim</span> 892 (5e version)"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">Abû l-Aswad</span> et <span class=\"nom\">'Amr ibn al-Hârith</span>"
+       },
+       {
+        "html": "Le Messager d'Allah ﷺ entre ; deux filles chantent <em>« le chant de Bu'âth »</em> ; il s'allonge et tourne son visage. <span class=\"nom\">Abû Bakr</span> entre et gronde <span class=\"nom\">'Aïcha</span> : <em>« La flûte du diable, chez le Prophète ﷺ ! »</em> — <em>« Laisse-les. »</em> <em>« Quand il ne fit plus attention, je leur fis signe, et elles sortirent. »</em> Puis les Abyssins (fiche 21.1)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 987-988 et 3529-3530"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">'Uqayl</span>"
+       },
+       {
+        "html": "<em>« Aux jours de Minâ »</em>, deux filles <em>« jouaient du tambourin et frappaient »</em> ; le Prophète ﷺ était couvert de son vêtement ; <span class=\"nom\">Abû Bakr</span> les gronda ; il découvrit son visage : <em>« Laisse-les, <span class=\"nom\">Abû Bakr</span>, ce sont des jours de fête. »</em> Puis les Abyssins, que <span class=\"nom\">'Umar</span> gronde (fiche 21.1)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 892 (3e version)"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">'Amr ibn al-Hârith</span>"
+       },
+       {
+        "html": "<em>« Elles chantaient et frappaient »</em> ; <span class=\"nom\">'Aïcha</span> ajoute, à propos des Abyssins : <em>« J'étais une jeune fille : mesurez ce que vaut une jeune fille qui aime jouer. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 1593"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Ma'mar</span>"
+       },
+       {
+        "html": "<em>« Deux filles qui frappaient deux tambourins »</em> ; <em>« Laisse-les, car chaque peuple a une fête. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 1597"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Mâlik</span>"
+       },
+       {
+        "html": "<em>« Elles jouaient du tambourin et chantaient »</em> ; <em>« Laisse-les, <span class=\"nom\">Abû Bakr</span>, ce sont des jours de fête. »</em> <em>« C'étaient les jours de Minâ, et le Messager d'Allah ﷺ était alors à Médine. »</em>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne au départ.</strong> Une seule personne raconte la scène, <span class=\"nom\">'Aïcha</span>, et un seul élève la tient d'elle : son neveu <span class=\"nom\">'Urwa</span>. Après <span class=\"nom\">'Urwa</span>, le récit se divise en trois chaînes : son fils <span class=\"nom\">Hishâm</span>, <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Abû l-Aswad</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 9 compagnons connaissaient la question du chant</strong> : <span class=\"nom\">'Aïcha</span> raconte la scène, et <span class=\"nom\">Abû Bakr</span> y vit des <em>« flûtes du diable »</em> ; <span class=\"nom\">Anas</span> raconte d'autres chants permis (<span class=\"nom\">Ibn Mâja</span> 1899 ; <span class=\"nom\">Bukhârî</span> 2834, 6161) ; <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span> fit chanter un chant bédouin sur la route du pèlerinage, et <span class=\"nom\">'Umar</span> le laissa faire (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 10/224) ; l'on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait des chants. Mais <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voyaient le chant dans les <em>« paroles futiles »</em> (31:6), et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouchait les oreilles devant une flûte (<span class=\"nom\">Abû Dâwûd</span> 4924)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un récit qui vient d'une seule personne n'est pas faible pour autant : <span class=\"nom\">'Aïcha</span> a vécu la scène chez elle, et <span class=\"nom\">'Urwa</span> est l'un des sept grands savants de Médine. Les trois chaînes qui partent de lui s'accordent sur l'essentiel : les deux filles, le reproche d'<span class=\"nom\">Abû Bakr</span>, et <em>« laisse-les »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong> <span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span> le rapportent tous les deux, par plusieurs chaînes."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les élèves de <span class=\"nom\">'Urwa</span> s'accordent sur le cœur de l'histoire : deux jeunes filles chantent un jour de fête, <span class=\"nom\">Abû Bakr</span> les gronde, et le Prophète ﷺ dit de les laisser, à cause de la fête (<em>« chaque peuple a sa fête »</em> : <span class=\"nom\">Hishâm</span> et <span class=\"nom\">az-Zuhrî</span>). La version de <span class=\"nom\">Bukhârî</span> 952 garde ce cœur en entier ; elle seule ajoute <em>« elles n'étaient pas des chanteuses »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr</span></strong><br><span class=\"nom\">Bukhârî</span> 952 ; <span class=\"nom\">Bukhârî</span> 987",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il gronde les deux filles chez sa fille <span class=\"nom\">'Aïcha</span> ; le Prophète ﷺ était couvert de son vêtement, si bien qu'<span class=\"nom\">Abû Bakr</span> le croyait endormi, explique <span class=\"nom\">Ibn Hajar</span>. Le Prophète ﷺ lui répond : <em>« Laisse-les. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Aïcha</span></strong><br><span class=\"nom\">Bukhârî</span> 949 ; <span class=\"nom\">al-Adab al-Mufrad</span> 1247",
+        "fond": "jaune"
+       },
+       {
+        "html": "Elle fait signe aux filles de sortir dès que le Prophète ﷺ ne regarde plus, de peur que son père ne se fâche, explique <span class=\"nom\">Ibn Hajar</span>. Plus tard, pour ses nièces qui souffraient après leur circoncision, elle accepte qu'on fasse venir quelqu'un pour les distraire ; mais en voyant le chanteur secouer la tête de plaisir, avec ses longs cheveux, elle dit : <em>« Pouah, un diable ! Faites-le sortir ! »</em> (bon selon <span class=\"nom\">al-Albânî</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span> et <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span></strong><br><span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-Kubrâ</span> 10/224 (récit d'<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sur la route du pèlerinage, <span class=\"nom\">'Abd ar-Rahmân</span> demande à <span class=\"nom\">Rabâh</span> de chanter un chant bédouin. <span class=\"nom\">'Umar</span> arrive : <em>« Qu'est-ce que cela ? »</em> — <em>« Il n'y a pas de mal : nous nous distrayons, et la route paraît moins longue. »</em> <span class=\"nom\">'Umar</span> : <em>« Si tu veux en écouter, prends les poèmes de <span class=\"nom\">Dirâr ibn al-Khattâb</span>. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> ; <span class=\"nom\">al-Hâkim</span> 2/411 ; <span class=\"nom\">al-Adab al-Mufrad</span> 1265",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sur le verset <em>« Parmi les gens, il en est qui achètent des paroles futiles, pour égarer loin du chemin d'Allah »</em> (sourate 31, verset 6), <span class=\"nom\">Ibn Mas'ûd</span> jure : <em>« C'est le chant ! »</em> ; <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> : <em>« Le chant, et ce qui lui ressemble. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span></strong><br><span class=\"nom\">Abû Dâwûd</span> 4924",
+        "fond": "jaune"
+       },
+       {
+        "html": "En entendant une flûte, il se boucha les oreilles et s'écarta du chemin, en disant avoir vu le Prophète ﷺ faire ainsi. <span class=\"nom\">Abû Dâwûd</span> juge ce récit <em>« munkar »</em>, peu sûr ; <span class=\"nom\">al-Albânî</span> le juge authentique."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Ja'far</span></strong><br><span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>",
+        "fond": "jaune"
+       },
+       {
+        "html": "On rapporte qu'il écoutait chez lui le chant d'une servante ; <span class=\"nom\">Ibn Taymiyya</span> répond que son geste ne pèse pas face aux paroles d'<span class=\"nom\">Ibn Mas'ûd</span>, d'<span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et d'<span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Allah vous a donné mieux »</em></strong><br><span class=\"nom\">Abû Dâwûd</span> 1134 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 1556 (récit d'<span class=\"nom\">Anas</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand le Prophète ﷺ arriva à Médine, les gens avaient deux jours où ils jouaient, depuis avant l'islam. <em>« Allah vous les a remplacés par deux jours meilleurs : le jour du sacrifice et le jour de la rupture du jeûne. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les filles de <span class=\"nom\">Banû n-Najjâr</span></strong><br><span class=\"nom\">Ibn Mâja</span> 1899 (récit d'<span class=\"nom\">Anas</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Dans une rue de Médine, des jeunes filles jouaient du tambourin et chantaient : <em>« Nous sommes des filles de <span class=\"nom\">Banû n-Najjâr</span> ; quel bon voisin que <span class=\"nom\">Muhammad</span> ! »</em> Le Prophète ﷺ leur dit : <em>« Allah sait que je vous aime. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les chants du fossé</strong><br><span class=\"nom\">Bukhârî</span> 2834 et 2835 (récits d'<span class=\"nom\">Anas</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "En creusant le fossé autour de Médine, les compagnons chantaient : <em>« Nous sommes ceux qui ont prêté serment à <span class=\"nom\">Muhammad</span>… »</em>, et le Prophète ﷺ leur répondait : <em>« Ô Allah, il n'y a de vraie vie que celle de l'au-delà… »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le chamelier <span class=\"nom\">Anjasha</span></strong><br><span class=\"nom\">Bukhârî</span> 6161 (récit d'<span class=\"nom\">Anas</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "En voyage, <span class=\"nom\">Anjasha</span>, un jeune serviteur noir du Prophète ﷺ, chantait pour faire avancer les chameaux qui portaient les femmes. <em>« Doucement, <span class=\"nom\">Anjasha</span>, avec les vases de verre ! »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le chant est-il permis en dehors des jours de fête ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ laisse chanter les deux filles, parce que c'est la fête ; <span class=\"nom\">Abû Bakr</span> y voyait des <em>« flûtes du diable »</em>. <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voient le chant dans <em>« les paroles futiles »</em> du Coran ; <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouche les oreilles devant une flûte ; <span class=\"nom\">'Aïcha</span> chasse un chanteur. Mais <span class=\"nom\">'Umar</span> laisse chanter un chant bédouin sur la route du pèlerinage, et l'on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait des chants chez lui.<br><br>Sources : <span class=\"nom\">Bukhârî</span> 952 · <span class=\"nom\">Ibn Abî Shayba</span> · <span class=\"nom\">Abû Dâwûd</span> 4924 · <span class=\"nom\">al-Adab al-Mufrad</span> 1247 · <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 10/224 · <span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâhid</span> et <span class=\"nom\">'Ikrima</span> expliquent eux aussi <em>« les paroles futiles »</em> par le chant. À Kûfa, une partie des élèves d'<span class=\"nom\">Ibn Mas'ûd</span> ne permettaient le chant des femmes en aucune occasion, même aux jours de joie.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> (explication de la sourate 31, verset 6) · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Nuzhat al-asmâ'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Les quatre écoles</strong> permettent les chants honnêtes des femmes aux mariages, et les chants de route (hudâ'). Pour le reste, <strong><span class=\"nom\">Mâlik</span></strong> dit : <em>« Chez nous, seuls les débauchés le font »</em> ; <strong><span class=\"nom\">ash-Shâfi'î</span></strong> le déconseille, sans le dire clairement interdit, mais refuse le témoignage de celui qui a des chanteurs et réunit des gens pour les écouter ; <strong><span class=\"nom\">Ahmad</span></strong> : <em>« Le chant fait pousser l'hypocrisie dans le cœur ; je n'aime pas cela. »</em> <strong><span class=\"nom\">Ibn Hazm</span></strong>, lui, permet le chant et même les instruments, car il juge faibles les hadiths qui les interdisent ; <strong><span class=\"nom\">al-Ghazâlî</span></strong> permet le chant aux paroles honnêtes, et même le tambourin et la danse aux moments de joie, comme le jour de fête.<br><br>Sources : <span class=\"nom\">al-Qurtubî</span>, <span class=\"nom\">Tafsîr</span> (sourate 31, verset 6) · <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">al-Umm</span> (le témoignage) · <span class=\"nom\">Ibn al-Qayyim</span>, <span class=\"nom\">Ighâthat al-lahfân</span> · <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> · <span class=\"nom\">al-Ghazâlî</span>, <span class=\"nom\">Ihyâ'</span> 'ulûm ad-dîn"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Tous permettent les chants honnêtes des mariages, et beaucoup ceux des fêtes ; en dehors, les uns déconseillent ou interdisent, d'autres permettent. Et ce hadith sert aux deux camps : <em>« c'était la fête, et des petites filles »</em>, disent les uns ; <em>« le Prophète ﷺ a laissé chanter »</em>, disent les autres.<br><br>Sources : <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> · <span class=\"nom\">Ibn al-Qayyim</span>, <span class=\"nom\">Ighâthat al-lahfân</span> · <span class=\"nom\">al-Ghazâlî</span>, <span class=\"nom\">Ihyâ'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> <span class=\"nom\">Abû Bakr</span> était contre le chant, le Prophète ﷺ le permettait pour la fête ; ensuite, <span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> étaient sévères, tandis que <span class=\"nom\">'Umar</span> laissait chanter un chant de route et qu'on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait des chants. Les écoles ont hérité de ces avis.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Ce hadith permet-il le chant ? Pour les uns, oui : le Prophète ﷺ a entendu chanter chez lui, et c'est <span class=\"nom\">Abû Bakr</span> qu'il a repris, pas les deux filles ; <span class=\"nom\">al-Ghazâlî</span> en tire que le chant, le tambourin et la danse sont permis aux moments de joie, comme le jour de fête. Pour d'autres, non : <span class=\"nom\">Ibn al-Qayyim</span> fait remarquer qu'<span class=\"nom\">Abû Bakr</span> appelle ce chant <em>« flûte du diable »</em>, et que le Prophète ﷺ ne lui dit pas que ce mot est faux ; il donne seulement une raison de laisser faire : <em>« c'est notre fête »</em>. C'étaient, dit-il, deux petites filles qui chantaient des vers de courage et de guerre, un jour de fête : cela ne prouve rien pour le chant des chanteurs.<br><br><em>« Elles n'étaient pas des chanteuses »</em> : que veut dire <span class=\"nom\">'Aïcha</span> ? <span class=\"nom\">Al-Qurtubî</span> et <span class=\"nom\">Ibn Hajar</span> expliquent : ce n'étaient pas des chanteuses de métier, qui chantent pour éveiller les passions ; elles disaient simplement des vers de guerre. <span class=\"nom\">Ibn Hajar</span> s'en sert pour répondre à certains soufis, qui tiraient de ce hadith la permission du chant, avec ou sans instruments ; et le tambourin permis au mariage, ajoute-t-il, ne rend pas permis les autres instruments. Une autre version, celle de <span class=\"nom\">Shu'ba</span>, dit pourtant <em>« deux chanteuses »</em>.<br><br>Pourquoi le Prophète ﷺ avait-il tourné son visage, ou s'était-il couvert ? <span class=\"nom\">Ibn Hajar</span> : il était couvert de son vêtement, si bien qu'<span class=\"nom\">Abû Bakr</span> le croyait endormi ; c'est pour cela qu'il gronda les filles. Et quelle fête était-ce ? Les versions hésitent : la rupture du jeûne (<span class=\"nom\">Ibn Mâja</span>), <em>« la rupture du jeûne ou le sacrifice »</em> (<span class=\"nom\">Shu'ba</span>), ou les jours de Minâ, après le sacrifice (<span class=\"nom\">az-Zuhrî</span>), le Prophète ﷺ étant alors à Médine (<span class=\"nom\">Mâlik</span>). Quant à Bu'âth, <span class=\"nom\">'Aïcha</span> dit qu'Allah l'avait <em>« préparée pour Son Messager »</em> : les chefs des deux tribus y avaient été tués, et cela les aida à entrer dans l'islam (<span class=\"nom\">Bukhârî</span> 3777).<br><br>Ce qui se perd parfois : la tendresse. <span class=\"nom\">'Aïcha</span> était une toute jeune femme ; elle le dit elle-même : <em>« mesurez ce que vaut une jeune fille qui aime jouer »</em>. Le Prophète ﷺ, qu'on imagine parfois sévère, laisse les filles chanter chez lui, et défend leur joie un jour de fête, même face à <span class=\"nom\">Abû Bakr</span>.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un jour de fête, deux jeunes filles chantent chez <span class=\"nom\">'Aïcha</span> les vers des anciens combats de Médine. <span class=\"nom\">Abû Bakr</span>, qui croit le Prophète ﷺ endormi, s'indigne : « Des flûtes du diable, dans la maison du Messager d'Allah ! » Le Prophète ﷺ découvre son visage et lui répond : « Laisse-les. » Chaque peuple a sa fête, et la nôtre a droit à sa joie ; même un grand compagnon peut être trop sévère. Le Prophète ﷺ protège la joie des plus jeunes. Mais le chant en dehors des fêtes ? Dès les compagnons, les uns le fuyaient, d'autres l'écoutaient, et les savants restent partagés.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. Le cœur est le même : deux filles chantent un jour de fête, <span class=\"nom\">Abû Bakr</span> les gronde, et le Prophète ﷺ dit de les laisser. Mais selon les versions, elles chantent seulement, ou jouent aussi du tambourin (<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Abû Mu'âwiya</span>) ; la fête est la rupture du jeûne (<span class=\"nom\">Ibn Mâja</span>) ou les jours de Minâ (<span class=\"nom\">az-Zuhrî</span>) ; et seule la version d'<span class=\"nom\">Abû Usâma</span> dit qu'elles « n'étaient pas des chanteuses », quand celle de <span class=\"nom\">Shu'ba</span> dit « deux chanteuses ». C'est sur ce détail que s'appuient ceux qui limitent la permission.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:9.2\">Les deux jeunes filles qui chantent chez <span class=\"nom\">'Aïcha</span> le jour de l'Aïd</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "➖ Coran (✅ la joie) · ✅ chaîne · ✅ idée connue (⚠️ avis différents) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:9.2\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:9.2\"><span class=\"nom\">Bukhârî</span> 952</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique : <span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span>, par plusieurs chaînes."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "1 compagne : <span class=\"nom\">'Aïcha</span>, par son neveu <span class=\"nom\">'Urwa</span>, puis trois chaînes (<span class=\"nom\">Hishâm</span>, <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Abû l-Aswad</span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 9 compagnons connaissaient la question du chant</strong> : <span class=\"nom\">'Aïcha</span> raconte la scène, et <span class=\"nom\">Abû Bakr</span> y vit des <em>« flûtes du diable »</em> ; <span class=\"nom\">Anas</span> raconte d'autres chants permis (<span class=\"nom\">Ibn Mâja</span> 1899 ; <span class=\"nom\">Bukhârî</span> 2834, 6161) ; <span class=\"nom\">'Abd ar-Rahmân ibn 'Awf</span> fit chanter un chant bédouin sur la route du pèlerinage, et <span class=\"nom\">'Umar</span> le laissa faire (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 10/224) ; l'on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait des chants. Mais <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voyaient le chant dans les <em>« paroles futiles »</em> (31:6), et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se bouchait les oreilles devant une flûte (<span class=\"nom\">Abû Dâwûd</span> 4924)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">'Aïcha</span> : <span class=\"nom\">Abû Bakr</span> entra chez moi. Il y avait chez moi deux jeunes filles des Ansâr, qui chantaient les poèmes que les Ansâr s'étaient lancés le jour de Bu'âth. — Elles n'étaient pas des chanteuses, précise <span class=\"nom\">'Aïcha</span>. — <span class=\"nom\">Abû Bakr</span> dit : <em>« Des flûtes du diable, dans la maison du Messager d'Allah ﷺ ? »</em> C'était un jour de fête. Le Messager d'Allah ﷺ dit : <em>« <span class=\"nom\">Abû Bakr</span>, chaque peuple a sa fête, et voici notre fête. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, un grand compagnon pense que ces chants sont <em>« des flûtes du diable »</em> et veut les arrêter. Ici, le Prophète ﷺ le reprend : c'est un jour de fête, et chaque peuple a sa fête. Les chants des deux jeunes filles, un jour de fête, sont permis."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Ce hadith permet-il le chant, ou seulement celui de jeunes filles un jour de fête ? Et que veut dire <em>« elles n'étaient pas des chanteuses »</em> ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> le chant est-il permis en dehors des jours de fête ?<br><strong>Compagnons :</strong> le Prophète ﷺ le permet pour la fête ; <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> voient le chant dans <em>« les paroles futiles »</em> ; <span class=\"nom\">'Umar</span> laisse chanter un chant de route.<br><strong>2e génération :</strong> <span class=\"nom\">Mujâhid</span> et <span class=\"nom\">'Ikrima</span> suivent <span class=\"nom\">Ibn Mas'ûd</span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> ; à Kûfa, certains refusent tout chant, même aux jours de joie.<br><strong>Savants :</strong> tous permettent les chants honnêtes des mariages ; pour le reste, <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span> et <span class=\"nom\">Ahmad</span> le désapprouvent ; <span class=\"nom\">Ibn Hazm</span> et <span class=\"nom\">al-Ghazâlî</span> le permettent.<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Les compagnons eux-mêmes ne voyaient pas le chant de la même façon."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Un jour de fête, deux jeunes filles chantent chez <span class=\"nom\">'Aïcha</span> les vers des anciens combats de Médine. <span class=\"nom\">Abû Bakr</span>, qui croit le Prophète ﷺ endormi, s'indigne : « Des flûtes du diable, dans la maison du Messager d'Allah ! » Le Prophète ﷺ découvre son visage et lui répond : « Laisse-les. » Chaque peuple a sa fête, et la nôtre a droit à sa joie ; même un grand compagnon peut être trop sévère. Le Prophète ﷺ protège la joie des plus jeunes. Mais le chant en dehors des fêtes ? Dès les compagnons, les uns le fuyaient, d'autres l'écoutaient, et les savants restent partagés.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. Le cœur est le même : deux filles chantent un jour de fête, <span class=\"nom\">Abû Bakr</span> les gronde, et le Prophète ﷺ dit de les laisser. Mais selon les versions, elles chantent seulement, ou jouent aussi du tambourin (<span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Abû Mu'âwiya</span>) ; la fête est la rupture du jeûne (<span class=\"nom\">Ibn Mâja</span>) ou les jours de Minâ (<span class=\"nom\">az-Zuhrî</span>) ; et seule la version d'<span class=\"nom\">Abû Usâma</span> dit qu'elles « n'étaient pas des chanteuses », quand celle de <span class=\"nom\">Shu'ba</span> dit « deux chanteuses ». C'est sur ce détail que s'appuient ceux qui limitent la permission.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "b7597a10-45eb"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "'Aïcha",
+     "mort": "57"
+    },
+    {
+     "nom": "Abû Bakr",
+     "mort": "13"
+    },
+    {
+     "nom": "'Urwa",
+     "mort": "94"
+    },
+    {
+     "nom": "Hishâm",
+     "mort": "145 ou 146"
+    },
+    {
+     "nom": "Abû Usâma",
+     "mort": "201"
+    },
+    {
+     "nom": "Shu'ba",
+     "mort": "160"
+    },
+    {
+     "nom": "Abû Mu'âwiya",
+     "mort": "195"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "'Uqayl",
+     "mort": "144"
+    },
+    {
+     "nom": "'Amr ibn al-Hârith",
+     "mort": "avant 150"
+    },
+    {
+     "nom": "Ma'mar",
+     "mort": "154"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Abû l-Aswad",
+     "mort": "années 130"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

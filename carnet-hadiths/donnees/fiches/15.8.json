@@ -1,0 +1,974 @@
+{
+ "num": "15.8",
+ "theme": 15,
+ "titre": "« Il n'y a pas de mal » : les rites du pèlerinage dans le désordre",
+ "titre_html": "<em>« Il n'y a pas de mal »</em> : les rites du pèlerinage dans le désordre",
+ "copie_de": "1.2",
+ "note_haut": [
+  {
+   "type": "p",
+   "html": "<em>Même fiche que la 1.2 (thème 1), reprise ici pour ce thème : ce jour-là, on interrogea le Prophète ﷺ sur l'ordre des rites, et à chaque question il répondit : « Il n'y a pas de mal. »</em>"
+  }
+ ],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne (⚠️ un maillon moins sûr, mais d'autres compagnons disent la même chose) · ✅ idée connue, et pas contredite par un hadith<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran lui-même dit <em>« pas de péché »</em> pour plusieurs choses du pèlerinage. Il ne parle pas de l'ordre des rites du jour du Sacrifice, mais il va dans le sens de la facilité.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:203</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et invoquez Allah pendant des jours comptés. Celui qui se hâte, en deux jours, pas de péché sur lui ; et celui qui s'attarde, pas de péché sur lui, pour celui qui craint. Et craignez Allah, et sachez que c'est vers Lui que vous serez rassemblés. »</em><br><strong>Le contexte :</strong> c'est la fin du passage sur le pèlerinage (2:196-203). Les versets d'avant parlent des rites : se raser, sacrifier, 'Arafa, Muzdalifa (2:196-199), puis de l'invocation après les rites (2:200-202). Ce verset parle des jours qui suivent à Minâ.<br><strong>Pourquoi il va dans le sens du hadith :</strong> pour les jours de Minâ, le Coran laisse deux choix et dit, pour les deux, <em>« pas de péché »</em>, pour celui qui craint Allah. Le hadith dit la même chose des rites du jour du Sacrifice : <em>« pas de mal »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 2:158</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Safâ et Marwa sont parmi les rites d'Allah. Celui qui fait le pèlerinage à la Maison, ou la 'umra, pas de péché sur lui à faire le parcours entre les deux. Et celui qui fait de lui-même un bien, Allah est Reconnaissant et Il sait tout. »</em><br><strong>Le contexte :</strong> ce verset est entre deux passages : avant, la patience devant les épreuves (2:153-157) ; après, ceux qui cachent ce qu'Allah a fait descendre (2:159-162).<br><strong>Pourquoi il va dans le sens du hadith :</strong> pour un rite du pèlerinage qui gênait certains, le Coran rassure : <em>« pas de péché »</em>. Le hadith rassure de la même façon ceux qui avaient fait les rites dans le désordre."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ un maillon moins sûr<br>Le texte de référence (<span class=\"nom\">Ibn Mâja</span> 3052), du compagnon jusqu'à l'auteur, <span class=\"nom\">Ibn Mâja</span> (m. 273 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Jâbir ibn 'Abdillah</span></strong><br>m. après 70 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr, fils de compagnon ; il fit dix-neuf expéditions (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 1 540 : un des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Atâ' ibn Abî Rabâh</span></strong><br>m. 114 H · La Mecque",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le grand savant de La Mecque, élève de <span class=\"nom\">Jâbir</span> et d'<span class=\"nom\">Ibn 'Abbâs</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste, excellent ; ⚠️ il rapporte souvent sans dire de qui (<span class=\"nom\">Ibn Hajar</span>), mais ici il dit avoir entendu <span class=\"nom\">Jâbir</span>.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Usâma ibn Zayd al-Laythî</span></strong><br>m. 153 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Médine (à ne pas confondre avec le compagnon <span class=\"nom\">Usâma ibn Zayd</span>).<br><strong>Réputation :</strong> ⚠️ sincère, mais il se trompe parfois (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> Muslim </span>et les quatre <span class=\"nom\">Sunan</span> ; chez<span class=\"nom\"> al-Bukhârî</span>, seulement cité sans chaîne (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Wahb</span></strong><br>m. 197 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste d'Égypte, élève de <span class=\"nom\">Mâlik</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, mémorisateur, dévot (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Hârûn ibn Sa'îd al-Aylî</span></strong><br>m. 253 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> savant installé en Égypte, maître de<span class=\"nom\"> Muslim </span>et d'<span class=\"nom\">Ibn Mâja</span>.<br><strong>Réputation :</strong> ✅ digne de confiance, excellent (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span>,<span class=\"nom\"> Abû Dâwûd</span>, <span class=\"nom\">an-Nasâ'î</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>) ; plus de 100 autres passages, hors ce hadith (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>La version officielle (<span class=\"nom\">al-Bukhârî</span> 83)</strong> : <span class=\"nom\">'Abdallah ibn 'Amr</span> (m. 63 H ; 700 hadiths), puis <span class=\"nom\">'Îsâ ibn Talha</span> (m. 100 H), <span class=\"nom\">az-Zuhrî</span> (m. 125 H), <span class=\"nom\">Mâlik</span> (m. 179 H) et <span class=\"nom\">Ismâ'îl ibn Abî Uways</span> (m. 226 H ; ⚠️ sincère, il s'est trompé dans des hadiths dits de mémoire), jusqu'à<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (m. 256 H).<span class=\"nom\"> Muslim </span>(n° 1306) a la même chaîne jusqu'à <span class=\"nom\">Mâlik</span>, puis <span class=\"nom\">Yahyâ ibn Yahyâ</span>.<br><strong>À savoir :</strong> le texte de référence ne repose pas sur <span class=\"nom\">Usâma al-Laythî</span> seul : cinq compagnons ont entendu ce <em>« pas de mal »</em>, chacun par ses propres élèves (voir Les versions).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Cinq compagnons ont entendu ce <em>« pas de mal »</em> : <span class=\"nom\">Jâbir</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Abdallah ibn 'Amr</span> et <span class=\"nom\">Usâma ibn Sharîk</span> ; et <span class=\"nom\">Abû Hurayra</span> rapporte <em>« La religion est facilité »</em> (<span class=\"nom\">al-Bukhârî</span> 39). Cela fait au moins 6 compagnons."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <em>« La religion est facilité »</em> (<span class=\"nom\">al-Bukhârî</span> 39) ; et la fiche 23.1 rapporte, au même pèlerinage, le même <em>« pas de mal »</em>, sauf pour celui qui s'attaque à l'honneur d'un musulman."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non, aucun hadith du Prophète ﷺ. On rapporte seulement qu'<span class=\"nom\">Ibn 'Abbâs </span>demandait un sacrifice à celui qui change l'ordre (<span class=\"nom\">Ibn Abî Chayba</span> 15631) : c'est l'avis d'un compagnon, pas une parole du Prophète ﷺ."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">Jâbir</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">Usâma ibn Sharîk</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî </span>83,<span class=\"nom\"> Muslim </span>1306-1307,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2015, <span class=\"nom\">Tirmidhî</span> 885, <span class=\"nom\">Ibn Mâja</span> 3049-3052"
+       },
+       {
+        "html": "authentique (sahîh)"
+       },
+       {
+        "html": "plusieurs, bien séparées (mashhûr)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ibn Mâja</span> 3052</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: قَعَدَ رَسُولُ اللَّهِ ﷺ بِمِنًى يَوْمَ النَّحْرِ لِلنَّاسِ، فَجَاءَهُ رَجُلٌ فَقَالَ: يَا رَسُولَ اللَّهِ، إِنِّي حَلَقْتُ قَبْلَ أَنْ أَذْبَحَ. قَالَ: <em>«لَا حَرَجَ»</em>. ثُمَّ جَاءَهُ آخَرُ فَقَالَ: يَا رَسُولَ اللَّهِ، إِنِّي نَحَرْتُ قَبْلَ أَنْ أَرْمِيَ. قَالَ: <em>«لَا حَرَجَ»</em>. فَمَا سُئِلَ يَوْمَئِذٍ عَنْ شَيْءٍ قُدِّمَ قَبْلَ شَيْءٍ إِلَّا قَالَ: <em>«لَا حَرَجَ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Jâbiri</span> bni <span class=\"nom\">'Abdillâhi</span> radiya-llâhou 'anhoumâ qâl : qa'ada rasoûlou-llâhi ﷺ bi-Minan yawma-n-nahri li-n-nâs, fa-jâ'ahou rajouloun fa-qâl : yâ rasoûla-llâh, innî halaqtou qabla an adhbah. Qâl : <em>« Lâ haraj. »</em> Thoumma jâ'ahou âkharou fa-qâl : yâ rasoûla-llâh, innî nahartou qabla an armî. Qâl : <em>« Lâ haraj. »</em> Fa-mâ sou'ila yawma'idhin 'an chay'in qouddima qabla chay'in illâ qâl : <em>« Lâ haraj. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Jâbir ibn 'Abdillah</span> : le jour du Sacrifice, à Minâ, le Messager d'Allah ﷺ s'assit pour recevoir les gens. Un homme vint et dit : <em>« Messager d'Allah, je me suis rasé la tête avant d'immoler ma bête. »</em> Il répondit : <em>« Il n'y a pas de mal. »</em> Puis un autre vint et dit : <em>« Messager d'Allah, j'ai égorgé ma bête avant de lancer les cailloux. »</em> Il répondit : <em>« Il n'y a pas de mal. »</em> Ce jour-là, on ne l'interrogea sur aucune chose faite avant une autre sans qu'il réponde : <em>« Il n'y a pas de mal. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "C'est la version de référence parce que tout ce qu'elle contient est confirmé par trois ou quatre compagnons (détail plus bas). Lâ haraj : <em>« pas de mal »</em>, c'est-à-dire ni péché ni gêne."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Pendant le pèlerinage d'adieu, le jour du Sacrifice, à Minâ, le Prophète ﷺ se tient là pour répondre aux questions des gens.",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 5 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 1 / 3 · <span class=\"nom\">Jâbir</span> : 1 / 2 · <span class=\"nom\">'Alî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ' ibn Abî Rabâh</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">'Ubaydullah ibn Abî Râfi'</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> : dit seulement <em>« pendant le pèlerinage »</em>"
+       }
+      ],
+      [
+       {
+        "html": "Ce jour-là, le Prophète ﷺ lance les cailloux, immole, puis se rend à la Kaaba pour en faire le tour, dans cet ordre."
+       },
+       {
+        "html": "2 / 5 compagnons<br><span class=\"nom\">Jâbir</span> : 1 / 2 · <span class=\"nom\">'Alî</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span> → <span class=\"nom\">Muhammad al-Bâqir</span> → son fils <span class=\"nom\">Ja'far</span> (dans son long récit du pèlerinage)<br><span class=\"nom\">'Alî</span> → <span class=\"nom\">'Ubaydullah ibn Abî Râfi'</span>"
+       }
+      ],
+      [
+       {
+        "html": "Les questionneurs commencent par : <em>« Je n'ai pas fait attention… »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Je me suis rasé avant d'immoler ! »</em> — <em>« Pas de mal. »</em> (<span class=\"nom\">'Abdallah ibn 'Amr</span>, et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> dans<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 1735 : <em>« Immole, pas de mal. »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 5 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 2 / 3 · <span class=\"nom\">Jâbir</span> : 1 / 2",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ' ibn Abî Rabâh</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai égorgé avant de lancer les cailloux ! »</em> — <em>« Pas de mal. »</em> (<span class=\"nom\">'Abdallah ibn 'Amr</span> et <span class=\"nom\">'Alî</span> : <em>« Lance, pas de mal. »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 5 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 2 / 3 · <span class=\"nom\">Jâbir</span> : 1 / 2 · <span class=\"nom\">'Alî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ' ibn Abî Rabâh</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ' ibn Abî Rabâh</span><br><span class=\"nom\">'Alî</span> → <span class=\"nom\">'Ubaydullah ibn Abî Râfi'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai fait le tour de la Kaaba avant de lancer les cailloux ! »</em> — <em>« Pas de mal. »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai fait le tour avant de me raser ! »</em> — <em>« Rase-toi ou coupe, pas de mal. »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">'Alî</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span> → <span class=\"nom\">'Ubaydullah ibn Abî Râfi'</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai fait le parcours entre Safâ et Marwa avant le tour ! »</em> — <em>« Pas de mal. »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Usâma ibn Sharîk</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« J'ai lancé les cailloux après la tombée du soir ! »</em> — <em>« Pas de mal. »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span>"
+       }
+      ],
+      [
+       {
+        "html": "À certaines questions, il répond d'un simple geste de la main : pas de mal."
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Ibn 'Abbâs </span>: 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span>"
+       }
+      ],
+      [
+       {
+        "html": "Sur rien de ce qui a été avancé ou retardé, il ne répond autre chose que : <em>« Pas de mal. »</em> (<span class=\"nom\">'Abdallah ibn 'Amr</span> : <em>« Fais, il n'y a pas de mal. »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "4 / 5 compagnons<br><span class=\"nom\">'Abdallah ibn 'Amr</span> : 1 / 1 ·<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : 2 / 3 · <span class=\"nom\">Jâbir</span> : 1 / 2 · <span class=\"nom\">Usâma ibn Sharîk</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">'Ikrima</span><br><span class=\"nom\">Ibn 'Abbâs </span>→ <span class=\"nom\">Tâwûs</span> → son fils <span class=\"nom\">'Abdallah</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">'Atâ' ibn Abî Rabâh</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« … sauf pour celui qui entame injustement l'honneur d'un musulman : c'est lui qui est en faute, c'est lui qui se perd. »</em>"
+       },
+       {
+        "html": "1 / 5 compagnons<br><span class=\"nom\">Usâma ibn Sharîk</span> : 1 / 1"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Les deux chaînes principales, du Prophète ﷺ jusqu'à l'auteur du recueil : en bleu, celle du texte de référence ; en violet, celle de la version officielle."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong><br><br>en bleu · <span class=\"nom\">Ibn Mâja</span> 3052",
+        "fond": "bleu"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Jâbir ibn 'Abdillah</span> → <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> → <span class=\"nom\">Usâma ibn Zayd al-Laythî</span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Wahb</span> → <span class=\"nom\">Hârûn ibn Sa'îd al-Misrî</span> → <span class=\"nom\">Ibn Mâja</span>",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Version officielle</strong><br><br>en violet ·<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 83",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">'Abdallah ibn 'Amr</span> → <span class=\"nom\">'Îsâ ibn Talha</span> → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span> → <span class=\"nom\">Ismâ'îl ibn Abî Uways</span> →<span class=\"nom\"> al-Bukhârî</span><br><br>Chez<span class=\"nom\"> Muslim </span>(n° 1306) : … → <span class=\"nom\">az-Zuhrî</span> → <span class=\"nom\">Mâlik</span> → <span class=\"nom\">Yahyâ ibn Yahyâ</span> → <span class=\"nom\">Muslim</span>.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "63cbc92b-01db",
+     "legende": "Arbre des chaînes · 5 compagnons, 6 élèves"
+    },
+    {
+     "type": "p",
+     "html": "Cinq compagnons différents rapportent la même réponse, chacun par ses propres élèves."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3052",
+        "fond": "bleu"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir ibn 'Abdillah</span>, par <span class=\"nom\">'Atâ' ibn Abî Rabâh</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî </span>83 et 1736,<span class=\"nom\"> Muslim </span>1306,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 2014",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span>, par <span class=\"nom\">'Îsâ ibn Talha</span>",
+        "fond": "violet"
+       },
+       {
+        "html": "Le pèlerinage d'adieu ; les questionneurs disent <em>« je n'ai pas fait attention »</em> ; il répond <em>« Immole »</em> puis <em>« Lance »</em> avant <em>« pas de mal »</em> ; la règle générale devient <em>« Fais, il n'y a pas de mal »</em>",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 916"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span>, par <span class=\"nom\">'Îsâ ibn Talha</span>"
+       },
+       {
+        "html": "Seulement les deux questions, avec <em>« Immole »</em> et <em>« Lance »</em>, sans <em>« je n'ai pas fait attention »</em> ; <span class=\"nom\">Tirmidhî</span> le juge hasan sahîh (bon et authentique)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3051"
+       },
+       {
+        "html": "<span class=\"nom\">'Abdallah ibn 'Amr</span>, par <span class=\"nom\">'Îsâ ibn Talha</span>"
+       },
+       {
+        "html": "Une seule phrase : immoler avant de se raser, ou se raser avant d'immoler, pas de mal"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî </span>84 et 1735, <span class=\"nom\">Ibn Mâja</span> 3050"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Ikrima</span>"
+       },
+       {
+        "html": "Le geste de la main ; <em>« J'ai lancé après la tombée du soir »</em> : pas de mal ; dans<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 1735, <em>« Immole, pas de mal »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3049"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Ikrima</span>"
+       },
+       {
+        "html": "Il répondait <em>« pas de mal »</em> en levant les deux mains"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî </span>1722"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">'Atâ'</span>"
+       },
+       {
+        "html": "<em>« J'ai fait le tour de la Kaaba avant de lancer les cailloux »</em> : pas de mal ;<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> signale aussi la version de <span class=\"nom\">Jâbir</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî </span>1734,<span class=\"nom\"> Muslim </span>1307"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn 'Abbâs</span>, par <span class=\"nom\">Tâwûs</span>"
+       },
+       {
+        "html": "Résumé : sacrifice, rasage, lapidation, avancer ou retarder, pas de mal"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> 885"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, par <span class=\"nom\">'Ubaydullah ibn Abî Râfi'</span>"
+       },
+       {
+        "html": "Dans le long récit du pèlerinage : <em>« J'ai fait le tour avant de me raser »</em>, <em>« Rase-toi ou coupe, pas de mal »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>2015"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>, par <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>"
+       },
+       {
+        "html": "<em>« J'ai fait le parcours entre Safâ et Marwa avant le tour de la Kaaba »</em>, et l'exception : l'honneur d'un musulman (voir fiche 23.1)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs, et bien indépendantes.</strong> Cinq compagnons rapportent la même réponse, chacun par ses propres élèves. <span class=\"nom\">'Atâ' ibn Abî Rabâh</span> l'a même reçue de deux compagnons :<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> et <span class=\"nom\">Jâbir</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 6 compagnons connaissaient cette idée</strong> : pas de mal à changer l'ordre des rites. Cinq ont entendu ce <em>« pas de mal »</em> : <span class=\"nom\">Jâbir</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Abdallah ibn 'Amr</span> et <span class=\"nom\">Usâma ibn Sharîk</span> ; et <span class=\"nom\">Abû Hurayra</span> rapporte <em>« La religion est facilité »</em> (<span class=\"nom\">Bukhârî</span> 39).<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> aurait pourtant demandé un sacrifice à celui qui change l'ordre (<span class=\"nom\">Ibn Abî Chayba</span> 15631)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "On dit que ce hadith est <strong>mashhûr</strong>, <em>« connu »</em> : il y a au moins trois chaînes à chaque étape."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong><span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>le rapportent. La version de <span class=\"nom\">'Alî</span> est jugée hasan sahîh (bonne et authentique) par <span class=\"nom\">Tirmidhî</span>, et hasan (bonne) par <span class=\"nom\">al-Albânî</span>. La version de <span class=\"nom\">Jâbir</span>, choisie comme texte de référence, est jugée hasan sahîh par <span class=\"nom\">al-Albânî</span> et hasan par <span class=\"nom\">Chou'ayb al-Arna'oût</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Cinq compagnons ont entendu le Prophète ﷺ répondre <em>« pas de mal »</em>. La version de <span class=\"nom\">Jâbir</span> ne contient que ce que plusieurs d'entre eux confirment : la scène à Minâ le jour du Sacrifice (quatre compagnons), se raser avant de sacrifier (trois), sacrifier avant de lancer les cailloux (quatre) et la règle générale (quatre).<br><br>La version de <span class=\"nom\">'Abdallah ibn 'Amr</span>, la plus répandue dans les recueils, ajoute <em>« je n'ai pas fait attention »</em>. Il est le seul à le dire : ce détail reste dans le récit, avec sa source."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><span class=\"nom\">Ibn Abî Chayba</span> 15631",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le même<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> qui rapporte <em>« pas de mal »</em> aurait dit, de lui-même : <em>« Celui qui avance ou retarde un de ses rites doit sacrifier une bête. »</em> Mais cette parole passe par un transmetteur discuté, <span class=\"nom\">Ibrâhîm ibn Muhâjir</span> : l'éditeur <span class=\"nom\">ach-Chithrî</span> la juge bonne (hasan), <span class=\"nom\">Ibn 'Abd al-Barr</span> la dit <em>« pas solide »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><span class=\"nom\">Muwatta'</span> 943",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une autre parole d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> a une chaîne solide (<span class=\"nom\">Mâlik</span>, d'après <span class=\"nom\">Ayyûb</span>, d'après <span class=\"nom\">Sa'îd ibn Jubayr</span>) : <em>« Celui qui oublie une partie de ses rites, ou la laisse de côté, doit sacrifier une bête. »</em> <span class=\"nom\">Ayyûb</span> ne savait plus si<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> avait dit <em>« oublie »</em> ou <em>« laisse de côté »</em>. Cette parole ne parle pas de rites faits dans le désordre, mais d'un rite oublié ou abandonné.<br><br><span class=\"nom\">Mâlik</span> s'en sert pourtant pour conseiller une bête dans un autre cas : un homme qui avait eu des rapports avec sa femme avant qu'elle ne se coupe les cheveux (<span class=\"nom\">Muwatta'</span> 893). On voit ainsi une parole d<span class=\"nom\">'Ibn 'Abbâs</span>, dite de lui-même, peser dans le débat à côté du <em>« pas de mal »</em> qu'il rapporte du Prophète ﷺ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><span class=\"nom\">Bukhârî </span>1564 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Avant l'islam, les Arabes pensaient que faire une 'umra (le petit pèlerinage) pendant les mois du grand pèlerinage était l'un des pires péchés. Quand le Prophète ﷺ demanda à ses compagnons de le faire, cela leur parut énorme."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Al-Barâ'</span></strong><br><span class=\"nom\">Bukhârî </span>1803 et 4512 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Avant l'islam aussi, les Ansâr (les habitants musulmans de Médine), quand ils étaient en état de pèlerin (ihrâm), n'entraient pas chez eux par la porte, mais par l'arrière de la maison. Le verset fut révélé : <em>« La piété ne consiste pas à entrer dans les maisons par l'arrière »</em> (Coran 2:189)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Ce que cela montre</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les compagnons venaient de rites pleins d'interdits. On comprend mieux ce que le <em>« pas de mal »</em> de Minâ changeait pour eux."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Faut-il sacrifier une bête quand on change l'ordre des rites du jour du Sacrifice ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les cinq témoins rapportent <em>« pas de mal »</em>, sans demander de bête en échange. Mais<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> aurait dit lui-même : <em>« Celui qui avance ou retarde un de ses rites doit sacrifier une bête. »</em><br><br>Sources :<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 83 et 1734 · <span class=\"nom\">Ibn Abî Chayba</span> 15631 (hasan selon <span class=\"nom\">ach-Chithrî</span>, <em>« pas solide »</em> selon <span class=\"nom\">Ibn 'Abd al-Barr</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Sa'îd ibn Jubayr</span> : celui qui avance un rite, ou se rase avant de sacrifier, doit sacrifier une bête. <span class=\"nom\">Ibrâhîm an-Nakha'î</span> dit la même chose pour le rasage, en citant le Coran (2:196). <span class=\"nom\">Jâbir ibn Zayd</span> demande aussi une compensation. <span class=\"nom\">Ibn 'Abd al-Barr</span> rapporte le même avis de <span class=\"nom\">Qatâda</span>.<br><br>Sources : <span class=\"nom\">Ibn Abî Chayba</span> 15629, 15632 et 15633 · <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">al-Istidhkâr</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hanîfa</span> : une bête pour le pèlerin qui doit déjà en offrir une et qui se rase avant de l'avoir sacrifiée. <span class=\"nom\">Mâlik</span> : une compensation si l'on se rase avant de lancer les cailloux. <span class=\"nom\">Al-Châfi'î</span>,<span class=\"nom\"> Ahmad</span>,<span class=\"nom\"> Dâwûd </span>et <span class=\"nom\">Abû Thawr</span> : rien.<br><br>Sources : <span class=\"nom\">Ibn Rushd</span>, <span class=\"nom\">Bidâyat al-mujtahid</span> · manuels hanafites"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : la question est restée ouverte."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> La compensation n'a pas été inventée par les écoles : on l'attribue à<span class=\"nom\"> Ibn 'Abbâs</span>, et plusieurs élèves de compagnons la défendent. Mais aucun des cinq témoins ne dit que le Prophète ﷺ l'ait demandée à quelqu'un.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Le Prophète ﷺ a répété <em>« pas de mal »</em> à chaque question. Pourtant, des savants se sont demandé si cela voulait dire : <em>« pas de péché, mais une bête à sacrifier pour compenser »</em>. <span class=\"nom\">Abû Hanîfa</span> et <span class=\"nom\">Mâlik</span> ont demandé ce sacrifice dans certains cas, en s'appuyant surtout sur des paroles attribuées à<span class=\"nom\"> Ibn 'Abbâs</span>. <span class=\"nom\">Al-Châfi'î</span> et<span class=\"nom\"> Ahmad </span>ne demandent rien.<br><br>Autre débat : dans la version de <span class=\"nom\">'Abdallah ibn 'Amr</span>, ceux qui posent les questions disent <em>« je n'ai pas fait attention »</em>. Certains en ont conclu que la facilité ne vaut que pour celui qui oublie ou qui ne sait pas. D'autres répondent que le compagnon résume lui-même : pour toute chose faite avant ou après, le Prophète ﷺ n'a dit que <em>« pas de mal »</em>.<br><br>Ces débats ont leurs raisons. Mais dans aucune version, le Prophète ﷺ ne demande à quelqu'un de compenser quoi que ce soit.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Le jour le plus chargé du pèlerinage, devant une foule perdue, le Prophète ﷺ n'a répondu qu'une chose : « Il n'y a pas de mal. » La religion n'est pas un piège qui guette la moindre petite erreur. Et la vraie faute n'est pas de changer l'ordre des rites : c'est de salir l'honneur des autres.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Pas sur l'essentiel : les cinq compagnons rapportent le même « pas de mal ». Deux détails ont pourtant compté. Chez <span class=\"nom\">'Abdallah ibn 'Amr</span>, « je n'ai pas fait attention » a permis à certains de garder la facilité pour ceux qui sont distraits. Et l'ajout d'<span class=\"nom\">Usâma ibn Sharîk</span> tourne le regard vers la vraie faute : salir l'honneur des autres.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:15.8\"><em>« Il n'y a pas de mal »</em> : les rites du pèlerinage dans le désordre</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne (⚠️ un maillon moins sûr) · ✅ idée connue, et pas contredite : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:15.8\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:15.8\"><span class=\"nom\">Ibn Mâja</span> 3052</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Différentes.</strong> Le texte que je garde comme référence vient d'un autre compagnon que la version officielle. La réponse est la même, <em>« pas de mal »</em> ; mais la version officielle ajoute <em>« je n'ai pas fait attention »</em>, et les ordres <em>« Immole »</em> et <em>« Lance »</em>. <strong>Manipulation ?</strong> Non : le sens de la réponse ne change pas. Mais la petite phrase <em>« je n'ai pas fait attention »</em> a permis à certains de garder la facilité seulement pour les distraits."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) :<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> et <span class=\"nom\">Muslim</span>. La version de <span class=\"nom\">Jâbir</span> : hasan sahîh (bonne et authentique) selon <span class=\"nom\">al-Albânî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "5 compagnons : <span class=\"nom\">Jâbir</span>, <span class=\"nom\">'Abdallah ibn 'Amr</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">Usâma ibn Sharîk</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 6 compagnons connaissaient cette idée</strong> : pas de mal à changer l'ordre des rites. Cinq ont entendu ce <em>« pas de mal »</em> : <span class=\"nom\">Jâbir</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Alî</span>, <span class=\"nom\">'Abdallah ibn 'Amr</span> et <span class=\"nom\">Usâma ibn Sharîk</span> ; et <span class=\"nom\">Abû Hurayra</span> rapporte <em>« La religion est facilité »</em> (<span class=\"nom\">Bukhârî</span> 39).<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> aurait pourtant demandé un sacrifice à celui qui change l'ordre (<span class=\"nom\">Ibn Abî Chayba</span> 15631)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Jâbir ibn 'Abdillah</span> : le jour du Sacrifice, à Minâ, le Messager d'Allah ﷺ s'assit pour recevoir les gens. Un homme vint et dit : <em>« Messager d'Allah, je me suis rasé la tête avant d'immoler ma bête. »</em> Il répondit : <em>« Il n'y a pas de mal. »</em> Puis un autre vint et dit : <em>« Messager d'Allah, j'ai égorgé ma bête avant de lancer les cailloux. »</em> Il répondit : <em>« Il n'y a pas de mal. »</em> Ce jour-là, on ne l'interrogea sur aucune chose faite avant une autre sans qu'il réponde : <em>« Il n'y a pas de mal. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait vouloir poser des questions sur chaque détail de l'ordre des rites, pour ne pas se tromper. Ici, ceux qui se sont trompés demandent après coup, et le Prophète ﷺ répond chaque fois <em>« Il n'y a pas de mal »</em> : la question utile reçoit une réponse simple, sans rendre la religion plus lourde."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "<em>« Pas de mal »</em> voulait-il dire <em>« pas de péché, mais une bête à sacrifier pour compenser »</em> ? <span class=\"nom\">Abû Hanîfa</span> et <span class=\"nom\">Mâlik</span> la demandent dans certains cas, <span class=\"nom\">al-Châfi'î</span> et<span class=\"nom\"> Ahmad </span>non. Autre débat : la facilité vaut-elle seulement pour celui qui oublie ? Dans aucune version, le Prophète ﷺ ne demande de compenser."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> faut-il sacrifier une bête quand on change l'ordre des rites du jour du Sacrifice ?<br><strong>Compagnons :</strong> les cinq témoins rapportent <em>« pas de mal »</em>, sans demander de bête.<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> aurait pourtant demandé une bête (chaîne discutée).<br><strong>2e génération :</strong> <span class=\"nom\">Sa'îd ibn Jubayr</span>, <span class=\"nom\">Ibrâhîm an-Nakha'î</span>, <span class=\"nom\">Jâbir ibn Zayd</span> et <span class=\"nom\">Qatâda</span> demandent une compensation.<br><strong>Écoles :</strong> une bête dans certains cas (<span class=\"nom\">Abû Hanîfa</span>, <span class=\"nom\">Mâlik</span>) ; rien (<span class=\"nom\">al-Châfi'î</span>,<span class=\"nom\"> Ahmad</span>).<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> La compensation vient d<span class=\"nom\">'<span class=\"nom\">Ibn 'Abbâs</span></span> et de ses élèves, mais aucun témoin ne dit que le Prophète ﷺ l'ait demandée."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Le jour le plus chargé du pèlerinage, devant une foule perdue, le Prophète ﷺ n'a répondu qu'une chose : « Il n'y a pas de mal. » La religion n'est pas un piège qui guette la moindre petite erreur. Et la vraie faute n'est pas de changer l'ordre des rites : c'est de salir l'honneur des autres.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Pas sur l'essentiel : les cinq compagnons rapportent le même « pas de mal ». Deux détails ont pourtant compté. Chez <span class=\"nom\">'Abdallah ibn 'Amr</span>, « je n'ai pas fait attention » a permis à certains de garder la facilité pour ceux qui sont distraits. Et l'ajout d'<span class=\"nom\">Usâma ibn Sharîk</span> tourne le regard vers la vraie faute : salir l'honneur des autres.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "63cbc92b-01db"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "'Abdallah ibn 'Amr",
+     "mort": "63"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Jâbir ibn 'Abdillah",
+     "mort": "après 70"
+    },
+    {
+     "nom": "'Alî ibn Abî Tâlib",
+     "mort": "40"
+    },
+    {
+     "nom": "Usâma ibn Sharîk",
+     "mort": "?"
+    },
+    {
+     "nom": "'Îsâ ibn Talha",
+     "mort": "100"
+    },
+    {
+     "nom": "'Ikrima",
+     "mort": "104"
+    },
+    {
+     "nom": "Tâwûs",
+     "mort": "106"
+    },
+    {
+     "nom": "'Atâ' ibn Abî Rabâh",
+     "mort": "114"
+    },
+    {
+     "nom": "'Ubaydullah ibn Abî Râfi'",
+     "mort": "?"
+    },
+    {
+     "nom": "Ziyâd ibn 'Ilâqa",
+     "mort": "135"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

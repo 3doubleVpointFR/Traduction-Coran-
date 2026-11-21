@@ -1,0 +1,832 @@
+{
+ "num": "9.3",
+ "theme": 9,
+ "titre": "La chanteuse et le plateau",
+ "titre_html": "La chanteuse et le plateau",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "➖ Coran (il ne parle pas du chant) · ✅ chaîne · ✅ idée connue (⚠️ les compagnons n'étaient pas d'accord)<br><strong>Authentique d'après mes trois critères ; le sens de la dernière phrase est discuté (voir la fiche).</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ➖ Le Coran n'en parle pas<br>Le Coran ne parle ni des chanteuses ni du chant (➖). Il donne au diable une voix qui excite, et blâme les paroles d'amusement qui égarent.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 17:64</strong><br>⚠️ la voix du diable",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Excite par ta voix ceux d'entre eux que tu pourras… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> c'est la réponse d'Allah à <span class=\"nom\">Iblîs</span>, qui a juré d'égarer les fils d'<span class=\"nom\">Adam</span> (17:61-63).<br><strong>Ce qu'il dit pour ce hadith :</strong> le récit finit par <em>« le diable a soufflé dans ses narines »</em>. Le verset ne nomme pas le chant ; certains savants le rapprochent de cette voix."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 31:6</strong><br>⚠️ les paroles d'amusement",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et parmi les gens, il en est qui achètent des paroles d'amusement pour égarer du chemin d'Allah… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, le Coran décrit celui qui se détourne des versets avec orgueil (31:7).<br><strong>Ce qu'il dit pour ce hadith :</strong> <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> rangeait le chant dans ces paroles ; le Prophète ﷺ, dans ce récit, laisse pourtant la chanteuse chanter pour <span class=\"nom\">'Aïcha</span>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Ahmad</span> 15720), du compagnon jusqu'à l'auteur, <span class=\"nom\">Ahmad</span> (m. 241 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span></strong><br>m. 91 H (on dit aussi avant) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> jeune compagnon : il fit le pèlerinage d'adieu à sept ans ; <span class=\"nom\">'Umar</span> le chargea du marché de Médine ; le dernier compagnon mort à Médine (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un jeune compagnon.<br><strong>Hadiths :</strong> peu de hadiths, dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span></strong><br>(<span class=\"nom\">Yazîd ibn <span class=\"nom\">'Abdallah</span> ibn Khusayfa</span>)<br>date de mort non donnée · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Ju'ayd ibn <span class=\"nom\">'Abd ar-Rahmân</span></span></strong><br>m. 144 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>, <span class=\"nom\">Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span></strong><br>m. 215 H · Balkh",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand transmetteur de Balkh, mort à 90 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance et solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, <span class=\"nom\">as-Sâ'ib</span>, et un seul chemin : <span class=\"nom\">al-Ju'ayd</span>, puis <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>, de qui viennent les trois versions (<span class=\"nom\">Ahmad</span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">at-Tabarânî</span>). <span class=\"nom\">Al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span> jugent la chaîne authentique.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ désaccord entre compagnons",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 7 compagnons connaissaient la question des chanteuses : <span class=\"nom\">as-Sâ'ib</span> raconte la scène avec <span class=\"nom\">'Aïcha</span> ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait sa servante chanteuse (<span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>). ⚠️ Mais <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> rangeait le chant parmi les <em>« paroles d'amusement »</em> (31:6)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ en partie",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le chant de jeunes filles était permis chez <span class=\"nom\">'Aïcha</span> le jour de la fête (fiche 9.2), et aux noces (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ oui, en partie",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ne vendez pas les chanteuses… »</em> (<span class=\"nom\">Abû Umâma</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 1282) : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> dit que des savants ont critiqué un homme de sa chaîne, <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Yazîd</span>."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, seul à raconter la scène"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 15720 ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-Kubrâ</span> 8960 ; <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Mu'jam <span class=\"nom\">al-Kabîr</span></span> 6686"
+       },
+       {
+        "html": "authentique : chaîne authentique selon <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span> ; <em>« les hommes d'<span class=\"nom\">Ahmad</span> sont ceux du <span class=\"nom\">Sahîh</span> »</em>, dit <span class=\"nom\">al-Haythamî</span>"
+       },
+       {
+        "html": "une seule : tout passe par <span class=\"nom\">al-Ju'ayd ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>, puis <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ahmad</span> 15720</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنِ السَّائِبِ بْنِ يَزِيدَ: أَنَّ امْرَأَةً جَاءَتْ إِلَى رَسُولِ اللَّهِ ﷺ، فَقَالَ: <em>«يَا عَائِشَةُ، أَتَعْرِفِينَ هَذِهِ؟»</em> قَالَتْ: لَا، يَا نَبِيَّ اللَّهِ. فَقَالَ: <em>«هَذِهِ قَيْنَةُ بَنِي فُلَانٍ، تُحِبِّينَ أَنْ تُغَنِّيَكِ؟»</em> قَالَتْ: نَعَمْ. قَالَ: فَأَعْطَاهَا طَبَقًا فَغَنَّتْهَا، فَقَالَ النَّبِيُّ ﷺ: <em>«قَدْ نَفَخَ الشَّيْطَانُ فِي مَنْخِرَيْهَا»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'Ani-s-<span class=\"nom\">Sâ'ibi</span>-bni <span class=\"nom\">Yazîd</span> : anna-mra'atan jâ'at ilâ rasoûli-llâhi ﷺ, fa-qâl : <em>« Yâ <span class=\"nom\">'Â'ichah</span>, a-ta'rifîna hâdhih ? »</em> qâlat : lâ, yâ nabiyya-llâh. Fa-qâl : <em>« Hâdhihi qaynatou banî foulân, touhibbîna an toughanniyak ? »</em> qâlat : na'am. Qâl : fa-a'tâhâ tabaqan fa-ghannat-hâ, fa-qâla-n-nabiyyou ﷺ : <em>« Qad nafakha-ch-chaytânou fî mankhirayhâ. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> : une femme vint voir le Messager d'Allah ﷺ. Il dit : <em>« <span class=\"nom\">'Aïcha</span>, connais-tu cette femme ? »</em> — <em>« Non, Prophète d'Allah. »</em> — <em>« C'est la chanteuse des <span class=\"nom\">Banû</span> Untel. Aimerais-tu qu'elle chante pour toi ? »</em> — <em>« Oui. »</em> Il lui donna un plateau, et elle chanta pour <span class=\"nom\">'Aïcha</span>. Le Prophète ﷺ dit : <em>« Le diable a soufflé dans ses narines. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> : un jeune compagnon ; enfant de sept ans, il fit le pèlerinage avec le Prophète ﷺ (<span class=\"nom\">Bukhârî</span> 1858). Une chanteuse (qayna) : une servante dont le métier était de chanter ; ici, celle d'une famille dont le nom n'est pas donné (<em>« les <span class=\"nom\">Banû</span> Untel »</em>). Le plateau (tabaq) : un grand plat ; le texte ne dit pas à quoi il servait (pour certains, elle le frappait pour marquer le rythme ; pour d'autres, c'était un cadeau, voir le débat). <em>« Le diable a soufflé dans ses narines »</em> : une image, que les savants n'expliquent pas de la même façon (voir le débat)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Une femme vint voir le Messager d'Allah ﷺ. (<span class=\"nom\">at-Tabarânî</span> : <em>« entra chez le Prophète ﷺ »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\">al-Ju'ayd</span> (sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span>) → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il dit : <em>« <span class=\"nom\">'Aïcha</span>, connais-tu cette femme ? »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\">al-Ju'ayd</span> (sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span>) → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span>"
+       }
+      ],
+      [
+       {
+        "html": "— <em>« Non, Prophète d'Allah. »</em> (<span class=\"nom\">at-Tabarânî</span> : <em>« Oui »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "— <em>« C'est la chanteuse des <span class=\"nom\">Banû</span> Untel. Aimerais-tu qu'elle chante pour toi ? »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span>"
+       }
+      ],
+      [
+       {
+        "html": "— <em>« Oui. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 1 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span>"
+       }
+      ],
+      [
+       {
+        "html": "Il lui donna un plateau,",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 1 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span>"
+       }
+      ],
+      [
+       {
+        "html": "… et elle chanta pour <span class=\"nom\">'Aïcha</span>.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\">al-Ju'ayd</span> (sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span>) → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ dit : <em>« Le diable a soufflé dans ses narines. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">as-Sâ'ib</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd</span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span><br><span class=\"nom\">as-Sâ'ib</span> → <span class=\"nom\">al-Ju'ayd</span> (sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span>) → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Ahmad</span> 15720",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> → <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> → <span class=\"nom\">al-Ju'ayd ibn <span class=\"nom\">'Abd ar-Rahmân</span></span> → <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> → <span class=\"nom\">Ahmad ibn Hanbal</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "3659f64b-dc3a",
+     "legende": "Arbre des chaînes · 1 témoin, 1 chaîne, 3 versions"
+    },
+    {
+     "type": "p",
+     "html": "Toutes les versions passent par <span class=\"nom\">al-Ju'ayd ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>, puis <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span> ; de <span class=\"nom\">Makkî</span>, le récit passe à <span class=\"nom\">Ahmad</span>, à <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span> (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>) et à <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span> (<span class=\"nom\">at-Tabarânî</span>). Chez <span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Ju'ayd</span> le tient directement d'<span class=\"nom\">as-Sâ'ib</span>, sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> ; <span class=\"nom\">al-Ju'ayd</span> a bien entendu <span class=\"nom\">as-Sâ'ib</span> lui-même, note <span class=\"nom\">Shu'ayb al-Arna'ût</span>."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad</span> 15720",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span>, puis <span class=\"nom\">al-Ju'ayd</span> et <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-Kubrâ</span> 8960"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par la même chaîne ; <span class=\"nom\">Hârûn ibn <span class=\"nom\">'Abdallah</span></span>, d'après <span class=\"nom\">Makkî</span>"
+       },
+       {
+        "html": "Plus court : <em>« … Aimerais-tu qu'elle chante pour toi ? »</em> Et elle chanta pour elle. Sans <em>« Oui »</em>, sans le plateau, et sans <em>« le diable a soufflé dans ses narines »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-Tabarânî</span>, <span class=\"nom\">al-Mu'jam <span class=\"nom\">al-Kabîr</span></span> 6686"
+       },
+       {
+        "html": "<span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par <span class=\"nom\">al-Ju'ayd</span>, sans <span class=\"nom\"><span class=\"nom\">Yazîd</span></span><span class=\"nom\"> ibn Khusayfa</span> ; <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Bahr</span>, d'après <span class=\"nom\">Makkî</span>"
+       },
+       {
+        "html": "Une femme entra chez le Prophète ﷺ ; il dit : <em>« <span class=\"nom\">'Aïcha</span>, connais-tu cette femme ? »</em> — <em>« Oui. »</em> Et elle chanta pour elle. Il dit : <em>« Le diable a soufflé dans ses narines. »</em> Sans <em>« C'est la chanteuse des <span class=\"nom\">Banû</span> Untel. Aimerais-tu qu'elle chante pour toi ? »</em>, et sans le plateau."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne.</strong> Un seul compagnon, <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, et un seul chemin : <span class=\"nom\">al-Ju'ayd ibn <span class=\"nom\">'Abd ar-Rahmân</span></span>, puis <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>, de qui viennent les trois versions (<span class=\"nom\">Ahmad</span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>, <span class=\"nom\">at-Tabarânî</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 7 compagnons connaissaient la question des chanteuses</strong> : <span class=\"nom\">as-Sâ'ib</span> raconte la scène avec <span class=\"nom\">'Aïcha</span> ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait sa servante chanteuse (<span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>). Mais <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> rangeait le chant parmi les <em>« paroles futiles »</em> (31:6), et <span class=\"nom\">Abû Umâma</span> rapporte <em>« Ne vendez pas les chanteuses »</em> (<span class=\"nom\">Tirmidhî</span> 1282, chaîne discutée)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Haythamî</span> : <em>« les hommes d'<span class=\"nom\">Ahmad</span> sont ceux du <span class=\"nom\">Sahîh</span> »</em>. <span class=\"nom\">Shu'ayb al-Arna'ût</span> et <span class=\"nom\">al-Albânî</span> jugent la chaîne authentique, selon les conditions de <span class=\"nom\">Bukhârî</span> et <span class=\"nom\">Muslim</span>. <span class=\"nom\">As-Sâ'ib</span> était enfant et ne dit pas s'il a vu la scène ; mais les savants acceptent ce que rapportent les jeunes compagnons."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong> Chaîne authentique selon <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les trois versions viennent du même maître, <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>. On garde ce que racontent au moins deux de ses trois élèves : la femme qui arrive, <em>« connais-tu cette femme ? »</em>, le <em>« Non »</em> de <span class=\"nom\">'Aïcha</span>, <em>« c'est la chanteuse des <span class=\"nom\">Banû</span> Untel… »</em>, le chant, et <em>« le diable a soufflé dans ses narines »</em>. Seule la version d'<span class=\"nom\">Ahmad</span> a tous ces passages. Elle a aussi deux détails que les autres n'ont pas : le plateau, et le <em>« Oui »</em> de <span class=\"nom\">'Aïcha</span> quand on lui propose d'écouter la chanteuse."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Aïcha</span></strong><br><br><span class=\"nom\">Ahmad</span> 15720 ; <span class=\"nom\">al-Adab al-Mufrad</span> 1247",
+        "fond": "jaune"
+       },
+       {
+        "html": "Elle accepte d'écouter la chanteuse quand le Prophète ﷺ le lui propose. Plus tard, elle fait sortir de chez ses nièces un chanteur qui secouait la tête de plaisir : <em>« Pouah, un diable ! Faites-le sortir ! »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd al-Ansârî</span></strong><br><br><span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383",
+        "fond": "jaune"
+       },
+       {
+        "html": "À un mariage, des jeunes filles chantent devant eux ; à <span class=\"nom\">'Âmir ibn Sa'd</span> qui s'étonne, ils répondent : <em>« Assieds-toi et écoute avec nous, si tu veux, ou va-t'en : on nous a permis l'amusement au mariage. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abdallah ibn Ja'far</span></strong><br><br><span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>",
+        "fond": "jaune"
+       },
+       {
+        "html": "On rapporte qu'il avait une servante chanteuse, qu'il écoutait chez lui ; <span class=\"nom\">Ibn Taymiyya</span> répond que son geste ne fait pas autorité face à <span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> et <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> ; <span class=\"nom\">al-Adab al-Mufrad</span> 1265",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les <em>« paroles futiles »</em> du Coran (sourate 31, verset 6), dit-il, c'est <em>« le chant, et ce qui lui ressemble »</em> ; dans un autre récit, à la chaîne faible : <em>« le chant, et l'achat de la chanteuse »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Ne vendez pas les chanteuses »</em></strong><br><br><span class=\"nom\">Tirmidhî</span> 1282 ; <span class=\"nom\">Ibn Mâja</span> 2168 (récits d'<span class=\"nom\">Abû Umâma</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ne vendez pas les chanteuses, ne les achetez pas, ne leur apprenez pas le chant ; leur prix est interdit. »</em> Chaîne discutée : bonne selon <span class=\"nom\">al-Albânî</span>, faible selon d'autres ; <span class=\"nom\">Tirmidhî</span> signale la faiblesse de <span class=\"nom\"><span class=\"nom\">'Alî</span></span><span class=\"nom\"> ibn Yazîd</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les instruments de musique</strong><br><br><span class=\"nom\">Bukhârî</span> 5590 (récit d'<span class=\"nom\">Abû 'Âmir</span> ou d'<span class=\"nom\">Abû Mâlik al-Ash'arî</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Il y aura dans ma communauté des gens qui rendront permis l'adultère, la soie, le vin et les instruments de musique. »</em> <span class=\"nom\">Bukhârî</span> le cite sans toute sa chaîne ; <span class=\"nom\">Ibn Hazm</span> le juge coupé, la plupart des savants le tiennent pour authentique."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les fillettes du mariage</strong><br><br><span class=\"nom\">Bukhârî</span> 5147 (récit d'<span class=\"nom\">ar-Rubayyi'</span>) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ s'assit pendant que des fillettes jouaient du tambourin et chantaient ; à l'une qui dit <em>« Il y a parmi nous un Prophète qui sait ce qui arrivera demain »</em>, il dit : <em>« Laisse cela, et dis ce que tu disais. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le chant de la mariée</strong><br><br><span class=\"nom\">Ibn Mâja</span> 1900 (récit d'<span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span>, chaîne faible) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> avait marié une parente chez les Ansâr. <em>« Avez-vous envoyé avec elle quelqu'un qui chante ? »</em> — <em>« Non. »</em> — <em>« Les Ansâr aiment les chants galants ; si seulement vous aviez envoyé quelqu'un pour dire : Nous voici, nous voici, salut à nous, et salut à vous ! »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une femme peut-elle chanter pour des hommes, ou faire du chant son métier ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ propose à <span class=\"nom\">'Aïcha</span> d'écouter une chanteuse de métier, puis dit : <em>« Le diable a soufflé dans ses narines. »</em> Aux mariages, des jeunes filles chantaient, et des compagnons comme <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> les écoutaient. On rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait chez lui sa servante chanteuse ; <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span>, lui, rangeait le chant parmi les paroles futiles (et, selon un récit faible, <em>« l'achat de la chanteuse »</em>).<br><br>Sources : <span class=\"nom\">Ahmad</span> 15720 · <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 · <span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span> · <span class=\"nom\">Ibn Abî Shayba</span> · <span class=\"nom\">al-Adab al-Mufrad</span> 1265"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mujâhid</span> : les <em>« paroles futiles »</em>, c'est acheter très cher des chanteurs et des chanteuses, et les écouter. À Médine, <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span>, le neveu de <span class=\"nom\">'Aïcha</span>, déconseillait le chant : <em>« Quand Allah séparera le vrai du faux, de quel côté mettra-t-Il le chant ? »</em><br><br>Sources : <span class=\"nom\">Ibn al-Qayyim</span>, <span class=\"nom\">Ighâthat al-lahfân</span> · <span class=\"nom\">Ibn Abî d-Dunyâ</span>, Dhamm al-malâhî · <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">at-Tamhîd</span> 22/199"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abd al-Barr</span></strong> compte le salaire du chant parmi les gains interdits <em>« par l'accord de tous »</em>. Pour <strong><span class=\"nom\">Mâlik</span></strong>, une servante qu'on découvre chanteuse peut être rendue au vendeur, comme un objet qui a un défaut. <strong><span class=\"nom\">Ash-Shâfi'î</span></strong> refuse le témoignage de celui qui réunit des gens pour écouter ses chanteurs ; ses disciples, comme <span class=\"nom\">Abû t-Tayyib at-Tabarî</span>, interdisent à un homme d'écouter chanter une femme qui n'est pas de sa famille, même derrière un rideau. Selon <strong><span class=\"nom\">Ibn Rajab</span></strong>, c'est pourtant l'avis d'<span class=\"nom\">ash-Shâfi'î</span> et d'<span class=\"nom\">Ahmad</span> que les femmes chantent avec le tambourin aux jours de joie, même si des hommes l'entendent sans le chercher. <strong><span class=\"nom\">Ibn Hazm</span></strong>, lui, permet même de vendre et d'acheter des chanteuses.<br><br>Sources : <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">al-Kâfî</span> · <span class=\"nom\">Ibn al-Qayyim</span>, <span class=\"nom\">Ighâthat al-lahfân</span> (d'après <span class=\"nom\">at-Tartûshî</span> et <span class=\"nom\">Abû t-Tayyib</span>) · <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">al-Umm</span> · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Nuzhat al-asmâ'</span> · <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span> 1566"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Gagner sa vie en chantant est interdit pour presque tous ; mais écouter une femme chanter, un jour de fête ou chez soi, est permis par les uns, interdit par les autres. Et ce hadith est lu dans les deux sens : <em>« le Prophète ﷺ l'a proposé à <span class=\"nom\">'Aïcha</span> »</em>, disent les uns ; <em>« il a dit que le diable avait soufflé dans ses narines »</em>, disent les autres.<br><br>Sources : <span class=\"nom\">Ibn 'Abd al-Barr</span>, <span class=\"nom\">al-Kâfî</span> · <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">Nuzhat al-asmâ'</span> · <span class=\"nom\">Ibn Hazm</span>, <span class=\"nom\">al-Muhallâ</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>La règle est venue plus tard.</strong> Du temps du Prophète ﷺ, une chanteuse de métier chanta pour <span class=\"nom\">'Aïcha</span>, et des jeunes filles chantaient aux mariages devant des compagnons ; les limites (qui peut écouter une femme chanter, et si le chant peut être un métier) ont été fixées ensuite, et les savants ne sont pas d'accord.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><em>« Le diable a soufflé dans ses narines »</em> : est-ce un blâme ? Beaucoup le pensent : le chant de cette femme venait du diable ; c'est la lecture de ceux qui interdisent le chant des femmes devant les hommes, sauf aux mariages et aux fêtes. Pour <span class=\"nom\">al-Udfuwî</span>, un savant chaféite du VIIIe siècle de l'hégire, ce hadith est au contraire une preuve forte que le chant est permis, aux hommes comme aux femmes : c'est le Prophète ﷺ lui-même qui propose à <span class=\"nom\">'Aïcha</span> d'écouter une chanteuse de métier, et celle-ci chante devant lui. Pour <span class=\"nom\">as-Sindî</span>, qui a commenté le <span class=\"nom\">Musnad</span> d'<span class=\"nom\">Ahmad</span>, la phrase vise celle qui a fait du chant son habitude ; chanter de temps en temps reste permis, et le Prophète ﷺ montre ici sa gentillesse avec sa famille.<br><br>Le plateau était-il un instrument ? Le texte dit seulement que le Prophète ﷺ lui donna un plateau. Pour <span class=\"nom\">as-Sâ'âtî</span>, qui a rangé le <span class=\"nom\">Musnad</span> d'<span class=\"nom\">Ahmad</span> par thèmes, elle le frappait sans doute en chantant ; pour d'autres, c'était peut-être un plat de nourriture, offert en cadeau. Ce détail n'est que chez <span class=\"nom\">Ahmad</span> : <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> et <span class=\"nom\">at-Tabarânî</span> ne le rapportent pas, pas plus que le <em>« Oui »</em> de <span class=\"nom\">'Aïcha</span> quand on lui propose d'écouter la chanteuse ; c'est pourquoi un savant d'aujourd'hui, <span class=\"nom\">'Abdallah</span> Ramadân <span class=\"nom\">Mûsâ</span>, juge ce détail peu sûr.<br><br>Une seule chaîne, et un témoin enfant : <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> avait sept ans au pèlerinage d'adieu, et il ne dit pas s'il a vu la scène. Les savants acceptent pourtant ce que rapportent les jeunes compagnons, et la chaîne est jugée authentique. Ce hadith peu connu n'est pas dans les six grands recueils ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> le donne, plus court, dans sa grande collection (<span class=\"nom\">as-<span class=\"nom\">Sunan</span> al-Kubrâ</span>).<br><br>Ce qui se perd parfois : <span class=\"nom\">'Aïcha</span>. C'est le Prophète ﷺ qui pense à lui faire plaisir : il lui demande si elle aimerait entendre chanter. Ce hadith parle autant de sa tendresse pour elle que du chant.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Une chanteuse de métier vient voir le Prophète ﷺ ; c'est lui qui demande à <span class=\"nom\">'Aïcha</span> si elle aimerait l'entendre, et il la laisse chanter pour elle. Puis il dit : « Le diable a soufflé dans ses narines. » Faire plaisir à ceux qu'on aime est une belle chose ; mais une voix peut aussi emporter celle qui chante, et ceux qui l'écoutent. Les savants ne lisent pas cette phrase de la même façon : blâme du chant lui-même, ou de celle qui en a fait son habitude ? Les règles sur le chant des femmes, et sur le chant comme métier, sont venues plus tard.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un peu. Les trois versions ont la chanteuse, la question posée à <span class=\"nom\">'Aïcha</span>, et le chant. Mais <span class=\"nom\">'Aïcha</span> répond « Non » (<span class=\"nom\">Ahmad</span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>) ou « Oui » (<span class=\"nom\">at-Tabarânî</span>) à la question « connais-tu cette femme ? » ; le plateau n'est que chez <span class=\"nom\">Ahmad</span> ; et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> n'a pas la dernière phrase, « le diable a soufflé dans ses narines » : sans elle, le récit ne dit plus rien contre le chant.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:9.3\">La chanteuse et le plateau</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "➖ Coran · ✅ chaîne · ✅ idée connue (⚠️ désaccord) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:9.3\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:9.3\"><span class=\"nom\">Ahmad</span> 15720</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique : chaîne authentique selon <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">Shu'ayb al-Arna'ût</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "1 compagnon : <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span>, par une seule chaîne (<span class=\"nom\">al-Ju'ayd</span>, puis <span class=\"nom\">Makkî ibn <span class=\"nom\">Ibrâhîm</span></span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 7 compagnons connaissaient la question des chanteuses</strong> : <span class=\"nom\">as-Sâ'ib</span> raconte la scène avec <span class=\"nom\">'Aïcha</span> ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; on rapporte que <span class=\"nom\">'Abdallah ibn Ja'far</span> écoutait sa servante chanteuse (<span class=\"nom\">Ibn Taymiyya</span>, <span class=\"nom\">al-Istiqâma</span>). Mais <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> rangeait le chant parmi les <em>« paroles futiles »</em> (31:6), et <span class=\"nom\">Abû Umâma</span> rapporte <em>« Ne vendez pas les chanteuses »</em> (<span class=\"nom\">Tirmidhî</span> 1282, chaîne discutée)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">as-Sâ'ib ibn <span class=\"nom\">Yazîd</span></span> : une femme vint voir le Messager d'Allah ﷺ. Il dit : <em>« <span class=\"nom\">'Aïcha</span>, connais-tu cette femme ? »</em> — <em>« Non, Prophète d'Allah. »</em> — <em>« C'est la chanteuse des <span class=\"nom\">Banû</span> Untel. Aimerais-tu qu'elle chante pour toi ? »</em> — <em>« Oui. »</em> Il lui donna un plateau, et elle chanta pour <span class=\"nom\">'Aïcha</span>. Le Prophète ﷺ dit : <em>« Le diable a soufflé dans ses narines. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait penser que le Prophète ﷺ n'aurait jamais proposé qu'une chanteuse chante. Ici, il le propose lui-même pour faire plaisir à son épouse, puis dit : <em>« Le diable a soufflé dans ses narines »</em>. Le chant n'est pas refusé, mais il montre qu'une voix peut emporter loin."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "<em>« Le diable a soufflé dans ses narines »</em> : blâme du chant, ou autre chose ? Et le plateau était-il un instrument ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> une femme peut-elle chanter pour des hommes, ou faire du chant son métier ?<br><br><strong>Compagnons :</strong> une chanteuse de métier chante pour <span class=\"nom\">'Aïcha</span> ; des compagnons écoutent les jeunes filles aux mariages ; <span class=\"nom\">Ibn '<span class=\"nom\">Abbâs</span></span> range le chant parmi les <em>« paroles futiles »</em>.<br><br><strong>2e génération :</strong> <span class=\"nom\">Mujâhid</span> blâme l'achat des chanteurs ; <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span> déconseille le chant.<br><br><strong>Savants :</strong> le salaire du chant est interdit pour presque tous ; les disciples d'<span class=\"nom\">ash-Shâfi'î</span> interdisent d'écouter une femme chanter ; selon <span class=\"nom\">Ibn Rajab</span>, <span class=\"nom\">ash-Shâfi'î</span> et <span class=\"nom\">Ahmad</span> la laissent chanter aux jours de joie, même si des hommes l'entendent ; <span class=\"nom\">Ibn Hazm</span> permet même de vendre des chanteuses.<br><br><strong>Verdict : la règle est venue plus tard.</strong> Les limites ont été fixées après les compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Une chanteuse de métier vient voir le Prophète ﷺ ; c'est lui qui demande à <span class=\"nom\">'Aïcha</span> si elle aimerait l'entendre, et il la laisse chanter pour elle. Puis il dit : « Le diable a soufflé dans ses narines. » Faire plaisir à ceux qu'on aime est une belle chose ; mais une voix peut aussi emporter celle qui chante, et ceux qui l'écoutent. Les savants ne lisent pas cette phrase de la même façon : blâme du chant lui-même, ou de celle qui en a fait son habitude ? Les règles sur le chant des femmes, et sur le chant comme métier, sont venues plus tard.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Un peu. Les trois versions ont la chanteuse, la question posée à <span class=\"nom\">'Aïcha</span>, et le chant. Mais <span class=\"nom\">'Aïcha</span> répond « Non » (<span class=\"nom\">Ahmad</span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>) ou « Oui » (<span class=\"nom\">at-Tabarânî</span>) à la question « connais-tu cette femme ? » ; le plateau n'est que chez <span class=\"nom\">Ahmad</span> ; et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> n'a pas la dernière phrase, « le diable a soufflé dans ses narines » : sans elle, le récit ne dit plus rien contre le chant.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "3659f64b-dc3a"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "as-Sâ'ib ibn Yazîd",
+     "mort": "91 (ou avant)"
+    },
+    {
+     "nom": "Yazîd ibn Khusayfa",
+     "mort": "?"
+    },
+    {
+     "nom": "al-Ju'ayd",
+     "mort": "144"
+    },
+    {
+     "nom": "Makkî ibn Ibrâhîm",
+     "mort": "215"
+    },
+    {
+     "nom": "Hârûn ibn 'Abdallah",
+     "mort": "243"
+    },
+    {
+     "nom": "'Alî ibn Bahr",
+     "mort": "234"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

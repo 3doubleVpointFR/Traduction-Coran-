@@ -1,0 +1,1028 @@
+{
+ "num": "9.5",
+ "theme": 9,
+ "titre": "Le banquet et les deux chanteuses : Hassân ibn Thâbit pleure en écoutant ses vers",
+ "titre_html": "Le banquet et les deux chanteuses : <span class=\"nom\">Hassân ibn Thâbit</span> pleure en écoutant ses vers",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "➖ Coran (il ne parle pas du chant ; ⚠️ il parle des poètes) · ⚠️ chaînes : un maillon abandonné, mais trois chaînes vers le même témoin · ✅ idée connue (⚠️ les compagnons n'étaient pas d'accord)<br><strong>Comme récit d'histoire, assez bien appuyé ; comme preuve religieuse, faible d'après mes critères : ce n'est pas un hadith.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ➖ pour le chant · ⚠️ pour les poètes<br>Le Coran ne parle pas du chant (➖). Il parle des poètes : il blâme ceux que suivent les égarés, sauf ceux qui croient et font le bien. <span class=\"nom\">Hassân</span> était un poète musulman.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 26:224-227</strong><br>⚠️ les poètes",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et les poètes : ce sont les égarés qui les suivent. Ne vois-tu pas qu'ils errent dans chaque vallée, et qu'ils disent ce qu'ils ne font pas ? Sauf ceux qui croient, font le bien, invoquent beaucoup Allah, et se défendent après avoir subi une injustice… »</em><br><strong>Le contexte :</strong> c'est la fin de la sourate des Poètes, après le rappel que le Coran n'a pas été apporté par les diables (26:210-212, 26:221-223).<br><strong>Ce qu'il dit pour ce récit :</strong> le Coran met à part les poètes croyants ; <span class=\"nom\">Hassân</span>, qui pleure en écoutant ses vers chantés, en faisait partie. Le verset ne parle pas du chant."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 31:6</strong><br>⚠️ les paroles d'amusement",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et parmi les gens, il en est qui achètent des paroles d'amusement pour égarer du chemin d'Allah… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après, le Coran décrit celui qui se détourne des versets avec orgueil (31:7).<br><strong>Ce qu'il dit pour ce récit :</strong> <span class=\"nom\">Ibn Mas'ûd</span> citait ce genre de verset contre le chant ; <span class=\"nom\">Hassân</span> et ceux du repas ne le voyaient pas ainsi."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ⚠️ un maillon abandonné (<span class=\"nom\">al-Wâqidî</span>) · ✅ mais trois chaînes remontent au même témoin<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Abû l-Faraj al-Isfahânî</span>, <span class=\"nom\">al-Aghânî</span> 17/169), du témoin jusqu'à l'auteur, <span class=\"nom\">Abû l-Faraj al-Isfahânî</span> (m. 356 H), dans un livre de littérature. m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Khârija ibn Zayd</span></strong><br>(fils de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>)<br>m. 100 H ou avant · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> un des juristes de Médine ; il était au repas (<em>« nous fûmes invités »</em>).<br><strong>Réputation :</strong> ✅ digne de confiance, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû z-Zinâd</span></strong><br>(<span class=\"nom\">'Abdallah ibn Dhakwân</span>)<br>m. 130 H ou après · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">'Abd ar-Rahmân ibn Abî z-Zinâd</span></strong><br>m. 174 H · Médine, puis Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils d'<span class=\"nom\">Abû z-Zinâd</span>, juriste.<br><strong>Réputation :</strong> ⚠️ sincère ; sa mémoire changea quand il vint à Bagdad (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>❌ <span class=\"nom\">al-Wâqidî</span></strong><br>(<span class=\"nom\">Muhammad ibn <span class=\"nom\">'Umar</span></span>)<br>m. 207 H · Médine, puis Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juge, grand historien des expéditions.<br><strong>Réputation :</strong> ❌ abandonné, malgré son grand savoir (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> parmi les six grands recueils, chez <span class=\"nom\">Ibn Mâja</span> seulement (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ishâq al-Mawsilî</span></strong><br>m. 235 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> célèbre musicien et lettré, qui avait aussi écrit des hadiths.<br><strong>Réputation :</strong> ✅ <em>« digne de confiance, sincère, savant »</em> (<span class=\"nom\">Ibrâhîm al-Harbî</span>, cité par <span class=\"nom\">al-Khatîb al-Baghdâdî</span>).<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Hammâd ibn Ishâq</span></strong><br>date de mort non donnée · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> fils d'<span class=\"nom\">Ishâq</span> ; il transmit le livre des chants de son père (<span class=\"nom\">al-Khatîb al-Baghdâdî</span>).<br><strong>Réputation :</strong> ⚠️ je n'ai pas trouvé de critique qui dise s'il était fiable.<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Wakî'</span> le juge</strong><br>(<span class=\"nom\">Muhammad ibn Khalaf</span>)<br>m. 306 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juge d'al-Ahwâz, auteur de livres d'histoire.<br><strong>Réputation :</strong> ✅ <em>« savant, homme de bien, connaisseur de l'histoire des gens »</em> (<span class=\"nom\">al-Khatîb al-Baghdâdî</span>).<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> ce n'est pas un hadith, mais un récit d'un livre de littérature. Trois chaînes remontent, par <span class=\"nom\">Abû z-Zinâd</span>, au même témoin, <span class=\"nom\">Khârija</span>, présent au repas ; mais des hommes faibles sont dans deux d'entre elles (<span class=\"nom\">al-Wâqidî</span>, <span class=\"nom\">Ibn Zabâla</span>), et les détails changent (qui reçoit, quelle chanson, une ou deux chanteuses).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ désaccord entre compagnons",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 5 compagnons connaissaient la question d'écouter chanter à une fête, et ils n'étaient pas d'accord : <span class=\"nom\">Hassân</span> écoute et pleure, dans ce récit ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; <span class=\"nom\">'Umar</span> laissait faire aux noces et aux circoncisions (<span class=\"nom\">Ibn Abî Shayba</span> 17196, chaîne coupée) ; ⚠️ <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ en partie",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ oui, en partie",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mas'ûd</span> disait : <em>« Le chant fait pousser l'hypocrisie dans le cœur »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006) ; c'est la parole d'un compagnon, pas un hadith du Prophète ﷺ."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Khârija ibn Zayd ibn Thâbit</span>, présent au repas (<em>« nous fûmes invités »</em>), par <span class=\"nom\">Abû z-Zinâd</span> et trois chaînes ; une autre version, au repas de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>, par <span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span> ; <span class=\"nom\">'Urwa ibn az-Zubayr</span> dit qu'il y fut invité lui aussi"
+       },
+       {
+        "html": "<span class=\"nom\">Abû l-Faraj al-Isfahânî</span>, <span class=\"nom\">al-Aghânî</span> 17/167-172 (cinq versions) ; résumé par <span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> 8/265, et par <span class=\"nom\">al-Qaradâwî</span>"
+       },
+       {
+        "html": "pas un hadith : un récit d'un livre de littérature ; des hommes faibles dans deux chaînes (<span class=\"nom\">al-Wâqidî</span>, <span class=\"nom\">Ibn Zabâla</span>), mais trois chaînes remontent, par <span class=\"nom\">Abû z-Zinâd</span>, à un témoin"
+       },
+       {
+        "html": "plusieurs chaînes : trois pour <span class=\"nom\">Khârija</span> (toutes par <span class=\"nom\">Abû z-Zinâd</span>), une pour <span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span>, une pour <span class=\"nom\">'Urwa</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Abû l-Faraj al-Isfahânî</span>, <span class=\"nom\">al-Aghânî</span> 17/169</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "سَمِعْتُ خَارِجَةَ بْنَ زَيْدٍ يَقُولُ: دُعِينَا إِلَى مَأْدُبَةٍ فِي آلِ نُبَيْطٍ، قَالَ خَارِجَةُ: فَحَضَرْتُهَا، وَحَسَّانُ بْنُ ثَابِتٍ قَدْ حَضَرَهَا، فَجَلَسْنَا جَمِيعًا عَلَى مَائِدَةٍ وَاحِدَةٍ، وَهُوَ يَوْمَئِذٍ قَدْ ذَهَبَ بَصَرُهُ، وَمَعَهُ ابْنُهُ عَبْدُ الرَّحْمَنِ، فَكَانَ إِذَا أَتَى طَعَامٌ سَأَلَ ابْنَهُ: أَطَعَامُ يَدٍ أَمْ يَدَيْنِ؟ يَعْنِي بِالْيَدِ الثَّرِيدَ، وَبِالْيَدَيْنِ الشِّوَاءَ، لِأَنَّهُ يُنْهَشُ نَهْشًا، فَإِذَا قَالَ: طَعَامُ يَدَيْنِ، أَمْسَكَ يَدَهُ. فَلَمَّا فَرَغُوا مِنَ الطَّعَامِ أَتَوْا بِجَارِيَتَيْنِ، إِحْدَاهُمَا رَائِقَةُ وَالْأُخْرَى عَزَّةُ، فَجَلَسَتَا وَأَخَذَتَا مِزْهَرَيْهِمَا، وَضَرَبَتَا ضَرْبًا عَجِيبًا، وَغَنَّتَا بِقَوْلِ حَسَّانَ: انْظُرْ خَلِيلِي بِبَابِ جِلِّقَ هَلْ … تُبْصِرُ دُونَ الْبَلْقَاءِ مِنْ أَحَدِ. فَأَسْمَعُ حَسَّانًا يَقُولُ: قَدْ أَرَانِي بِهَا سَمِيعًا بَصِيرًا، وَعَيْنَاهُ تَدْمَعَانِ، فَإِذَا سَكَتَتَا سَكَتَ عَنْهُ الْبُكَاءُ، وَإِذَا غَنَّتَا بَكَى، فَكُنْتُ أَرَى ابْنَهُ عَبْدَ الرَّحْمَنِ إِذَا سَكَتَتَا يُشِيرُ إِلَيْهِمَا أَنْ تُغَنِّيَا، فَيَبْكِي أَبُوهُ، فَأَقُولُ: مَا حَاجَتُهُ إِلَى إِبْكَاءِ أَبِيهِ؟"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Sami'tou <span class=\"nom\">Khârijata</span>-bna <span class=\"nom\">Zaydin</span> yaqoûl : dou'înâ ilâ ma'doubatin fî âli <span class=\"nom\">Noubayt</span>. Qâla <span class=\"nom\">Khârijah</span> : fa-hadartouhâ, wa <span class=\"nom\">Hassânou</span>-bnou <span class=\"nom\">Thâbitin</span> qad hadarahâ, fa-jalasnâ jamî'an 'alâ mâ'idatin wâhida, wa houwa yawma'idhin qad dhahaba basarouh, wa ma'ahou-bnouhou <span class=\"nom\">'Abdou</span>-r-<span class=\"nom\">Rahmân</span>, fa-kâna idhâ atâ ta'âmoun sa'ala-bnah : a-ta'âmou yadin am yadayn ? Ya'nî bi-l-yadi-th-tharîd, wa bi-l-yadayni-ch-chiwâ', li-annahou younhachou nahchâ, fa-idhâ qâl : ta'âmou yadayn, amsaka yadah. Fa-lammâ faraghoû mina-t-ta'âmi ataw bi-jâriyatayn, ihdâhoumâ <span class=\"nom\">Râ'iqatou</span> wa-l-oukhrâ <span class=\"nom\">'Azzah</span>, fa-jalasatâ wa akhadhatâ mizharayhimâ, wa darabatâ darban 'ajîbâ, wa ghannatâ bi-qawli <span class=\"nom\">Hassân</span> : ounzour khalîlî bi-bâbi <span class=\"nom\">Jilliqa</span> hal… toubsirou doûna-l-Balqâ'i min ahadi. Fa-asma'ou <span class=\"nom\">Hassânan</span> yaqoûl : qad arânî bihâ samî'an basîrâ, wa 'aynâhou tadma'ân, fa-idhâ sakatatâ sakata 'anhou-l-boukâ', wa idhâ ghannatâ bakâ, fa-kountou arâ-bnahou <span class=\"nom\">'Abda</span>-r-<span class=\"nom\">Rahmâni</span> idhâ sakatatâ youchîrou ilayhimâ an toughanniyâ, fa-yabkî aboûh, fa-aqoûl : mâ hâjatouhou ilâ ibkâ'i abîh ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû z-Zinâd</span> : j'ai entendu <span class=\"nom\">Khârija ibn Zayd</span> dire : <em>« Nous fûmes invités à un banquet chez la famille de <span class=\"nom\">Nubayt</span>. J'y allai, et <span class=\"nom\">Hassân ibn Thâbit</span> y était aussi. Nous étions tous assis à la même table. Il avait alors perdu la vue, et son fils <span class=\"nom\">'Abd ar-Rahmân</span> était avec lui. Quand un plat arrivait, il demandait à son fils : « Un plat d'une main ou de deux mains ? » — d'une main, c'est le tharîd (du pain trempé dans la sauce) ; de deux mains, c'est la viande grillée, qu'on arrache avec les dents. Quand son fils disait : « De deux mains », il retirait sa main. Quand on eut fini de manger, on fit venir deux jeunes servantes, l'une <span class=\"nom\">Râ'iqa</span>, l'autre <span class=\"nom\">'Azza</span>. Elles s'assirent, prirent leurs luths, en jouèrent merveilleusement, et chantèrent ces vers de <span class=\"nom\">Hassân</span> : « Regarde, mon ami, à la porte de <span class=\"nom\">Jilliq</span> : vois-tu quelqu'un, en deçà d'al-Balqâ' ? » J'entendis <span class=\"nom\">Hassân</span> dire : <em>« Je me revois là-bas, entendant et voyant »</em>, les yeux pleins de larmes. Quand elles se taisaient, ses pleurs s'arrêtaient ; quand elles chantaient, il pleurait. Je voyais son fils <span class=\"nom\">'Abd ar-Rahmân</span>, quand elles se taisaient, leur faire signe de chanter, et son père pleurait. Je me disais : quel besoin a-t-il de faire pleurer son père ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Hassân ibn Thâbit</span> : le poète du Prophète ﷺ, devenu aveugle dans sa vieillesse, mort vers l'an 54. <span class=\"nom\">Khârija ibn Zayd</span> : le fils de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> (le scribe du Prophète ﷺ), un des sept grands savants de Médine, mort vers l'an 100. <span class=\"nom\">'Azza al-Maylâ'</span> : une affranchie des Ansâr, chanteuse célèbre de Médine, que <span class=\"nom\">Hassân</span> <em>« plaçait au-dessus de toutes les chanteuses de Médine »</em> (<span class=\"nom\">al-Aghânî</span> 17/167). Le mizhar : le luth. <span class=\"nom\">Jilliq</span> : un nom de Damas ; al-Balqâ' : une région de l'actuelle Jordanie ; avant l'islam, <span class=\"nom\">Hassân</span> y chantait les rois ghassanides. Ce récit n'est dans aucun recueil de hadiths : il vient d'<span class=\"nom\">al-Aghânî</span> (<em>« Le livre des chansons »</em>), écrit au 4e siècle de l'hégire."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Khârija</span> : <em>« Nous fûmes invités à un banquet chez la famille de <span class=\"nom\">Nubayt</span> »</em> (<span class=\"nom\">al-Asma'î</span> : <em>« chez nos frères, les <span class=\"nom\">Banû Nubayt</span> »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Hassân ibn Thâbit</span> était là ; il avait perdu la vue, et son fils <span class=\"nom\">'Abd ar-Rahmân</span> était avec lui.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Ils mangent tous à la même table ; pour chaque plat, <span class=\"nom\">Hassân</span> demande : <em>« D'une main ou de deux mains ? »</em>, et il retire sa main devant la viande grillée.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Après le repas, on fait venir deux servantes, <span class=\"nom\">Râ'iqa</span> et <span class=\"nom\">'Azza</span> (<span class=\"nom\">al-Asma'î</span> : <em>« une ou deux chanteuses »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Elles prennent leurs luths et en jouent merveilleusement.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Elles chantent les vers de <span class=\"nom\">Hassân</span> : <em>« Regarde, mon ami, à la porte de <span class=\"nom\">Jilliq</span> : vois-tu quelqu'un, en deçà d'al-Balqâ' ? »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Hassân</span> dit : <em>« Je me revois là-bas, entendant et voyant. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Il pleure quand elles chantent, et ses pleurs s'arrêtent quand elles se taisent.",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Son fils leur fait signe de continuer, et son père pleure encore (<span class=\"nom\">al-Asma'î</span> : il leur dit <em>« Encore ! »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Khârija</span> : <em>« Quel besoin a-t-il de faire pleurer son père ? »</em> (<span class=\"nom\">al-Asma'î</span> : <em>« Je m'étonnais qu'il aime les voir faire pleurer son père »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> → <span class=\"nom\">al-Wâqidî</span><br><span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (<em>« de même »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "Avant le récit, <span class=\"nom\">Abû z-Zinâd</span> demande à <span class=\"nom\">Khârija</span> si l'on chantait de leur temps : <em>« Oui, aux noces ; mais on n'y allait pas avec la liberté d'aujourd'hui. »</em>"
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">al-Asma'î</span>"
+       }
+      ],
+      [
+       {
+        "html": "La fin, chez <span class=\"nom\">Mus'ab</span> : la présence de <span class=\"nom\">Hassân</span> pesait aux invités ; son fils fit signe à <span class=\"nom\">'Azza al-Maylâ'</span> de chanter ; <span class=\"nom\">Hassân</span> pleura jusqu'à en être étourdi, puis dit : <em>« C'est l'œuvre de ce débauché ! Vous n'aimiez pas être assis avec moi : qu'Allah enlaidisse votre assemblée pour le reste du jour ! »</em> Et il se leva et partit."
+       },
+       {
+        "html": "1 / 1 témoin (2e génération)<br><span class=\"nom\">Khârija</span> : 1 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija</span> → <span class=\"nom\">Abû z-Zinâd</span> → son fils <span class=\"nom\">'Uthmân</span> → <span class=\"nom\">ad-Dahhâk</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> (la fin qu'il ajoute)"
+       }
+      ],
+      [
+       {
+        "html": "Rentré chez lui, <span class=\"nom\">Hassân</span> dit : <em>« <span class=\"nom\">Râ'iqa</span> et sa compagne m'ont rappelé ce que je n'avais plus entendu depuis nos nuits d'avant l'islam, chez <span class=\"nom\">Jabala ibn al-Ayham</span> »</em> : dix chanteuses, cinq grecques avec le luth et cinq chantant à la manière d'al-Hîra. <em>« Puis Allah apporta l'islam, qui effaça toute mécréance ; nous avons laissé le vin et ce qui est détestable ; et vous, aujourd'hui musulmans, vous buvez ce nabîdh de dattes… »</em>"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Sa'îd</span>, petit-fils de <span class=\"nom\">Hassân</span> → <span class=\"nom\">al-Wâqidî</span> : ce que <span class=\"nom\">Hassân</span> dit chez lui, raconté par sa famille"
+       }
+      ],
+      [
+       {
+        "html": "Une autre version : <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> fit circoncire un de ses enfants (le texte dit <em>« sa fille »</em>) et offrit un repas ; les Muhâjirûn, les Ansâr et presque tout Médine vinrent. <span class=\"nom\">Hassân</span>, aveugle et presque sourd, demandait toujours quand on l'invitait : <em>« Une noce ou une circoncision ? »</em> Après le repas, <span class=\"nom\">al-Maylâ'</span>, encore jeune, joua du mizhar et chanta un autre poème de <span class=\"nom\">Hassân</span> : <em>« Qu'une tombe, entre Busrâ et <span class=\"nom\">Jilliq</span>, ne cesse d'être arrosée… »</em> ; <span class=\"nom\">Hassân</span> fut ému aux larmes."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span> (qui ne dit pas avoir été là) → <span class=\"nom\">Ibn Zabâla</span> : une autre version"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Urwa ibn az-Zubayr</span> raconte qu'il fut invité à un banquet <em>« au temps de <span class=\"nom\">'Uthmân</span> »</em>, avec <span class=\"nom\">Hassân</span> et son fils <span class=\"nom\">'Abd ar-Rahmân</span> ; le reste <em>« comme dans le récit d'<span class=\"nom\">al-Asma'î</span> »</em>."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">'Urwa ibn az-Zubayr</span> → son fils <span class=\"nom\">Hishâm</span> → <span class=\"nom\">Mus'ab az-Zubayrî</span> : une autre version"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du témoin jusqu'à l'auteur du livre :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">al-Aghânî</span> 17/169",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija ibn Zayd</span> (présent au repas) → <span class=\"nom\">Abû z-Zinâd</span> → <span class=\"nom\">'Abd ar-Rahmân ibn Abî z-Zinâd</span> → <span class=\"nom\">al-Wâqidî</span> → <span class=\"nom\">Ishâq al-Mawsilî</span> → <span class=\"nom\">Hammâd ibn Ishâq</span> → <span class=\"nom\">Wakî'</span> → <span class=\"nom\">Abû l-Faraj al-Isfahânî</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "28748a5b-2f07",
+     "legende": "Arbre des chaînes · un témoin (Khârija) et trois chaînes ; deux autres versions"
+    },
+    {
+     "type": "p",
+     "html": "Trois chaînes rapportent le récit de <span class=\"nom\">Khârija</span>, et toutes passent par <span class=\"nom\">Abû z-Zinâd</span> (mort en 130) : par <span class=\"nom\">al-Asma'î</span> ; par son fils <span class=\"nom\">'Abd ar-Rahmân</span> et <span class=\"nom\">al-Wâqidî</span>, <em>« abandonné »</em> par les savants du hadith ; et par son fils <span class=\"nom\">'Uthmân</span>, <span class=\"nom\">ad-Dahhâk</span> et <span class=\"nom\">Mus'ab az-Zubayrî</span>. La version du repas de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> vient de <span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span>, qui ne dit pas avoir été là, par <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hasan</span> al-Makhzûmî</span> (<span class=\"nom\">Ibn Zabâla</span>) : <span class=\"nom\">Ibn Ma'în</span> le traite de menteur, et <span class=\"nom\">Abû Dâwûd</span> le compte parmi <em>« les deux menteurs de Médine »</em>. Celle de <span class=\"nom\">'Urwa</span> n'est pas racontée en entier : <em>« de même »</em>."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Aghânî</span> 17/169",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija ibn Zayd</span>, par <span class=\"nom\">Abû z-Zinâd</span>, son fils <span class=\"nom\">'Abd ar-Rahmân</span>, <span class=\"nom\">al-Wâqidî</span>, <span class=\"nom\">Ishâq</span> et <span class=\"nom\">Hammâd al-Mawsilî</span>, puis <span class=\"nom\">Wakî'</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Aghânî</span> 17/168-169"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija ibn Zayd</span>, par <span class=\"nom\">Abû z-Zinâd</span>, <span class=\"nom\">al-Asma'î</span>, <span class=\"nom\"><span class=\"nom\">'Umar</span></span><span class=\"nom\"> ibn Shabba</span> et <span class=\"nom\">al-Jawharî</span>"
+       },
+       {
+        "html": "Plus court. <span class=\"nom\">Abû z-Zinâd</span> demande d'abord à <span class=\"nom\">Khârija</span> si l'on chantait de leur temps : <em>« Oui, aux noces, mais sans la liberté d'aujourd'hui. »</em> Chez <em>« nos frères, les <span class=\"nom\">Banû Nubayt</span> »</em>, <em>« une ou deux chanteuses »</em> chantent les vers de <span class=\"nom\">Hassân</span> ; <span class=\"nom\">Hassân</span> pleure, son fils leur dit <em>« Encore ! »</em>, et <span class=\"nom\">Khârija</span> s'étonne qu'il aime faire pleurer son père. Ni repas décrit, ni luths."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Aghânî</span> 17/171"
+       },
+       {
+        "html": "<span class=\"nom\">Khârija ibn Zayd</span>, par <span class=\"nom\">Abû z-Zinâd</span>, son fils <span class=\"nom\">'Uthmân</span>, <span class=\"nom\">ad-Dahhâk</span>, <span class=\"nom\">Mus'ab az-Zubayrî</span>, <span class=\"nom\">Abû Ayyûb al-Madînî</span> et <span class=\"nom\">al-Jawharî</span>"
+       },
+       {
+        "html": "<em>« De même »</em>, puis une fin : la présence de <span class=\"nom\">Hassân</span> pesait aux invités ; son fils fit signe à <span class=\"nom\">'Azza al-Maylâ'</span> de chanter ; <span class=\"nom\">Hassân</span> pleura jusqu'à en être étourdi, puis dit : <em>« C'est l'œuvre de ce débauché ! Vous n'aimiez pas être assis avec moi : qu'Allah enlaidisse votre assemblée pour le reste du jour ! »</em>, et il partit."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Aghânî</span> 17/167-168"
+       },
+       {
+        "html": "<span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span>, par <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-<span class=\"nom\">Hasan</span> al-Makhzûmî</span> (<span class=\"nom\">Ibn Zabâla</span>), <span class=\"nom\"><span class=\"nom\">az-Zubayr</span></span><span class=\"nom\"> ibn Bakkâr</span> et <span class=\"nom\">Harami</span>"
+       },
+       {
+        "html": "Le repas est offert par <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> pour une circoncision (<em>« sa fille »</em>, dit le texte) ; Muhâjirûn, Ansâr et presque tout Médine sont là. Après le repas, <span class=\"nom\">al-Maylâ'</span>, jeune, joue du mizhar et chante un autre poème de <span class=\"nom\">Hassân</span> (<em>« Qu'une tombe, entre Busrâ et <span class=\"nom\">Jilliq</span>… »</em>) ; <span class=\"nom\">Hassân</span> est ému aux larmes."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Aghânî</span> 17/171-172"
+       },
+       {
+        "html": "<span class=\"nom\">'Urwa ibn az-Zubayr</span>, par son fils <span class=\"nom\">Hishâm</span>, <span class=\"nom\">Mus'ab az-Zubayrî</span>, <span class=\"nom\"><span class=\"nom\">az-Zubayr</span></span><span class=\"nom\"> ibn Bakkâr</span> et <span class=\"nom\">Harami</span>"
+       },
+       {
+        "html": "<span class=\"nom\">'Urwa</span> fut invité à un banquet <em>« au temps de <span class=\"nom\">'Uthmân</span> »</em>, avec <span class=\"nom\">Hassân</span> et son fils <span class=\"nom\">'Abd ar-Rahmân</span> ; le reste <em>« comme dans le récit d'<span class=\"nom\">al-Asma'î</span> »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ash-Shawkânî</span>, <span class=\"nom\">Nayl al-awtâr</span> 8/265 ; <span class=\"nom\">al-Qaradâwî</span> (IslamOnline)"
+       },
+       {
+        "html": "sans chaîne, d'après <span class=\"nom\">al-Aghânî</span>"
+       },
+       {
+        "html": "Une seule phrase : <span class=\"nom\">Hassân ibn Thâbit</span> entendit <span class=\"nom\">'Azza al-Maylâ'</span> chanter un de ses poèmes avec le mizhar ; <span class=\"nom\">ash-Shawkânî</span> ajoute que <em>« le mizhar, pour les spécialistes de la langue, c'est le luth »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes, un seul témoin.</strong> <span class=\"nom\">Khârija ibn Zayd</span> était au repas, et trois chaînes rapportent son récit, toutes par <span class=\"nom\">Abû z-Zinâd</span>. Deux autres versions placent la scène ailleurs : au repas de circoncision de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> (<span class=\"nom\">Muhriz ibn <span class=\"nom\">Ja'far</span></span>), ou à un banquet <em>« au temps de <span class=\"nom\">'Uthmân</span> »</em> (<span class=\"nom\">'Urwa</span>, qui y était invité)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 5 compagnons connaissaient la question</strong> d'écouter chanter à une fête, et ils n'étaient pas d'accord : <span class=\"nom\">Hassân</span> écoute et pleure, dans notre récit ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; <span class=\"nom\">'Umar</span> laissait faire aux noces et aux circoncisions (<span class=\"nom\">Ibn Abî Shayba</span> 17196, chaîne coupée) ; <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ce n'est pas un hadith : aucun savant du hadith ne l'a jugé. Mais on peut juger les hommes des chaînes : <span class=\"nom\">al-Wâqidî</span> est <em>« abandonné »</em> pour le hadith, et <span class=\"nom\">Ibn Zabâla</span> est traité de menteur (<span class=\"nom\">Ibn Ma'în</span>, <span class=\"nom\">Abû Dâwûd</span>). Les chaînes d'<span class=\"nom\">al-Asma'î</span> et de <span class=\"nom\">Mus'ab az-Zubayrî</span> n'ont pas ces hommes, et le récit vient d'un témoin, <span class=\"nom\">Khârija</span>, un des sept grands savants de Médine."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Comme récit d'histoire, il est assez bien appuyé : trois chaînes remontent, par <span class=\"nom\">Abû z-Zinâd</span>, au même témoin. Comme preuve religieuse, il reste faible : un livre de littérature, des hommes faibles dans deux chaînes, et des détails qui changent (qui reçoit, quelle chanson, une ou deux chanteuses)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "C'est le récit du témoin, <span class=\"nom\">Khârija</span>, dans sa version la plus complète ; celle de <span class=\"nom\">Mus'ab</span> dit <em>« de même »</em> et confirme donc son contenu. Celle d'<span class=\"nom\">al-Asma'î</span> est plus courte : elle ne parle ni de la table commune ni des luths."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Qui était <span class=\"nom\">'Azza al-Maylâ'</span> ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une affranchie des Ansâr, chanteuse de Médine. Le chanteur Tuways la disait <em>« la reine des chanteuses »</em>, belle, d'une conduite irréprochable, <em>« qui ordonnait le bien et défendait le mal »</em> ; <span class=\"nom\">'Abdallah ibn Ja'far</span> et le poète <span class=\"nom\"><span class=\"nom\">'Umar</span></span><span class=\"nom\"> ibn Abî Rabî'a</span> venaient l'écouter chez elle (<span class=\"nom\">al-Aghânî</span> 17/166-167)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd al-Ansârî</span></strong><br><span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 ; <span class=\"nom\">Ibn Abî Shayba</span> 17199",
+        "fond": "jaune"
+       },
+       {
+        "html": "À une noce, des jeunes filles chantaient. <span class=\"nom\">'Âmir ibn Sa'd</span> s'étonna : <em>« Vous, compagnons du Messager d'Allah ﷺ, on fait cela chez vous ? »</em> Ils répondirent : <em>« Assieds-toi si tu veux, et écoute avec nous ; sinon, va-t'en. On nous a permis l'amusement aux noces. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 17196",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand il entendait un bruit de chant ou de tambourin, il le désapprouvait et demandait ce que c'était ; si on lui disait <em>« une noce »</em> ou <em>« une circoncision »</em>, il laissait faire. <span class=\"nom\">Ibn Sîrîn</span> le tient de quelqu'un qu'il ne nomme pas."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Mas'ûd</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 17204 ; <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006",
+        "fond": "jaune"
+       },
+       {
+        "html": "On raconte qu'il entra à une noce où il y avait des flûtes et de l'amusement, qu'il s'assit et n'interdit rien (d'après un homme dont on ne connaît pas le nom). Mais il disait aussi : <em>« Le chant fait pousser l'hypocrisie dans le cœur. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Âmir ibn Sa'd</span></strong><br><span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "C'est lui qui s'étonne de voir des compagnons écouter des chanteuses à une noce, et à qui l'on répond : <em>« reste ou va-t'en »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Khârija ibn Zayd</span></strong><br><span class=\"nom\">al-Aghânî</span> 17/168-169 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« On chantait aux noces ; mais on n'y allait pas avec la liberté d'aujourd'hui. »</em> Et il reste au banquet pendant que les chanteuses jouent."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibrâhîm an-Nakha'î</span></strong><br><span class=\"nom\">Ibn Abî Shayba</span> 17208 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Les élèves d'<span class=\"nom\">Ibn Mas'ûd</span> arrêtaient dans les ruelles les jeunes filles qui avaient des tambourins, et ils les déchiraient. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Si l'on est invité à un repas où l'on chante avec des instruments, faut-il partir ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non, pour plusieurs d'entre eux. À une noce, <span class=\"nom\">Qaraza</span> et <span class=\"nom\">Abû Mas'ûd</span> restent et écoutent, et laissent leur invité libre de partir ; <span class=\"nom\">'Umar</span> laissait faire aux noces et aux circoncisions (chaîne coupée) ; on raconte qu'<span class=\"nom\">Ibn Mas'ûd</span> resta à une noce où l'on jouait de la flûte (d'après un inconnu). Mais <span class=\"nom\">Ibn Mas'ûd</span> disait aussi que le chant fait pousser l'hypocrisie. Dans notre récit, <span class=\"nom\">Hassân</span> reste et pleure.<br><br>Sources : <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 · <span class=\"nom\">Ibn Abî Shayba</span> 17196, 17199, 17204 · <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006 · <span class=\"nom\">al-Aghânî</span> 17/169"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Déjà partagés. <span class=\"nom\">'Âmir ibn Sa'd</span> est choqué ; les élèves d'<span class=\"nom\">Ibn Mas'ûd</span> déchiraient les tambourins des jeunes filles ; <span class=\"nom\">Khârija ibn Zayd</span> reste au banquet, et dit qu'on chantait aux noces <em>« sans la liberté d'aujourd'hui »</em>.<br><br>Sources : <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383 · <span class=\"nom\">Ibn Abî Shayba</span> 17208 · <span class=\"nom\">al-Aghânî</span> 17/168-169"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le tambourin aux noces est permis : <em>« les savants sont d'accord, à ma connaissance »</em>, écrit <span class=\"nom\">Ibn Rushd al-Jadd</span> ; les chaféites le permettent aussi pour une circoncision. Pour les autres instruments, <span class=\"nom\">Ibn Qudâma</span> résume : chez les hanbalites et les chaféites, si l'on peut faire cesser l'interdit, on y va et on le fait cesser ; sinon, on n'y va pas ; si on le découvre sur place sans pouvoir l'arrêter, on s'en va. Pour <span class=\"nom\">Mâlik</span> et <span class=\"nom\">Ibn al-Qâsim</span>, on ne repart pas pour un amusement léger comme le tambourin et le grand tambour (<span class=\"nom\">Asbagh</span> : on repart). <span class=\"nom\">Abû Hanîfa</span> : on peut s'asseoir et manger ; son élève <span class=\"nom\">Muhammad</span> : celui qu'on prend pour modèle ferait mieux de partir. <span class=\"nom\">Al-Layth</span> : s'il y a du luth, il ne faut pas y aller.<br><br>Sources : <span class=\"nom\">Ibn Rushd al-Jadd</span>, <span class=\"nom\">al-Bayân</span> wa-t-tahsîl 4/431-432 · <span class=\"nom\">ash-Shirbînî</span>, <span class=\"nom\">Mughnî al-muhtâj</span> 6/349 et 4/406-407 · <span class=\"nom\">Ibn Qudâma</span>, <span class=\"nom\">al-Mughnî</span> 7/279-280 · <span class=\"nom\">al-Fatâwâ al-hindiyya</span> 5/343"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : tout dépend de ce qu'on juge permis. Ceux qui ne permettent que le tambourin aux noces partent devant les autres instruments ; ceux qui permettent la musique, comme <span class=\"nom\">al-Qaradâwî</span>, restent.<br><br>Sources : <span class=\"nom\">ash-Shirbînî</span>, <span class=\"nom\">Mughnî al-muhtâj</span> 4/406-407 · IslamOnline (<span class=\"nom\">al-Qaradâwî</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> À une noce, des compagnons restaient et écoutaient, et laissaient chacun libre ; à la génération suivante, d'autres déchiraient les tambourins. Les écoles ont ensuite fixé quand rester et quand partir.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Le <em>« gendre du Prophète »</em> ?</strong> Aucune version ne parle d'un gendre du Prophète ﷺ : le repas a lieu chez la famille de <span class=\"nom\">Nubayt</span> (<span class=\"nom\">Khârija</span>) ou chez <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> (<span class=\"nom\">Muhriz</span>). D'où peut venir ce mot ? Peut-être de <span class=\"nom\">'Urwa</span>, qui date le repas <em>« du temps de <span class=\"nom\">'Uthmân</span> »</em>, le gendre du Prophète ﷺ ; peut-être du premier mot du récit de <span class=\"nom\">Muhriz</span>, khatana (<em>« il fit circoncire »</em>), qui s'écrit comme khatan (<em>« gendre »</em>). Ce ne sont que des pistes.<br><br><strong>Quelqu'un a-t-il <em>« demandé la chanteuse »</em> ?</strong> Oui, mais pas pour le plaisir des invités : c'est le fils de <span class=\"nom\">Hassân</span> qui fait signe aux chanteuses de continuer. Chez <span class=\"nom\">al-Wâqidî</span>, <span class=\"nom\">Khârija</span> ne comprend pas pourquoi il veut faire pleurer son père ; chez <span class=\"nom\">Mus'ab</span>, on comprend : les invités trouvaient <span class=\"nom\">Hassân</span> pesant, et <span class=\"nom\">Hassân</span>, qui le devine, se fâche et s'en va.<br><br><strong>Était-ce vraiment de la musique ?</strong> Oui : deux chanteuses avec leurs mizhar, des luths, selon <span class=\"nom\">Abû 'Ubayd</span> et <span class=\"nom\">ash-Shawkânî</span>. Mais ce qu'elles chantent, ce sont les vers de <span class=\"nom\">Hassân</span> lui-même, sur les rois ghassanides qu'il fréquentait avant l'islam : c'est pour cela qu'il pleure. Et rentré chez lui, il oppose ces nuits d'avant l'islam à l'islam, qui leur a fait laisser le vin et <em>« ce qui est détestable »</em>.<br><br><strong>Une preuve que les compagnons écoutaient de la musique ?</strong> <span class=\"nom\">Ash-Shawkânî</span> et <span class=\"nom\">al-Qaradâwî</span> citent ce récit pour le dire. Il montre au moins qu'à Médine, au 1er siècle, des chanteuses jouaient du luth à un banquet où un compagnon (<span class=\"nom\">Hassân</span>) et des enfants de compagnons étaient présents. Mais c'est un livre de littérature, avec des hommes faibles dans deux chaînes, et <span class=\"nom\">Khârija</span> lui-même précise qu'on chantait aux noces, <em>« sans la liberté d'aujourd'hui »</em>. Ceux qui interdisent répondent que ces récits ne pèsent rien face aux paroles des compagnons contre le chant, comme celle d'<span class=\"nom\">Ibn Mas'ûd</span>.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Un vieux poète aveugle pleure en entendant chanter ses propres vers : la musique lui rend un monde qu'il a perdu. Mais son fils se sert de ces larmes pour le faire partir, et <span class=\"nom\">Hassân</span> le comprend : « Vous n'aimiez pas être assis avec moi. » Honorer ses parents, c'est aussi ne pas jouer avec leurs émotions. Le récit montre que des chanteuses jouaient du luth à Médine devant des compagnons et leurs enfants ; mais il vient d'un livre de littérature, avec des chaînes fragiles, et <span class=\"nom\">Hassân</span> lui-même oppose ces nuits d'avant l'islam à ce que l'islam a changé.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Oui, en partie. Chez <span class=\"nom\">al-Wâqidî</span>, le fils fait pleurer son père sans qu'on sache pourquoi ; chez <span class=\"nom\">Mus'ab</span>, il le fait exprès pour le faire partir, et <span class=\"nom\">Hassân</span> se fâche. La version de <span class=\"nom\">Muhriz</span> change le lieu (le repas de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>), la chanson et le nombre de chanteuses.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:9.5\">Le banquet et les deux chanteuses : <span class=\"nom\">Hassân ibn Thâbit</span> pleure en écoutant ses vers</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "➖ Coran · ⚠️ chaînes faibles, même témoin · ✅ idée connue (⚠️ désaccord) : <strong>récit d'histoire, faible comme preuve d'après mes critères</strong> (<a href=\"authenticite:9.5\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:9.5\"><span class=\"nom\">Abû l-Faraj al-Isfahânî</span>, <span class=\"nom\">al-Aghânî</span> 17/169</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce récit n'est dans aucun recueil de hadiths ; le livre qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Pas un hadith : un récit d'<span class=\"nom\">al-Aghânî</span> ; des hommes faibles dans deux chaînes, mais trois chaînes remontent à un témoin, <span class=\"nom\">Khârija ibn Zayd</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Khârija ibn Zayd</span> (présent au banquet) ; <span class=\"nom\">'Urwa ibn az-Zubayr</span> dit qu'il y fut invité lui aussi"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 5 compagnons connaissaient la question</strong> d'écouter chanter à une fête, et ils n'étaient pas d'accord : <span class=\"nom\">Hassân</span> écoute et pleure, dans notre récit ; <span class=\"nom\">Qaraza ibn Ka'b</span> et <span class=\"nom\">Abû Mas'ûd</span> écoutaient des jeunes filles chanter à une noce (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> 3383) ; <span class=\"nom\">'Umar</span> laissait faire aux noces et aux circoncisions (<span class=\"nom\">Ibn Abî Shayba</span> 17196, chaîne coupée) ; <span class=\"nom\">Ibn Mas'ûd</span> disait que le chant fait pousser l'hypocrisie (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 21006)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "<span class=\"nom\">Abû z-Zinâd</span> : j'ai entendu <span class=\"nom\">Khârija ibn Zayd</span> dire : <em>« Nous fûmes invités à un banquet chez la famille de <span class=\"nom\">Nubayt</span>. J'y allai, et <span class=\"nom\">Hassân ibn Thâbit</span> y était aussi. Nous étions tous assis à la même table. Il avait alors perdu la vue, et son fils <span class=\"nom\">'Abd ar-Rahmân</span> était avec lui. Quand un plat arrivait, il demandait à son fils : « Un plat d'une main ou de deux mains ? » — d'une main, c'est le tharîd (du pain trempé dans la sauce) ; de deux mains, c'est la viande grillée, qu'on arrache avec les dents. Quand son fils disait : « De deux mains », il retirait sa main. Quand on eut fini de manger, on fit venir deux jeunes servantes, l'une <span class=\"nom\">Râ'iqa</span>, l'autre <span class=\"nom\">'Azza</span>. Elles s'assirent, prirent leurs luths, en jouèrent merveilleusement, et chantèrent ces vers de <span class=\"nom\">Hassân</span> : « Regarde, mon ami, à la porte de <span class=\"nom\">Jilliq</span> : vois-tu quelqu'un, en deçà d'al-Balqâ' ? » J'entendis <span class=\"nom\">Hassân</span> dire : <em>« Je me revois là-bas, entendant et voyant »</em>, les yeux pleins de larmes. Quand elles se taisaient, ses pleurs s'arrêtaient ; quand elles chantaient, il pleurait. Je voyais son fils <span class=\"nom\">'Abd ar-Rahmân</span>, quand elles se taisaient, leur faire signe de chanter, et son père pleurait. Je me disais : quel besoin a-t-il de faire pleurer son père ? »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que les premiers musulmans n'écoutaient jamais de chant. Ici, des chanteuses chantent les vers d'un vieux poète compagnon du Prophète ﷺ, à un banquet, et personne ne l'interdit ; mais il pleure, et son fils les fait continuer. Le chant était accepté, mais on peut blesser quelqu'un en jouant avec ses émotions."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Où est le <em>« gendre du Prophète »</em> ? Qui a demandé la chanteuse, et pourquoi ? Était-ce de la musique ? Et ce récit prouve-t-il que les compagnons écoutaient de la musique ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> si l'on est invité à un repas où l'on chante avec des instruments, faut-il partir ?<br><br><strong>Compagnons :</strong> à une noce, <span class=\"nom\">Qaraza</span> et <span class=\"nom\">Abû Mas'ûd</span> restent et laissent chacun libre ; <span class=\"nom\">'Umar</span> laissait faire aux noces et aux circoncisions ; <span class=\"nom\">Ibn Mas'ûd</span> condamnait le chant.<br><br><strong>2e génération :</strong> <span class=\"nom\">'Âmir ibn Sa'd</span> est choqué ; les élèves d'<span class=\"nom\">Ibn Mas'ûd</span> déchirent les tambourins ; <span class=\"nom\">Khârija</span> reste au banquet.<br><br><strong>Savants :</strong> tous permettent le tambourin aux noces ; pour les autres instruments, hanbalites et chaféites disent de partir si l'on ne peut pas les faire cesser, <span class=\"nom\">Abû Hanîfa</span> permet de rester et de manger, <span class=\"nom\">Mâlik</span> ne fait pas partir pour un amusement léger, <span class=\"nom\">al-Layth</span> dit de ne pas aller là où l'on joue du luth.<br><br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Dès les compagnons et leurs élèves, les uns restaient, les autres s'y opposaient."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Un vieux poète aveugle pleure en entendant chanter ses propres vers : la musique lui rend un monde qu'il a perdu. Mais son fils se sert de ces larmes pour le faire partir, et <span class=\"nom\">Hassân</span> le comprend : « Vous n'aimiez pas être assis avec moi. » Honorer ses parents, c'est aussi ne pas jouer avec leurs émotions. Le récit montre que des chanteuses jouaient du luth à Médine devant des compagnons et leurs enfants ; mais il vient d'un livre de littérature, avec des chaînes fragiles, et <span class=\"nom\">Hassân</span> lui-même oppose ces nuits d'avant l'islam à ce que l'islam a changé.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Oui, en partie. Chez <span class=\"nom\">al-Wâqidî</span>, le fils fait pleurer son père sans qu'on sache pourquoi ; chez <span class=\"nom\">Mus'ab</span>, il le fait exprès pour le faire partir, et <span class=\"nom\">Hassân</span> se fâche. La version de <span class=\"nom\">Muhriz</span> change le lieu (le repas de <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span>), la chanson et le nombre de chanteuses.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "28748a5b-2f07"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Khârija ibn Zayd",
+     "mort": "100 ou avant"
+    },
+    {
+     "nom": "Zayd ibn Thâbit",
+     "mort": "45 ou 48 (ou après)"
+    },
+    {
+     "nom": "'Urwa",
+     "mort": "94"
+    },
+    {
+     "nom": "Abû z-Zinâd",
+     "mort": "130 ou après"
+    },
+    {
+     "nom": "Muhriz ibn Ja'far",
+     "mort": "?"
+    },
+    {
+     "nom": "Hishâm ibn 'Urwa",
+     "mort": "145 ou 146"
+    },
+    {
+     "nom": "Ibn Abî z-Zinâd",
+     "mort": "174"
+    },
+    {
+     "nom": "al-Wâqidî",
+     "mort": "207"
+    },
+    {
+     "nom": "Ishâq al-Mawsilî",
+     "mort": "235"
+    },
+    {
+     "nom": "son fils Hammâd",
+     "mort": "?"
+    },
+    {
+     "nom": "Wakî' le juge",
+     "mort": "306"
+    },
+    {
+     "nom": "Hassân",
+     "mort": "54"
+    },
+    {
+     "nom": "al-Asma'î",
+     "mort": "215 ou 216"
+    },
+    {
+     "nom": "Ibn Shabba",
+     "mort": "262"
+    },
+    {
+     "nom": "al-Jawharî",
+     "mort": "?"
+    },
+    {
+     "nom": "'Uthmân ibn Abî z-Zinâd",
+     "mort": "?"
+    },
+    {
+     "nom": "ad-Dahhâk",
+     "mort": "?"
+    },
+    {
+     "nom": "Mus'ab az-Zubayrî",
+     "mort": "236"
+    },
+    {
+     "nom": "Ibn Zabâla",
+     "mort": "avant 200"
+    },
+    {
+     "nom": "az-Zubayr ibn Bakkâr",
+     "mort": "256"
+    },
+    {
+     "nom": "al-Maylâ'",
+     "mort": "?"
+    },
+    {
+     "nom": "le calife 'Uthmân",
+     "mort": "35"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Abû l-Faraj al-Isfahânî (al-Aghânî)",
+     "mort": "356"
+    },
+    {
+     "nom": "ash-Shawkânî",
+     "mort": "1250"
+    },
+    {
+     "nom": "al-Qaradâwî",
+     "mort": "1444"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 7 à 11"
+ }
+}

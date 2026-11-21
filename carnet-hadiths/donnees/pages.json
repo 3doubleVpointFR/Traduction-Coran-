@@ -1,0 +1,334 @@
+[
+ {
+  "titre": "Mode d'emploi",
+  "onglet": "Sommaire · Thèmes 1 à 6",
+  "blocs": [
+   {
+    "type": "p",
+    "html": "Chaque fiche suit toujours le même ordre, et se termine par l'essence du hadith, en italique. Les textes arabes et les chaînes viennent des recueils eux-mêmes. Les numéros sont ceux du site sunnah.com (pour<span class=\"nom\"> Muslim</span> et <span class=\"nom\">Ibn Mâja</span>, ceux de <span class=\"nom\">Fu'âd 'Abd al-Bâqî</span>). Pour le <span class=\"nom\">Musannaf</span> d'<span class=\"nom\">Ibn Abî Chayba</span>, ce sont ceux de l'édition d'<span class=\"nom\">ach-Chithrî</span>."
+   },
+   {
+    "type": "p",
+    "html": "Dans <em>« Le texte »</em>, une seule version est donnée : celle que confirment le plus de témoins directs. Un témoin direct, c'est un compagnon qui a entendu ou vu la scène lui-même. Ce qui compte, c'est combien de personnes ont reçu le hadith au départ, pas combien l'ont répété ensuite. On compte dans les huit recueils que l'on peut lire en entier : les six grands recueils (<span class=\"nom\">Bukhârî</span>,<span class=\"nom\"> Muslim</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">Tirmidhî</span>, <span class=\"nom\">Nasâ'î</span>, <span class=\"nom\">Ibn Mâja</span>), le <span class=\"nom\">Muwatta'</span> de <span class=\"nom\">Mâlik</span> et <span class=\"nom\">ad-Dârimî</span>."
+   },
+   {
+    "type": "p",
+    "html": "<em>« Le récit »</em> est un tableau qui rassemble les détails de toutes les versions. Pour chaque passage, il dit combien de compagnons le racontent, et dans quels livres. En bleu : les passages qui sont dans le texte de référence. Ces détails viennent de témoins qui ont raconté la même scène, plus ou moins longuement. Quand un détail est contesté par les spécialistes, la fiche le dit."
+   },
+   {
+    "type": "tableau",
+    "lignes": [
+     [
+      {
+       "html": "<strong>Ce que contient chaque fiche</strong>",
+       "fond": "orange",
+       "colspan": 2
+      }
+     ],
+     [
+      {
+       "html": "<strong>Le texte</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "L'arabe avec ses voyelles, la phonétique et une traduction fidèle."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Le récit</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Un tableau qui rassemble les détails des différentes versions, avec le nombre de témoins et les livres de chaque passage, sans rien inventer."
+      }
+     ],
+     [
+      {
+       "html": "<strong>La chaîne</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Les personnes qui ont transmis le hadith, du Prophète ﷺ jusqu'à l'auteur du recueil, avec un arbre quand il y a plusieurs chaînes."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Les versions</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Les livres où l'on trouve le hadith, et ce que chaque version ajoute ou change."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Une seule chaîne ou plusieurs ?</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Combien de chemins le hadith a pris, et s'il est authentique."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Ce que faisaient les compagnons</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Ce qu'ils faisaient, leurs paroles sur le même sujet, et une comparaison : la règle d'aujourd'hui était-elle déjà la leur ?"
+      }
+     ],
+     [
+      {
+       "html": "<strong>Le débat</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Dans une bulle violette : les discussions qui ont compliqué ou déplacé le sens, quand il y en a."
+      }
+     ],
+     [
+      {
+       "html": "<strong>L'essence</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "En italique, sur fond vert : le cœur du message."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "html": "<strong>Les couleurs.</strong> Bleu : ce qui vient du texte de référence. Vert : le verdict et l'essence. Violet : la bulle du débat. Jaune : les titres des lignes. En haut et en bas de chaque fiche, deux boutons : <em>« ↩ Retour à la carte »</em> ramène à la carte du hadith, et <em>« ↑ Retour au sommaire »</em> ramène à la table des matières."
+   },
+   {
+    "type": "p",
+    "html": "<strong>Pourquoi comparer avec les compagnons ?</strong> Beaucoup de règles sont présentées comme un accord de tous les savants (ijmâ'). L'imam <span class=\"nom\">Ahmad</span> disait déjà : <em>« Celui qui prétend que tous sont d'accord ment : peut-être n'étaient-ils pas d'accord. »</em> Il ne rejetait pas l'accord des savants ; il se méfiait de ceux qui l'annoncent trop vite."
+   },
+   {
+    "type": "p",
+    "html": "Les grands recueils de hadiths datent du 9e siècle. Mais les fondateurs des écoles ont vécu avant : <span class=\"nom\">Abû Hanîfa</span> est mort en 767, <span class=\"nom\">Mâlik</span> en 795, <span class=\"nom\">al-Châfi'î</span> en 820. Et on a souvent annoncé un <em>« accord de tous »</em> encore plus tard. Chaque fiche met donc côte à côte ce que croyaient et faisaient les compagnons, leurs élèves, puis les écoles. Puis elle donne un verdict : même pratique, désaccord déjà ancien, règle venue plus tard, ou trop peu de traces."
+   },
+   {
+    "type": "titre",
+    "niveau": 3,
+    "html": "Petit lexique"
+   },
+   {
+    "type": "tableau",
+    "lignes": [
+     [
+      {
+       "html": "<strong>Les mots à connaître</strong>",
+       "fond": "orange",
+       "colspan": 2
+      }
+     ],
+     [
+      {
+       "html": "<strong>Compagnon</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Une personne qui a connu le Prophète ﷺ et qui a cru en lui : c'est la 1re génération."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Élève des compagnons</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Une personne qui a appris auprès des compagnons : c'est la 2e génération. En arabe : tâbi'î, <em>« successeur »</em>."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Isnâd (la chaîne)</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "La liste des personnes qui se sont transmis le hadith, l'une après l'autre."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Matn</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Le texte du hadith lui-même."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Recueil</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Un livre qui rassemble des hadiths, comme celui de<span class=\"nom\"> Bukhârî</span> ou celui de<span class=\"nom\"> Muslim</span>."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Marfoû'</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Une parole ou un geste du Prophète ﷺ."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Mawqoûf</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Une parole ou un geste d'un compagnon."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Mursal</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Un élève des compagnons cite le Prophète ﷺ sans dire de quel compagnon il le tient : il manque un maillon."
+      }
+     ],
+     [
+      {
+       "html": "<strong><span class=\"nom\">Sahîh</span></strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Authentique : une chaîne sans trou, faite de gens sûrs, et sans erreur cachée."
+      }
+     ],
+     [
+      {
+       "html": "<strong><span class=\"nom\">Hasan</span></strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Bon : presque comme le sahîh, avec un transmetteur un peu moins précis."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Da'îf</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Faible : il y a un problème dans la chaîne ou chez un transmetteur."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Munkar</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Rejeté : un transmetteur faible dit le contraire de gens plus sûrs."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Gharîb</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "<em>« Rare »</em> : à une étape au moins, une seule personne transmet le hadith."
+      }
+     ],
+     [
+      {
+       "html": "<strong><span class=\"nom\">'Azîz</span></strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Au moins deux personnes à chaque étape."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Mashhûr</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "<em>« Connu »</em> : au moins trois personnes à chaque étape."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Mutawâtir</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Raconté par tellement de gens qu'ils n'ont pas pu tous se tromper, ni mentir ensemble."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Châhid</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Un <em>« témoin »</em> : le même sens, raconté par un autre compagnon."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Ijmâ'</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "L'accord de tous les savants sur une règle."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Sunna</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "La manière de faire du Prophète ﷺ."
+      }
+     ],
+     [
+      {
+       "html": "<strong>Les quatre écoles</strong>",
+       "fond": "jaune"
+      },
+      {
+       "html": "Quatre grandes façons de tirer les règles des textes : hanafite (d'<span class=\"nom\">Abû Hanîfa</span>), malikite (de <span class=\"nom\">Mâlik</span>), chaféite (d'<span class=\"nom\">al-Châfi'î</span>) et hanbalite (d'<span class=\"nom\">Ahmad</span>)."
+      }
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "html": "Les jugements d'authenticité viennent des spécialistes nommés dans chaque fiche, le plus souvent <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">Chou'ayb al-Arna'oût</span>. Ce qui est dans<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> est considéré comme authentique."
+   },
+   {
+    "type": "titre",
+    "niveau": 3,
+    "html": "Lire la phonétique"
+   },
+   {
+    "type": "liste",
+    "ordonnee": false,
+    "items": [
+     "â, î, oû : voyelles longues ; ou se lit <em>« ou »</em>.",
+     "' : la lettre 'ayn, un son pris au fond de la gorge.",
+     "kh : comme la jota espagnole ; gh : un r grasseyé.",
+     "dh : le th anglais de <em>« this »</em> ; th : celui de <em>« think »</em>.",
+     "ch : comme en français ; q : un k prononcé au fond de la gorge.",
+     "ﷺ : sallâ-llâhou 'alayhi wa sallam, <em>« qu'Allah prie sur lui et le salue »</em>."
+    ]
+   }
+  ]
+ }
+]

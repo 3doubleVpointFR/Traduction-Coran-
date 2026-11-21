@@ -1,0 +1,908 @@
+{
+ "num": "4.2",
+ "theme": 4,
+ "titre": "Les femmes à la prière de l'aube",
+ "titre_html": "Les femmes à la prière de l'aube",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne · ✅ idée connue (⚠️ avis différents sur l'heure de la prière)<br><strong>Authentique d'après mes trois critères.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran parle de la prière de l'aube, de la prière des croyantes, et des grands voiles des femmes quand elles sortent. Il ne raconte pas cette scène.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 17:78</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Accomplis la prière au déclin du soleil jusqu'à l'obscurité de la nuit, et la lecture de l'aube : la lecture de l'aube a des témoins. »</em><br><strong>Le contexte :</strong> c'est dans la sourate du Voyage nocturne. Juste après, Allah demande au Prophète ﷺ de veiller une partie de la nuit en prière (17:79).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran donne une place à part à la prière de l'aube ; le hadith montre que des femmes y venaient avec le Prophète ﷺ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 9:71</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Les croyants et les croyantes sont alliés les uns des autres… ils accomplissent la prière… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> ce verset répond au portrait des hypocrites, hommes et femmes (9:67).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran met les croyantes à côté des croyants pour la prière ; le hadith les montre priant ensemble, derrière le Prophète ﷺ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 33:59</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ô Prophète, dis à tes épouses, à tes filles et aux femmes des croyants de ramener sur elles leurs grands voiles : c'est le meilleur moyen qu'elles soient reconnues et ne soient pas offensées. Allah est Pardonneur et Miséricordieux. »</em><br><strong>Le contexte :</strong> juste avant, Allah condamne ceux qui offensent les croyants et les croyantes sans raison (33:58) ; juste après, Il menace les hypocrites et ceux qui sèment des rumeurs à Médine (33:60).<br><strong>Pourquoi il va dans le sens du hadith :</strong> les femmes rentraient <em>« enveloppées dans leurs manteaux »</em> : c'est ce que le verset demande aux croyantes quand elles sortent."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">al-Bukhârî</span> 578), de la compagne jusqu'à l'auteur, <span class=\"nom\">al-Bukhârî</span> (m. 256 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Aïcha</span></strong><br>m. 57 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> mère des croyants, femme du Prophète ﷺ ; <em>« la plus savante des femmes »</em> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ une compagne très connue.<br><strong>Hadiths :</strong> 2 210 : une des sept compagnons qui en rapportent plus de mille (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Urwa ibn az-Zubayr</span></strong><br>m. 94 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> neveu de <span class=\"nom\">'Aïcha</span>, un des grands savants de Médine.<br><strong>Réputation :</strong> ✅ digne de confiance, juriste, célèbre (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">az-Zuhrî</span></strong><br>(<span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Muslim ibn Shihâb</span>)<br>m. 125 H (on dit aussi un ou deux ans avant) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste et grand mémorisateur de Médine.<br><strong>Réputation :</strong> ✅ tous reconnaissent sa grandeur et sa précision (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Uqayl ibn Khâlid</span></strong><br>m. 144 H · Médine, puis la Syrie et l'Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">az-Zuhrî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance et solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">al-Layth ibn <span class=\"nom\">Sa'd</span></span></strong><br>m. 175 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le grand imam d'Égypte.<br><strong>Réputation :</strong> ✅ digne de confiance, solide, juriste, imam célèbre (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Yahyâ ibn Bukayr</span></strong><br>m. 231 H · Égypte",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">al-Layth</span>, maître d'<span class=\"nom\">al-Bukhârî</span>.<br><strong>Réputation :</strong> ✅ digne de confiance pour les hadiths d'<span class=\"nom\">al-Layth</span> (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">al-Bukhârî</span>,<span class=\"nom\"> Muslim</span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>) ; plus de 190 autres passages, hors ce hadith, chez <span class=\"nom\">al-Bukhârî</span> (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> <span class=\"nom\">'Aïcha</span> est la seule compagne à raconter la scène, mais trois de ses élèves la transmettent : <span class=\"nom\">'Urwa</span>, <span class=\"nom\">'Amra</span> et <span class=\"nom\">al-Qâsim</span> ; par <span class=\"nom\">'Urwa</span>, <span class=\"nom\">az-Zuhrî</span> la donne à au moins cinq élèves.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ avis différents sur l'heure",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : 4 compagnons le racontent, et tous ceux qui priaient le voyaient : des femmes priaient à la mosquée avec le Prophète ﷺ. <span class=\"nom\">'Aïcha</span> parle de la prière de l'aube ; <span class=\"nom\">Umm <span class=\"nom\">Salama</span></span> raconte qu'elles sortaient les premières après le salut (<span class=\"nom\">al-Bukhârî</span> 837) ; <span class=\"nom\">Abû Qatâda</span>, que le Prophète ﷺ raccourcissait la prière quand il entendait pleurer un enfant, pour ne pas gêner sa mère (<span class=\"nom\">al-Bukhârî</span> 707) ; et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> raconte que la femme de <span class=\"nom\">'Umar </span>y allait encore de son temps (<span class=\"nom\">al-Bukhârî</span> 900)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. Les femmes se levaient dès la fin du salut, et le Prophète ﷺ restait un peu assis avant de se lever (<span class=\"nom\">Umm <span class=\"nom\">Salama</span></span>, <span class=\"nom\">al-Bukhârî</span> 837)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Faites la prière de l'aube quand il fait clair : c'est plus grand pour la récompense »</em> (<span class=\"nom\">Râfi' ibn Khadîj</span>, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 154). Il ne parle pas des femmes, mais de l'heure : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> rapporte qu'<span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> le comprenaient ainsi : prier quand l'aube est bien là, sans doute possible."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> seule, par trois élèves : <span class=\"nom\">'Urwa</span>, <span class=\"nom\">'Amra</span> et <span class=\"nom\">al-Qâsim</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 578, 372, 867 et 872 ;<span class=\"nom\"> Muslim</span> 645 ; <span class=\"nom\">Abû Dâwûd</span> 423 ; <span class=\"nom\">Tirmidhî</span> 153 ; <span class=\"nom\">Nasâ'î</span> 545, 546 et 1362 ; <span class=\"nom\">Ibn Mâja</span> 669 ; <span class=\"nom\">Mâlik</span> 4 ; <span class=\"nom\">ad-Dârimî</span> 1252"
+       },
+       {
+        "html": "authentique (sahîh) :<span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span>"
+       },
+       {
+        "html": "une seule compagne à la source, <span class=\"nom\">'Aïcha</span> ; puis trois élèves, et beaucoup de transmetteurs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Bukhârî</span> 578</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ: كُنَّ نِسَاءُ الْمُؤْمِنَاتِ يَشْهَدْنَ مَعَ رَسُولِ اللَّهِ ﷺ صَلَاةَ الْفَجْرِ مُتَلَفِّعَاتٍ بِمُرُوطِهِنَّ، ثُمَّ يَنْقَلِبْنَ إِلَى بُيُوتِهِنَّ حِينَ يَقْضِينَ الصَّلَاةَ، لَا يَعْرِفُهُنَّ أَحَدٌ مِنَ الْغَلَسِ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">'Â'ichata</span> radiya-llâhou 'anhâ qâlat : kounna nisâ'ou l-mou'minâti yachhadna ma'a rasouli-llâhi ﷺ salâta l-fajri moutalaffi'âtin bi-mouroutihinn, thoumma yanqalibna ilâ bouyoutihinna hîna yaqdîna s-salât, lâ ya'rifouhounna ahadoun mina l-ghalas."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">'Aïcha</span> : les femmes croyantes assistaient à la prière de l'aube avec le Messager d'Allah ﷺ, enveloppées dans leurs manteaux ; puis elles rentraient chez elles, la prière finie, et personne ne les reconnaissait, à cause de l'obscurité."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Mirt (pluriel murût) : une grande pièce de tissu, souvent de laine, dans laquelle on s'enveloppait. Ghalas : l'obscurité de la fin de la nuit, quand la lumière de l'aube commence à peine. Prier l'aube à ce moment-là s'appelle taghlîs ; attendre que le jour éclaire s'appelle isfâr."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "Les femmes croyantes assistaient à la prière de l'aube avec le Messager d'Allah ﷺ (<span class=\"nom\">ad-Dârimî</span> : <em>« les femmes du Prophète ﷺ »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span> (une version : <em>« les femmes du Prophète ﷺ »</em>)<br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Amra</span> → <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">al-Qâsim</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span>"
+       }
+      ],
+      [
+       {
+        "html": "Le Prophète ﷺ priait tôt, dans le noir."
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 2 / 3"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">al-Qâsim</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span> (par <span class=\"nom\">Yûnus</span>)"
+       }
+      ],
+      [
+       {
+        "html": "Elles étaient enveloppées dans leurs manteaux (<span class=\"nom\">al-<span class=\"nom\">Ansârî</span></span>, un transmetteur, dit un mot voisin : mutalaffifât, <em>« enroulées »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 2 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Amra</span> → <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span> (un transmetteur dit : <em>« enroulées »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "La prière finie (<span class=\"nom\">Nasâ'î</span> 1362 : <em>« quand il avait dit le salut final »</em>), elles rentraient chez elles (<span class=\"nom\">Ibn Mâja</span> : <em>« chez leurs familles »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span> (une version : <em>« chez leurs familles »</em>)<br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Amra</span> → <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">al-Qâsim</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span>"
+       }
+      ],
+      [
+       {
+        "html": "Personne ne les reconnaissait (<span class=\"nom\">al-Qâsim</span> : <em>« ou elles ne se reconnaissaient pas entre elles »</em> ; <span class=\"nom\">ad-Dârimî</span> : <em>« avant qu'on puisse les reconnaître »</em>)…",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Amra</span> → <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">al-Qâsim</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span> (<em>« ou elles ne se reconnaissaient pas entre elles »</em>)"
+       }
+      ],
+      [
+       {
+        "html": "… à cause de l'obscurité (<span class=\"nom\">Yûnus</span>, d'après <span class=\"nom\">az-Zuhrî</span> : <em>« parce que le Messager d'Allah ﷺ priait tôt, dans le noir »</em>).",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagne<br><span class=\"nom\">'Aïcha</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa</span> → <span class=\"nom\">az-Zuhrî</span> (pas dans toutes ses versions)<br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Amra</span> → <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span><br><span class=\"nom\">'Aïcha</span> → <span class=\"nom\">al-Qâsim</span> → son fils <span class=\"nom\">'Abd ar-Rahmân</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> ajoute : c'est ce qu'ont choisi plusieurs compagnons, dont <span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar</span>, et après eux des élèves des compagnons, puis <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> : prier l'aube dans le noir."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> lui-même : une explication de l'auteur du recueil, pas un témoignage"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">al-Bukhârî</span> 578",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">'Aïcha</span> → <span class=\"nom\">'Urwa ibn az-Zubayr</span> → <span class=\"nom\">Ibn Shihâb az-Zuhrî</span> → <span class=\"nom\">'Uqayl</span> → <span class=\"nom\">al-Layth ibn <span class=\"nom\">Sa'd</span></span> → <span class=\"nom\">Yahyâ ibn Bukayr</span> → <span class=\"nom\">al-Bukhârî</span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "182b8878-eee2",
+     "legende": "Arbre des chaînes · 1 compagne, 3 élèves"
+    },
+    {
+     "type": "p",
+     "html": "<span class=\"nom\">'Aïcha</span> est seule à raconter la scène, mais trois de ses élèves la transmettent : son neveu <span class=\"nom\">'Urwa ibn az-Zubayr</span>, <span class=\"nom\">'Amra bint <span class=\"nom\">'Abd ar-Rahmân</span></span>, et son autre neveu <span class=\"nom\">al-Qâsim ibn <span class=\"nom\">Muhammad</span></span>. Par <span class=\"nom\">'Urwa</span>, <span class=\"nom\">az-Zuhrî</span> la donne à cinq élèves : <span class=\"nom\">'Uqayl</span>, <span class=\"nom\">Shu'ayb</span>, <span class=\"nom\">Sufyân ibn 'Uyayna</span>, <span class=\"nom\">Yûnus</span> et <span class=\"nom\">al-Awzâ'î</span>. Par <span class=\"nom\">'Amra</span>, <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span> la donne à <span class=\"nom\">Mâlik</span>, et de là à presque tous les recueils."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 578",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">'Uqayl</span> et <span class=\"nom\">al-Layth</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 372"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Shu'ayb</span>"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ priait l'aube, et des femmes croyantes y assistaient avec lui, enveloppées dans leurs manteaux, puis elles rentraient chez elles sans que personne les reconnaisse. »</em> La raison, <em>« à cause de l'obscurité »</em>, n'y est pas."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 645 (1re version) ; <span class=\"nom\">Nasâ'î</span> 546 ; <span class=\"nom\">Ibn Mâja</span> 669"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Sufyân ibn 'Uyayna</span>"
+       },
+       {
+        "html": "<em>« Les femmes croyantes priaient l'aube avec le Prophète ﷺ, puis rentraient, enveloppées dans leurs manteaux, sans que personne les reconnaisse. »</em> <span class=\"nom\">Nasâ'î</span> ajoute <em>« à cause de l'obscurité »</em> ; <span class=\"nom\">Ibn Mâja</span> dit <em>« chez leurs familles »</em>, sans les manteaux, et un transmetteur précise : <em>« elle voulait dire : à cause de l'obscurité »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Muslim</span> 645 (2e version)"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">Yûnus</span>"
+       },
+       {
+        "html": "<em>« … et on ne les reconnaissait pas, parce que le Messager d'Allah ﷺ priait tôt, dans le noir. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> 1362 ; <span class=\"nom\">ad-Dârimî</span> 1252"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Urwa</span>, puis <span class=\"nom\">az-Zuhrî</span> et <span class=\"nom\">al-Awzâ'î</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Nasâ'î</span> : <em>« Quand il avait dit le salut final, elles repartaient, enveloppées dans leurs manteaux, et on ne les reconnaissait pas, à cause de l'obscurité. »</em> <span class=\"nom\">Ad-Dârimî</span> : <em>« Les femmes du Prophète ﷺ priaient l'aube avec lui, puis rentraient, enveloppées dans leurs manteaux, avant qu'on puisse les reconnaître. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 867 ;<span class=\"nom\"> Muslim</span> 645 (3e version) ; <span class=\"nom\">Abû Dâwûd</span> 423 ; <span class=\"nom\">Tirmidhî</span> 153 ; <span class=\"nom\">Nasâ'î</span> 545 ; <span class=\"nom\">Mâlik</span> 4"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">'Amra</span>, puis <span class=\"nom\">Yahyâ ibn <span class=\"nom\">Sa'îd</span></span> et <span class=\"nom\">Mâlik</span>"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ priait l'aube, et les femmes repartaient, enveloppées dans leurs manteaux, sans qu'on les reconnaisse, à cause de l'obscurité. »</em> Chez<span class=\"nom\"> Muslim</span> et <span class=\"nom\">Tirmidhî</span>, <span class=\"nom\">al-<span class=\"nom\">Ansârî</span></span> dit mutalaffifât, <em>« enroulées »</em> ; chez <span class=\"nom\">Tirmidhî</span>, il dit aussi <em>« les femmes passaient »</em>. <span class=\"nom\">Tirmidhî</span> : hasan sahîh."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 872"
+       },
+       {
+        "html": "<span class=\"nom\">'Aïcha</span>, par <span class=\"nom\">al-Qâsim</span>, puis son fils <span class=\"nom\">'Abd ar-Rahmân</span> et <span class=\"nom\">Fulayh</span>"
+       },
+       {
+        "html": "<em>« Le Messager d'Allah ﷺ priait l'aube dans le noir, et les femmes des croyants repartaient sans qu'on les reconnaisse, à cause de l'obscurité, ou : sans se reconnaître entre elles. »</em> Les manteaux ne sont pas cités."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule compagne à la source, trois élèves ensuite.</strong> <span class=\"nom\">'Aïcha</span> est seule à raconter la scène ; elle la transmet à <span class=\"nom\">'Urwa</span>, à <span class=\"nom\">'Amra</span> et à <span class=\"nom\">al-Qâsim</span>, et chacun a ses propres élèves."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : 4 compagnons le racontent, et tous ceux qui priaient le voyaient</strong> : des femmes priaient à la mosquée avec le Prophète ﷺ. <span class=\"nom\">'Aïcha</span> parle de la prière de l'aube ; <span class=\"nom\">Umm <span class=\"nom\">Salama</span></span> raconte qu'elles sortaient les premières après le salut (<span class=\"nom\">Bukhârî</span> 837) ; <span class=\"nom\">Abû Qatâda</span>, que le Prophète ﷺ raccourcissait la prière quand il entendait pleurer un enfant, pour ne pas gêner sa mère (<span class=\"nom\">Bukhârî</span> 707) ; et <span class=\"nom\">'Âtika</span>, la femme de <span class=\"nom\">'Umar</span>, y allait encore de son temps (<span class=\"nom\">Bukhârî</span> 900)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Au niveau des compagnons, le hadith est <strong>gharîb</strong>, <em>« rare »</em> : un seul témoin. Ensuite, il devient très connu : trois élèves de <span class=\"nom\">'Aïcha</span>, puis au moins cinq élèves d'<span class=\"nom\">az-Zuhrî</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui, authentique (sahîh).</strong><span class=\"nom\"> Bukhârî</span> et<span class=\"nom\"> Muslim</span> le rapportent ; <span class=\"nom\">Tirmidhî</span> le dit hasan sahîh. Sur le même sujet, l'heure de la prière de l'aube, <span class=\"nom\">Tirmidhî</span> signale aussi des récits d'<span class=\"nom\">Ibn 'Umar</span>, d'<span class=\"nom\">Anas</span> et de <span class=\"nom\">Qayla bint Makhrama</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Tous les récits viennent de <span class=\"nom\">'Aïcha</span> seule : on prend la version la plus complète, dont chaque passage est confirmé par plusieurs de ses élèves.<span class=\"nom\"> Bukhârî</span> 578 dit tout : les femmes à la prière, les manteaux, le retour à la maison, et la raison, l'obscurité."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La femme de <span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Bukhârî</span> 900",
+        "fond": "jaune"
+       },
+       {
+        "html": "Elle allait à la prière de l'aube et à celle de la nuit, en groupe, à la mosquée, alors que <span class=\"nom\">'Umar </span>n'aimait pas cela (voir la fiche 4.1)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Mâlik</span> 7",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il écrivait à <span class=\"nom\">Abû Mûsâ al-Ash'arî</span> : <em>« Prie l'aube quand les étoiles sont encore visibles et serrées, et récites-y deux longues sourates de la dernière partie du Coran. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr</span></strong><br><span class=\"nom\">Mâlik</span> 181 (récit de <span class=\"nom\">'Urwa</span>, qui ne l'a pas connu)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il récita la sourate de la Vache dans les deux unités de la prière de l'aube."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn Mas'ûd</span></strong><br><span class=\"nom\">Bukhârî</span> 1682 ;<span class=\"nom\"> Muslim</span> 1289",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Je n'ai jamais vu le Prophète ﷺ faire une prière en dehors de son heure, sauf deux : il a réuni la prière du coucher du soleil et celle de la nuit à Muzdalifa, et il a prié l'aube, ce jour-là, avant son heure. »</em> Une version de<span class=\"nom\"> Muslim</span> précise : <em>« avant son heure, dans le noir »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Umm <span class=\"nom\">Salama</span></span> : les femmes partent d'abord</strong><br><span class=\"nom\">Bukhârî</span> 837, 866 et 870 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand le Prophète ﷺ terminait la prière par le salut, les femmes se levaient aussitôt ; lui restait un peu à sa place, avec les hommes qui avaient prié, et quand il se levait, les hommes se levaient."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Az-Zuhrî</span></strong><br><span class=\"nom\">Bukhârî</span> 837 et 870 · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Je pense, et Allah sait mieux, qu'il restait assis pour que les femmes partent avant que les hommes ne les rattrapent. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Faut-il prier l'aube tôt, dans le noir, ou attendre que le jour commence à éclairer ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils n'étaient pas d'accord. <span class=\"nom\">'Aïcha</span> raconte que le Prophète ﷺ priait si tôt que les femmes repartaient dans le noir ; <span class=\"nom\">'Umar </span>écrivait de prier <em>« quand les étoiles sont encore visibles et serrées »</em> ; <span class=\"nom\">Tirmidhî</span> compte <span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar </span>parmi ceux qui priaient tôt. Mais il rapporte aussi que d'autres compagnons préféraient attendre la clarté ; et <span class=\"nom\">Ibn Mas'ûd</span> dit qu'à Muzdalifa le Prophète ﷺ a prié l'aube <em>« avant son heure »</em>, ce que les hanafites comprennent ainsi : d'habitude, il priait plus tard.<br><br>Sources :<span class=\"nom\"> Bukhârî</span> 578 · <span class=\"nom\">Mâlik</span> 7 · <span class=\"nom\">Tirmidhî</span> 153 et 154 ·<span class=\"nom\"> Bukhârî</span> 1682"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Tirmidhî</span> dit que des élèves des compagnons ont suivi l'un et l'autre avis. À Kûfa, <span class=\"nom\">Ibrâhîm an-Nakha'î</span> affirme : <em>« Les compagnons de <span class=\"nom\">Muhammad</span> ﷺ ne se sont mis d'accord sur rien autant que sur la prière de l'aube dans la clarté »</em> ; mais il ne les a pas connus.<br><br>Sources : <span class=\"nom\">Tirmidhî</span> 153 et 154 · <span class=\"nom\">Ibn Abî Shayba</span> 3289"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Hanafites</strong> : il vaut mieux attendre la clarté, sans aller jusqu'à douter du lever du soleil, sauf à Muzdalifa, où l'on prie tôt ; <span class=\"nom\">at-Tahâwî</span> conseille de commencer dans le noir et de finir dans la clarté quand on récite longtemps. <strong>Malikites, shâfi'ites et hanbalites</strong> : il vaut mieux prier tôt, dans le noir ; pour <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span>, <em>« attendre la clarté »</em> veut seulement dire : être sûr que l'aube est bien là.<br><br>Sources : <span class=\"nom\">al-Mawsû'a al-fiqhiyya</span> (Koweït), citée par IslamOnline · <span class=\"nom\">Tirmidhî</span> 154 · <span class=\"nom\">at-Tahâwî</span>, cité dans un commentaire hanafite"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Tous disent que l'heure commence à la vraie aube et finit au lever du soleil ; ils discutent du meilleur moment. Tous sont d'accord pour Muzdalifa : là, on prie tôt.<br><br>Sources : <span class=\"nom\">al-Mawsû'a al-fiqhiyya</span> (Koweït) · islamqa 308086"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> <span class=\"nom\">Tirmidhî</span> le dit lui-même : <span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar </span>priaient tôt, d'autres compagnons attendaient la clarté. Les écoles ont gardé les deux choix.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Ce hadith est la grande preuve de ceux qui prient l'aube tôt, dans le noir. Ceux qui préfèrent attendre la clarté s'appuient sur une autre parole, rapportée par <span class=\"nom\">Râfi' ibn Khadîj</span> : <em>« Priez l'aube dans la clarté, car c'est plus grand pour la récompense »</em> (<span class=\"nom\">Tirmidhî</span> 154, hasan sahîh). Pour accorder les deux, <span class=\"nom\">ash-Shâfi'î</span>, <span class=\"nom\">Ahmad</span> et <span class=\"nom\">Ishâq</span> expliquent que <em>« dans la clarté »</em> veut dire : quand on est sûr que l'aube est là ; <span class=\"nom\">at-Tahâwî</span> propose de commencer dans le noir et de finir dans la clarté. C'est un débat qui naît des textes eux-mêmes.<br><br><span class=\"nom\">Abû Mas'ûd al-Ansârî</span> raconte que le Prophète ﷺ a prié l'aube une fois dans le noir, une fois dans la clarté, puis toujours dans le noir jusqu'à sa mort (<span class=\"nom\">Abû Dâwûd</span> 394, jugé hasan par <span class=\"nom\">al-Albânî</span>) ; mais <span class=\"nom\">Abû Dâwûd</span> note lui-même qu'un seul transmetteur, <span class=\"nom\">Usâma ibn Zayd</span>, donne ces heures.<br><br>Ce qui se perd parfois, c'est la scène elle-même : on cite ce hadith pour fixer une heure, et on oublie qu'il montre des femmes qui allaient à la mosquée dans le noir, comme une chose ordinaire.",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Des femmes venaient prier l'aube avec le Prophète ﷺ, dans le noir, enveloppées dans leurs manteaux, puis rentraient chez elles sans que personne les reconnaisse. <span class=\"nom\">'Aïcha</span> le raconte comme une habitude, pas comme une exception. On cite surtout ce hadith pour fixer l'heure de la prière de l'aube, et on oublie souvent ce qu'il montre d'abord. Dans la mosquée du Prophète ﷺ, les femmes avaient leur place, même dans la nuit.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Selon les élèves de <span class=\"nom\">'Aïcha</span>, personne ne reconnaissait les femmes, ou elles ne se reconnaissaient pas entre elles ; la raison est « l'obscurité », ou le Prophète ﷺ « qui priait tôt, dans le noir » : c'est la même chose. Une version dit « les femmes du Prophète ﷺ » au lieu de « les femmes croyantes ». Toutes racontent la même scène.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:4.2\">Les femmes à la prière de l'aube</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue (⚠️ avis différents sur l'heure) : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:4.2\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:4.2\"><span class=\"nom\">Bukhârî</span> 578</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Le grand recueil a choisi le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) :<span class=\"nom\"> Bukhârî</span> 578 et<span class=\"nom\"> Muslim</span> 645."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "1 compagne : <span class=\"nom\">'Aïcha</span>, par trois élèves (<span class=\"nom\">'Urwa</span>, <span class=\"nom\">'Amra</span> et <span class=\"nom\">al-Qâsim</span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : 4 compagnons le racontent, et tous ceux qui priaient le voyaient</strong> : des femmes priaient à la mosquée avec le Prophète ﷺ. <span class=\"nom\">'Aïcha</span> parle de la prière de l'aube ; <span class=\"nom\">Umm <span class=\"nom\">Salama</span></span> raconte qu'elles sortaient les premières après le salut (<span class=\"nom\">Bukhârî</span> 837) ; <span class=\"nom\">Abû Qatâda</span>, que le Prophète ﷺ raccourcissait la prière quand il entendait pleurer un enfant, pour ne pas gêner sa mère (<span class=\"nom\">Bukhârî</span> 707) ; et <span class=\"nom\">'Âtika</span>, la femme de <span class=\"nom\">'Umar</span>, y allait encore de son temps (<span class=\"nom\">Bukhârî</span> 900)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">'Aïcha</span> : les femmes croyantes assistaient à la prière de l'aube avec le Messager d'Allah ﷺ, enveloppées dans leurs manteaux ; puis elles rentraient chez elles, la prière finie, et personne ne les reconnaissait, à cause de l'obscurité."
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que les femmes ne venaient pas à la mosquée, surtout la nuit. Ici, les croyantes priaient l'aube avec le Prophète ﷺ, dans l'obscurité, puis rentraient chez elles : elles allaient à la mosquée, même avant le jour."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Ce hadith est la preuve de ceux qui prient l'aube tôt ; d'autres préfèrent attendre la clarté, avec la parole de <span class=\"nom\">Râfi' ibn Khadîj</span> <em>« Priez l'aube dans la clarté »</em>. <span class=\"nom\">Ash-Shâfi'î</span> et <span class=\"nom\">at-Tahâwî</span> cherchent à accorder les deux."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> faut-il prier l'aube tôt, dans le noir, ou attendre la clarté ?<br><strong>Compagnons :</strong> <span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar </span>priaient tôt ; d'autres attendaient la clarté (<span class=\"nom\">Tirmidhî</span>).<br><strong>2e génération :</strong> les deux avis ; à Kûfa, <span class=\"nom\">an-Nakha'î</span> défend la clarté.<br><strong>Écoles :</strong> les hanafites attendent la clarté ; les malikites, shâfi'ites et hanbalites prient tôt.<br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Les deux choix existent depuis les compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Des femmes venaient prier l'aube avec le Prophète ﷺ, dans le noir, enveloppées dans leurs manteaux, puis rentraient chez elles sans que personne les reconnaisse. <span class=\"nom\">'Aïcha</span> le raconte comme une habitude, pas comme une exception. On cite surtout ce hadith pour fixer l'heure de la prière de l'aube, et on oublie souvent ce qu'il montre d'abord. Dans la mosquée du Prophète ﷺ, les femmes avaient leur place, même dans la nuit.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Selon les élèves de <span class=\"nom\">'Aïcha</span>, personne ne reconnaissait les femmes, ou elles ne se reconnaissaient pas entre elles ; la raison est « l'obscurité », ou le Prophète ﷺ « qui priait tôt, dans le noir » : c'est la même chose. Une version dit « les femmes du Prophète ﷺ » au lieu de « les femmes croyantes ». Toutes racontent la même scène.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "182b8878-eee2"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "'Aïcha",
+     "mort": "57"
+    },
+    {
+     "nom": "'Urwa ibn az-Zubayr",
+     "mort": "94"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "'Uqayl",
+     "mort": "144"
+    },
+    {
+     "nom": "al-Layth",
+     "mort": "175"
+    },
+    {
+     "nom": "'Amra",
+     "mort": "avant 100 (ou après)"
+    },
+    {
+     "nom": "Yahyâ ibn Sa'îd",
+     "mort": "144 ou après"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "al-Qâsim ibn Muhammad",
+     "mort": "106"
+    },
+    {
+     "nom": "son fils 'Abd ar-Rahmân",
+     "mort": "126 ou après"
+    },
+    {
+     "nom": "Fulayh",
+     "mort": "168"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Muslim",
+     "mort": "261"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Sommaire · Thèmes 1 à 6"
+ }
+}

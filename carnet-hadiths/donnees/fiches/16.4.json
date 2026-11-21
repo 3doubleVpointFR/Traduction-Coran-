@@ -1,0 +1,853 @@
+{
+ "num": "16.4",
+ "theme": 16,
+ "titre": "« Des soucis qui ne me quittent pas, et des dettes » : Abû Umâma, assis à la mosquée en dehors des prières",
+ "titre_html": "<em>« Des soucis qui ne me quittent pas, et des dettes »</em> : <span class=\"nom\">Abû Umâma</span>, assis à la mosquée en dehors des prières",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ❌ chaîne faible pour le récit · ✅ idée connue (la prière est sûre)<br><strong>Faible pour le récit d'<span class=\"nom\">Abû Umâma</span>, d'après mes critères : <span class=\"nom\">Ghassân ibn 'Awf</span> est un transmetteur faible. La prière elle-même est authentique : </strong><span class=\"nom\"><span class=\"nom\"><strong>al-Bukhârî</strong></span></span><strong> </strong><strong>la rapporte d'après <span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span> 6363).</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran dit que les cœurs se tranquillisent par l'évocation d'Allah, et promet une issue à celui qui Le craint : le hadith apprend une prière contre le souci et la dette.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 13:28</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … c'est par l'évocation d'Allah que les cœurs se tranquillisent »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 5)<br><strong>Le contexte :</strong> juste avant, Allah guide celui qui revient à Lui (13:27).<br><strong>Pourquoi il va dans le sens du hadith :</strong> contre le souci, le Prophète ﷺ apprend des paroles à dire, matin et soir."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 65:2-3</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Et quiconque craint Allah, Il lui donne une issue, et le nourrit d'où il ne s'attend pas. Et quiconque place sa confiance en Allah, Il lui suffit… »</em><br><strong>Le contexte :</strong> le passage parle du divorce et du temps d'attente (65:1-2).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">Abû Umâma</span> raconte qu'Allah fit partir son souci et paya sa dette."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ❌ un maillon faible<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">Abû Dâwûd</span> 1555), du compagnon jusqu'à l'auteur, <span class=\"nom\">Abû Dâwûd</span> (m. 275 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Sa'îd al-Khudrî</span></strong><br>m. 63, 64 ou 65 H (on dit aussi 74 H) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon des Ansâr ; trop jeune pour Uhud, il prit part aux batailles suivantes (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon très connu ; il rapporta beaucoup (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> 1 170 (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Nadra</span></strong><br>(<span class=\"nom\">al-Mundhir ibn <span class=\"nom\">Mâlik</span></span>)<br>m. 108 ou 109 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> élève d'<span class=\"nom\">Abû Sa'îd</span>.<br><strong>Réputation :</strong> ✅ digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> et les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Sa'îd al-Jurayrî</span></strong><br>(<span class=\"nom\">Sa'îd ibn Iyâs</span>)<br>m. 144 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Basra.<br><strong>Réputation :</strong> ✅ digne de confiance ; sa mémoire se troubla trois ans avant sa mort (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>❌ <span class=\"nom\">Ghassân ibn 'Awf</span></strong><br>date de mort non donnée · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> seul à rapporter ce récit d'<span class=\"nom\">al-Jurayrî</span>.<br><strong>Réputation :</strong> ❌ faible (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Abû Dâwûd</span> seulement (<span class=\"nom\">Ibn Hajar</span>) ; aucun autre hadith que celui-ci dans les six grands recueils (mon décompte)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Ahmad</span></span><span class=\"nom\"> ibn <span class=\"nom\">'Ubaydallah</span> al-Ghudânî</span></strong><br>m. 224 H ou après · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">Abû Dâwûd</span>.<br><strong>Réputation :</strong> ✅ sincère (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et <span class=\"nom\">Abû Dâwûd</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, et une seule chaîne. <span class=\"nom\">Al-Mundhirî</span>, <span class=\"nom\">al-Albânî</span>, <span class=\"nom\">Shu'ayb al-Arna'ût</span> et <span class=\"nom\">Zubayr <span class=\"nom\">'Alî</span> Za'î</span> jugent le récit faible, à cause de <span class=\"nom\">Ghassân ibn 'Awf</span>. La même prière, sans l'histoire, vient d'<span class=\"nom\">Anas</span> chez<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> (6363).",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 7 compagnons rapportent des paroles du Prophète ﷺ contre le souci, la détresse ou la dette : <span class=\"nom\">Anas</span>, cette prière (<span class=\"nom\">al-Bukhârî</span> 6363) ; <span class=\"nom\">Ibn 'Abbâs</span>, une prière pour la détresse (<span class=\"nom\">al-Bukhârî</span> 6345) ; <span class=\"nom\">Asmâ' bint 'Umays</span> (<span class=\"nom\">Abû Dâwûd</span> 1525) ; <span class=\"nom\">Abû Bakra</span> (<span class=\"nom\">Abû Dâwûd</span> 5090) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Ahmad</span> 3712, chaîne discutée) ; <span class=\"nom\">'Alî</span>, pour la détresse et pour la dette (<span class=\"nom\">Ahmad</span> 701 ; <span class=\"nom\">at-Tirmidhî</span> 3563) ; <span class=\"nom\">'Abdallah ibn Ja'far</span> (<span class=\"nom\">Ibn Abî Shayba</span> 31329)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. <span class=\"nom\">Anas</span> entendait souvent le Prophète ﷺ dire : <em>« Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse… »</em> (<span class=\"nom\">al-Bukhârî</span> 6363)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>✅ Non",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Je n'ai pas trouvé de hadith qui dise le contraire."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span>, qui raconte, puis <span class=\"nom\">Abû Umâma</span>, un homme des Ansâr, qui parle lui-même (<em>« j'ai dit »</em>) ; par <span class=\"nom\">Abû Nadra</span>, puis <span class=\"nom\">al-Jurayrî</span> et <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 1555 ; par sa chaîne : <span class=\"nom\">al-Bayhaqî</span>, <span class=\"nom\">ad-Da'awât al-kabîr</span> 305, et <span class=\"nom\">al-Mizzî</span>, <span class=\"nom\">Tahdhîb al-kamâl</span> 23/105-106 ; la prière seule, d'après <span class=\"nom\">Anas</span> :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 6363, 6369, 2893, 5425 ; <span class=\"nom\">Abû Dâwûd</span> 1541 ; <span class=\"nom\">at-Tirmidhî</span> 3484 ; <span class=\"nom\">an-Nasâ'î</span> 5450"
+       },
+       {
+        "html": "le récit d'<span class=\"nom\">Abû Umâma</span> est faible : <span class=\"nom\">Ghassân ibn 'Awf</span> est <em>« fragile »</em> (<span class=\"nom\">Ibn Hajar</span>) ; mais la prière elle-même est authentique (<span class=\"nom\">al-Bukhârî</span>, d'après <span class=\"nom\">Anas</span>)"
+       },
+       {
+        "html": "un seul compagnon et une seule chaîne, jusqu'à <span class=\"nom\">Abû Dâwûd</span> ; la prière seule vient d'<span class=\"nom\">Anas</span> par d'autres chemins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">Abû Dâwûd</span> 1555</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: دَخَلَ رَسُولُ اللَّهِ ﷺ ذَاتَ يَوْمٍ الْمَسْجِدَ، فَإِذَا هُوَ بِرَجُلٍ مِنَ الأَنْصَارِ يُقَالُ لَهُ أَبُو أُمَامَةَ، فَقَالَ: يَا أَبَا أُمَامَةَ، مَا لِي أَرَاكَ جَالِسًا فِي الْمَسْجِدِ فِي غَيْرِ وَقْتِ الصَّلاَةِ؟ قَالَ: هُمُومٌ لَزِمَتْنِي وَدُيُونٌ يَا رَسُولَ اللَّهِ. قَالَ: أَفَلاَ أُعَلِّمُكَ كَلاَمًا إِذَا أَنْتَ قُلْتَهُ أَذْهَبَ اللَّهُ عَزَّ وَجَلَّ هَمَّكَ، وَقَضَى عَنْكَ دَيْنَكَ؟ قَالَ: قُلْتُ: بَلَى يَا رَسُولَ اللَّهِ. قَالَ: قُلْ إِذَا أَصْبَحْتَ وَإِذَا أَمْسَيْتَ: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ. قَالَ: فَفَعَلْتُ ذَلِكَ، فَأَذْهَبَ اللَّهُ عَزَّ وَجَلَّ هَمِّي، وَقَضَى عَنِّي دَيْنِي."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Sa'îdini</span>-l-Khoudriyy, qâl : dakhala Rasoûlou-llâhi ﷺ dhâta yawmini-l-masjid, fa-idhâ houwa bi-rajoulin mina-l-<span class=\"nom\">Ansâri</span> youqâlou lahou <span class=\"nom\">Aboû Oumâma</span>, fa-qâl : yâ <span class=\"nom\">Abâ Oumâma</span>, mâ lî arâka jâlisan fi-l-masjidi fî ghayri waqti-s-salâh ? Qâl : houmoûmoun lazimatnî wa douyoûnoun yâ Rasoûla-llâh. Qâl : a-fa-lâ ou'allimouka kalâman idhâ anta qoultahou adhhaba-llâhou 'azza wa jalla hammak, wa qadâ 'anka daynak ? Qâl : qoultou : balâ yâ Rasoûla-llâh. Qâl : qoul idhâ asbahta wa idhâ amsayt : Allâhoumma innî a'oûdhou bika mina-l-hammi wa-l-hazan, wa a'oûdhou bika mina-l-'ajzi wa-l-kasal, wa a'oûdhou bika mina-l-joubni wa-l-boukhl, wa a'oûdhou bika min ghalabati-d-dayni wa qahri-r-rijâl. Qâl : fa-fa'altou dhâlik, fa-adhhaba-llâhou 'azza wa jalla hammî, wa qadâ 'annî daynî."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Sa'îd al-Khudrî</span> : un jour, le Messager d'Allah ﷺ entra dans la mosquée, et il y trouva un homme des Ansâr qu'on appelait <span class=\"nom\">Abû Umâma</span>. Il dit : <em>« <span class=\"nom\">Abû Umâma</span>, pourquoi est-ce que je te vois assis dans la mosquée en dehors de l'heure de la prière ? »</em> Il dit : <em>« Des soucis qui ne me quittent pas, et des dettes, ô Messager d'Allah ! »</em> Il dit : <em>« Ne veux-tu pas que je t'apprenne des paroles : quand tu les diras, Allah, le Puissant et Majestueux, fera partir ton souci, et paiera ta dette pour toi ? »</em> [<span class=\"nom\">Abû Umâma</span>] dit : <em>« J'ai dit : Si, ô Messager d'Allah ! »</em> Il dit : <em>« Dis, quand vient le matin et quand vient le soir : Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse ; je cherche refuge auprès de Toi contre l'incapacité et la paresse ; je cherche refuge auprès de Toi contre la lâcheté et l'avarice ; et je cherche refuge auprès de Toi contre la dette qui écrase et la domination des hommes. »</em> Il dit : <em>« Je l'ai fait, et Allah, le Puissant et Majestueux, a fait partir mon souci, et a payé ma dette pour moi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>La prière seule, dans<span class=\"nom\"> al-Bukhârî</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> : <em>« Je servais le Messager d'Allah ﷺ chaque fois qu'il faisait halte [en voyage], et je l'entendais souvent dire : Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse, l'incapacité et la paresse, l'avarice et la lâcheté, le poids de la dette et la domination des hommes. »</em> (<span class=\"nom\">al-Bukhârî</span> 6363) ; chez <span class=\"nom\">an-Nasâ'î</span> : <em>« Le Messager d'Allah ﷺ avait des prières qu'il ne laissait jamais »</em> (n° 5450)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Umâma</span> : un homme des Ansâr dont on ne connaît que ce hadith ; ce n'est pas le célèbre <span class=\"nom\">Abû Umâma al-Bâhilî</span>. <span class=\"nom\">Ibn Manda</span> les distingue, et <span class=\"nom\">Abû Nu'aym</span> le suit ; pour <span class=\"nom\">Ibn Hajar</span>, c'est peut-être <span class=\"nom\">Abû Umâma ibn Tha'laba al-Hârithî</span> (<span class=\"nom\">al-Isâba</span> 7/17 ; <span class=\"nom\">Tahdhîb at-Tahdhîb</span> 12/14). <em>« J'ai dit »</em> : <span class=\"nom\">Ibn Hajar</span> : le début est raconté par <span class=\"nom\">Abû Sa'îd</span>, et, à partir de <em>« j'ai dit : si »</em>, c'est <span class=\"nom\">Abû Umâma</span> lui-même qui parle. Le souci et la tristesse (al-hamm wa-l-hazan) : <span class=\"nom\">at-Tîbî</span> : <em>« le souci, pour ce qu'on attend ; la tristesse, pour ce qui est passé »</em> (cité par <span class=\"nom\">al-Qârî</span>, <span class=\"nom\">Mirqât</span> n° 2448). L'incapacité (al-'ajz) et la paresse (al-kasal) : <span class=\"nom\">Ibn al-Qayyim</span> : quand on ne fait pas ce qui est bon pour soi, c'est faute de pouvoir (l'incapacité), ou faute de vouloir (la paresse) (<span class=\"nom\">Zâd al-ma'âd</span> 4/191). <em>« La dette qui écrase »</em> (ghalabat ad-dayn) : la dette trop lourde (<span class=\"nom\">al-Qârî</span>) ; <em>« la domination des hommes »</em> (qahr ar-rijâl) : <span class=\"nom\">al-Qârî</span> : on a dit l'injustice du pouvoir, et ce peut être les créanciers (<span class=\"nom\">Mirqât</span> n° 2448)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un jour, le Messager d'Allah ﷺ entra dans la mosquée, et il y trouva un homme des Ansâr qu'on appelait <span class=\"nom\">Abû Umâma</span>. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : <span class=\"nom\">Abû Umâma</span>, pourquoi est-ce que je te vois assis dans la mosquée en dehors de l'heure de la prière ? »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Des soucis qui ne me quittent pas, et des dettes, ô Messager d'Allah ! »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Ne veux-tu pas que je t'apprenne des paroles : quand tu les diras, Allah, le Puissant et Majestueux, fera partir ton souci, et paiera ta dette pour toi ? [<span class=\"nom\">Abû Umâma</span>] dit : J'ai dit : Si, ô Messager d'Allah ! »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Dis, quand vient le matin et quand vient le soir : Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse ; je cherche refuge auprès de Toi contre l'incapacité et la paresse ; je cherche refuge auprès de Toi contre la lâcheté et l'avarice ; et je cherche refuge auprès de Toi contre la dette qui écrase et la domination des hommes. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Je l'ai fait, et Allah, le Puissant et Majestueux, a fait partir mon souci, et a payé ma dette pour moi. »</em> (<span class=\"nom\">al-Mizzî</span>, par la chaîne d'<span class=\"nom\">Abû Dâwûd</span> : <em>« je l'ai dit »</em>, au lieu de <em>« je l'ai fait »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br>une seule chaîne",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Anas</span>, sans l'histoire d'<span class=\"nom\">Abû Umâma</span> : <em>« Je l'entendais souvent dire : Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse, l'incapacité et la paresse, l'avarice et la lâcheté, le poids de la dette et la domination des hommes. »</em> (<span class=\"nom\">al-Bukhârî</span> 6363 ; <span class=\"nom\">an-Nasâ'î</span> 5450 : <em>« des prières qu'il ne laissait jamais »</em>)"
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> → <span class=\"nom\">'Amr ibn Abî 'Amr</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Sa'îd</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">Abû Dâwûd</span> 1555",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd al-Khudrî</span> (et <span class=\"nom\">Abû Umâma</span>) → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">Sa'îd al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span> → <span class=\"nom\"><span class=\"nom\">Ahmad</span></span><span class=\"nom\"> ibn 'Ubayd</span> Allâh <span class=\"nom\">al-Ghudânî</span> → <span class=\"nom\">Abû Dâwûd</span><br><span class=\"nom\">Al-Bayhaqî</span> (<span class=\"nom\">ad-Da'awât al-kabîr</span> 305) et <span class=\"nom\">al-Mizzî</span> (<span class=\"nom\">Tahdhîb al-kamâl</span> 23/105-106) le rapportent par la chaîne d'<span class=\"nom\">Abû Dâwûd</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "d534586d-9572",
+     "legende": "Arbre des chaînes · un compagnon et une seule chaîne, faible (Abû Dâwûd 1555) ; à part, la même prière d'après Anas (al-Bukhârî), dans un autre récit"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, et une seule chaîne : <span class=\"nom\">Abû Sa'îd</span> raconte, puis <span class=\"nom\">Abû Umâma</span> parle lui-même ; ensuite <span class=\"nom\">Abû Nadra</span>, <span class=\"nom\">al-Jurayrî</span>, et <span class=\"nom\">Ghassân ibn 'Awf</span>, <em>« fragile »</em> ; <span class=\"nom\">Abû Dâwûd</span> dit ce hadith <em>« isolé »</em> (gharîb). La même prière, sans l'histoire, vient d'<span class=\"nom\">Anas</span> par <span class=\"nom\">'Amr ibn Abî 'Amr</span>, que plusieurs élèves rapportent (<span class=\"nom\">al-Bukhârî</span>, <span class=\"nom\">Abû Dâwûd</span>, <span class=\"nom\">at-Tirmidhî</span>, <span class=\"nom\">an-Nasâ'î</span>)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 1555",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Sa'îd</span> (et <span class=\"nom\">Abû Umâma</span>), par <span class=\"nom\">Abû Nadra</span>, puis <span class=\"nom\">al-Jurayrî</span> et <span class=\"nom\">Ghassân ibn 'Awf</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence et la version officielle.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Mizzî</span>, <span class=\"nom\">Tahdhîb al-kamâl</span> 23/105-106"
+       },
+       {
+        "html": "même chemin, par <span class=\"nom\">Abû Dâwûd</span>"
+       },
+       {
+        "html": "<em>« Je l'ai dit »</em> au lieu de <em>« Je l'ai fait »</em>. Puis <span class=\"nom\">Abû Dâwûd</span>, interrogé par <span class=\"nom\">al-Âjurrî</span> sur <span class=\"nom\">Ghassân ibn 'Awf</span> : <em>« un cheikh de Basra, et ce hadith est isolé (gharîb) »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bukhârî </span>6363 ; 2893, 5425 ; 6369"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">'Amr ibn Abî 'Amr</span>, puis <span class=\"nom\"><span class=\"nom\">Ismâ'îl</span></span><span class=\"nom\"> ibn Ja'far</span>, <span class=\"nom\">Ya'qûb</span> et <span class=\"nom\">Sulaymân ibn <span class=\"nom\">Bilâl</span></span> (autre récit, non compté)"
+       },
+       {
+        "html": "Pas d'histoire d'<span class=\"nom\">Abû Umâma</span> : <span class=\"nom\">Anas</span> servait le Prophète ﷺ en voyage, et l'entendait souvent dire la même prière ; <em>« le poids (dala') de la dette et la domination (ghalaba) des hommes »</em> ; pas de <em>« matin et soir »</em>. L'ordre change selon les chemins : <em>« l'avarice et la lâcheté »</em> (6363), ou <em>« la lâcheté et l'avarice »</em> (6369)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 1541 ; <span class=\"nom\">at-Tirmidhî</span> 3484 ; <span class=\"nom\">an-Nasâ'î</span> 5450"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span>, par <span class=\"nom\">'Amr ibn Abî 'Amr</span> (autre récit, non compté)"
+       },
+       {
+        "html": "<em>« Je l'entendais souvent dire »</em> ; <span class=\"nom\">an-Nasâ'î</span> : <em>« Le Messager d'Allah ﷺ avait des prières qu'il ne laissait jamais »</em> ; <span class=\"nom\">at-Tirmidhî</span> : <em>« bon, isolé par ce chemin »</em>."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Un seul compagnon, et une seule chaîne.</strong> <span class=\"nom\">Abû Sa'îd</span> (puis <span class=\"nom\">Abû Umâma</span> lui-même) → <span class=\"nom\">Abû Nadra</span> → <span class=\"nom\">al-Jurayrî</span> → <span class=\"nom\">Ghassân ibn 'Awf</span> → <span class=\"nom\">al-Ghudânî</span> → <span class=\"nom\">Abû Dâwûd</span> ; <span class=\"nom\">al-Bayhaqî</span> et <span class=\"nom\">al-Mizzî</span> le prennent d'<span class=\"nom\">Abû Dâwûd</span>. La même prière, sans l'histoire, vient d'<span class=\"nom\">Anas</span> par plusieurs élèves de <span class=\"nom\">'Amr ibn Abî 'Amr</span> (<span class=\"nom\">al-Bukhârî</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 7 compagnons rapportent des paroles du Prophète ﷺ contre le souci, la détresse ou la dette</strong> : <span class=\"nom\">Anas</span>, cette prière (<span class=\"nom\">al-Bukhârî</span> 6363) ; <span class=\"nom\">Ibn 'Abbâs</span>, une prière pour la détresse (<span class=\"nom\">al-Bukhârî</span> 6345) ; <span class=\"nom\">Asmâ' bint 'Umays</span> (<span class=\"nom\">Abû Dâwûd</span> 1525) ; <span class=\"nom\">Abû Bakra</span> (<span class=\"nom\">Abû Dâwûd</span> 5090) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Ahmad</span> 3712, chaîne discutée) ; <span class=\"nom\">'Alî</span>, pour la détresse et pour la dette (<span class=\"nom\">Ahmad</span> 701 ; <span class=\"nom\">at-Tirmidhî</span> 3563) ; <span class=\"nom\">'Abd Allâh ibn Ja'far</span> (<span class=\"nom\">Ibn Abî Shayba</span> 31329). Et, par une chaîne faible, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Umâma</span> (ici)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span>, sur <span class=\"nom\">Ghassân ibn 'Awf</span> : <em>« un cheikh de Basra, et ce hadith est isolé »</em> (<span class=\"nom\">al-Âjurrî</span>, cité par <span class=\"nom\">al-Mizzî</span>). <span class=\"nom\">Ibn Hajar</span> : <span class=\"nom\">as-Sâjî</span> et <span class=\"nom\">al-Azdî</span> l'ont jugé faible, et <span class=\"nom\">al-'Uqaylî</span> dit qu'<em>« on ne le suit pas dans beaucoup de ses hadiths »</em> (<span class=\"nom\">Tahdhîb at-Tahdhîb</span> 8/247) ; <em>« fragile dans le hadith »</em> (<span class=\"nom\">Taqrîb</span>). <span class=\"nom\">Al-Mundhirî</span> : <em>« dans sa chaîne, <span class=\"nom\">Ghassân ibn 'Awf</span>, de Basra, qu'on a jugé faible »</em> (<span class=\"nom\">'Awn al-ma'bûd</span> 4/289). <span class=\"nom\">Al-Jurayrî</span> : <em>« digne de confiance »</em>, mais sa mémoire se troubla trois ans avant sa mort (<span class=\"nom\">Taqrîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non, pour le récit d'<span class=\"nom\">Abû Umâma</span> : <span class=\"nom\">al-Mundhirî</span>, <span class=\"nom\">al-Albânî</span>, <span class=\"nom\">Shu'ayb al-Arna'ût</span> et <span class=\"nom\">Zubayr <span class=\"nom\">'Alî</span> Za'î</span> le jugent faible, à cause de <span class=\"nom\">Ghassân ibn 'Awf</span>. Oui, pour la prière elle-même :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> la rapporte d'après <span class=\"nom\">Anas</span>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est le seul récit qui montre un compagnon envahi de soucis et de dettes, et ce que le Prophète ﷺ lui apprit pour cela ; la prière seule est dans<span class=\"nom\"> al-Bukhârî</span>, mais sans l'histoire. Le récit n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans<span class=\"nom\"> <span class=\"nom\">Muslim</span></span> : le texte d'<span class=\"nom\">Abû Dâwûd</span> est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Umâma</span></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 1555 (chaîne faible)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Envahi de soucis et de dettes, il restait assis à la mosquée en dehors des prières. Il dit la prière apprise, et raconta qu'Allah fit partir son souci et paya sa dette."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Anas</span></strong><br><br><span class=\"nom\">al-Bukhârî </span>6363",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il servait le Prophète ﷺ en voyage, et l'entendait souvent dire cette prière contre le souci et la tristesse."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakra</span></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 5090",
+        "fond": "jaune"
+       },
+       {
+        "html": "Chaque matin et chaque soir, il répétait trois fois des prières entendues du Prophète ﷺ : <em>« J'aime suivre sa sunna. »</em> Il rapporte aussi <em>« les prières de celui qui est dans la détresse »</em> : <em>« Ô Allah, c'est Ta miséricorde que j'espère : ne me laisse pas à moi-même, ne serait-ce qu'un clin d'œil, et arrange toutes mes affaires ; il n'y a de dieu que Toi. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Abd Allâh ibn Ja'far</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 31329, 32659 · <span class=\"nom\">Ahmad</span> 701",
+        "fond": "jaune"
+       },
+       {
+        "html": "Il apprit à son fils malade des paroles venues du Prophète ﷺ, par son oncle <span class=\"nom\">'Alî</span> ; et, le jour du mariage de sa fille, il lui dit : <em>« Si la mort vient sur toi, ou une chose terrible de ce monde, accueille-la en disant : Il n'y a de dieu qu'Allah, l'Indulgent, le Généreux ; gloire à Allah, le Seigneur du Trône immense ; louange à Allah, le Seigneur des mondes. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Allah, Allah est mon Seigneur »</em></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 1525 · <span class=\"nom\">Asmâ' bint 'Umays</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le Prophète ﷺ lui dit : <em>« Veux-tu que je t'apprenne des paroles à dire dans la détresse ? Allah, Allah est mon Seigneur, je ne Lui associe rien. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Celui qui les entend devrait les apprendre »</em></strong><br><br><span class=\"nom\">Ahmad</span> 3712 · <span class=\"nom\">Ibn Mas'ûd</span> · 1re génération (chaîne discutée)",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une prière pour celui que touchent le souci ou la tristesse : <em>« … que le Coran soit le printemps de mon cœur, la lumière de ma poitrine, ce qui chasse ma tristesse et fait partir mon souci »</em> ; Allah fait alors partir son souci et sa tristesse, et les remplace par de la joie."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Devant <span class=\"nom\">al-Hajjâj</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 32659 · <span class=\"nom\">al-Hasan ibn al-Hasan</span> · 2e génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand <span class=\"nom\">al-Hajjâj</span> le fit venir, il dit les paroles que <span class=\"nom\">'Abd Allâh ibn Ja'far</span> avait apprises à sa fille pour les choses terribles ; <span class=\"nom\">al-Hajjâj</span> lui dit : <em>« Je t'ai fait venir pour te couper le cou, et maintenant personne de ta famille ne m'est plus cher que toi : demande-moi ce dont tu as besoin. »</em>"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quand les soucis et la tristesse ne nous quittent plus, faut-il les confier à Allah, avec des paroles apprises du Prophète ﷺ ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Anas</span> entendait souvent le Prophète ﷺ dire cette prière contre le souci et la tristesse ; c'étaient <em>« des prières qu'il ne laissait jamais »</em>. Le Prophète ﷺ apprit à <span class=\"nom\">Asmâ' bint 'Umays</span> des paroles à dire dans la détresse ; <span class=\"nom\">Abû Bakra</span> disait chaque matin et chaque soir des prières entendues de lui, pour <em>« suivre sa sunna »</em> ; <span class=\"nom\">'Abd Allâh ibn Ja'far</span> apprit à son fils malade, et à sa fille, des paroles pour les moments terribles.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 6363 · <span class=\"nom\">an-Nasâ'î</span> 5450 · <span class=\"nom\">Abû Dâwûd</span> 1525, 5090 · <span class=\"nom\">Ibn Abî Shayba</span> 31329, 32659"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\"><span class=\"nom\">Al-Hasan</span></span><span class=\"nom\"> ibn al-Hasan</span>, petit-fils de <span class=\"nom\">'Alî</span>, dit ces paroles quand <span class=\"nom\">al-Hajjâj</span> le fit venir pour le tuer ; <span class=\"nom\">al-Hajjâj</span> lui dit alors : <em>« Demande-moi ce dont tu as besoin. »</em> <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span> transmit les paroles d'<span class=\"nom\">Asmâ'</span> pour la détresse.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 32659 · <span class=\"nom\">Abû Dâwûd</span> 1525 · <span class=\"nom\">Ibn Mâja</span> 3882"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn al-Qayyim</span> consacre un chapitre aux remèdes du Prophète ﷺ contre la détresse, le souci et la tristesse : il y cite cette prière, celles d'<span class=\"nom\">Abû Bakra</span>, d'<span class=\"nom\">Asmâ'</span> et d'<span class=\"nom\">Ibn Mas'ûd</span>, et dit que celle-ci demande protection <em>« contre tout mal »</em>. <span class=\"nom\">Al-Kirmânî</span>, cité par <span class=\"nom\">Ibn Hajar</span> : cette prière fait partie des paroles qui réunissent tout.<br><br>Sources : <span class=\"nom\">Ibn al-Qayyim</span>, <span class=\"nom\">Zâd al-ma'âd</span> 4/180-191 · <span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Fath al-Bârî</span> 11/174"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui, pour la prière : elle est authentique (<span class=\"nom\">al-Bukhârî</span>, d'après <span class=\"nom\">Anas</span>). Non, pour le récit d'<span class=\"nom\">Abû Umâma</span> : <span class=\"nom\">al-Mundhirî</span>, <span class=\"nom\">al-Albânî</span> et <span class=\"nom\">al-Arna'ût</span> jugent sa chaîne faible.<br><br>Sources :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> 6363 · <span class=\"nom\">'Awn al-ma'bûd</span> 4/289 · <span class=\"nom\">Zâd al-ma'âd</span> 4/182 (note d'<span class=\"nom\">al-Arna'ût</span>)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Même pratique.</strong> Les compagnons confiaient à Allah leurs soucis et leur détresse avec des paroles apprises du Prophète ﷺ, et leurs élèves aussi. Seul le moment <em>« le matin et le soir »</em>, pour cette prière-ci, vient du récit faible : le Prophète ﷺ, lui, la disait souvent.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Qui est cet <span class=\"nom\">Abû Umâma</span> ?</strong> <span class=\"nom\">Ibn Hajar</span> : un homme des Ansâr dont on ne connaît que ce hadith, et non le célèbre <span class=\"nom\">Abû Umâma al-Bâhilî</span> ; <span class=\"nom\">Ibn Manda</span> les distingue, et <span class=\"nom\">Abû Nu'aym</span> le suit ; c'est peut-être <span class=\"nom\">Abû Umâma ibn Tha'laba al-Hârithî</span> (<span class=\"nom\">al-Isâba</span> 7/17 ; <span class=\"nom\">Tahdhîb at-Tahdhîb</span> 12/14).<br><br><strong>Qui raconte : <span class=\"nom\">Abû Sa'îd</span> ou <span class=\"nom\">Abû Umâma</span> ?</strong> <span class=\"nom\">Ibn Hajar</span> : le début semble raconté par <span class=\"nom\">Abû Sa'îd</span>, mais <em>« j'ai dit : si »</em> montre clairement que la suite vient d'<span class=\"nom\">Abû Umâma</span> (<span class=\"nom\">Tahdhîb at-Tahdhîb</span> 12/14). <span class=\"nom\">At-Tîbî</span>, cité par <span class=\"nom\">al-Qârî</span> : <span class=\"nom\">Abû Sa'îd</span> a vu la scène ; <em>« j'ai dit »</em> veut peut-être dire qu'<span class=\"nom\">Abû Sa'îd</span> raconte ce que l'homme lui a dit (<span class=\"nom\">Mirqât</span> n° 2448).<br><br><strong>Pourquoi le récit est-il faible, si la prière est authentique ?</strong> À cause d'un homme de la chaîne, <span class=\"nom\">Ghassân ibn 'Awf</span> : <span class=\"nom\">Abû Dâwûd</span> dit ce hadith <em>« isolé »</em> ; <span class=\"nom\">as-Sâjî</span> et <span class=\"nom\">al-Azdî</span> le jugent faible ; <span class=\"nom\">Ibn Hajar</span> : <em>« fragile »</em>. <span class=\"nom\">Zubayr <span class=\"nom\">'Alî</span> Za'î</span> ajoute la mémoire troublée d'<span class=\"nom\">al-Jurayrî</span> à la fin de sa vie. Mais la prière elle-même vient d'<span class=\"nom\">Anas</span> par des chaînes sûres (<span class=\"nom\">al-Bukhârî</span>) : ce qui est faible, c'est l'histoire d'<span class=\"nom\">Abû Umâma</span>, et le <em>« matin et soir »</em>.<br><br><strong>Le souci et la tristesse : quelle différence ?</strong> <span class=\"nom\">At-Tîbî</span> : le souci, pour ce qu'on attend ; la tristesse, pour ce qui est passé (<span class=\"nom\">Mirqât</span> n° 2448). <span class=\"nom\">Ibn al-Qayyim</span> : la prière va par paires : le souci (l'avenir) et la tristesse (le passé) ; l'incapacité (on ne peut pas) et la paresse (on ne veut pas) ; la lâcheté (on refuse d'être utile avec son corps) et l'avarice (avec son argent) ; la dette (les hommes ont un droit sur nous) et leur domination (ils n'en ont pas) : elle demande donc protection <em>« contre tout mal »</em> (<span class=\"nom\">Zâd al-ma'âd</span> 4/191).<br><br><strong>L'incapacité et la paresse : de quoi parle-t-on ?</strong> <span class=\"nom\">Al-Qârî</span> : l'incapacité, c'est ne pas pouvoir obéir à Allah, ni supporter un malheur ; la paresse, c'est se sentir lourd devant le bien alors qu'on pourrait le faire (<span class=\"nom\">Mirqât</span> n° 2448). Et le Prophète ﷺ lui-même en demandait souvent la protection (<span class=\"nom\">al-Bukhârî</span> 6363).<br><br><strong>Faut-il la dire <em>« le matin et le soir »</em> ?</strong> <span class=\"nom\">Al-Qârî</span> : cela peut vouloir dire ces deux moments, ou <em>« tout le temps »</em> (<span class=\"nom\">Mirqât</span> n° 2448). Mais ce moment ne vient que du récit faible ; dans les récits sûrs, le Prophète ﷺ la disait <em>« souvent »</em> (<span class=\"nom\">al-Bukhârî</span> 6363), et c'étaient <em>« des prières qu'il ne laissait jamais »</em> (<span class=\"nom\">an-Nasâ'î</span> 5450).<br><br><strong>Et si les prières ne suffisent pas ?</strong> <span class=\"nom\">Ibn al-Qayyim</span>, après avoir donné les remèdes du Prophète ﷺ contre le souci et la tristesse : s'ils ne suffisent pas à les faire partir, <em>« c'est une maladie qui s'est installée, et dont les causes ont pris racine »</em> : il faut alors en retirer toute la cause (<span class=\"nom\">Zâd al-ma'âd</span> 4/184).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em><span class=\"nom\">Abû Umâma</span>, envahi de soucis et de dettes, restait assis à la mosquée en dehors des prières. Le Prophète ﷺ le vit, lui demanda pourquoi il était là, et lui apprit une prière : demander à Allah de nous protéger du souci et de la tristesse, de l'incapacité et de la paresse, de la lâcheté et de l'avarice, de la dette qui écrase et de la domination des hommes. Ce récit est faible ; mais la prière qu'il contient est authentique. Quand les soucis ne nous quittent plus, on peut les confier à Allah avec la prière que le Prophète ﷺ disait souvent.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non, pour l'histoire : il n'y a qu'une chaîne, et ceux qui la rapportent la prennent d'<span class=\"nom\">Abû Dâwûd</span> ; <span class=\"nom\">al-Mizzî</span> a seulement « je l'ai dit » au lieu de « je l'ai fait ». La prière d'<span class=\"nom\">Anas</span>, dans un autre récit, a presque les mêmes mots : l'ordre change un peu, « le poids de la dette » remplace « la dette qui écrase », et il n'y a ni <span class=\"nom\">Abû Umâma</span>, ni « le matin et le soir ».</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:16.4\"><em>« Des soucis qui ne me quittent pas, et des dettes »</em> : <span class=\"nom\">Abû Umâma</span>, assis à la mosquée en dehors des prières</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ❌ chaîne faible · ✅ idée connue : <strong>récit faible, prière authentique d'après mes critères</strong> (<a href=\"authenticite:16.4\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:16.4\"><span class=\"nom\">Abû Dâwûd</span> 1555</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce récit n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. La prière seule est dans un des grands recueils, d'après un autre compagnon. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Faible pour le récit (<span class=\"nom\">Ghassân ibn 'Awf</span>, <em>« fragile »</em>) ; la prière elle-même est authentique (<span class=\"nom\">al-Bukhârî</span>, d'après <span class=\"nom\">Anas</span>)."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Sa'îd</span>, avec <span class=\"nom\">Abû Umâma</span> (une seule chaîne, faible) ; la prière seule : <span class=\"nom\">Anas</span> (<span class=\"nom\">al-Bukhârî</span>)"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 7 compagnons rapportent des paroles du Prophète ﷺ contre le souci, la détresse ou la dette</strong> : <span class=\"nom\">Anas</span>, cette prière (<span class=\"nom\">al-Bukhârî</span> 6363) ; <span class=\"nom\">Ibn 'Abbâs</span>, une prière pour la détresse (<span class=\"nom\">al-Bukhârî</span> 6345) ; <span class=\"nom\">Asmâ' bint 'Umays</span> (<span class=\"nom\">Abû Dâwûd</span> 1525) ; <span class=\"nom\">Abû Bakra</span> (<span class=\"nom\">Abû Dâwûd</span> 5090) ; <span class=\"nom\">Ibn Mas'ûd</span> (<span class=\"nom\">Ahmad</span> 3712, chaîne discutée) ; <span class=\"nom\">'Alî</span>, pour la détresse et pour la dette (<span class=\"nom\">Ahmad</span> 701 ; <span class=\"nom\">at-Tirmidhî</span> 3563) ; <span class=\"nom\">'Abd Allâh ibn Ja'far</span> (<span class=\"nom\">Ibn Abî Shayba</span> 31329). Et, par une chaîne faible, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Abû Umâma</span> (ici)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Sa'îd al-Khudrî</span> : un jour, le Messager d'Allah ﷺ entra dans la mosquée, et il y trouva un homme des Ansâr qu'on appelait <span class=\"nom\">Abû Umâma</span>. Il dit : <em>« <span class=\"nom\">Abû Umâma</span>, pourquoi est-ce que je te vois assis dans la mosquée en dehors de l'heure de la prière ? »</em> Il dit : <em>« Des soucis qui ne me quittent pas, et des dettes, ô Messager d'Allah ! »</em> Il dit : <em>« Ne veux-tu pas que je t'apprenne des paroles : quand tu les diras, Allah, le Puissant et Majestueux, fera partir ton souci, et paiera ta dette pour toi ? »</em> [<span class=\"nom\">Abû Umâma</span>] dit : <em>« J'ai dit : Si, ô Messager d'Allah ! »</em> Il dit : <em>« Dis, quand vient le matin et quand vient le soir : Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse ; je cherche refuge auprès de Toi contre l'incapacité et la paresse ; je cherche refuge auprès de Toi contre la lâcheté et l'avarice ; et je cherche refuge auprès de Toi contre la dette qui écrase et la domination des hommes. »</em> Il dit : <em>« Je l'ai fait, et Allah, le Puissant et Majestueux, a fait partir mon souci, et a payé ma dette pour moi. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que celui qui reste assis à la mosquée, plein de soucis, a perdu quelque chose de sa foi. Ici, le Prophète ﷺ ne le blâme pas : il lui apprend une prière pour confier ses soucis et ses dettes à Allah. Le cœur lourd se tourne vers Allah, il ne s'en éloigne pas."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Qui est cet <span class=\"nom\">Abû Umâma</span> ? Qui raconte : <span class=\"nom\">Abû Sa'îd</span> ou <span class=\"nom\">Abû Umâma</span> ? Pourquoi le récit est-il faible, si la prière est authentique ? Le souci et la tristesse : quelle différence ? L'incapacité et la paresse : de quoi parle-t-on ? Faut-il la dire <em>« le matin et le soir »</em> ? Et si les prières ne suffisent pas ?"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> quand les soucis ne nous quittent plus, faut-il les confier à Allah par une prière ?<br><br><strong>Compagnons :</strong> <span class=\"nom\">Anas</span> entendait souvent cette prière ; <span class=\"nom\">Asmâ'</span>, <span class=\"nom\">Abû Bakra</span> et <span class=\"nom\">'Abd Allâh ibn Ja'far</span> avaient des paroles pour la détresse.<br><br><strong>2e génération :</strong> <span class=\"nom\">al-Hasan ibn al-Hasan</span> dit ces paroles devant <span class=\"nom\">al-Hajjâj</span> ; <span class=\"nom\">'Umar ibn <span class=\"nom\">'Abd al-'Azîz</span></span> transmet celles d'<span class=\"nom\">Asmâ'</span>.<br><br><strong>Écoles :</strong> <span class=\"nom\">Ibn al-Qayyim</span> : un chapitre de remèdes contre le souci ; <span class=\"nom\">al-Kirmânî</span> : une prière qui réunit tout.<br><br><strong>Verdict : même pratique.</strong> Seul le <em>« matin et soir »</em> de cette prière vient du récit faible."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em><span class=\"nom\">Abû Umâma</span>, envahi de soucis et de dettes, restait assis à la mosquée en dehors des prières. Le Prophète ﷺ le vit, lui demanda pourquoi il était là, et lui apprit une prière : demander à Allah de nous protéger du souci et de la tristesse, de l'incapacité et de la paresse, de la lâcheté et de l'avarice, de la dette qui écrase et de la domination des hommes. Ce récit est faible ; mais la prière qu'il contient est authentique. Quand les soucis ne nous quittent plus, on peut les confier à Allah avec la prière que le Prophète ﷺ disait souvent.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non, pour l'histoire : il n'y a qu'une chaîne, et ceux qui la rapportent la prennent d'<span class=\"nom\">Abû Dâwûd</span> ; <span class=\"nom\">al-Mizzî</span> a seulement « je l'ai dit » au lieu de « je l'ai fait ». La prière d'<span class=\"nom\">Anas</span>, dans un autre récit, a presque les mêmes mots : l'ordre change un peu, « le poids de la dette » remplace « la dette qui écrase », et il n'y a ni <span class=\"nom\">Abû Umâma</span>, ni « le matin et le soir ».</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "d534586d-9572"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Sa'îd",
+     "mort": "63 à 65, ou 74"
+    },
+    {
+     "nom": "Abû Umâma (de l'histoire)",
+     "mort": "?"
+    },
+    {
+     "nom": "Anas",
+     "mort": "92 ou 93"
+    },
+    {
+     "nom": "Abû Nadra",
+     "mort": "108 ou 109"
+    },
+    {
+     "nom": "al-Jurayrî",
+     "mort": "144"
+    },
+    {
+     "nom": "Ghassân ibn 'Awf",
+     "mort": "?"
+    },
+    {
+     "nom": "al-Ghudânî",
+     "mort": "224 ou après"
+    },
+    {
+     "nom": "'Amr ibn Abî 'Amr",
+     "mort": "après 150"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "al-Mizzî",
+     "mort": "742"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 16 à 18"
+ }
+}

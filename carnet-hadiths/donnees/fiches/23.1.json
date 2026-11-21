@@ -1,0 +1,793 @@
+{
+ "num": "23.1",
+ "theme": 23,
+ "titre": "« Serviteurs d'Allah, soignez-vous » : chaque maladie a sa guérison, sauf la vieillesse",
+ "titre_html": "<em>« Serviteurs d'Allah, soignez-vous »</em> : chaque maladie a sa guérison, sauf la vieillesse",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ✅ chaîne (un seul compagnon, un seul élève, mais sûrs) · ✅ idée connue de 7 compagnons · ⚠️ un hadith à bien comprendre (les soixante-dix mille)<br><strong>Authentique d'après mes critères : le Coran joint le moyen à la confiance en Allah ; la chaîne passe par un seul compagnon et un seul élève, mais tous deux sont sûrs ; et l'idée est connue d'au moins 7 compagnons.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran dit que c'est Allah qui guérit, mais il nomme une guérison placée dans Sa création, et il joint le moyen à la confiance en Allah : c'est l'idée du hadith.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 16:69</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … De leur ventre sort une boisson aux couleurs variées, où il y a une guérison pour les gens… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 2)<br><strong>Le contexte :</strong> juste avant, Allah inspire à l'abeille de prendre des demeures dans les montagnes et les arbres (16:68).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran nomme une guérison qu'Allah a placée dans Sa création ; le hadith dit qu'Allah n'a placé aucune maladie sans placer pour elle une guérison."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 12:67</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Je ne peux vous être d'aucune utilité contre Allah… c'est en Lui que je place ma confiance… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 5)<br><strong>Le contexte :</strong> juste après, le Coran dit que ce n'était qu'un besoin dans l'âme de <span class=\"nom\">Jacob</span>, qu'il a satisfait (12:68).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <span class=\"nom\">Jacob</span> prend une précaution et place sa confiance en Allah dans la même phrase : se soigner n'est pas manquer de confiance."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 2038 : le hadith n'est ni chez <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> ni chez <span class=\"nom\">Muslim</span>), du compagnon jusqu'à l'auteur, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> (m. 279 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Usâma ibn Sharîk</span></strong><br>date de mort non donnée",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon ; c'est lui qui raconte. D'après <span class=\"nom\">Ibn Hajar</span>, un seul homme rapporte de lui : <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>.<br><strong>Réputation :</strong> ✅ un compagnon (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> très peu ; chez les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ziyâd ibn 'Ilâqa</span></strong><br>(<span class=\"nom\">Abû Mâlik ath-Tha'labî</span>)<br>m. 135 H, à plus de cent ans · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> le seul élève connu d'<span class=\"nom\">Usâma</span> : toutes les versions passent par lui.<br><strong>Réputation :</strong> ✅ digne de confiance ; on l'a accusé d'hostilité envers <span class=\"nom\">'Alî</span> et sa famille (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû 'Awâna</span></strong><br>(<span class=\"nom\">al-Waddâh ibn <span class=\"nom\">'Abdallah</span> al-Yashkurî</span>)<br>m. 175 ou 176 H · Wâsit",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Wâsit, connu surtout par ce surnom (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Bishr ibn Mu'âdh al-'Aqadî</span></strong><br>(<span class=\"nom\">Abû Sahl</span>)<br>m. dans les années 240 H · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur aveugle de Basra ; maître d'<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>.<br><strong>Réputation :</strong> ✅ sincère (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> et <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, <span class=\"nom\">Usâma ibn Sharîk</span>, et un seul élève, <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> ; après lui, au moins quatre élèves : <span class=\"nom\">Sufyân ibn 'Uyayna</span>, <span class=\"nom\">Shu'ba</span>, <span class=\"nom\">Abû 'Awâna</span> et <span class=\"nom\">ash-Shaybânî</span>. Être <em>« rare »</em> (gharîb) n'est pas un défaut : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> juge le texte bon et authentique (hasan sahîh), et <span class=\"nom\">al-Albânî</span> authentique.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 7 compagnons connaissaient cette idée. <span class=\"nom\">Usâma ibn Sharîk</span> rapporte ce hadith ; <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Jâbir</span> rapportent <em>« chaque maladie a son remède »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5678 ; <span class=\"nom\">Muslim</span> 2204) ; <span class=\"nom\">'Awf ibn Mâlik</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se soignaient (<span class=\"nom\">Muslim</span> 2200 ; <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 2276 ; <span class=\"nom\">Muwatta'</span> 1724) ; <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> se fit cautériser, puis arrêta (<span class=\"nom\">Muslim</span> 1226)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ oui",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : <span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5678) et <span class=\"nom\">Jâbir</span> (<span class=\"nom\">Muslim</span> 2204) rapportent que chaque maladie a son remède. Et pour la <em>« gêne levée »</em> de la version d'<span class=\"nom\">Ibn Mâja</span>, cinq compagnons rapportent le <em>« pas de mal »</em> du pèlerinage (voir la fiche 1.2)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pas de façon directe. Mais le hadith des soixante-dix mille qui entreront au Paradis sans avoir de comptes à rendre, ceux qui <em>« ne demandent pas de roqya et ne se font pas cautériser »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 5705), a fait dire à certains que ne pas se soigner était plus méritant ; et <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> arrêta la cautérisation (<span class=\"nom\">Muslim</span> 1226). Pour beaucoup de savants, surtout chaféites, se soigner est conseillé ; et d'après <span class=\"nom\">adh-Dhahabî</span>, tous le permettent."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteur</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3436, <span class=\"nom\">Abû Dâwûd</span> 2015 et 3855, <span class=\"nom\">Tirmidhî</span> 2038"
+       },
+       {
+        "html": "authentique : sahîh (<span class=\"nom\">al-Albânî</span>), hasan sahîh (<span class=\"nom\">Tirmidhî</span>)"
+       },
+       {
+        "html": "une seule au départ (gharîb), puis plusieurs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 2038</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أُسَامَةَ بْنِ شَرِيكٍ رَضِيَ اللَّهُ عَنْهُ، قَالَ: قَالَتِ الأَعْرَابُ: يَا رَسُولَ اللَّهِ، أَلاَ نَتَدَاوَى؟ قَالَ: نَعَمْ، يَا عِبَادَ اللَّهِ، تَدَاوَوْا، فَإِنَّ اللَّهَ لَمْ يَضَعْ دَاءً إِلاَّ وَضَعَ لَهُ شِفَاءً، أَوْ قَالَ: دَوَاءً، إِلاَّ دَاءً وَاحِدًا. قَالُوا: يَا رَسُولَ اللَّهِ، وَمَا هُوَ؟ قَالَ: الْهَرَمُ."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Ousâmata</span> bni <span class=\"nom\">Sharîkin</span> radiya-llâhou 'anhou, qâla : qâlati-l-a'râb : yâ rasoûla-llâh, alâ natadâwâ ? Qâla : na'am, yâ 'ibâda-llâh, tadâwaw, fa inna-llâha lam yada' dâ'an illâ wada'a lahou chifâ'an, aw qâla : dawâ'an, illâ dâ'an wâhidâ. Qâloû : yâ rasoûla-llâh, wa mâ houwa ? Qâla : al-haram."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Usâma ibn Sharîk</span> : les bédouins dirent : <em>« Messager d'Allah, ne devons-nous pas nous soigner ? »</em> Il dit : <em>« Si, serviteurs d'Allah, soignez-vous : Allah n'a placé aucune maladie sans placer pour elle une guérison — ou il dit : un remède —, sauf une seule maladie. »</em> Ils dirent : <em>« Messager d'Allah, laquelle ? »</em> Il dit : <em>« La vieillesse. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Chez <span class=\"nom\">Ibn Mâja</span> (n° 3436), par <span class=\"nom\">Sufyân ibn 'Uyayna</span></strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Usâma ibn Sharîk</span> : j'ai vu des bédouins interroger le Prophète ﷺ : <em>« Y a-t-il un mal pour nous à faire ceci ? Y a-t-il un mal pour nous à faire cela ? »</em> Il leur répondit : <em>« Serviteurs d'Allah, Allah a levé la gêne, sauf pour celui qui entame l'honneur de son frère : celui-là est dans la gêne. »</em> Ils demandèrent : <em>« Messager d'Allah, avons-nous tort de nous soigner ? »</em> Il répondit : <em>« Soignez-vous, serviteurs d'Allah, car Allah, gloire à Lui, n'a placé aucune maladie sans placer avec elle une guérison, sauf la vieillesse. »</em> Ils demandèrent : <em>« Messager d'Allah, quel est le meilleur don fait à un serviteur ? »</em> Il répondit : <em>« Un bon caractère. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Le verbe wada'a, <em>« placer »</em>, revient deux fois : Allah n'a <em>« placé »</em> aucune maladie sans <em>« placer »</em> pour elle une guérison. <span class=\"nom\">Shifâ'</span> veut dire <em>« guérison »</em> et dawâ' <em>« remède »</em> : un transmetteur hésite entre les deux mots. Al-haram, c'est la vieillesse, l'usure de l'âge. Chez <span class=\"nom\">Ibn Mâja</span>, le même verbe sert pour la gêne : Allah l'a <em>« déposée »</em>, c'est-à-dire retirée."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "➕ <strong>Ajoute</strong> — <span class=\"nom\">Abû Dâwûd</span> 3855 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Shu'ba</span>)<br><em>« Je vins auprès du Prophète ﷺ ; ses compagnons étaient [si immobiles] qu'on aurait dit que des oiseaux étaient posés sur leurs têtes. Je saluai, puis je m'assis. »</em>"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Shu'ba</span>"
+       }
+      ],
+      [
+       {
+        "html": "➕ <strong>Ajoute</strong> — <span class=\"nom\">Ibn Mâja</span> 3436 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Sufyân</span>) ; <span class=\"nom\">Abû Dâwûd</span> 2015 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">ash-Shaybânî</span>)<br><em>« Y a-t-il un mal pour nous à faire ceci ? Y a-t-il un mal pour nous à faire cela ? »</em> — <em>« Serviteurs d'Allah, Allah a levé la gêne, sauf pour celui qui entame l'honneur de son frère : celui-là est dans la gêne. »</em> (<span class=\"nom\">Abû Dâwûd</span> 2015, au pèlerinage : <em>« J'ai fait le parcours [entre Safâ et Marwa] avant le tour »</em>, ou <em>« j'ai avancé une chose, ou retardé une chose »</em> — <em>« Pas de mal, pas de mal, sauf pour un homme qui entame l'honneur d'un musulman, injustement : c'est lui qui est dans la gêne, et qui se perd. »</em>)"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 2 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">ash-Shaybânî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« les bédouins dirent : Messager d'Allah, ne devons-nous pas nous soigner ? »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Ibn Mâja</span> 3436 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Sufyân</span>)<br><em>« Ils dirent : Messager d'Allah, avons-nous tort de nous soigner ? »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Abû Dâwûd</span> 3855 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Shu'ba</span>)<br><em>« Les bédouins vinrent d'ici et de là, et dirent : Messager d'Allah, devons-nous nous soigner ? »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Abû 'Awâna</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Il dit : Si, serviteurs d'Allah, soignez-vous : Allah n'a placé aucune maladie sans placer pour elle une guérison — ou il dit : un remède —, »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Ibn Mâja</span> 3436 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Sufyân</span>)<br><em>« Soignez-vous, serviteurs d'Allah, car Allah, gloire à Lui, n'a placé aucune maladie sans placer avec elle une guérison… »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Abû Dâwûd</span> 3855 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Shu'ba</span>)<br><em>« Soignez-vous, car Allah, Puissant et Majestueux, n'a placé aucune maladie sans placer pour elle un remède… »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Abû 'Awâna</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« sauf une seule maladie. Ils dirent : Messager d'Allah, laquelle ? Il dit : La vieillesse. »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Ibn Mâja</span> 3436 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Sufyân</span>)<br><em>« … sauf la vieillesse. »</em><br><br>✏️ <strong>Dit autrement</strong> — <span class=\"nom\">Abû Dâwûd</span> 3855 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Shu'ba</span>)<br><em>« … sauf une seule maladie : la vieillesse. »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 3 / 4",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Shu'ba</span><br><span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Abû 'Awâna</span>"
+       }
+      ],
+      [
+       {
+        "html": "➕ <strong>Ajoute</strong> — <span class=\"nom\">Ibn Mâja</span> 3436 (élève de <span class=\"nom\">Ziyâd</span> : <span class=\"nom\">Sufyân</span>)<br><em>« Ils dirent : Messager d'Allah, quel est le meilleur don fait à un serviteur ? Il dit : Un bon caractère. »</em>"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">Usâma ibn Sharîk</span> : 1 / 4"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Sufyân ibn 'Uyayna</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, du Prophète ﷺ jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 2038",
+        "fond": "violet"
+       },
+       {
+        "html": "Le Prophète ﷺ → <span class=\"nom\">Usâma ibn Sharîk</span> → <span class=\"nom\">Ziyâd ibn 'Ilâqa</span> → <span class=\"nom\">Abû 'Awâna</span> → <span class=\"nom\">Bishr ibn Mu'âdh al-'Aqadî</span> → <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "b1ca695c-fb4f",
+     "legende": "Arbre des chaînes · un seul fil, puis quatre branches"
+    },
+    {
+     "type": "p",
+     "html": "Ici, toutes les versions reposent sur un seul compagnon et un seul élève : c'est le contraire de la fiche 1.2."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 2038",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>, par <span class=\"nom\">Ziyâd</span>, puis <span class=\"nom\">Abû 'Awâna</span>",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence et la version officielle. <span class=\"nom\">At-Tirmidhî</span> le juge hasan sahîh (bon et authentique) et cite d'autres compagnons sur le même sujet (<span class=\"nom\">Ibn Mas'ûd</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Ibn 'Abbâs</span>…).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 3436"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>, par <span class=\"nom\">Ziyâd</span>, puis <span class=\"nom\">Sufyân ibn 'Uyayna</span>"
+       },
+       {
+        "html": "La plus longue : avant les remèdes, les questions <em>« Y a-t-il un mal… ? »</em> et <em>« Allah a levé la gêne, sauf pour celui qui entame l'honneur de son frère »</em> ; après, <em>« Quel est le meilleur don fait à un serviteur ? — Un bon caractère »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 3855"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>, par <span class=\"nom\">Ziyâd</span>, puis <span class=\"nom\">Shu'ba</span>"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma</span> arrive : les compagnons sont immobiles, <em>« comme si des oiseaux étaient posés sur leurs têtes »</em> ; il salue et s'assoit ; les bédouins viennent d'ici et de là. Puis les remèdes, <em>« sauf une seule maladie : la vieillesse »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd</span> 2015"
+       },
+       {
+        "html": "<span class=\"nom\">Usâma ibn Sharîk</span>, par <span class=\"nom\">Ziyâd</span>, puis <span class=\"nom\">ash-Shaybânî</span>"
+       },
+       {
+        "html": "Au pèlerinage, sans les remèdes : <em>« J'ai fait le parcours [entre Safâ et Marwa] avant le tour »</em> — <em>« Pas de mal, pas de mal, sauf pour un homme qui entame l'honneur d'un musulman, injustement »</em> (voir la fiche 1.2)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule, au départ.</strong> Toutes les versions viennent d'un seul compagnon, <span class=\"nom\">Usâma ibn Sharîk</span>, puis d'un seul de ses élèves, <span class=\"nom\">Ziyâd ibn 'Ilâqa</span>. Après <span class=\"nom\">Ziyâd</span> seulement, le hadith passe par plusieurs personnes : au moins quatre."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 7 compagnons connaissaient cette idée</strong> : se soigner, car Allah a mis un remède à chaque maladie. <span class=\"nom\">Usâma ibn Sharîk</span> rapporte ce hadith ; <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Jâbir</span> rapportent <em>« chaque maladie a son remède »</em> (<span class=\"nom\">Bukhârî</span> 5678 ; <span class=\"nom\">Muslim</span> 2204) ; <span class=\"nom\">'Awf ibn Mâlik</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se soignaient (<span class=\"nom\">Muslim</span> 2200 ; <span class=\"nom\">Bukhârî</span> 2276 ; <span class=\"nom\">Muwatta'</span> 1724) ; <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> se fit cautériser, puis arrêta (<span class=\"nom\">Muslim</span> 1226)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "On dit que ce hadith est <strong>gharîb</strong>, <em>« rare »</em> : aux deux premières étapes de la chaîne, il n'y a qu'une seule personne."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui.</strong> Être <em>« rare »</em> n'est pas un défaut. <span class=\"nom\">Ziyâd</span> est un transmetteur sûr ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> juge le texte de référence hasan sahîh (bon et authentique), et <span class=\"nom\">al-Albânî</span> juge ces versions authentiques (sahîh)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi des morceaux ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Les élèves de <span class=\"nom\">Ziyâd</span> ne racontent pas tous le même morceau : les remèdes (<span class=\"nom\">Sufyân</span>, <span class=\"nom\">Shu'ba</span>, <span class=\"nom\">Abû 'Awâna</span>), la gêne levée (<span class=\"nom\">Sufyân</span>, et <span class=\"nom\">ash-Shaybânî</span> au pèlerinage), le bon caractère (<span class=\"nom\">Sufyân</span> seul). Les auteurs des recueils ont ensuite rangé chaque version dans son chapitre : le pèlerinage chez l'un, la médecine chez l'autre."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres compagnons disent pareil</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> (<span class=\"nom\">Bukhârî</span> 5678) et <span class=\"nom\">Jâbir</span> (<span class=\"nom\">Muslim</span> 2204) pour les remèdes. Cinq compagnons pour le <em>« pas de mal »</em> du pèlerinage (fiche 1.2)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce qu'il dit ce que racontent trois élèves de <span class=\"nom\">Ziyâd</span> sur quatre (<span class=\"nom\">Sufyân</span>, <span class=\"nom\">Shu'ba</span>, <span class=\"nom\">Abû 'Awâna</span>) : les bédouins demandent s'il faut se soigner ; <em>« Soignez-vous : Allah n'a placé aucune maladie sans sa guérison »</em> ; <em>« sauf la vieillesse »</em>. Il n'y ajoute que de petits mots (<em>« Si »</em>, <em>« ou il dit : un remède »</em>, <em>« Laquelle ? »</em>), et aucun passage des autres versions : ni la gêne levée (deux élèves sur quatre), ni les oiseaux (<span class=\"nom\">Shu'ba</span>), ni le bon caractère (<span class=\"nom\">Sufyân</span>). Le hadith n'est ni dans <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> ni dans <span class=\"nom\">Muslim</span> : la version officielle est donc ce même texte."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr</span> et <span class=\"nom\">'Umar</span></strong><br><span class=\"nom\">Muwatta'</span> 1822",
+        "fond": "jaune"
+       },
+       {
+        "html": "Un jour, <span class=\"nom\">'Umar</span> entra chez <span class=\"nom\">Abû Bakr</span>. Il le trouva en train de tirer sur sa propre langue. <em>« Arrête, qu'Allah te pardonne ! »</em> lui dit <span class=\"nom\">'Umar</span>. <span class=\"nom\">Abû Bakr</span> répondit : <em>« C'est elle qui m'a mis dans bien des dangers. »</em><br><br>C'est une parole de compagnon, avec une chaîne authentique."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Awf ibn Mâlik</span></strong><br><span class=\"nom\">Muslim</span> 2200 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Avant l'islam, nous utilisions des formules de guérison (roqya). Nous avons demandé : Messager d'Allah, qu'en penses-tu ? Il a dit : Montrez-moi vos formules. Une roqya n'a rien de mal tant qu'elle n'associe personne à Allah. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Sa'îd al-Khudrî</span></strong><br><span class=\"nom\">Bukhârî</span> 2276 · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "En voyage, des compagnons soignent le chef d'une tribu, qui a été piqué. Ils lui récitent la Fâtiha et reçoivent des moutons en échange. Le Prophète ﷺ est d'accord, et il demande même sa part, pour les rassurer."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Se soigner : est-ce obligatoire, conseillé ou seulement permis ? Ou vaut-il mieux ne compter que sur Allah ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Ils se soignaient : formules de guérison, Fâtiha récitée sur un malade, cautérisation (brûler un peu la peau pour soigner). <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se fait cautériser pour une paralysie du visage. <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> recevait des salutations, celles des anges selon les explications des savants. Elles se sont arrêtées quand il s'est fait cautériser, et sont revenues quand il a arrêté. <span class=\"nom\">Abû Bakr</span>, malade, aurait refusé un médecin en disant : <em>« Le Médecin m'a déjà vu. »</em> Mais la chaîne de ce récit est coupée.<br><br>Sources : <span class=\"nom\">Muslim</span> 2200 · <span class=\"nom\">Bukhârî</span> 2276 · <span class=\"nom\">Muwatta'</span> 1724 · <span class=\"nom\">Muslim</span> 1226 · <span class=\"nom\">Ibn Abî Chayba</span> 37159 (chaîne coupée)"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ar-Rabî' ibn Khuthaym</span>, élève d'<span class=\"nom\">Ibn Mas'ûd</span>, est paralysé et refuse de se soigner. Il rappelle que les peuples de <span class=\"nom\">'Âd</span> et de <span class=\"nom\">Thamûd</span> avaient leurs maladies et leurs médecins, et que tous sont morts, les médecins comme les malades.<br><br>Source : <span class=\"nom\">Ibn Abî Chayba</span> 38296"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad</span> (son avis le plus connu) : c'est permis, mais ne pas se soigner vaut mieux. Les chaféites : c'est conseillé, et <span class=\"nom\">an-Nawawî</span> dit que c'est l'avis de la plupart des anciens. <span class=\"nom\">Abû Hanîfa</span> : c'est très conseillé, presque obligatoire. Quelques chaféites et hanbalites : c'est obligatoire.<br><br>Source : <span class=\"nom\">as-Saffârînî</span>, <span class=\"nom\">Ghidhâ' al-albâb</span>, qui cite <span class=\"nom\">an-Nawawî</span>, <span class=\"nom\">Ibn Hubayra</span> et <span class=\"nom\">Ibn Taymiyya</span>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Taymiyya</span> : pour la grande majorité des imams, ce n'est pas une obligation. <span class=\"nom\">Adh-Dhahabî</span> dit que tous sont d'accord : se soigner est permis.<br><br>Sources : <span class=\"nom\">as-Saffârînî</span> (qui cite <span class=\"nom\">Ibn Taymiyya</span>) · <span class=\"nom\">adh-Dhahabî</span>, cité par IslamOnline"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord sur ce qui vaut le mieux, mais tous permettaient de se soigner.</strong> Les compagnons se soignaient. Certains, comme <span class=\"nom\">'Imrân</span>, pensaient que ne pas se soigner était un degré plus haut. Les écoles ont continué ce débat, elles ne l'ont pas inventé. Et l'accord annoncé, <em>« se soigner est permis »</em>, correspond bien à ce que faisaient les compagnons.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br>Le hadith dit clairement : <em>« Soignez-vous. »</em> Pourtant, on a longtemps discuté d'une question : ne pas se soigner, par confiance en Allah, serait-il plus méritant ? Cette idée s'appuie sur le hadith des soixante-dix mille personnes qui entreront au Paradis sans avoir de comptes à rendre : ceux qui <em>« ne demandent pas de roqya et ne se font pas cautériser »</em> (<span class=\"nom\">Bukhârî</span> 5705).<br><br>Pour beaucoup de savants, surtout chaféites, se soigner est conseillé, et ce n'est pas manquer de confiance en Allah. Un avis connu de l'imam <span class=\"nom\">Ahmad</span> préfère ne pas se soigner, pour celui qui peut le supporter.<br><br>Ce débat vient des textes eux-mêmes. Mais il a parfois fait croire que ne pas se soigner était plus pieux. Or la réponse aux bédouins tient en un mot : <em>« Soignez-vous. »</em>",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Des bédouins demandent au Prophète ﷺ s'ils doivent se soigner. Il répond : « Si, soignez-vous », car Allah n'a placé aucune maladie sans placer pour elle une guérison, sauf la vieillesse. Dans deux versions, il dit aussi qu'Allah a levé la gêne, sauf pour celui qui entame l'honneur de son frère. Se soigner n'est pas manquer de confiance en Allah : c'est chercher la guérison qu'Il a placée pour la maladie.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Les élèves de <span class=\"nom\">Ziyâd</span> ne racontent pas tous le même morceau : les remèdes (trois sur quatre), la gêne levée (deux, dont un au pèlerinage), le bon caractère (un seul). Mais aucun morceau ne contredit les autres : il faut se soigner, la religion ne cherche pas à mettre dans la gêne, et la vraie gêne, c'est le mal qu'on fait à l'honneur des autres.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:23.1\"><em>« Serviteurs d'Allah, soignez-vous »</em> : chaque maladie a sa guérison, sauf la vieillesse</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ✅ chaîne · ✅ idée connue de 7 compagnons : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:23.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:23.1\"><span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 2038</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique (sahîh) selon <span class=\"nom\">al-Albânî</span> ; hasan sahîh (bon et authentique) selon <span class=\"nom\">Tirmidhî</span>."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "1 compagnon : <span class=\"nom\">Usâma ibn Sharîk</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 7 compagnons connaissaient cette idée</strong> : se soigner, car Allah a mis un remède à chaque maladie. <span class=\"nom\">Usâma ibn Sharîk</span> rapporte ce hadith ; <span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Jâbir</span> rapportent <em>« chaque maladie a son remède »</em> (<span class=\"nom\">Bukhârî</span> 5678 ; <span class=\"nom\">Muslim</span> 2204) ; <span class=\"nom\">'Awf ibn Mâlik</span>, <span class=\"nom\">Abû Sa'îd</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Umar</span></span> se soignaient (<span class=\"nom\">Muslim</span> 2200 ; <span class=\"nom\">Bukhârî</span> 2276 ; <span class=\"nom\">Muwatta'</span> 1724) ; <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> se fit cautériser, puis arrêta (<span class=\"nom\">Muslim</span> 1226)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Usâma ibn Sharîk</span> : les bédouins dirent : <em>« Messager d'Allah, ne devons-nous pas nous soigner ? »</em> Il dit : <em>« Si, serviteurs d'Allah, soignez-vous : Allah n'a placé aucune maladie sans placer pour elle une guérison — ou il dit : un remède —, sauf une seule maladie. »</em> Ils dirent : <em>« Messager d'Allah, laquelle ? »</em> Il dit : <em>« La vieillesse. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait croire que celui qui a vraiment confiance en Allah n'a pas besoin de se soigner. Ici, des bédouins posent la question, et le Prophète ﷺ répond : oui, soignez-vous, car Allah a placé une guérison pour chaque maladie, sauf la vieillesse. Se soigner fait partie de la confiance en Allah."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Ne pas se soigner, par confiance en Allah, serait-il plus méritant ? Ce débat s'appuie sur le hadith des soixante-dix mille. Beaucoup de savants conseillent de se soigner ; un avis connu d'<span class=\"nom\">Ahmad</span> préfère ne pas se soigner. Mais la réponse aux bédouins tient en un mot : <em>« Soignez-vous. »</em>"
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> se soigner, est-ce obligatoire, conseillé ou seulement permis ? Ou vaut-il mieux ne compter que sur Allah ?<br><strong>Compagnons :</strong> ils se soignaient (formules de guérison, Fâtiha, cautérisation). <span class=\"nom\"><span class=\"nom\">'Imrân</span></span><span class=\"nom\"> ibn Husayn</span> pensait pourtant que ne pas se soigner était un degré plus haut.<br><strong>2e génération :</strong> <span class=\"nom\">ar-Rabî' ibn Khuthaym</span>, paralysé, refuse de se soigner.<br><strong>Écoles :</strong> permis, et mieux vaut ne pas se soigner (<span class=\"nom\">Ahmad</span>) ; conseillé (chaféites) ; presque obligatoire (<span class=\"nom\">Abû Hanîfa</span>).<br><strong>Verdict : ils n'étaient déjà pas d'accord sur ce qui vaut le mieux, mais tous permettaient de se soigner.</strong> L'accord annoncé, <em>« se soigner est permis »</em>, correspond à leur pratique."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Des bédouins demandent au Prophète ﷺ s'ils doivent se soigner. Il répond : « Si, soignez-vous », car Allah n'a placé aucune maladie sans placer pour elle une guérison, sauf la vieillesse. Dans deux versions, il dit aussi qu'Allah a levé la gêne, sauf pour celui qui entame l'honneur de son frère. Se soigner n'est pas manquer de confiance en Allah : c'est chercher la guérison qu'Il a placée pour la maladie.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Les élèves de <span class=\"nom\">Ziyâd</span> ne racontent pas tous le même morceau : les remèdes (trois sur quatre), la gêne levée (deux, dont un au pèlerinage), le bon caractère (un seul). Mais aucun morceau ne contredit les autres : il faut se soigner, la religion ne cherche pas à mettre dans la gêne, et la vraie gêne, c'est le mal qu'on fait à l'honneur des autres.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "b1ca695c-fb4f"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Usâma ibn Sharîk",
+     "mort": "?"
+    },
+    {
+     "nom": "Ziyâd ibn 'Ilâqa",
+     "mort": "135"
+    },
+    {
+     "nom": "ash-Shaybânî",
+     "mort": "vers 140"
+    },
+    {
+     "nom": "Sufyân ibn 'Uyayna",
+     "mort": "198"
+    },
+    {
+     "nom": "Shu'ba",
+     "mort": "160"
+    },
+    {
+     "nom": "Abû 'Awâna",
+     "mort": "175 ou 176"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 19 à 24"
+ }
+}

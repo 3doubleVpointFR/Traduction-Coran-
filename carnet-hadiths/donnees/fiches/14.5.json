@@ -1,0 +1,1191 @@
+{
+ "num": "14.5",
+ "theme": 14,
+ "titre": "« Son eau purifie, et ses bêtes mortes sont permises » : la mer",
+ "titre_html": "<em>« Son eau purifie, et ses bêtes mortes sont permises »</em> : la mer",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran (⚠️ à bien comprendre) · ✅ chaîne (⚠️ deux hommes peu connus) · ✅ idée connue (⚠️ pas d'accord sur le poisson qui flotte)<br><strong>Authentique d'après mes trois critères, comme pour la plupart des savants.</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui · ⚠️ à bien comprendre<br>Le Coran permet la pêche de la mer <em>« ainsi que sa nourriture »</em> ; il interdit la bête morte, mais le hadith dit que celles de la mer sont permises.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:96</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« La pêche de la mer vous est permise, ainsi que sa nourriture… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 5)<br><strong>Le contexte :</strong> juste avant, la chasse interdite en état de pèlerin (5:95).<br><strong>Pourquoi il va dans le sens du hadith :</strong> <em>« sa nourriture »</em> : ce que la mer donne ; <span class=\"nom\">Ibn 'Umar</span> relut ce verset avant de permettre ce que la mer rejette (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 5:3</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Vous sont interdites : la bête morte… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> c'est la liste des bêtes interdites.<br><strong>Ce qu'il dit pour ce hadith :</strong> le Coran interdit la bête morte ; le hadith dit que les bêtes mortes de la mer sont permises, comme le dit déjà <em>« sa nourriture »</em> (5:96)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ✅ Oui · ⚠️ deux hommes peu connus<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69), du compagnon jusqu'à l'auteur, <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> (m. 279 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Hurayra</span></strong><br>m. 57 H (on dit aussi 58 ou 59) · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon.<br><strong>Réputation :</strong> ✅ un compagnon très connu.<br><strong>Hadiths :</strong> 5 374 : celui des compagnons qui en rapporte le plus (<span class=\"nom\">Baqî ibn Makhlad</span>, cité par <span class=\"nom\">Ibn Hazm</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span></strong><br>m. après 100 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> il commanda des expéditions au Maghreb (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ⚠️ peu connu ; <span class=\"nom\">an-Nasâ'î</span> le dit digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>⚠️ <span class=\"nom\">Sa'îd ibn Salama al-Makhzûmî</span></strong><br>date de mort non donnée · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> de la famille d'<span class=\"nom\">Ibn al-Azraq</span>.<br><strong>Réputation :</strong> ⚠️ peu connu ; <span class=\"nom\">an-Nasâ'î</span> le dit digne de confiance (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez les quatre <span class=\"nom\">Sunan</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Safwân ibn Sulaym</span></strong><br>m. 132 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> juriste de Médine, mort à 72 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, il donnait des avis, pieux ; on l'accusait de croire au libre arbitre (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Mâlik ibn <span class=\"nom\">Anas</span></span></strong><br>m. 179 H · Médine",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> l'imam de Médine ; il donne aussi ce hadith dans son <span class=\"nom\">Muwatta'</span>.<br><strong>Réputation :</strong> ✅ le premier des plus précis (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Qutayba ibn Sa'îd</span></strong><br>m. 240 H · Baghlân",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> maître d'<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, mort à 90 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ digne de confiance, solide (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> <span class=\"nom\">ash-Shâfi'î</span> : <em>« dans sa chaîne, il y a quelqu'un que je ne connais pas »</em> ; mais <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> <em>« authentique »</em>, et d'autres le rapportent comme eux ; <span class=\"nom\">Jâbir</span> et <span class=\"nom\">al-Firâsî</span> le rapportent aussi.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ✅ Oui · ⚠️ le poisson qui flotte",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : au moins 9 compagnons connaissaient cette pratique : manger les bêtes mortes de la mer. <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span> et <span class=\"nom\">al-Firâsî</span> rapportent ce hadith ; <span class=\"nom\">Abû 'Ubayda</span> et ses trois cents hommes mangèrent la baleine rejetée par la mer, et le Prophète ﷺ en mangea (<span class=\"nom\">Muslim</span> 1935) ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disaient (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> aussi (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1060) ; et <span class=\"nom\">Ibn 'Umar</span>, après avoir relu le verset (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058). ⚠️ Pour le poisson mort qui flotte, ils n'étaient pas d'accord (voir la fiche)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui. La baleine rejetée par la mer : <span class=\"nom\">Abû 'Ubayda</span> et ses hommes en mangèrent, et le Prophète ﷺ en mangea aussi (<span class=\"nom\">Jâbir</span>,<span class=\"nom\"> Muslim </span>1935)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ un point",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ce que vous trouvez flottant, ne le mangez pas ; ce qui est sur les deux bords, mangez-le »</em> (<span class=\"nom\">Jâbir</span>,<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 3815) : pour le poisson mort qui flotte, les compagnons n'étaient pas d'accord."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> (presque tout par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span>, puis <span class=\"nom\">Sa'îd ibn Salama</span>), <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> et <span class=\"nom\">al-Firâsî</span> ; d'autres compagnons, par des chaînes plus faibles"
+       },
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69 ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 83 ; <span class=\"nom\">an-Nasâ'î</span> 59, 332, 4350 ; <span class=\"nom\">Ibn Mâja</span> 386, 387, 388, 3246 ; <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 41 ;<span class=\"nom\"> Ahmad </span>7233, 8735, 8912, 9099, 15012, 23096 ; <span class=\"nom\">ad-Dârimî</span> 755, 756, 2054 ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 321, 8656, 8657 ; <span class=\"nom\">Ibn Abî Shayba</span> 1389, 1403 ; <span class=\"nom\">al-Bayhaqî</span> 1, 2, 5, 1195, 18965 ; <span class=\"nom\">al-Hâkim</span> 491-501 ; <span class=\"nom\">ad-Dâraqutnî</span> 68-71, 73-77, 80-82 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 1759"
+       },
+       {
+        "html": "authentique : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>, et<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> <em>« authentique »</em> ; deux hommes de la chaîne sont peu connus (voir <em>« Le débat »</em>)"
+       },
+       {
+        "html": "trois compagnons dans les grands recueils ; huit chemins pour <span class=\"nom\">Abû Hurayra</span>, trois pour <span class=\"nom\">Jâbir</span>, un pour <span class=\"nom\">al-Firâsî</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنْ أَبِي هُرَيْرَةَ، قَالَ: سَأَلَ رَجُلٌ رَسُولَ اللَّهِ ﷺ، فَقَالَ: يَا رَسُولَ اللَّهِ، إِنَّا نَرْكَبُ الْبَحْرَ، وَنَحْمِلُ مَعَنَا الْقَلِيلَ مِنَ الْمَاءِ، فَإِنْ تَوَضَّأْنَا بِهِ عَطِشْنَا، أَفَنَتَوَضَّأُ مِنْ مَاءِ الْبَحْرِ؟ فَقَالَ رَسُولُ اللَّهِ ﷺ: <em>«هُوَ الطَّهُورُ مَاؤُهُ، الْحِلُّ مَيْتَتُهُ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'An <span class=\"nom\">Abî Hourayrah</span>, qâl : sa'ala rajouloun Rasoûla-llâhi ﷺ, fa-qâl : yâ Rasoûla-llâh, innâ narkabou-l-bahr, wa nahmilou ma'ana-l-qalîla mina-l-mâ', fa-in tawadda'nâ bihi 'atichnâ, a-fa-natawadda'ou min mâ'i-l-bahr ? Fa-qâla Rasoûlou-llâhi ﷺ : <em>« Houwa-t-tahoûrou mâ'ouh, al-hillou maytatouh. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">Abû Hurayra</span> : un homme interrogea le Messager d'Allah ﷺ ; il dit : <em>« Ô Messager d'Allah, nous allons sur la mer, et nous emportons avec nous un peu d'eau ; si nous faisons nos ablutions avec, nous aurons soif. Pouvons-nous donc faire nos ablutions avec l'eau de la mer ? »</em> Le Messager d'Allah ﷺ dit : <em>« [La mer,] son eau purifie, et ses bêtes mortes sont permises. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Après le hadith</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> (69) : <em>« Hadith bon et authentique. C'est l'avis de la plupart des savants parmi les compagnons du Prophète ﷺ, dont <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : ils ne voyaient pas de mal à l'eau de la mer. Certains compagnons n'aimaient pas les ablutions avec l'eau de la mer, dont <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">'Abdallah ibn 'Amr</span> ; et <span class=\"nom\">'Abdallah ibn 'Amr</span> disait : c'est du feu. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> : le compagnon qui rapporte le plus de hadiths. <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> : un compagnon des Ansâr. <span class=\"nom\">Al-Firâsî</span> : un compagnon des <span class=\"nom\">Banû Firâs</span> (<span class=\"nom\">at-Tamhîd</span> 16/220). <span class=\"nom\">Al-Mughîra ibn Abî Burda</span> : un homme des <span class=\"nom\">Banû 'Abd ad-Dâr</span>, qui mena plus tard des armées sur mer et en Afrique du Nord ; il a entendu <span class=\"nom\">Abû Hurayra</span>, et on ne l'a connu que par ce hadith (<span class=\"nom\">Ibn al-Madînî</span>, dans <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). <span class=\"nom\">Sa'îd ibn Salama</span>, son élève : de la famille d'<span class=\"nom\">Ibn al-Azraq</span> ; on ne lui connaît que deux élèves, <span class=\"nom\">Safwân ibn Sulaym</span> et <span class=\"nom\">al-Julâh</span> (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). <em>« Son eau purifie »</em> (at-tahoûr) : on peut s'en servir pour les ablutions et le bain ; ils demandaient si elle purifie, pas si elle est propre (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/106). <em>« Ses bêtes mortes »</em> (maytatouh) : les bêtes de la mer mortes sans avoir été égorgées (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/107)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Un homme interrogea le Messager d'Allah ﷺ »</em> (<span class=\"nom\">Mâlik</span>, chez <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> et <span class=\"nom\">Ibn Mâja</span> : <em>« un homme vint… »</em> ; <span class=\"nom\">Abû Uways</span> : <em>« des pêcheurs »</em> ; <span class=\"nom\">al-Muzanî</span> : <em>« un groupe de gens qui vont sur la mer »</em> ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> : <em>« des gens »</em>, ou <em>« un pêcheur »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« des hommes des <span class=\"nom\">Banû Mudlij</span> »</em> ; <span class=\"nom\">Yazîd</span> : <em>« un groupe »</em> ; <span class=\"nom\">Ibn al-Musayyib</span>, <span class=\"nom\">Abû Salama</span>, et <span class=\"nom\">Jâbir</span> chez <span class=\"nom\">Ibn Mâja</span> : <em>« on l'interrogea sur l'eau de la mer »</em> ; <span class=\"nom\">al-Firâsî</span> : c'est lui qui raconte)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 8 / 8 · <span class=\"nom\">Jâbir</span> : 1 / 3 · <span class=\"nom\">al-Firâsî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Mâlik</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Ishâq al-Muzanî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Sa'îd ibn al-Musayyib</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\">Yahyâ ibn Abî Kathîr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Ibn Miqsam</span> → <span class=\"nom\">Ishâq ibn Hâzim</span><br><span class=\"nom\">al-Firâsî</span> →<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span> → <span class=\"nom\">Bakr ibn Sawâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Ô Messager d'Allah, nous allons sur la mer, et nous emportons avec nous un peu d'eau »</em> (<span class=\"nom\">Abû Uways</span> : <em>« nous sommes des gens de radeaux »</em> ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> : <em>« nous allons loin sur la mer, et nous n'emportons qu'une outre ou deux »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« nous y restons une nuit, deux, trois ou quatre »</em> ; <span class=\"nom\">al-Firâsî</span> : <em>« je pêchais ; j'avais une outre où je mettais de l'eau »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 6 / 8 · <span class=\"nom\">al-Firâsî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Mâlik</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Ishâq al-Muzanî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span><br><span class=\"nom\">al-Firâsî</span> →<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span> → <span class=\"nom\">Bakr ibn Sawâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« si nous faisons nos ablutions avec, nous aurons soif »</em> (<span class=\"nom\">Abû Uways</span> : <em>« si nous en buvons, il n'en reste pas pour nos ablutions »</em> ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span>, chez <span class=\"nom\">al-Bayhaqî</span> : <em>« la soif risque de tuer l'un de nous »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 6 / 8",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Mâlik</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Ishâq al-Muzanî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Pouvons-nous donc faire nos ablutions avec l'eau de la mer ? »</em> (<span class=\"nom\">al-<span class=\"nom\">Layth</span></span>, chez <span class=\"nom\">al-Bayhaqî</span> : <em>« … nous laver ou faire nos ablutions »</em> ; <span class=\"nom\">Ibn Ishâq</span> : <em>« nous craignons qu'elle ne purifie pas »</em> ; <span class=\"nom\">al-Firâsî</span> : <em>« j'ai fait mes ablutions avec l'eau de la mer, et je l'ai dit au Messager d'Allah ﷺ »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "2 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 8 / 8 · <span class=\"nom\">al-Firâsî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Mâlik</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Ishâq al-Muzanî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Sa'îd ibn al-Musayyib</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\">Yahyâ ibn Abî Kathîr</span><br><span class=\"nom\">al-Firâsî</span> →<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span> → <span class=\"nom\">Bakr ibn Sawâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« Oui »</em> ; <em>« faites-en vos ablutions »</em> (<span class=\"nom\">al-<span class=\"nom\">Layth</span></span>, chez <span class=\"nom\">al-Bayhaqî</span> : <em>« lavez-vous avec, et faites-en vos ablutions »</em>)"
+       },
+       {
+        "html": "1 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 4 / 8"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« [La mer,] son eau purifie, et ses bêtes mortes sont permises »</em> (<span class=\"nom\">Ibn Ishâq</span> : <em>« son eau est pure »</em> ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span>, chez<span class=\"nom\"> Ahmad</span>, et <span class=\"nom\">Mubârak</span> : les deux moitiés dans l'autre ordre)",
+        "fond": "bleu"
+       },
+       {
+        "html": "3 / 3 compagnons<br><span class=\"nom\">Abû Hurayra</span> : 7 / 8 · <span class=\"nom\">Jâbir</span> : 3 / 3 · <span class=\"nom\">al-Firâsî</span> : 1 / 1",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Mâlik</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Abû Uways</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân</span> → <span class=\"nom\">Ishâq al-Muzanî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">al-<span class=\"nom\">Layth</span></span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Burda</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> → <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span> → <span class=\"nom\">al-Julâh</span> → <span class=\"nom\">Yazîd ibn Abî Habîb</span> → <span class=\"nom\">Ibn Ishâq</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Sa'îd ibn al-Musayyib</span> → <span class=\"nom\">az-Zuhrî</span><br><span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">Abû Salama</span> → <span class=\"nom\">Yahyâ ibn Abî Kathîr</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Ibn Miqsam</span> → <span class=\"nom\">Ishâq ibn Hâzim</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">Ibn Jurayj</span><br><span class=\"nom\">Jâbir</span> → <span class=\"nom\">Abû z-Zubayr</span> → <span class=\"nom\">Mubârak ibn Fadâla</span><br><span class=\"nom\">al-Firâsî</span> →<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span> → <span class=\"nom\">Bakr ibn Sawâda</span>"
+       }
+      ],
+      [
+       {
+        "html": "Une remarque, rapportée par <span class=\"nom\">Ibn Mâja</span> : <span class=\"nom\">Abû 'Ubayda al-Jawâd</span> disait : <em>« C'est la moitié du savoir, car le monde, c'est la terre et la mer : il t'a répondu pour la mer, et il reste la terre »</em> (<span class=\"nom\">Ibn Mâja</span> 3246)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span>, après le hadith"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">Abû Hurayra</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span> → <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span> → <span class=\"nom\">Sa'îd ibn Salama</span> → <span class=\"nom\">Safwân ibn Sulaym</span> → <span class=\"nom\">Mâlik</span> → <span class=\"nom\">Qutayba</span> → <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span><br><span class=\"nom\">At-Tirmidhî</span> le tient aussi d'<span class=\"nom\">Ishâq ibn Mûsâ al-<span class=\"nom\">Ansârî</span></span>, d'après <span class=\"nom\">Ma'n</span>, d'après <span class=\"nom\">Mâlik</span> ; et <span class=\"nom\">Mâlik</span> l'a mis dans <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> (n° 41).",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "c27cb39c-9632",
+     "legende": "Arbre des chaînes · trois compagnons : Abû Hurayra (huit chemins, presque tous par al-Mughîra ibn Abî Burda), Jâbir (trois) et al-Firâsî (un), et d'autres par des chaînes plus faibles"
+    },
+    {
+     "type": "p",
+     "html": "Pour <span class=\"nom\">Abû Hurayra</span>, presque tout passe par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span>, puis par <span class=\"nom\">Sa'îd ibn Salama</span>, deux hommes peu connus (voir <em>« Le débat »</em>) ; de <span class=\"nom\">Sa'îd</span>, le hadith passe par <span class=\"nom\">Safwân ibn Sulaym</span> et par <span class=\"nom\">al-Julâh</span>. Pour <span class=\"nom\">Jâbir</span>, trois chemins : <span class=\"nom\">Ibn Miqsam</span>, et <span class=\"nom\">Abû z-Zubayr</span> (par <span class=\"nom\">Ibn Jurayj</span> ou par <span class=\"nom\">Mubârak ibn Fadâla</span>). Pour <span class=\"nom\">al-Firâsî</span>, un seul, coupé selon <span class=\"nom\">Ibn al-Qattân</span>. <span class=\"nom\">Yahyâ ibn Sa'îd al-<span class=\"nom\">Ansârî</span></span> le rapporte d'<span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> (ou de son fils <span class=\"nom\">'Abdallah</span>), d'après <em>« des hommes des <span class=\"nom\">Banû Mudlij</span> »</em>, sans nom ; d'autres compagnons ne sont que dans des livres plus tardifs, et <span class=\"nom\">ad-Dâraqutnî</span> lui-même en critique plusieurs."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69 ; <span class=\"nom\">an-Nasâ'î</span> 59, 332 ; <span class=\"nom\">al-Bayhaqî</span> 18965",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, <span class=\"nom\">Sa'îd ibn Salama</span> et <span class=\"nom\">Safwân</span> (élève : <span class=\"nom\">Mâlik</span>, par <span class=\"nom\">Qutayba</span> ; chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, aussi par <span class=\"nom\">Ma'n</span> ; chez <span class=\"nom\">al-Bayhaqî</span>, par <span class=\"nom\">Ibn Wahb</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence, au chapitre <em>« L'eau de la mer : elle purifie »</em>.",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Abû Dâwûd </span>83 ; <span class=\"nom\">al-Bayhaqî</span> 1 ; <span class=\"nom\">al-Hâkim</span> 491 ; <span class=\"nom\">ad-Dâraqutnî</span> 80",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Mâlik</span> : <span class=\"nom\">al-Qa'nabî</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "Le même texte, à un mot près : <em>« … avec l'eau de la mer »</em> (bi-mâ'i-l-bahr) ;<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> : <em>« un homme interrogea le Prophète ﷺ »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 41 ; <span class=\"nom\">Ibn Mâja</span> 386",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (<span class=\"nom\">Mâlik</span> ; chez <span class=\"nom\">Ibn Mâja</span>, par <span class=\"nom\">Hishâm ibn <span class=\"nom\">'Ammâr</span></span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "<em>« Un homme vint au Messager d'Allah ﷺ… »</em> ; <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> : <em>« … pouvons-nous donc faire nos ablutions avec ? »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>8735 ; <span class=\"nom\">ad-Dârimî</span> 756, 2054",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (<span class=\"nom\">Mâlik</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "Le même texte, sans <em>« Ô Messager d'Allah »</em> ; <span class=\"nom\">ad-Dârimî</span> 756 : <em>« et nous avons avec nous un peu d'eau »</em>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>7233 ; <span class=\"nom\">an-Nasâ'î</span> 4350 ; <span class=\"nom\">Ibn Mâja</span> 3246 ; <span class=\"nom\">Ibn Abî Shayba</span> 1403",
+        "fond": "violet"
+       },
+       {
+        "html": "même chemin (<span class=\"nom\">Mâlik</span> ; élèves : <span class=\"nom\">Ibn Mahdî</span>, <span class=\"nom\">Hishâm ibn <span class=\"nom\">'Ammâr</span></span>, <span class=\"nom\">Hammâd ibn Khâlid</span>)",
+        "fond": "violet"
+       },
+       {
+        "html": "Court, sans la question : <em>« [La mer,] son eau purifie, et ses bêtes mortes sont permises »</em> ; <span class=\"nom\">Ibn Mâja</span> 3246 et <span class=\"nom\">Ibn Abî Shayba</span> : <em>« La mer : son eau purifie… »</em> ; <span class=\"nom\">Ibn Mâja</span> ajoute la remarque d'<span class=\"nom\">Abû 'Ubayda al-Jawâd</span>.",
+        "fond": "violet"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>9099"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, <span class=\"nom\">Sa'îd ibn Salama</span> et <span class=\"nom\">Safwân</span> (élève : <span class=\"nom\">Abû Uways</span>)"
+       },
+       {
+        "html": "<em>« Des pêcheurs vinrent le voir : … nous sommes des gens de radeaux, et nous emportons un peu d'eau ; si nous en buvons, il n'en reste pas pour nos ablutions, et si nous faisons nos ablutions avec, il n'en reste pas pour boire… »</em> Il dit : <em>« Oui : son eau purifie, et ses bêtes mortes sont permises. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 492"
+       },
+       {
+        "html": "même chemin (élève de <span class=\"nom\">Safwân</span> : <span class=\"nom\">Ishâq ibn <span class=\"nom\">Ibrâhîm</span> al-Muzanî</span>)"
+       },
+       {
+        "html": "<em>« Un groupe de gens qui vont sur la mer vint au Messager d'Allah ﷺ… est-il bon pour nous de faire nos ablutions avec l'eau de la mer ? »</em> <span class=\"nom\">Al-Hâkim</span> : <span class=\"nom\">al-Muzanî</span> n'est pas de ceux qu'il garde dans son livre, mais il confirme <span class=\"nom\">Mâlik</span> (498)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>8912 ; <span class=\"nom\">al-Bayhaqî</span> 2 ; <span class=\"nom\">al-Hâkim</span> 493"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, <span class=\"nom\">Sa'îd ibn Salama</span>, <span class=\"nom\">al-Julâh</span> et <span class=\"nom\">Yazîd ibn Abî Habîb</span> (élève : <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> ; chez<span class=\"nom\"> Ahmad</span>, sans <span class=\"nom\">Sa'îd</span> ni <span class=\"nom\">Yazîd</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ahmad </span>: <em>« Des gens vinrent au Prophète ﷺ : nous allons loin sur la mer, et nous n'emportons qu'une outre ou deux, car nous ne trouvons le poisson qu'au loin… »</em> Il dit : <em>« Oui, car ses bêtes mortes sont permises, et son eau purifie. »</em> <span class=\"nom\">Al-Bayhaqî</span> : <em>« Un pêcheur vint… parfois, il va plus loin qu'il ne pensait ; il doit peut-être se laver, ou faire ses ablutions ; s'il le fait avec cette eau, la soif risque de tuer l'un de nous… »</em> Il dit : <em>« Lavez-vous avec, et faites-en vos ablutions, car son eau purifie… »</em> <span class=\"nom\">Al-Hâkim</span> :<span class=\"nom\"> Muslim </span>s'appuie sur <span class=\"nom\">al-Julâh</span> (493)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dârimî</span> 755"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Burda</span>, son fils <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span>, <span class=\"nom\"><span class=\"nom\">'Abdallah</span></span><span class=\"nom\"> ibn Sa'îd</span>, <span class=\"nom\">al-Julâh</span> et <span class=\"nom\">Yazîd ibn Abî Habîb</span> (élève : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">Ishâq</span></span>)"
+       },
+       {
+        "html": "<em>« Des hommes des <span class=\"nom\">Banû Mudlij</span> vinrent… nous pêchons sur des radeaux, et nous y restons une nuit, deux, trois ou quatre… nous craignons [que l'eau de la mer] ne purifie pas. »</em> Il dit : <em>« Faites-en vos ablutions, car son eau est pure, et ses bêtes mortes sont permises. »</em> L'éditeur : des hommes sûrs, mais <span class=\"nom\">Ibn Ishâq</span> ne dit pas <em>« il m'a raconté »</em>. <span class=\"nom\">Ibn Hibbân</span> : mettre le père d'<span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> dans la chaîne est une erreur (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Bayhaqî</span> 5 ; <span class=\"nom\">al-Hâkim</span> 496"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> (élève : <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span>)"
+       },
+       {
+        "html": "<em>« Un groupe vint… nous pêchons en mer, et nous avons de l'eau douce ; parfois, nous craignons la soif : est-il bon de faire nos ablutions avec l'eau salée ? »</em> Il dit : <em>« Oui, faites-en vos ablutions »</em> ; la suite n'est pas donnée."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 497 ; <span class=\"nom\">ad-Dâraqutnî</span> 82"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Sa'îd ibn al-Musayyib</span> (puis <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Ibrâhîm ibn Sa'd</span> et <span class=\"nom\">al-Qudâmî</span>)"
+       },
+       {
+        "html": "<em>« On interrogea le Prophète ﷺ sur l'eau de la mer : pouvons-nous en faire nos ablutions ? »</em> Il dit : <em>« Son eau purifie, et ses bêtes mortes sont permises. »</em> <span class=\"nom\">Al-Hâkim</span> : <span class=\"nom\">al-Qudâmî</span> n'est pas de ceux qu'il garde dans son livre (498)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 498 ; <span class=\"nom\">ad-Dâraqutnî</span> 81"
+       },
+       {
+        "html": "<span class=\"nom\">Abû Hurayra</span>, par <span class=\"nom\">Abû Salama</span> (puis <span class=\"nom\">Yahyâ ibn Abî Kathîr</span>, <span class=\"nom\">al-Awzâ'î</span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Ghazwân</span>)"
+       },
+       {
+        "html": "<em>« On interrogea le Messager d'Allah ﷺ sur les ablutions avec l'eau de la mer »</em> ; même réponse. Pas de jugement trouvé sur ce chemin."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 388 ;<span class=\"nom\"> Ahmad </span>15012 ; <span class=\"nom\">al-Bayhaqî</span> 1195 ; <span class=\"nom\">ad-Dâraqutnî</span> 70"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">'Ubaydallâh ibn Miqsam</span> (puis <span class=\"nom\">Ishâq ibn Hâzim</span> et <span class=\"nom\">Abû l-Qâsim ibn Abî z-Zinâd</span>)"
+       },
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> : <em>« On interrogea le Prophète ﷺ sur l'eau de la mer ; il dit : Son eau purifie, et ses bêtes mortes sont permises. »</em><span class=\"nom\"> Ahmad </span>: <em>« Il dit de la mer… »</em>, sans question."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 500 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> 1759 ; <span class=\"nom\">ad-Dâraqutnî</span> 69"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû z-Zubayr</span> (élève : <span class=\"nom\">Ibn Jurayj</span>)"
+       },
+       {
+        "html": "<em>« Il dit de la mer : Son eau purifie, et ses bêtes mortes sont permises. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 68"
+       },
+       {
+        "html": "<span class=\"nom\">Jâbir</span>, par <span class=\"nom\">Abû z-Zubayr</span> (élève : <span class=\"nom\">Mubârak ibn Fadâla</span>)"
+       },
+       {
+        "html": "<em>« La mer : ses bêtes mortes sont permises, son eau purifie. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Mâja</span> 387"
+       },
+       {
+        "html": "<span class=\"nom\">al-Firâsî</span> (dans nos copies d'<span class=\"nom\">Ibn Mâja</span> : <em>« <span class=\"nom\">Ibn al-Firâsî</span> »</em>), par<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span>, <span class=\"nom\">Bakr ibn Sawâda</span>, <span class=\"nom\">Ja'far ibn Rabî'a</span> et <span class=\"nom\">al-<span class=\"nom\">Layth</span></span>"
+       },
+       {
+        "html": "<em>« Je pêchais ; j'avais une outre où je mettais de l'eau, et j'ai fait mes ablutions avec l'eau de la mer ; je l'ai dit au Messager d'Allah ﷺ ; il dit : Son eau purifie, et ses bêtes mortes sont permises. »</em><span class=\"nom\"> <span class=\"nom\">Ibn Hajar</span></span> :<span class=\"nom\"> <span class=\"nom\">Muslim </span></span><span class=\"nom\">ibn Makhshî</span> le tient d'<span class=\"nom\">al-Firâsî</span> lui-même, et <span class=\"nom\">Ibn al-Qattân</span> dit que la chaîne est coupée (<span class=\"nom\">Tahdhîb at-Tahdhîb</span>). Chez <span class=\"nom\">Ibn 'Abd al-Barr</span> : <em>« … quand je ne faisais pas mes ablutions avec l'outre, cela m'aidait, et elle me restait »</em> (<span class=\"nom\">at-Tamhîd</span> 16/220)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ahmad </span>23096 ;<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 321, 8657 ; <span class=\"nom\">Ibn Abî Shayba</span> 1389 ; <span class=\"nom\">al-Hâkim</span> 494, 495"
+       },
+       {
+        "html": "des hommes des <span class=\"nom\">Banû Mudlij</span>, sans nom, par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span></span> ou son fils <span class=\"nom\">'Abdallah</span> (élève : <span class=\"nom\">Yahyâ ibn Sa'îd al-<span class=\"nom\">Ansârî</span></span> ; non comptés)"
+       },
+       {
+        "html": "<em>« Nous allons en mer pour pêcher, sur des radeaux, et nous emportons de l'eau pour boire ; quand vient la prière, si nous faisons nos ablutions avec notre eau, nous avons soif, et si nous les faisons avec l'eau de la mer, nous sommes mal à l'aise. »</em> Il dit : <em>« Son eau purifie, et ses bêtes mortes sont permises. »</em> Les élèves de <span class=\"nom\">Yahyâ</span> ne disent pas tous la même chose : <em>« d'après un homme des <span class=\"nom\">Banû Mudlij</span> »</em>, <em>« des gens des <span class=\"nom\">Banû Mudlij</span> interrogèrent… »</em>, ou <em>« d'après son père »</em> (<span class=\"nom\">al-Bayhaqî</span> 2 ; <span class=\"nom\">al-Hâkim</span> 494, 495). <span class=\"nom\">Ibn 'Abd al-Barr</span> : <span class=\"nom\">Yahyâ ibn Sa'îd</span>, un grand savant, le rapporte sans <span class=\"nom\">Abû Hurayra</span>, et il est plus sûr que <span class=\"nom\">Sa'îd ibn Salama</span> et <span class=\"nom\">Safwân</span> (<span class=\"nom\">at-Tamhîd</span> 16/220). Chez<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8657, le maître d'<span class=\"nom\">Ibn 'Uyayna</span> est écrit <em>« <span class=\"nom\">Yahyâ ibn Abî Kathîr</span> »</em> ; mais au n° 321, <span class=\"nom\">Ibn 'Uyayna</span> le tient de <span class=\"nom\">Yahyâ ibn Sa'îd</span>, comme chez <span class=\"nom\">Ibn 'Abd al-Barr</span> (<span class=\"nom\">at-Tamhîd</span> 16/219)."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">'Abd ar-Razzâq</span> 8656"
+       },
+       {
+        "html": "<span class=\"nom\">Yahyâ ibn Abî Kathîr</span>, sans compagnon (non compté)"
+       },
+       {
+        "html": "<em>« On interrogea le Prophète ﷺ sur la mer ; il dit : Ses bêtes mortes sont permises, son eau purifie. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-Hâkim</span> 499, 501 ; <span class=\"nom\">ad-Dâraqutnî</span> 71, 73-77 ; <span class=\"nom\">at-<span class=\"nom\">Tabarânî</span></span>, <span class=\"nom\">al-Kabîr</span> (dans <span class=\"nom\"><span class=\"nom\">Majma'</span></span><span class=\"nom\"> az-zawâ'id</span> 1079, 1080)"
+       },
+       {
+        "html": "<span class=\"nom\">'Alî</span>, <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Abdallah ibn 'Amr</span>, <span class=\"nom\">Anas</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">'Abdallah al-Mudlijî</span>, <span class=\"nom\">al-'Arakî</span> (non comptés)"
+       },
+       {
+        "html": "Le même mot, dans des livres plus tardifs. <span class=\"nom\">Ad-Dâraqutnî</span> : le chemin qui l'attribue à <span class=\"nom\">Abû Bakr</span> passe par<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">al-'Azîz ibn Abî Thâbit</span>, <em>« pas fort »</em> (70) ; celui d'<span class=\"nom\">Anas</span>, par <span class=\"nom\">Abân</span>, <em>« abandonné »</em> (75) ; pour<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> (<em>« l'eau de la mer purifie »</em>), ce sont plutôt ses propres mots (77). <span class=\"nom\">Al-Haythamî</span> trouve <em>« bonne »</em> la chaîne d'<span class=\"nom\">al-'Arakî</span> ; dans celle d'<span class=\"nom\">al-Mudlijî</span>, il signale un homme critiqué (<span class=\"nom\"><span class=\"nom\">Majma'</span></span><span class=\"nom\"> az-zawâ'id</span> 1079, 1080)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Plusieurs chaînes.</strong> Trois compagnons dans les grands recueils : <span class=\"nom\">Abû Hurayra</span>, avec huit chemins (presque tous par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span>, puis <span class=\"nom\">Sa'îd ibn Salama</span> : <span class=\"nom\">Mâlik</span>, <span class=\"nom\">Abû Uways</span> et <span class=\"nom\">Ishâq al-Muzanî</span> par <span class=\"nom\">Safwân</span> ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> et <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn <span class=\"nom\">Ishâq</span></span> par <span class=\"nom\">al-Julâh</span> ; plus <span class=\"nom\">Yazîd ibn <span class=\"nom\">Muhammad</span> al-Qurashî</span>, <span class=\"nom\">Sa'îd ibn al-Musayyib</span> et <span class=\"nom\">Abû Salama</span>) ; <span class=\"nom\">Jâbir</span>, avec trois chemins (<span class=\"nom\">Ibn Miqsam</span> ; <span class=\"nom\">Abû z-Zubayr</span>, par <span class=\"nom\">Ibn Jurayj</span> ou <span class=\"nom\">Mubârak ibn Fadâla</span>) ; et <span class=\"nom\">al-Firâsî</span>, avec un seul. D'autres compagnons ne sont que dans des livres plus tardifs."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Oui : au moins 9 compagnons connaissaient cette pratique</strong> : manger les bêtes mortes de la mer. <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span> et <span class=\"nom\">al-Firâsî</span> rapportent ce hadith ; <span class=\"nom\">Abû 'Ubayda</span> et ses trois cents hommes mangèrent la baleine rejetée par la mer, et le Prophète ﷺ en mangea (<span class=\"nom\">Muslim</span> 1935) ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disaient (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> aussi (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1060) ; et <span class=\"nom\">Ibn 'Umar</span>, après avoir relu le verset (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">At-Tirmidhî</span> : <em>« Hadith bon et authentique »</em> (69). <span class=\"nom\">Al-Bukhârî</span>, à <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« C'est pour moi un hadith authentique »</em> (<span class=\"nom\">at-Tamhîd</span> 16/218 ; <span class=\"nom\">'Awn al-Ma'bûd</span> 1/107). <span class=\"nom\">Ash-Shâfi'î</span> : <em>« Dans sa chaîne, il y a quelqu'un que je ne connais pas »</em> (<span class=\"nom\">al-Bayhaqî</span> 2). <span class=\"nom\">Ibn 'Abd al-Barr</span> : les savants du hadith ne s'appuient pas sur une chaîne pareille, mais il est authentique, car les savants l'ont reçu et suivi (<span class=\"nom\">at-Tamhîd</span> 16/218-219).<span class=\"nom\"> Ahmad </span>: <em>« Ce hadith vaut mieux que cent hadiths »</em> (<span class=\"nom\">al-Mughnî</span> 9/394)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui, pour la plupart des savants : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>,<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> <em>« authentique »</em>, et <span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">Ibn Hibbân</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Bayhaqî</span> et d'autres aussi (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>). Deux hommes de la chaîne sont peu connus ; mais d'autres rapportent le hadith comme eux, et <span class=\"nom\">Jâbir</span> et <span class=\"nom\">al-Firâsî</span> le rapportent aussi."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est la formulation la plus répandue : celle de <span class=\"nom\">Mâlik</span>, que l'on trouve mot pour mot chez <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, <span class=\"nom\">an-Nasâ'î</span> (deux fois) et <span class=\"nom\">al-Bayhaqî</span> ; les autres élèves de <span class=\"nom\">Mâlik</span> ne changent qu'un mot ou deux, ou ne gardent que la réponse. Elle a la question entière et la réponse, et <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> y ajoute son jugement et l'avis des compagnons. Le hadith n'est ni dans<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> ni dans<span class=\"nom\"> Muslim </span>: le texte de référence est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Bakr</span></strong><br><br><span class=\"nom\">al-Bukhârî</span>, avant le n° 5493 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8654 · <span class=\"nom\">Ibn Abî Shayba</span> 1390",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le poisson qui flotte est permis. »</em><span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« J'en suis témoin : <span class=\"nom\">Abû Bakr</span> a dit : le poisson qui flotte est permis ; que le mange qui veut. »</em> On l'interrogea sur les ablutions avec l'eau de la mer : <em>« Son eau purifie, et ses bêtes mortes sont permises. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Umar</span></strong><br><br><span class=\"nom\">al-Bukhârî</span>, avant le n° 5493 · <span class=\"nom\">Ibn Abî Shayba</span> 1391",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Sa pêche, c'est ce qu'on attrape ; sa nourriture, c'est ce qu'elle rejette. »</em> Un pêcheur lui dit que des gens pensaient que l'eau de la mer ne purifie pas : <em>« Quelle eau est plus pure qu'elle ? »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Umar</span></strong><br><br><span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">'Abd ar-Rahmân ibn Abî Hurayra</span> l'interrogea sur ce que la mer rejette : il lui défendit d'en manger. Puis <span class=\"nom\">Ibn 'Umar</span> rentra, demanda le Coran, et lut : <em>« La pêche de la mer et sa nourriture vous sont permises »</em> (5:96). Il envoya <span class=\"nom\">Nâfi'</span> lui dire : <em>« Il n'y a pas de mal à en manger. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ibn 'Abbâs</span></strong><br><br><span class=\"nom\">al-Bukhârî</span>, avant le n° 5493 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8659",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Sa nourriture, ce sont ses bêtes mortes, sauf celles qui te dégoûtent. »</em> Mais aussi : <em>« Ne mange pas de poisson qui flotte. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Hurayra</span> et <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span></strong><br><br><span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1060, 1061 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8664",
+        "fond": "jaune"
+       },
+       {
+        "html": "Des gens d'al-Jâr, sur la côte, interrogèrent <span class=\"nom\">Marwân</span> sur ce que la mer rejette ; il les envoya à <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> et à <span class=\"nom\">Abû Hurayra</span>, qui dirent : <em>« Il n'y a pas de mal. »</em> Chez<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> : la mer avait rejeté beaucoup de poissons morts ; <span class=\"nom\">Abû Hurayra</span> dit de les manger, et <span class=\"nom\">Zayd</span> : <em>« C'est permis : mangez-les. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Jâbir</span></strong><br><br><span class=\"nom\">Abû Dâwûd </span>3815 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8662",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Ce que vous trouvez flottant, ne le mangez pas ; ce qui est sur les deux bords, mangez-le. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La baleine de la côte</strong><br><br><span class=\"nom\">Muslim </span>1935 ·<span class=\"nom\"><span class=\"nom\"> Bukhârî</span></span> 4361, 4362, 5494 · <span class=\"nom\">Jâbir</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "Trois cents hommes, envoyés avec <span class=\"nom\">Abû 'Ubayda</span>, avaient faim ; la mer rejeta une bête énorme, <em>« l'anbar »</em>. <span class=\"nom\">Abû 'Ubayda</span> dit : <em>« C'est une bête morte »</em> ; puis : <em>« Non : nous sommes les envoyés du Messager d'Allah ﷺ, sur le chemin d'Allah, et vous êtes dans le besoin : mangez. »</em> Ils en mangèrent un mois (<em>« un demi-mois »</em>, chez<span class=\"nom\"> al-Bukhârî</span>). À Médine, le Prophète ﷺ dit : <em>« C'est une nourriture qu'Allah a fait sortir pour vous. En avez-vous encore un peu, pour nous en donner ? »</em> On lui en envoya, et il en mangea. <span class=\"nom\">Ibn 'Abd al-Barr</span> : ce récit, très solide, montre que ce que la mer rejette, ou ce qui y meurt, est permis (<span class=\"nom\">at-Tamhîd</span> 16/227)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les sauterelles</strong><br><br><span class=\"nom\">Bukhârî </span>5495 ·<span class=\"nom\"> Muslim </span>1952 · <span class=\"nom\">'Abdallah ibn Abî Awfâ</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Nous avons fait avec le Messager d'Allah ﷺ sept expéditions, ou six, et nous mangions avec lui les sauterelles. »</em> Comme le poisson, la sauterelle se mange sans être égorgée, et tous les savants la permettent (<span class=\"nom\">al-Mughnî</span> 9/393, 9/395)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Deux bêtes mortes nous sont permises »</em></strong><br><br><span class=\"nom\">Ibn Mâja</span> 3218, 3314 · <span class=\"nom\">Ibn 'Umar</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Deux bêtes mortes et deux sangs nous sont permis : les bêtes mortes, ce sont le poisson et la sauterelle ; les sangs, le foie et la rate. »</em> Comme parole du Prophète ﷺ, la chaîne passe par les fils de <span class=\"nom\">Zayd ibn <span class=\"nom\">Aslam</span></span>, qui sont faibles ; <span class=\"nom\">al-Bayhaqî</span> : le plus juste, ce sont les mots d'<span class=\"nom\">Ibn 'Umar</span>, par une chaîne authentique, <em>« et cela revient à une parole du Prophète ﷺ »</em> (<span class=\"nom\">al-Bayhaqî</span> 1196, 1197)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Une bête de la mer morte toute seule (rejetée sur la plage, ou qui flotte) : peut-on la manger sans l'avoir pêchée vivante, ni égorgée ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour ce que la mer rejette : <span class=\"nom\">Abû 'Ubayda</span> et ses hommes mangèrent la baleine, et le Prophète ﷺ en mangea ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span>,<span class=\"nom\"> Ibn 'Abbâs</span>, <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> et <span class=\"nom\">Ibn 'Umar</span> (après avoir relu le verset) disaient de même. Pour le poisson mort qui flotte, ils n'étaient pas d'accord : permis pour <span class=\"nom\">Abû Bakr</span>, et l'on rapporte qu'<span class=\"nom\">Abû Ayyûb</span> en mangea ; non pour <span class=\"nom\">Jâbir</span>, et pour<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> dans un récit ; on rapporte les deux de <span class=\"nom\">'Alî</span>.<br><br>Sources :<span class=\"nom\"> Muslim </span>1935 ·<span class=\"nom\"> al-Bukhârî</span>, avant le n° 5493 · <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058, 1060 ·<span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> 3815 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8654, 8659 · <span class=\"nom\">Ibn Abî Shayba</span> 20930 · <span class=\"nom\">at-Tamhîd</span> 16/225"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui pour ce que la mer rejette, ou laisse en se retirant (<span class=\"nom\">Ibn al-Musayyib</span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span>). Mais beaucoup ne mangeaient pas le poisson qui flotte : <span class=\"nom\">Tâwûs</span>, <span class=\"nom\">Ibn Sîrîn</span>, <span class=\"nom\">Jâbir ibn Zayd</span>, <span class=\"nom\">az-Zuhrî</span>, <span class=\"nom\">Ibrâhîm an-Nakha'î</span> ; <span class=\"nom\">Qatâda</span>, lui : <em>« Ce qui flotte sur l'eau, il n'y a pas de mal. »</em><br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 20922-20929, 20939 ·<span class=\"nom\"><span class=\"nom\"> <span class=\"nom\">'Abd</span></span></span> <span class=\"nom\">ar-Razzâq</span> 8653 · <span class=\"nom\">al-Mughnî</span> 9/394"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span> et<span class=\"nom\"> Ahmad </span>: oui, toutes les bêtes qui ne vivent que dans l'eau, même le poisson qui flotte, sans les égorger. <span class=\"nom\">Abû Hanîfa</span> et ses élèves : seulement le poisson, et pas celui qui meurt tout seul et flotte.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/394 · <span class=\"nom\">at-Tamhîd</span> 16/223-224 · <span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/289"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non. Tous mangent ce que la mer rejette ; mais on discute du poisson qui flotte, et des bêtes de la mer qui ne sont pas des poissons.<br><br>Sources : <span class=\"nom\">al-Mughnî</span> 9/394 · <span class=\"nom\">at-Tamhîd</span> 16/223-225"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Ils n'étaient déjà pas d'accord.</strong> Les compagnons mangeaient déjà ce que la mer rejette, comme la baleine ; mais ils discutaient déjà du poisson qui flotte, et cette discussion continue dans les écoles.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong>Une chaîne discutée.</strong> Pour <span class=\"nom\">Abû Hurayra</span>, presque tout passe par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span>, puis par <span class=\"nom\">Sa'îd ibn Salama</span>. <span class=\"nom\">Ash-Shâfi'î</span> disait : <em>« Dans sa chaîne, il y a quelqu'un que je ne connais pas »</em> (<span class=\"nom\">al-Bayhaqî</span> 2) ; <span class=\"nom\">Ibn 'Abd al-Barr</span> : <span class=\"nom\">Sa'îd ibn Salama</span> n'a, à sa connaissance, qu'un élève, <span class=\"nom\">Safwân</span>, <em>« et un tel homme est inconnu »</em> (<span class=\"nom\">at-Tamhîd</span> 16/217). Mais <span class=\"nom\">an-Nasâ'î</span> disait les deux hommes sûrs, et <span class=\"nom\">Ibn Khuzayma</span>, <span class=\"nom\">Ibn Hibbân</span>, <span class=\"nom\">al-Hâkim</span>, <span class=\"nom\">al-Bayhaqî</span> et d'autres ont jugé le hadith authentique (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>) ;<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> a dit à <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> : <em>« C'est pour moi un hadith authentique »</em> (<span class=\"nom\">at-Tamhîd</span> 16/218). <span class=\"nom\">Al-Hâkim</span> : d'autres le rapportent comme eux, on ne peut donc plus les dire inconnus (<span class=\"nom\">al-Hâkim</span> 498). <span class=\"nom\">Al-Bayhaqî</span> :<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> et<span class=\"nom\"> Muslim </span>ne l'ont pas mis dans leurs <span class=\"nom\">Sahîh</span> à cause de ce désaccord sur leurs noms (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/107). <span class=\"nom\">Ibn 'Abd al-Barr</span>, enfin : les savants du hadith ne s'appuient pas sur une chaîne pareille, <em>« mais il est authentique pour moi, car les savants l'ont reçu et suivi »</em> ; et le récit de la baleine, très solide, lui donne une base (<span class=\"nom\">at-Tamhîd</span> 16/218-219, 16/227).<br><br><strong>Pourquoi répondre plus que la question ?</strong> L'homme ne demandait que l'eau ; le Prophète ﷺ a ajouté les bêtes mortes. Les savants y voient une belle manière de répondre : quand on sait que celui qui demande en aura besoin, on lui apprend aussi ce qui va avec ; or ces gens étaient des pêcheurs (<span class=\"nom\">'Awn al-Ma'bûd</span> 1/107). <span class=\"nom\">Ash-Shâfi'î</span> : <em>« Ce hadith est la moitié du savoir sur la purification »</em> (même page) ; et <span class=\"nom\">Abû 'Ubayda al-Jawâd</span>, cité par <span class=\"nom\">Ibn Mâja</span> : <em>« la moitié du savoir, car le monde, c'est la terre et la mer »</em> (<span class=\"nom\">Ibn Mâja</span> 3246).<br><br><strong>L'eau de la mer pour les ablutions.</strong> <span class=\"nom\">At-Tirmidhî</span> : la plupart des compagnons, dont <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span> et<span class=\"nom\"> Ibn 'Abbâs</span>, n'y voyaient pas de mal ; <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">'Abdallah ibn 'Amr</span> ne l'aimaient pas, et <span class=\"nom\">'Abdallah ibn 'Amr</span> disait : <em>« C'est du feu »</em> (<span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69). <span class=\"nom\">Ibn 'Umar</span> : <em>« Le tayammum (se purifier avec de la terre) me plaît plus que les ablutions avec l'eau de la mer »</em> ; <span class=\"nom\">'Abdallah ibn 'Amr</span> : <em>« Sous la mer, il y a du feu, puis de l'eau, puis du feu »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 1404, 1405). <span class=\"nom\">'Umar</span>, lui : <em>« Quelle eau est plus pure qu'elle ? »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 1391). <span class=\"nom\">Ibn 'Abd al-Barr</span> : personne, parmi les savants des grandes villes, n'a suivi <span class=\"nom\">Ibn 'Umar</span> et <span class=\"nom\">Ibn <span class=\"nom\">'Amr</span></span>, à cause de ce hadith (<span class=\"nom\">at-Tamhîd</span> 16/221).<br><br><strong>Le poisson qui flotte.</strong><span class=\"nom\"> <span class=\"nom\">Abû Dâwûd</span></span> rapporte de <span class=\"nom\">Jâbir</span> : <em>« Ce que la mer rejette, ou laisse en se retirant, mangez-le ; ce qui y meurt et flotte, ne le mangez pas »</em> ; mais il précise que les plus sûrs le rapportent comme parole de <span class=\"nom\">Jâbir</span> lui-même, et que l'attribuer au Prophète ﷺ est faible (<span class=\"nom\">Abû Dâwûd </span>3815). <span class=\"nom\">Abû Bakr</span> disait au contraire : <em>« Le poisson qui flotte est permis »</em> (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493). <span class=\"nom\">Abû Hanîfa</span> suit <span class=\"nom\">Jâbir</span> ; <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span> et<span class=\"nom\"> Ahmad </span>suivent <span class=\"nom\">Abû Bakr</span> (<span class=\"nom\">al-Mughnî</span> 9/394). <span class=\"nom\">Ibn Qudâma</span> : si la parole de <span class=\"nom\">Jâbir</span> est juste, elle déconseille seulement, à cause de l'odeur : le poisson mort coule d'abord, et ne flotte que quand il pourrit (<span class=\"nom\">al-Mughnî</span> 9/394). <span class=\"nom\">Muhammad</span>, l'élève d'<span class=\"nom\">Abû Hanîfa</span>, disait aussi : on ne le mange pas, non parce qu'il serait interdit en lui-même, mais parce qu'il se gâte et dégoûte (<span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/429).<br><br><strong>Toutes les bêtes de la mer, ou seulement le poisson ?</strong> <span class=\"nom\">Mâlik</span> : on mange tout ce qui vit dans la mer, poissons et autres bêtes, pêché ou trouvé mort, sans l'égorger ; il évitait seulement le <em>« porc de mer »</em>, à cause de son nom : <em>« Vous, vous dites porc ! »</em> <span class=\"nom\">Ash-Shâfi'î</span> : ce qui vit dans l'eau se mange, et le prendre suffit ; <span class=\"nom\">al-<span class=\"nom\">Layth</span></span> : pas <em>« l'homme de mer »</em>, ni le <em>« porc de mer »</em> ; <span class=\"nom\">Abû Hanîfa</span> et ses élèves : seulement le poisson (<span class=\"nom\">at-Tamhîd</span> 16/223-224 ; <span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 5/289). <span class=\"nom\">Ibn Abî Laylâ</span> permettait même la grenouille, le crabe et le serpent d'eau (<span class=\"nom\">at-Tamhîd</span> 16/223). <span class=\"nom\">Ash-Sha'bî</span> : <em>« Si ma famille mangeait des grenouilles, je leur en donnerais »</em> ; <span class=\"nom\">al-<span class=\"nom\">Hasan</span></span> ne voyait pas de mal à la tortue (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493).<br><br><strong>Le poisson pêché par un mazdéen.</strong><span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> : <em>« Mange de la pêche de la mer, faite par un chrétien, un juif ou un mazdéen »</em> (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493). <span class=\"nom\">Mâlik</span> : <em>« Il n'y a pas de mal à manger les poissons pêchés par un mazdéen, car le Messager d'Allah ﷺ a dit de la mer : son eau purifie, et ses bêtes mortes sont permises »</em> ; <em>« si on les mange mortes, peu importe qui les a pêchées »</em> (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1061). <span class=\"nom\">Ibn Qudâma</span> : personne ne s'y oppose ; et, selon un récit de <span class=\"nom\">Sa'îd ibn <span class=\"nom\">Mansûr</span></span>, <span class=\"nom\">al-<span class=\"nom\">Hasan</span> al-Basrî</span> disait avoir vu soixante-dix compagnons manger ce que pêchaient les mazdéens, sans aucune gêne (<span class=\"nom\">al-Mughnî</span> 9/393). Mais on rapporte de <span class=\"nom\">'Alî</span>, de <span class=\"nom\">'Atâ'</span> et de <span class=\"nom\">Sa'îd ibn Jubayr</span> qu'ils ne l'aimaient pas (<span class=\"nom\">Fath al-Bârî</span> 9/617).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>L'eau de la mer purifie, et ce qui vit dans la mer se mange, même trouvé mort, sans avoir été égorgé : c'est une nourriture qu'Allah fait sortir pour les gens. Celui qui répond bien ne s'arrête pas à la question : il donne aussi ce dont l'autre aura besoin. Mais les compagnons discutaient déjà du poisson mort qui flotte : là-dessus, chacun a gardé sa prudence.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Certaines sont courtes (seulement la réponse) ; d'autres racontent plus longuement la question des pêcheurs, ou ajoutent « Oui, faites-en vos ablutions » ; mais toutes celles qu'on a en entier disent que l'eau de la mer purifie, et que ses bêtes mortes sont permises.</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:14.5\"><em>« Son eau purifie, et ses bêtes mortes sont permises »</em> : la mer</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran (⚠️) · ✅ chaîne (⚠️ deux hommes peu connus) · ✅ idée connue : <strong>authentique d'après mes critères</strong> (<a href=\"authenticite:14.5\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:14.5\"><span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> 69</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Authentique : <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span> le dit <em>« bon et authentique »</em>, et<span class=\"nom\"><span class=\"nom\"> al-Bukhârî</span></span> <em>« authentique »</em> ; deux hommes de la chaîne sont peu connus, mais d'autres chemins le confirment."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">Abû Hurayra</span> (huit chemins, presque tous par <span class=\"nom\">al-<span class=\"nom\">Mughîra</span> ibn Abî Burda</span>), <span class=\"nom\">Jâbir ibn <span class=\"nom\">'Abdallah</span></span> (trois chemins) et <span class=\"nom\">al-Firâsî</span> (un) ; d'autres compagnons, par des chaînes plus faibles"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Oui : au moins 9 compagnons connaissaient cette pratique</strong> : manger les bêtes mortes de la mer. <span class=\"nom\">Abû Hurayra</span>, <span class=\"nom\">Jâbir</span> et <span class=\"nom\">al-Firâsî</span> rapportent ce hadith ; <span class=\"nom\">Abû 'Ubayda</span> et ses trois cents hommes mangèrent la baleine rejetée par la mer, et le Prophète ﷺ en mangea (<span class=\"nom\">Muslim</span> 1935) ; <span class=\"nom\">Abû Bakr</span>, <span class=\"nom\">'Umar</span> et<span class=\"nom\"> <span class=\"nom\">Ibn 'Abbâs</span></span> le disaient (<span class=\"nom\">al-Bukhârî</span>, avant le n° 5493) ; <span class=\"nom\">Zayd ibn <span class=\"nom\">Thâbit</span></span> aussi (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1060) ; et <span class=\"nom\">Ibn 'Umar</span>, après avoir relu le verset (<span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1058)."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">Abû Hurayra</span> : un homme interrogea le Messager d'Allah ﷺ ; il dit : <em>« Ô Messager d'Allah, nous allons sur la mer, et nous emportons avec nous un peu d'eau ; si nous faisons nos ablutions avec, nous aurons soif. Pouvons-nous donc faire nos ablutions avec l'eau de la mer ? »</em> Le Messager d'Allah ﷺ dit : <em>« [La mer,] son eau purifie, et ses bêtes mortes sont permises. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, une bête trouvée morte n'est pas permise. Ici, le Prophète ﷺ dit que les bêtes mortes de la mer sont permises : ce qui vit dans la mer se mange, même sans avoir été égorgé."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "Une chaîne discutée. Pourquoi répondre plus que la question ? L'eau de la mer pour les ablutions. Le poisson qui flotte. Toutes les bêtes de la mer, ou seulement le poisson ? Le poisson pêché par un mazdéen."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> une bête de la mer morte toute seule : peut-on la manger ?<br><br><strong>Compagnons :</strong> oui pour ce que la mer rejette (la baleine) ; pas d'accord sur le poisson qui flotte.<br><br><strong>2e génération :</strong> beaucoup refusaient le poisson qui flotte (<span class=\"nom\">Tâwûs</span>, <span class=\"nom\">Ibn Sîrîn</span>…) ; <span class=\"nom\">Qatâda</span> le permettait.<br><br><strong>Écoles :</strong> <span class=\"nom\">Mâlik</span>, <span class=\"nom\">ash-Shâfi'î</span> et<span class=\"nom\"> Ahmad </span>: oui, même s'il flotte ; <span class=\"nom\">Abû Hanîfa</span> : seulement le poisson, et pas s'il flotte.<br><br><strong>Verdict : ils n'étaient déjà pas d'accord.</strong> Tous mangent ce que la mer rejette ; le désaccord sur le poisson qui flotte vient des compagnons."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>L'eau de la mer purifie, et ce qui vit dans la mer se mange, même trouvé mort, sans avoir été égorgé : c'est une nourriture qu'Allah fait sortir pour les gens. Celui qui répond bien ne s'arrête pas à la question : il donne aussi ce dont l'autre aura besoin. Mais les compagnons discutaient déjà du poisson mort qui flotte : là-dessus, chacun a gardé sa prudence.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Certaines sont courtes (seulement la réponse) ; d'autres racontent plus longuement la question des pêcheurs, ou ajoutent « Oui, faites-en vos ablutions » ; mais toutes celles qu'on a en entier disent que l'eau de la mer purifie, et que ses bêtes mortes sont permises.</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "c27cb39c-9632"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "Abû Hurayra",
+     "mort": "57 à 59"
+    },
+    {
+     "nom": "al-Mughîra",
+     "mort": "après 100"
+    },
+    {
+     "nom": "Sa'îd ibn Salama",
+     "mort": "?"
+    },
+    {
+     "nom": "Safwân",
+     "mort": "132"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Qutayba",
+     "mort": "240"
+    },
+    {
+     "nom": "Abû Uways",
+     "mort": "167"
+    },
+    {
+     "nom": "al-Muzanî",
+     "mort": "?"
+    },
+    {
+     "nom": "al-Julâh",
+     "mort": "120"
+    },
+    {
+     "nom": "al-Layth",
+     "mort": "175"
+    },
+    {
+     "nom": "Abû Burda (père d'al-Mughîra)",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn Ishâq",
+     "mort": "150 ou après"
+    },
+    {
+     "nom": "Yazîd al-Qurashî",
+     "mort": "?"
+    },
+    {
+     "nom": "Sa'îd ibn al-Musayyib",
+     "mort": "après 90"
+    },
+    {
+     "nom": "az-Zuhrî",
+     "mort": "125"
+    },
+    {
+     "nom": "Abû Salama",
+     "mort": "94 ou 104"
+    },
+    {
+     "nom": "Yahyâ ibn Abî Kathîr",
+     "mort": "132"
+    },
+    {
+     "nom": "Jâbir",
+     "mort": "après 70"
+    },
+    {
+     "nom": "Ibn Miqsam",
+     "mort": "?"
+    },
+    {
+     "nom": "Ishâq ibn Hâzim",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû z-Zubayr",
+     "mort": "126"
+    },
+    {
+     "nom": "Ibn Jurayj",
+     "mort": "150 ou après"
+    },
+    {
+     "nom": "Mubârak ibn Fadâla",
+     "mort": "166"
+    },
+    {
+     "nom": "al-Firâsî",
+     "mort": "?"
+    },
+    {
+     "nom": "Muslim ibn Makhshî",
+     "mort": "?"
+    },
+    {
+     "nom": "Bakr ibn Sawâda",
+     "mort": "un peu après 120"
+    },
+    {
+     "nom": "Yahyâ ibn Sa'îd",
+     "mort": "144 ou après"
+    },
+    {
+     "nom": "Ma'mar",
+     "mort": "154"
+    },
+    {
+     "nom": "al-Qudâmî",
+     "mort": "?"
+    },
+    {
+     "nom": "'Alî",
+     "mort": "40"
+    },
+    {
+     "nom": "Ibn 'Abbâs",
+     "mort": "68"
+    },
+    {
+     "nom": "Anas",
+     "mort": "92 ou 93"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "at-Tirmidhî",
+     "mort": "279"
+    },
+    {
+     "nom": "Mâlik",
+     "mort": "179"
+    },
+    {
+     "nom": "Abû Dâwûd",
+     "mort": "275"
+    },
+    {
+     "nom": "an-Nasâ'î",
+     "mort": "303"
+    },
+    {
+     "nom": "Ahmad",
+     "mort": "241"
+    },
+    {
+     "nom": "al-Hâkim",
+     "mort": "405"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    },
+    {
+     "nom": "ad-Dârimî",
+     "mort": "255"
+    },
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "Ibn Mâja",
+     "mort": "273"
+    },
+    {
+     "nom": "at-Tabarânî",
+     "mort": "360"
+    },
+    {
+     "nom": "'Abd ar-Razzâq",
+     "mort": "211"
+    },
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "al-Bukhârî",
+     "mort": "256"
+    },
+    {
+     "nom": "Ibn al-Qattân",
+     "mort": "628"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 12 à 15"
+ }
+}

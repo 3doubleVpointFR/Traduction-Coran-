@@ -1,0 +1,843 @@
+{
+ "num": "24.1",
+ "theme": 24,
+ "titre": "« Celui qui arrête une bête sur un chemin des musulmans… est responsable » : la bête laissée sur le chemin",
+ "titre_html": "<em>« Celui qui arrête une bête sur un chemin des musulmans… est responsable »</em> : la bête laissée sur le chemin",
+ "copie_de": null,
+ "note_haut": [],
+ "sections": [
+  {
+   "titre": "Authenticité d'après moi",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "Mes trois critères : <strong>1.</strong> le Coran soutient-il l'idée du hadith ? <strong>2.</strong> les hommes de la chaîne ont-ils existé, et ont-ils rapporté d'autres hadiths ? <strong>3.</strong> l'idée est-elle connue des compagnons, et un hadith dit-il le contraire ? Signes : ✅ oui · ➖ le Coran n'en parle pas · ❌ non · ⚠️ un point à savoir."
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Bilan d'après moi</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "✅ Coran · ❌ chaîne : deux hommes faibles, dont un abandonné · ✅ idée acceptée de tous sur le fond<br><strong>Récit faible, idée sûre d'après mes critères : la chaîne passe par <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span>, <em>« abandonné »</em>, et par <span class=\"nom\">Abû Juzayy</span>, dont on ne doit pas écrire les hadiths ; et la même règle est rapportée comme parole d'<span class=\"nom\">ash-Sha'bî</span>. Mais l'idée est sûre : celui qui laisse sa bête là où elle gêne répond du mal qu'elle fait (la chamelle d'<span class=\"nom\">al-Barâ'</span>, et l'accord des écoles sur le fond).</strong>",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>1. Le Coran est-il d'accord ?</strong> ✅ Oui<br>Le Coran raconte un jugement sur un dégât fait par des bêtes, et fait réparer le mal même fait sans le vouloir : c'est l'idée du hadith.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 21:78</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Et <span class=\"nom\">David</span> et <span class=\"nom\">Salomon</span>, quand ils jugeaient au sujet du champ où les moutons de certains gens étaient allés paître la nuit… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 1)<br><strong>Le contexte :</strong> juste après : <em>« Nous l'avons fait comprendre à <span class=\"nom\">Salomon</span> ; et à chacun Nous avons donné jugement et science… »</em> (21:79).<br><strong>Pourquoi il va dans le sens du hadith :</strong> le Coran montre qu'un dégât fait par des bêtes se juge entre les gens ; il ne dit pas quel fut le jugement."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Coran 4:92</strong><br>✅",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« … Et celui qui tue un croyant par erreur doit affranchir un esclave croyant, et remettre à sa famille le prix du sang… »</em> (verset entier dans <em>« Ce que dit le Coran »</em>, passage 3)<br><strong>Le contexte :</strong> le verset commence ainsi : <em>« Il n'appartient pas à un croyant de tuer un croyant, sauf par erreur »</em>.<br><strong>Pourquoi il va dans le sens du hadith :</strong> on répond du mal qu'on a causé, même sans le vouloir : c'est le sens de <em>« responsable »</em> (dâmin)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>2. La chaîne : des hommes qui ont existé ?</strong> ❌ deux hommes faibles<br>Le texte de référence, qui est aussi la version officielle (<span class=\"nom\">ad-Dâraqutnî</span> 3385 : le hadith n'est dans aucun des six grands recueils), du compagnon jusqu'à l'auteur, <span class=\"nom\">ad-Dâraqutnî</span> (m. 385 H). m. : année de la mort, en hégire.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">an-Nu'mân ibn Bashîr</span></strong><br>m. 65 H · Kûfa, puis Hims",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> compagnon, comme son père et sa mère ; gouverneur de Kûfa ; tué à Hims, à 64 ans (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ✅ un compagnon.<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">ash-Sha'bî</span></strong><br>(<span class=\"nom\">'Âmir ibn Sharâhîl</span>)<br>m. après 100 H · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> grand juriste de Kûfa, élève d'<span class=\"nom\">an-Nu'mân</span> ; <span class=\"nom\">Ibn Abî Shayba</span> rapporte la même règle comme sa propre parole.<br><strong>Réputation :</strong> ✅ digne de confiance, célèbre, juriste, homme de bien (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> dans les six grands recueils (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span></strong><br>(<span class=\"nom\">al-Hamdânî</span>)<br>date de mort non donnée · Kûfa",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> cousin d'<span class=\"nom\">ash-Sha'bî</span> ; il fut son secrétaire quand <span class=\"nom\">ash-Sha'bî</span> était juge, puis juge après lui (<span class=\"nom\">al-Harbî</span>, cité par <span class=\"nom\">Ibn Hajar</span>).<br><strong>Réputation :</strong> ❌ abandonné (<span class=\"nom\">Ibn Hajar</span> ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>) ; <span class=\"nom\">Yahyâ al-Qattân</span> : <em>« son mensonge m'est apparu »</em> ; <span class=\"nom\">Abû Dâwûd</span> : il apporte d'<span class=\"nom\">ash-Sha'bî</span> des choses étranges (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Ibn Mâja</span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Juzayy</span></strong><br>(<span class=\"nom\">Nasr ibn Tarîf al-Bâhilî</span>)<br>date de mort non trouvée · Basra",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> boucher de Basra (<span class=\"nom\">Ibn Abî Hâtim</span>).<br><strong>Réputation :</strong> ❌ <em>« on n'écrit pas ses hadiths »</em> (<span class=\"nom\">Ahmad</span>) ; <em>« ses hadiths ne valent rien »</em> (<span class=\"nom\">Ibn Ma'în</span>) ; <em>« ils l'ont laissé de côté ; il ne vaut rien »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span>).<br><strong>Hadiths :</strong> dans aucun des six grands recueils (<span class=\"nom\">Ibn Hajar</span> ne le compte pas)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Abû Nasr at-Tammâr</span></strong><br>(<span class=\"nom\">'Abd al-Malik ibn 'Abd al-'Azîz al-Qushayrî</span>)<br>m. 228 H, à 91 ans",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> c'est de lui que viennent les trois chemins (<span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>).<br><strong>Réputation :</strong> ✅ digne de confiance, grand adorateur (<span class=\"nom\">Ibn Hajar</span>).<br><strong>Hadiths :</strong> chez <span class=\"nom\">Muslim</span> et <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> (<span class=\"nom\">Ibn Hajar</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span></strong><br>(<span class=\"nom\">Abû <span class=\"nom\">'Umar</span> al-Wasîfî</span>)<br>m. en rajab 291 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> transmetteur de Bagdad.<br><strong>Réputation :</strong> ✅ <em>« digne de confiance »</em> (<span class=\"nom\">al-Khatîb</span>).<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">Ismâ'îl ibn <span class=\"nom\">'Alî</span></span></strong><br>(sans doute <span class=\"nom\">al-Khutabî</span>)<br>m. 350 H · Bagdad",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Rôle :</strong> historien de Bagdad ; maître d'<span class=\"nom\">ad-Dâraqutnî</span> ; <span class=\"nom\">al-Khatîb</span> le compte parmi les élèves de <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span>.<br><strong>Réputation :</strong> ✅ <em>« digne de confiance »</em> (<span class=\"nom\">ad-Dâraqutnî</span>, cité par <span class=\"nom\">al-Khatîb</span>).<br><strong>Hadiths :</strong> hors des six grands recueils."
+       }
+      ],
+      [
+       {
+        "html": "<strong>À savoir :</strong> un seul compagnon, et une seule chaîne jusqu'à <span class=\"nom\">Abû Nasr at-Tammâr</span> ; ensuite, trois de ses élèves (<span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>). <span class=\"nom\">Al-Bayhaqî</span> dit lui-même : <em>« <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> sont faibles. »</em> Et <span class=\"nom\">Ibn Abî Shayba</span> rapporte la même règle comme parole d'<span class=\"nom\">ash-Sha'bî</span>, sans le Prophète ﷺ.",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>3. L'idée : connue, et pas contredite ?</strong> ⚠️ Quelques-uns · ✅ d'accord sur le fond",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connue des compagnons ?</strong><br>⚠️",
+        "fond": "jaune"
+       },
+       {
+        "html": "Quelques-uns : 3 compagnons connaissaient la question : qui répare le mal fait par une bête ? <span class=\"nom\">Abû Hurayra</span> rapporte <em>« la bête : ce qu'elle blesse ne donne rien à payer »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 6912) ; la chamelle d'<span class=\"nom\">al-Barâ' ibn 'Âzib</span> entra dans un jardin, et le Prophète ﷺ jugea que les maîtres des bêtes répondent de ce qu'elles abîment la nuit (<span class=\"nom\">Abû Dâwûd</span> 3570) ; et <span class=\"nom\">'Alî</span>, par une chaîne faible, rendait responsable celui qui avance une pierre ou une gouttière sur le chemin (<span class=\"nom\">Ibn Abî Shayba</span> 29136). Pour la bête arrêtée sur le chemin elle-même, je n'ai pas trouvé de parole d'un compagnon."
+       }
+      ],
+      [
+       {
+        "html": "<strong>D'autres hadiths vont-ils dans le même sens ?</strong><br>✅ oui",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui : la chamelle d'<span class=\"nom\">al-Barâ'</span> (<span class=\"nom\">Abû Dâwûd</span> 3570 ; authentique pour <span class=\"nom\">al-Albânî</span>, faible pour <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span> ; acceptée par les savants du Hijâz, selon <span class=\"nom\">Ibn 'Abd al-Barr</span>). <span class=\"nom\">Ash-Sha'bî</span> et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> disent la même règle (<span class=\"nom\">Ibn Abî Shayba</span> 29870, 29871), et les écoles sont d'accord sur le fond."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Un hadith dit-il le contraire ?</strong><br>⚠️ à bien comprendre",
+        "fond": "jaune"
+       },
+       {
+        "html": "En apparence : <em>« La bête : ce qu'elle blesse ne donne rien à payer »</em> (<span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> 6912 ; <span class=\"nom\">Muslim</span> 1710). Pour <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, d'après des savants, et pour <span class=\"nom\">Abû Dâwûd</span>, c'est la bête qui s'échappe, sans personne avec elle ; et <span class=\"nom\">ash-Shâfi'î</span> dit que la chamelle d'<span class=\"nom\">al-Barâ'</span> précise ce hadith (<span class=\"nom\">Fath al-Bârî</span> 12/255, 258)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Rapporteurs</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sources</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Authenticité</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Chaînes</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">an-Nu'mân ibn Bashîr</span> seul, par une seule chaîne : <span class=\"nom\">ash-Sha'bî</span>, puis <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span>, puis <span class=\"nom\">Abû Juzayy Nasr ibn Tarîf</span>, puis <span class=\"nom\">Abû Nasr at-Tammâr</span>"
+       },
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 3385 ; <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 17693 ; la même règle, comme parole d'<span class=\"nom\">ash-Sha'bî</span> : <span class=\"nom\">Ibn Abî Shayba</span> 29870, 29871"
+       },
+       {
+        "html": "faible : <em>« <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> sont faibles »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>) ; <span class=\"nom\">as-Sarî</span> est même <em>« abandonné »</em> (<span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span>)"
+       },
+       {
+        "html": "une seule chaîne jusqu'à <span class=\"nom\">Abû Nasr at-Tammâr</span>, puis trois de ses élèves"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le texte",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Texte de référence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong><span class=\"nom\">ad-Dâraqutnî</span> 3385</strong>",
+        "fond": "jaune"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Arabe</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "عَنِ النُّعْمَانِ بْنِ بَشِيرٍ قَالَ: قَالَ رَسُولُ اللَّهِ ﷺ: <em>«مَنْ أَوْقَفَ دَابَّةً فِي سَبِيلٍ مِنْ سُبُلِ الْمُسْلِمِينَ، أَوْ فِي سُوقٍ مِنْ أَسْوَاقِهِمْ، فَأَوْطَأَتْ بِيَدٍ أَوْ رِجْلٍ، فَهُوَ ضَامِنٌ»</em>."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Phonétique</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "'Ani-n-<span class=\"nom\">Nou'mâni</span>-bni <span class=\"nom\">Bachîrin</span> qâl : qâla Rasoûlou-llâhi ﷺ : <em>« Man awqafa dâbbatan fî sabîlin min soubouli-l-mouslimîn, aw fî soûqin min aswâqihim, fa-awta'at bi-yadin aw rijl, fa-houwa dâmin. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Traduction</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "D'après <span class=\"nom\">an-Nu'mân ibn Bashîr</span> : le Messager d'Allah ﷺ a dit : <em>« Celui qui arrête une bête sur l'un des chemins des musulmans, ou dans l'un de leurs marchés, et qu'elle piétine [quelqu'un] d'une patte de devant ou de derrière : il est responsable. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le hadith voisin</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Bukhârî</span> 6912 ; <span class=\"nom\">Muslim</span> 1710 (<span class=\"nom\">Abû Hurayra</span>) : <em>« La bête : ce qu'elle blesse ne donne rien à payer ; le puits : rien à payer ; la mine : rien à payer ; et sur le trésor enfoui, le cinquième. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Note</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">An-Nu'mân ibn Bashîr</span> : un jeune compagnon des Ansâr, né en l'an 2 de l'Hégire selon la plupart (voir 12.1) ; <span class=\"nom\">ash-Sha'bî</span>, de Koufa, était son élève. <em>« Arrêter une bête »</em> : la laisser debout, à l'arrêt, sur le chemin. <em>« Une patte de devant ou de derrière »</em> : en arabe, <em>« une main ou un pied »</em>. <em>« Responsable »</em> (dâmin) : il doit réparer le mal fait, en payant le dommage, ou la compensation d'une blessure. <em>« Ne donne rien à payer »</em> (jubâr) : personne ne doit rien ; <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, d'après des savants, et <span class=\"nom\">Abû Dâwûd</span> l'expliquent : c'est la bête qui s'échappe, sans personne avec elle (<span class=\"nom\">Fath al-Bârî</span> 12/255)."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le récit",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Le récit",
+        "entete": true
+       },
+       {
+        "html": "Témoins",
+        "entete": true
+       },
+       {
+        "html": "Les chaînes qui rapportent ce passage",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<em>« Celui qui arrête une bête sur l'un des chemins des musulmans »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">an-Nu'mân</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« ou dans l'un de leurs marchés »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> : <em>« ou dans leurs marchés »</em>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">an-Nu'mân</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« et qu'elle piétine [quelqu'un] d'une patte de devant ou de derrière »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">an-Nu'mân</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<em>« il est responsable »</em>",
+        "fond": "bleu"
+       },
+       {
+        "html": "1 / 1 compagnon<br><span class=\"nom\">an-Nu'mân</span> : 3 / 3",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span><br><span class=\"nom\">an-Nu'mân</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî</span> → <span class=\"nom\">Abû Juzayy</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ash-Sha'bî</span>, ses propres mots : <em>« Celui qui arrête sa bête sur le chemin des musulmans, ou qui y pose une chose, est responsable du mal qu'elle fait »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 29870)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">ash-Sha'bî</span>, sans le Prophète ﷺ → <span class=\"nom\">Ash'ath</span> → <span class=\"nom\">Ibn Fudayl</span>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ash-Sha'bî</span>, et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> : <em>« Celui qui attache une bête sur un chemin est responsable »</em> (<span class=\"nom\">Ibn Abî Shayba</span> 29871)."
+       },
+       {
+        "html": "—"
+       },
+       {
+        "html": "<span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">Ash'ath</span> → <span class=\"nom\">Ibn Numayr</span> ; et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> → <span class=\"nom\">Hammâd</span>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La chaîne de transmission",
+   "blocs": [
+    {
+     "type": "p",
+     "html": "La chaîne du texte de référence, qui est aussi la version officielle, d'<span class=\"nom\">an-Nu'mân</span> jusqu'à l'auteur du recueil :"
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Référence et version officielle</strong><br>pareils · <span class=\"nom\">ad-Dâraqutnî</span> 3385",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân ibn Bashîr</span> → <span class=\"nom\">ash-Sha'bî</span> → <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> → <span class=\"nom\">Abû Juzayy Nasr ibn Tarîf</span> → <span class=\"nom\">Abû Nasr at-Tammâr</span> → <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span> → <span class=\"nom\">Ismâ'îl ibn <span class=\"nom\">'Alî</span></span> → <span class=\"nom\">ad-Dâraqutnî</span><br><span class=\"nom\">Ad-Dâraqutnî</span> le donne aussi par <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span>, puis <span class=\"nom\"><span class=\"nom\">Ahmad</span></span><span class=\"nom\"> ibn Muhammad ibn Yazîd az-Za'farânî</span>, d'après <span class=\"nom\">at-Tammâr</span> ; <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>, par <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>.",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "arbre",
+     "widget": "9eca485e-8b33",
+     "legende": "Arbre des chaînes · un compagnon, an-Nu'mân, et une seule chaîne, faible ; à part, la même règle comme parole d'ash-Sha'bî"
+    },
+    {
+     "type": "p",
+     "html": "Un seul compagnon, <span class=\"nom\">an-Nu'mân ibn Bashîr</span>, et une seule chaîne : <span class=\"nom\">ash-Sha'bî</span>, puis son cousin <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span>, puis <span class=\"nom\">Abû Juzayy Nasr ibn Tarîf</span>, puis <span class=\"nom\">Abû Nasr at-Tammâr</span> ; ensuite seulement, trois élèves d'<span class=\"nom\">at-Tammâr</span>. <span class=\"nom\">As-Sarî</span> et <span class=\"nom\">Abû Juzayy</span> sont faibles (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>). <span class=\"nom\">Ash-Sha'bî</span> disait la même règle lui-même, sans la rapporter du Prophète ﷺ (<span class=\"nom\">Ibn Abî Shayba</span> 29870, 29871)."
+    }
+   ]
+  },
+  {
+   "titre": "Les versions",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "Recueil",
+        "entete": true
+       },
+       {
+        "html": "Compagnon et élève",
+        "entete": true
+       },
+       {
+        "html": "Ce que cette version ajoute au texte de référence",
+        "entete": true
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">ad-Dâraqutnî</span> 3385",
+        "fond": "violet"
+       },
+       {
+        "html": "<span class=\"nom\">an-Nu'mân</span>, par <span class=\"nom\">ash-Sha'bî</span>, <span class=\"nom\">as-Sarî</span>, <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">Abû Nasr at-Tammâr</span> (élèves : <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn Zanjawayh</span> ; <span class=\"nom\"><span class=\"nom\">Muhammad</span></span><span class=\"nom\"> ibn al-Fadl ibn Salama</span>)",
+        "fond": "bleu"
+       },
+       {
+        "html": "C'est le texte de référence. <span class=\"nom\">Ad-Dâraqutnî</span> le donne juste après le hadith <em>« le pied ne donne rien à payer »</em>, dont il dit que c'est une erreur de <span class=\"nom\">Sufyân ibn Husayn</span> : les autres élèves d'<span class=\"nom\">az-Zuhrî</span> disent seulement <em>« la bête : rien à payer »</em> (n° 3384).",
+        "fond": "bleu"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> 17693"
+       },
+       {
+        "html": "même chaîne jusqu'à <span class=\"nom\">Abû Nasr at-Tammâr</span> (élève : <span class=\"nom\">Muhammad ibn <span class=\"nom\">Ibrâhîm</span> al-'Abdî</span>)"
+       },
+       {
+        "html": "Les mêmes mots, avec <em>« ou dans leurs marchés »</em>. <span class=\"nom\">Al-Bayhaqî</span> ajoute : <em>« <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> sont faibles. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî Shayba</span> 29870"
+       },
+       {
+        "html": "<span class=\"nom\">ash-Sha'bî</span>, ses propres mots (élève : <span class=\"nom\">Ash'ath</span>, puis <span class=\"nom\">Ibn Fudayl</span>)"
+       },
+       {
+        "html": "<em>« Celui qui arrête sa bête sur le chemin des musulmans, ou qui y pose une chose, est responsable du mal qu'elle fait. »</em> <span class=\"nom\">Ash-Sha'bî</span> le dit lui-même, sans le rapporter du Prophète ﷺ. <span class=\"nom\">Ibn Abî Shayba</span> le met au chapitre <em>« L'homme qui arrête sa bête »</em>."
+       }
+      ],
+      [
+       {
+        "html": "<span class=\"nom\">Ibn Abî Shayba</span> 29871"
+       },
+       {
+        "html": "<span class=\"nom\">ash-Sha'bî</span> (élève : <span class=\"nom\">Ash'ath</span>, puis <span class=\"nom\">Ibn Numayr</span>) ; et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> (élève : <span class=\"nom\">Hammâd</span>)"
+       },
+       {
+        "html": "<em>« Celui qui attache une bête sur un chemin est responsable. »</em> Paroles d'<span class=\"nom\">ash-Sha'bî</span> et d'<span class=\"nom\">Ibrâhîm</span>, sans le Prophète ﷺ."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une seule chaîne ou plusieurs ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La réponse</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Une seule chaîne.</strong> Un seul compagnon, <span class=\"nom\">an-Nu'mân ibn Bashîr</span>, et une seule chaîne jusqu'à <span class=\"nom\">Abû Nasr at-Tammâr</span> : <span class=\"nom\">ash-Sha'bî</span>, puis <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span>, puis <span class=\"nom\">Abû Juzayy Nasr ibn Tarîf</span>. Ensuite seulement, trois élèves d'<span class=\"nom\">at-Tammâr</span> le rapportent (<span class=\"nom\">ad-Dâraqutnî</span>, <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Connu de la plupart des compagnons ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Quelques-uns : 3 compagnons connaissaient la question</strong> : qui répare le mal fait par une bête ? <span class=\"nom\">Abû Hurayra</span> rapporte <em>« la bête : ce qu'elle blesse ne donne rien à payer »</em> (<span class=\"nom\">Bukhârî</span> 6912) ; la chamelle d'<span class=\"nom\">al-Barâ' ibn 'Âzib</span> entra dans un jardin, et le Prophète ﷺ jugea que les maîtres des bêtes répondent de ce qu'elles abîment la nuit (<span class=\"nom\">Abû Dâwûd</span> 3570) ; et <span class=\"nom\">'Alî</span>, par une chaîne faible, rendait responsable celui qui avance une pierre ou une gouttière sur le chemin (<span class=\"nom\">Ibn Abî Shayba</span> 29136). Le hadith d'<span class=\"nom\">an-Nu'mân</span> lui-même est faible."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Le mot des savants</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Al-Bayhaqî</span> : <em>« <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> sont faibles. »</em> Pour <span class=\"nom\">as-Sarî</span>, le cousin d'<span class=\"nom\">ash-Sha'bî</span> : <span class=\"nom\">Yahyâ al-Qattân</span> dit que son mensonge lui est apparu ; <span class=\"nom\">an-<span class=\"nom\">Nasâ'î</span></span> : <em>« abandonné »</em> ; <span class=\"nom\">Abû Dâwûd</span> : il apporte d'<span class=\"nom\">ash-Sha'bî</span> des choses étranges ; <span class=\"nom\">Ibn 'Adî</span> : ses hadiths d'après <span class=\"nom\">ash-Sha'bî</span> sont rejetés (munkar) (<span class=\"nom\">Ibn Hajar</span>, <span class=\"nom\">Tahdhîb at-Tahdhîb</span>)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Est-il authentique ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Non : la chaîne est faible, et même très faible, à cause d'<span class=\"nom\">as-Sarî</span>. Et <span class=\"nom\">Ibn Abî Shayba</span> rapporte la même règle comme parole d'<span class=\"nom\">ash-Sha'bî</span> lui-même. Mais l'idée — répondre du mal que fait sa bête quand on est en faute — se trouve dans d'autres textes : la chamelle d'<span class=\"nom\">al-Barâ'</span>, que les savants du Hijâz ont acceptée (<span class=\"nom\">Ibn 'Abd al-Barr</span>), et les avis des suivants et des écoles (voir plus bas)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Pourquoi ce texte de référence ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Parce que c'est la seule chaîne, et que ses deux livres disent presque la même chose : <span class=\"nom\">ad-Dâraqutnî</span> donne un texte pour deux élèves d'<span class=\"nom\">at-Tammâr</span>, <span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span> pour un seul ; la seule différence est <em>« dans l'un de leurs marchés »</em> (2 sur 3) ou <em>« dans leurs marchés »</em> (1). Le hadith n'est ni dans <span class=\"nom\">al-<span class=\"nom\">Bukhârî</span></span> ni dans <span class=\"nom\">Muslim</span> : le texte de référence est donc aussi la version officielle."
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que faisaient les compagnons",
+   "blocs": [
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Ce qu'ils faisaient eux-mêmes</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><span class=\"nom\">'Alî</span></strong><br><br><span class=\"nom\">Ibn Abî Shayba</span> 29136 · chaîne faible (<span class=\"nom\">al-Hârith al-A'war</span>)",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Celui qui avance une pierre ou une gouttière [sur le chemin], ou qui agrandit sa cour avec ce qui n'est pas à lui, est responsable. »</em> Pour la bête arrêtée sur le chemin elle-même, nous n'avons pas trouvé de parole d'un compagnon."
+       }
+      ],
+      [
+       {
+        "html": "<strong>Dans des situations semblables</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« La bête : ce qu'elle blesse ne donne rien à payer »</em></strong><br><br><span class=\"nom\">Bukhârî</span> 1499, 2355, 6912, 6913 · <span class=\"nom\">Muslim</span> 1710 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« La bête : ce qu'elle blesse ne donne rien à payer ; le puits : rien à payer ; la mine : rien à payer ; et sur le trésor enfoui, le cinquième. »</em> Pour <span class=\"nom\">at-<span class=\"nom\">Tirmidhî</span></span>, d'après des savants, et pour <span class=\"nom\">Abû Dâwûd</span>, c'est la bête qui s'échappe, sans personne avec elle (<span class=\"nom\">Fath al-Bârî</span> 12/255). <span class=\"nom\">Ash-Shâfi'î</span> : ce hadith est général, et la chamelle d'<span class=\"nom\">al-Barâ'</span> le précise : la bête ne donne rien à payer dans un cas, et donne à payer dans un autre (<span class=\"nom\">Fath al-Bârî</span> 12/258)."
+       }
+      ],
+      [
+       {
+        "html": "<strong>La chamelle d'<span class=\"nom\">al-Barâ'</span></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 3569, 3570 · <span class=\"nom\">Ibn Mâja</span> 2332 · <span class=\"nom\">Mâlik</span>, <span class=\"nom\">al-<span class=\"nom\">Muwatta'</span></span> 1437 · <span class=\"nom\">Harâm ibn Muhayyisa</span>, d'après <span class=\"nom\">al-Barâ' ibn 'Âzib</span> (ou sans lui) · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« <span class=\"nom\">Al-Barâ'</span> avait une chamelle qui avait l'habitude d'abîmer les cultures ; elle entra dans un jardin, et y fit des dégâts. On en parla au Messager d'Allah ﷺ, et il jugea que garder les jardins le jour est l'affaire de leurs maîtres, que garder les bêtes la nuit est l'affaire de leurs maîtres, et que les maîtres des bêtes répondent de ce qu'elles abîment la nuit »</em> (<span class=\"nom\">Abû Dâwûd</span> 3570). <span class=\"nom\">Az-Zuhrî</span> le donne de plusieurs façons, avec ou sans <span class=\"nom\">al-Barâ'</span> ; <span class=\"nom\">Ibn 'Abd al-Barr</span> : <em>« même s'il est mursal, il est connu, des gens sûrs l'ont rapporté, et les savants du Hijâz l'ont accepté »</em> (<span class=\"nom\">Fath al-Bârî</span> 12/258). <span class=\"nom\">Al-Albânî</span> le dit authentique ; <span class=\"nom\"><span class=\"nom\">Shu'ayb</span></span><span class=\"nom\"> al-Arna'ût</span>, faible."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Le pied ne donne rien à payer »</em></strong><br><br><span class=\"nom\">Abû Dâwûd</span> 4592 · <span class=\"nom\">ad-Dâraqutnî</span> 3381-3384 · <span class=\"nom\">Abû Hurayra</span> · chaîne faible",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Le pied : rien à payer. »</em> <span class=\"nom\">Abû Dâwûd</span> : c'est la bête qui frappe de la patte de derrière, quand on est dessus. Les spécialistes s'accordent à dire que <span class=\"nom\">Sufyân ibn Husayn</span> s'est trompé : les autres élèves d'<span class=\"nom\">az-Zuhrî</span> ne disent pas cela ; <span class=\"nom\">ash-Shâfi'î</span> : <em>« ce n'est pas authentique »</em> (<span class=\"nom\">Fath al-Bârî</span> 12/256 ; <span class=\"nom\">ad-Dâraqutnî</span> 3384). On le rapporte aussi de <span class=\"nom\">Huzayl ibn Shurahbîl</span>, sans compagnon (<span class=\"nom\">ad-Dâraqutnî</span> 3381). <span class=\"nom\">Abû Hanîfa</span>, et <span class=\"nom\">Ibn Qudâma</span> pour les hanbalites, s'en servaient pourtant : on ne répond pas du coup de patte de derrière (<span class=\"nom\">al-Mughnî</span> 9/190)."
+       }
+      ],
+      [
+       {
+        "html": "<strong><em>« Donnez au chemin son droit »</em></strong><br><br><span class=\"nom\">Bukhârî</span> 2465 · <span class=\"nom\">Muslim</span> 2121 · <span class=\"nom\">Abû Sa'îd al-Khudrî</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Gardez-vous de vous asseoir sur les chemins. »</em> Ils dirent : <em>« Nous ne pouvons pas faire autrement : c'est là que nous nous asseyons pour parler. »</em> Il dit : <em>« Si vous tenez à vous y asseoir, donnez au chemin son droit. »</em> <em>« Et quel est son droit ? »</em> <em>« Baisser les yeux, ne pas faire de mal, rendre le salut, ordonner le bien et interdire le mal. »</em>"
+       }
+      ],
+      [
+       {
+        "html": "<strong>La branche d'épines</strong><br><br><span class=\"nom\">Bukhârî</span> 652 · <span class=\"nom\">Muslim</span> 1914 · <span class=\"nom\">Abû Hurayra</span> · 1re génération",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>« Un homme marchait sur un chemin ; il trouva une branche d'épines sur le chemin, et l'écarta : Allah l'en remercia, et lui pardonna. »</em> Dans une autre version : <em>« Par Allah, je vais l'enlever de la route des musulmans, pour qu'elle ne leur fasse pas de mal »</em>, et il entra au Paradis (<span class=\"nom\">Muslim</span> 1914)."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>La règle d'aujourd'hui était-elle déjà celle des compagnons ?</strong>",
+        "fond": "orange",
+        "colspan": 2
+       }
+      ],
+      [
+       {
+        "html": "<strong>La question</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Celui qui laisse sa bête arrêtée sur le chemin, et qu'elle blesse quelqu'un : doit-il réparer ?"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les compagnons</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Pour la bête elle-même, nous n'avons pas trouvé de parole d'un compagnon. <span class=\"nom\">'Alî</span>, par une chaîne faible : celui qui avance une pierre ou une gouttière sur le chemin est responsable.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 29136"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Leurs élèves</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Ash-Sha'bî</span> et <span class=\"nom\">Ibrâhîm an-Nakha'î</span> : celui qui arrête ou attache sa bête sur le chemin est responsable. <span class=\"nom\">Ash-Sha'bî</span> : celui qui conduit une bête et la fatigue répond de ce qu'elle touche ; s'il marche derrière elle, la laissant aller à son pas, non. <span class=\"nom\">Ibn Sîrîn</span> : on ne faisait pas payer le coup de patte, mais la bride tirée. <span class=\"nom\">Ath-Thawrî</span> : la bête attachée dans un coin de sa maison ne rend pas responsable.<br><br>Sources : <span class=\"nom\">Ibn Abî Shayba</span> 29870, 29871 · <span class=\"nom\">Bukhârî</span>, chapitre <em>« La bête… »</em> · <span class=\"nom\">'Abd ar-Razzâq</span> 18384"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les grandes écoles</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<span class=\"nom\">Mâlik</span> : responsable s'il l'a arrêtée là où ce n'est pas permis ; pas responsable s'il l'arrête pour un besoin, là où c'est permis : devant une boutique, à la porte de la mosquée ou du gouverneur. Les hanafites : responsable s'il l'arrête sur le chemin, ou à la porte d'une mosquée (sauf à la place que l'imam a prévue pour les bêtes) ; pas responsable au marché aux bêtes. <span class=\"nom\">Ash-Shâfi'î</span> : responsable, même sur un chemin large. <span class=\"nom\">Ibn Qudâma</span> : chemin étroit, responsable ; chemin large, deux avis d'<span class=\"nom\">Ahmad</span>.<br><br>Sources : <span class=\"nom\">al-Mudawwana</span> 3/522, 4/665 · <span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 6/50-51 · <span class=\"nom\">al-Mughnî</span> 9/191"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Tout le monde d'accord ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "Oui sur le fond : celui qui laisse sa bête là où elle gêne répond du mal qu'elle fait. Ils discutent seulement de ce qui <em>« gêne »</em> : un chemin large, la porte de la mosquée.<br><br>Sources : <span class=\"nom\">al-Mudawwana</span> 4/665 · <span class=\"nom\">al-Mughnî</span> 9/191 · <span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 6/50"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Verdict</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<strong>Sur le fond, ils étaient d'accord.</strong> Celui qui laisse sa bête là où elle gêne répond du mal qu'elle fait ; ils discutent seulement des lieux où elle gêne.",
+        "fond": "vert"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>Le débat autour du hadith</strong><br><br><strong><em>« La couverture »</em> (remarque de Clara, 13 novembre 2026).</strong> Clara voit dans ce hadith une <em>« couverture »</em> : avec les gens, on se protège même d'un mal seulement possible, pour ne pas faire de tort aux autres. Le hadith lui-même est faible, mais l'idée est partout : la chamelle d'<span class=\"nom\">al-Barâ'</span>, <em>« donnez au chemin son droit : … ne pas faire de mal »</em>, la branche d'épines qu'on écarte du chemin, et les avis des suivants et des écoles. C'est une règle de responsabilité plus qu'une règle sur le doute : on ne répond pas d'un mal imaginé, mais du mal réel fait par sa bête, quand on l'a laissée là où elle gêne.<br><br><strong>Hadith, ou parole d'<span class=\"nom\">ash-Sha'bî</span> ?</strong> Le hadith passe par une seule chaîne, et par <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span>, le cousin d'<span class=\"nom\">ash-Sha'bî</span> ; <span class=\"nom\">Ibn 'Adî</span> dit que ses hadiths d'après <span class=\"nom\">ash-Sha'bî</span> sont rejetés. Or <span class=\"nom\">Ibn Abî Shayba</span> rapporte la même règle comme parole d'<span class=\"nom\">ash-Sha'bî</span> lui-même, par <span class=\"nom\">Ash'ath</span>, sans <span class=\"nom\">an-Nu'mân</span> et sans le Prophète ﷺ (29870, 29871). Pour cette règle, la chamelle d'<span class=\"nom\">al-Barâ'</span> et les avis des suivants sont des appuis plus solides.<br><br><strong><em>« La bête : rien à payer »</em>, et pourtant responsable ?</strong> Les deux vont ensemble. La bête qui s'échappe seule, sans faute de personne, ne donne rien à payer (<span class=\"nom\">Fath al-Bârî</span> 12/255) ; celui qui la laisse là où elle gêne, ou qui la conduit mal, est en faute, et répond du mal qu'elle fait. <span class=\"nom\">Ash-Shâfi'î</span> : le hadith <em>« la bête : rien à payer »</em> est général, et la chamelle d'<span class=\"nom\">al-Barâ'</span> le précise (<span class=\"nom\">Fath al-Bârî</span> 12/258).<br><br><strong>Le jour et la nuit.</strong> Pour la plupart des savants, les maîtres des bêtes ne répondent pas des cultures qu'elles abîment le jour, mais de celles qu'elles abîment la nuit, comme dans le jugement sur la chamelle d'<span class=\"nom\">al-Barâ'</span> ; pour les hanafites et les zâhirites, il n'y a pas de différence entre le jour et la nuit. Pour les chaféites, selon leur avis le plus juste, si les gens d'un pays lâchent leurs bêtes la nuit et les gardent le jour, la règle s'inverse (<span class=\"nom\">Fath al-Bârî</span> 12/258-259).<br><br><strong>La porte de la mosquée.</strong> <span class=\"nom\">Mâlik</span> : celui qui descend de sa bête et l'arrête devant une boutique, pour acheter une chose, ne répond pas du mal qu'elle fait, car il n'a fait que ce qui lui est permis ; de même à la porte du gouverneur et à la porte de la mosquée (<span class=\"nom\">al-Mudawwana</span> 3/522). Les hanafites disent l'inverse pour la porte de la mosquée : il est responsable, sauf à la place que l'imam a prévue pour les bêtes (<span class=\"nom\">al-Fatâwâ al-Hindiyya</span> 6/50).<br><br><strong>Le chemin large.</strong> <span class=\"nom\">Ibn Qudâma</span> : sur un chemin étroit, celui qui arrête sa bête est responsable, car il gêne. Sur un chemin large, deux avis d'<span class=\"nom\">Ahmad</span> : responsable, comme le dit <span class=\"nom\">ash-Shâfi'î</span>, car on n'utilise le chemin qu'à condition de ne pas faire de mal, comme celui qui laisse de la boue où quelqu'un glisse ; ou non, car il ne gêne pas (<span class=\"nom\">al-Mughnî</span> 9/191).<br><br><strong><em>« Le pied ne donne rien à payer »</em> : une erreur.</strong> <span class=\"nom\">Abû Dâwûd</span> rapporte <em>« le pied : rien à payer »</em> ; les spécialistes s'accordent à dire que <span class=\"nom\">Sufyân ibn Husayn</span> s'est trompé, et <span class=\"nom\">ad-Dâraqutnî</span> l'explique juste avant notre hadith (<span class=\"nom\">Fath al-Bârî</span> 12/256). <span class=\"nom\">Abû Hanîfa</span>, et <span class=\"nom\">Ibn Qudâma</span> pour les hanbalites, s'en servaient pourtant, pour dire qu'on ne répond pas du coup de patte de derrière (<span class=\"nom\">al-Mughnî</span> 9/190).",
+        "fond": "violet"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "tableau",
+     "lignes": [
+      [
+       {
+        "html": "<strong>L'essence</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Celui qui laisse sa bête là où elle gêne les gens répond du mal qu'elle fait. On n'est pas responsable de tout ce qui peut arriver, mais du mal qu'on a rendu possible par sa faute ; et le chemin appartient à tous : on y fait attention aux autres.</em>",
+        "fond": "vert"
+       }
+      ],
+      [
+       {
+        "html": "<strong>Les versions changent-elles le sens ?</strong>",
+        "fond": "jaune"
+       },
+       {
+        "html": "<em>Non. Il n'y a qu'une chaîne, et ses deux livres disent la même chose ; seule la parole d'<span class=\"nom\">ash-Sha'bî</span> ajoute « ou qui y pose une chose ».</em>",
+        "fond": "bleu"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "carte": {
+  "titre_html": "<a href=\"fiche:24.1\"><em>« Celui qui arrête une bête sur un chemin des musulmans… est responsable »</em> : la bête laissée sur le chemin</a>",
+  "lignes": [
+   {
+    "libelle": "Authenticité d'après moi",
+    "html": "✅ Coran · ❌ chaîne · ✅ idée acceptée de tous sur le fond : <strong>récit faible, idée sûre d'après mes critères</strong> (<a href=\"authenticite:24.1\">voir le détail</a>)"
+   },
+   {
+    "libelle": "Référence",
+    "html": "<a href=\"versions:24.1\"><span class=\"nom\">ad-Dâraqutnî</span> 3385</a>"
+   },
+   {
+    "libelle": "Version officielle / référence",
+    "html": "<strong>Pareilles.</strong> Ce hadith n'est pas dans les deux grands recueils ; le recueil qui le donne a le même texte que celui que je garde comme référence. <strong>Manipulation ?</strong> Non : c'est le même texte."
+   },
+   {
+    "libelle": "Authenticité",
+    "html": "Faible : <em>« <span class=\"nom\">Abû Juzayy</span> et <span class=\"nom\">as-Sarî ibn <span class=\"nom\">Ismâ'îl</span></span> sont faibles »</em> (<span class=\"nom\">al-<span class=\"nom\">Bayhaqî</span></span>)."
+   },
+   {
+    "libelle": "Témoins directs",
+    "html": "<span class=\"nom\">an-Nu'mân ibn Bashîr</span> seul, par une seule chaîne (<span class=\"nom\">ash-Sha'bî</span>, <span class=\"nom\">as-Sarî</span>, <span class=\"nom\">Abû Juzayy</span>, <span class=\"nom\">at-Tammâr</span>) ; la même règle, comme parole d'<span class=\"nom\">ash-Sha'bî</span>"
+   },
+   {
+    "libelle": "Connu de la plupart des compagnons ?",
+    "html": "<strong>Quelques-uns : 3 compagnons connaissaient la question</strong> : qui répare le mal fait par une bête ? <span class=\"nom\">Abû Hurayra</span> rapporte <em>« la bête : ce qu'elle blesse ne donne rien à payer »</em> (<span class=\"nom\">Bukhârî</span> 6912) ; la chamelle d'<span class=\"nom\">al-Barâ' ibn 'Âzib</span> entra dans un jardin, et le Prophète ﷺ jugea que les maîtres des bêtes répondent de ce qu'elles abîment la nuit (<span class=\"nom\">Abû Dâwûd</span> 3570) ; et <span class=\"nom\">'Alî</span>, par une chaîne faible, rendait responsable celui qui avance une pierre ou une gouttière sur le chemin (<span class=\"nom\">Ibn Abî Shayba</span> 29136). Le hadith d'<span class=\"nom\">an-Nu'mân</span> lui-même est faible."
+   },
+   {
+    "libelle": "Traduction",
+    "html": "D'après <span class=\"nom\">an-Nu'mân ibn Bashîr</span> : le Messager d'Allah ﷺ a dit : <em>« Celui qui arrête une bête sur l'un des chemins des musulmans, ou dans l'un de leurs marchés, et qu'elle piétine [quelqu'un] d'une patte de devant ou de derrière : il est responsable. »</em>"
+   },
+   {
+    "libelle": "Pourquoi ce hadith répond à la question ?",
+    "html": "Normalement, on pourrait dire qu'une bête fait ce qu'elle veut, et que son maître n'y est pour rien. Ici, le Prophète ﷺ dit que celui qui arrête sa bête sur un chemin ou dans un marché est responsable de ce qu'elle fait aux gens. Oui, on répond du mal que fait sa bête, quand on l'a laissée là où elle gêne."
+   },
+   {
+    "libelle": "Le débat",
+    "html": "<em>« La couverture »</em>. Hadith, ou parole d'<span class=\"nom\">ash-Sha'bî</span> ? <em>« La bête : rien à payer »</em>, et pourtant responsable ? Le jour et la nuit. La porte de la mosquée. Le chemin large. <em>« Le pied ne donne rien à payer »</em> : une erreur."
+   },
+   {
+    "libelle": "Hier et aujourd'hui",
+    "html": "<strong>La question :</strong> celui qui laisse sa bête arrêtée sur le chemin, et qu'elle blesse quelqu'un : doit-il réparer ?<br><br><strong>Compagnons :</strong> pour la bête, pas de parole trouvée ; <span class=\"nom\">'Alî</span> (chaîne faible) : celui qui avance une pierre ou une gouttière sur le chemin est responsable.<br><br><strong>2e génération :</strong> <span class=\"nom\">ash-Sha'bî</span> et <span class=\"nom\">Ibrâhîm</span> : responsable ; <span class=\"nom\">ath-Thawrî</span> : pas pour la bête attachée dans un coin de sa maison.<br><br><strong>Écoles :</strong> <span class=\"nom\">Mâlik</span> : responsable là où ce n'est pas permis ; hanafites : sur le chemin, ou à la porte de la mosquée ; <span class=\"nom\">ash-Shâfi'î</span> : même sur un chemin large ; <span class=\"nom\">Ahmad</span> : deux avis pour le chemin large.<br><br><strong>Verdict : sur le fond, ils étaient d'accord.</strong> Ils discutent seulement des lieux où la bête gêne."
+   },
+   {
+    "libelle": "La morale",
+    "html": "<em>Celui qui laisse sa bête là où elle gêne les gens répond du mal qu'elle fait. On n'est pas responsable de tout ce qui peut arriver, mais du mal qu'on a rendu possible par sa faute ; et le chemin appartient à tous : on y fait attention aux autres.</em>",
+    "fond": "vert"
+   },
+   {
+    "libelle": "Les versions",
+    "html": "<em>Changent-elles le sens ? Non. Il n'y a qu'une chaîne, et ses deux livres disent la même chose ; seule la parole d'<span class=\"nom\">ash-Sha'bî</span> ajoute « ou qui y pose une chose ».</em>",
+    "fond": "bleu"
+   }
+  ]
+ },
+ "arbre": {
+  "ancien_widget": [
+   "9eca485e-8b33"
+  ],
+  "dates": {
+   "transmetteurs": [
+    {
+     "nom": "an-Nu'mân ibn Bashîr",
+     "mort": "65"
+    },
+    {
+     "nom": "ash-Sha'bî",
+     "mort": "après 100"
+    },
+    {
+     "nom": "as-Sarî ibn Ismâ'îl",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Juzayy",
+     "mort": "?"
+    },
+    {
+     "nom": "Abû Nasr at-Tammâr",
+     "mort": "228"
+    },
+    {
+     "nom": "Ash'ath",
+     "mort": "?"
+    },
+    {
+     "nom": "Ibn Fudayl",
+     "mort": "195"
+    },
+    {
+     "nom": "Ibn Numayr",
+     "mort": "199"
+    },
+    {
+     "nom": "Ibrâhîm an-Nakha'î",
+     "mort": "96"
+    }
+   ],
+   "auteurs": [
+    {
+     "nom": "Ibn Abî Shayba",
+     "mort": "235"
+    },
+    {
+     "nom": "ad-Dâraqutnî",
+     "mort": "385"
+    },
+    {
+     "nom": "al-Bayhaqî",
+     "mort": "458"
+    }
+   ]
+  }
+ },
+ "origine": {
+  "document": "Mon carnet de hadiths (Claude Docs)",
+  "onglet": "Thèmes 19 à 24"
+ }
+}
